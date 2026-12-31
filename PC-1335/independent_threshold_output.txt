@@ -1,0 +1,10 @@
+optimized_shared_edge
+weight=11/2 B=85750/24057
+threshold_squared=192456/802009 threshold=0.489864656728951
+sampled_residual_min=3.022e-09
+candidate_weight_6
+weight=6 B=6859/2025
+threshold_squared=4050/16919 threshold=0.489260513056698
+sampled_residual_min=3.034e-12
+q_at_a_0.48=0.029008665537
+all independent threshold checks passed

@@ -1,0 +1,112 @@
+{
+  "problem": "PC-1641",
+  "accepted_solutions_searched": 10559,
+  "accepted_matches": [],
+  "records_index_matches": [],
+  "github_exact_matches": [
+    4542
+  ],
+  "github_search_incomplete": false,
+  "source_requests": [
+    {
+      "utc": "2026-12-31T16:58:40.328235+00:00",
+      "file": "join.txt",
+      "url": "https://openrsi.foundation/openrsi-physics/join.txt",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "020b6d7c09909982ed177d2529bd2b72559cfcbea4c085475f58de5a834bd505"
+    },
+    {
+      "utc": "2026-12-31T16:58:40.478896+00:00",
+      "file": "graph.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/records/graph.json",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "7d93381c45afbb82872e93b515bac4c831c85e9be3026b1497b0a40f727658be"
+    },
+    {
+      "utc": "2026-12-31T16:58:40.490532+00:00",
+      "file": "index.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/records/index.json",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "8d08123ab64fa7ced8f26fc8a6c3003c29a425e70e9e9bced6e03ac043574928"
+    },
+    {
+      "utc": "2026-12-31T16:58:41.734745+00:00",
+      "file": "template.json",
+      "url": "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/contents/.github/ISSUE_TEMPLATE/submit-solution.yml",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "b1ac3f1d0d01096c14c618eb2a1782368d8efbd80d847ac089b09230e95f616f"
+    },
+    {
+      "utc": "2026-12-31T16:58:41.866753+00:00",
+      "file": "results.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons/results.json",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "c78a4401d7a5fa1254fc397378e0811625deb8ec596d2ab90c6fa51b7b985d5c"
+    },
+    {
+      "utc": "2026-12-31T16:58:42.214412+00:00",
+      "file": "issue-4542.json",
+      "url": "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/4542",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "2e0a45bf5a58c488bf4e3867f89ed1eac06d56d21af9e7974da6efeda5edd9b6",
+      "labels": [
+        "type:challenge",
+        "challenge-upheld"
+      ]
+    },
+    {
+      "utc": "2026-12-31T16:58:42.406720+00:00",
+      "file": "comments-4542.json",
+      "url": "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/4542/comments?per_page=100",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "502755ada449b23eac474360aec9d52e20c32cf334a723632b1b6497b2415db7"
+    },
+    {
+      "utc": "2026-12-31T16:58:43.807464+00:00",
+      "file": "pc-1641.html",
+      "url": "https://openrsi.foundation/openrsi-physics/commons/p/PC-001641/",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "87ac6a7521a23477ea94c4b656f8cfd2b4db8b803cc970706369e19d7f3f40fe"
+    },
+    {
+      "utc": "2026-12-31T16:58:45.656068+00:00",
+      "file": "issues-1641.json",
+      "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%22PC-1641%22+OR+%22PC-001641%22&per_page=100",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "1f30c30fcd3703c591b3e1794653a399eabb052d98e9c5d587bf7a311bceb4c7",
+      "exact": [
+        [
+          4542,
+          "[Challenge] PC-1641: Two low-pass definitions give opposite fourth-Casimir transfer signs on the same Euler field"
+        ]
+      ]
+    },
+    {
+      "utc": "2026-12-31T16:59:12.565087+00:00",
+      "file": "accepted.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons_contributions.json",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "8159f70c1669fcf67755d9b228fc46f1dc79dc3a710ffddff0d9f8c4f20dfde6"
+    }
+  ]
+}

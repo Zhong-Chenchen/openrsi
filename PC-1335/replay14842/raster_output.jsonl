@@ -1,0 +1,20 @@
+{"name": "N2000_s201_unreg_src_024", "chi2": 0.24, "k_modes_half": 958, "upstream_max_analytic_chi": 7.313294288711409e-16}
+{"name": "N2000_s201_unreg_src_024", "pixels": 512, "phase_fraction": 0.2300872802734375, "max_raster_chi": 0.0010763970125832413, "rms_raster_amplitude": 0.4644964118243126, "max_mode_n": [1, -23]}
+{"name": "N2000_s201_unreg_src_024", "pixels": 1024, "phase_fraction": 0.22996807098388672, "max_raster_chi": 0.0001123729642724805, "rms_raster_amplitude": 0.17881283546942786, "max_mode_n": [9, 5]}
+{"name": "N2000_s201_unreg_src_024", "pixels": 2048, "phase_fraction": 0.23007774353027344, "max_raster_chi": 1.5489770450154586e-05, "rms_raster_amplitude": 0.06462790211049299, "max_mode_n": [4, -20]}
+{"name": "N2000_s201_unreg_src_024", "pixels": 4096, "phase_fraction": 0.23003774881362915, "max_raster_chi": 2.071416678367937e-06, "rms_raster_amplitude": 0.02327533775637143, "max_mode_n": [3, 1]}
+{"name": "N2000_s201_unreg_src_cell", "chi2": 0.30842513753404244, "k_modes_half": 1234, "upstream_max_analytic_chi": 7.615863543860208e-16}
+{"name": "N2000_s201_unreg_src_cell", "pixels": 512, "phase_fraction": 0.23014450073242188, "max_raster_chi": 0.0008050362104165987, "rms_raster_amplitude": 0.45435120054944766, "max_mode_n": [10, -11]}
+{"name": "N2000_s201_unreg_src_cell", "pixels": 1024, "phase_fraction": 0.23019123077392578, "max_raster_chi": 0.00014533041104838266, "rms_raster_amplitude": 0.1831538982616721, "max_mode_n": [20, -16]}
+{"name": "N2000_s201_unreg_src_cell", "pixels": 2048, "phase_fraction": 0.23021483421325684, "max_raster_chi": 1.8134314738607795e-05, "rms_raster_amplitude": 0.06686527502961363, "max_mode_n": [1, 4]}
+{"name": "N2000_s201_unreg_src_cell", "pixels": 4096, "phase_fraction": 0.23028230667114258, "max_raster_chi": 2.541784317835624e-06, "rms_raster_amplitude": 0.026837895880308694, "max_mode_n": [6, 21]}
+{"name": "N2000_s201_alm_bal_cell", "chi2": 0.30842513753404244, "k_modes_half": 1234, "upstream_max_analytic_chi": 8.902967434063913e-17}
+{"name": "N2000_s201_alm_bal_cell", "pixels": 512, "phase_fraction": 0.23027801513671875, "max_raster_chi": 0.000770906869474829, "rms_raster_amplitude": 0.44584105816313957, "max_mode_n": [14, 18]}
+{"name": "N2000_s201_alm_bal_cell", "pixels": 1024, "phase_fraction": 0.22998332977294922, "max_raster_chi": 0.00011266031587611232, "rms_raster_amplitude": 0.17778412436559396, "max_mode_n": [10, 3]}
+{"name": "N2000_s201_alm_bal_cell", "pixels": 2048, "phase_fraction": 0.23009395599365234, "max_raster_chi": 1.8834634287784435e-05, "rms_raster_amplitude": 0.06471933538311377, "max_mode_n": [18, 20]}
+{"name": "N2000_s201_alm_bal_cell", "pixels": 4096, "phase_fraction": 0.23011857271194458, "max_raster_chi": 2.154115185115691e-06, "rms_raster_amplitude": 0.023651268667050595, "max_mode_n": [22, -9]}
+{"name": "N2400_mg_lowA_cell", "chi2": 0.30842513753404244, "k_modes_half": 1482, "upstream_max_analytic_chi": 8.844151422636957e-15}
+{"name": "N2400_mg_lowA_cell", "pixels": 512, "phase_fraction": 0.22979736328125, "max_raster_chi": 0.0010002496191264573, "rms_raster_amplitude": 0.5681212861046402, "max_mode_n": [15, 0]}
+{"name": "N2400_mg_lowA_cell", "pixels": 1024, "phase_fraction": 0.22953414916992188, "max_raster_chi": 0.00015300295265725864, "rms_raster_amplitude": 0.230125528868603, "max_mode_n": [7, 22]}
+{"name": "N2400_mg_lowA_cell", "pixels": 2048, "phase_fraction": 0.22952008247375488, "max_raster_chi": 2.925507207792282e-05, "rms_raster_amplitude": 0.08390398845393228, "max_mode_n": [5, -26]}
+{"name": "N2400_mg_lowA_cell", "pixels": 4096, "phase_fraction": 0.2294963002204895, "max_raster_chi": 2.6784023495963646e-06, "rms_raster_amplitude": 0.030443896421426683, "max_mode_n": [5, -8]}

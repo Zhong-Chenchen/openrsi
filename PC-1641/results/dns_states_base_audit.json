@@ -1,0 +1,26 @@
+{
+  "frames": 1201,
+  "w_sha256": "46add05dec9d8da169095415901fe39f9c45c8f565b69e16f8f9fdcf5d1ceaa0",
+  "full_spectrum_checks_passed": true,
+  "viscous_Z_fraction_at_or_above_0_8M": 0.02014920133877615,
+  "E": {
+    "final": 0.24422725636473544,
+    "expected_ito": 22.790450928381965,
+    "kick_square_replay": 22.76128641865137,
+    "kick_square_difference": 1.6697754290362354e-13,
+    "kick_square_sd": 0.017615537986283382,
+    "kick_square_standardized": -1.6556127751139174,
+    "damping_trapezoid": -22.833044368509455,
+    "damping_trapezoid_minus_RK": -0.015255801761131949
+  },
+  "Z": {
+    "final": 3.3021697668718546,
+    "expected_ito": 600.0,
+    "kick_square_replay": 599.2496394769606,
+    "kick_square_difference": -1.3642420526593924e-12,
+    "kick_square_sd": 0.4629100498862757,
+    "kick_square_standardized": -1.6209639933799642,
+    "damping_trapezoid": -603.8842048735335,
+    "damping_trapezoid_minus_RK": -0.41956710409306197
+  }
+}

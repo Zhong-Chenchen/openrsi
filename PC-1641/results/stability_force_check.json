@@ -1,0 +1,48 @@
+{
+  "cases": [
+    {
+      "n": 16,
+      "moving": false,
+      "force_modes": 90,
+      "nonlinear_modes": 84,
+      "max_low_abs": 0.0,
+      "low_modes_above_tolerance": 0,
+      "min_force_radius": 16.0,
+      "max_force_radius": 142.21462653327893,
+      "low_examples": []
+    },
+    {
+      "n": 16,
+      "moving": true,
+      "force_modes": 90,
+      "nonlinear_modes": 84,
+      "max_low_abs": 0.0,
+      "low_modes_above_tolerance": 0,
+      "min_force_radius": 16.0,
+      "max_force_radius": 142.21462653327893,
+      "low_examples": []
+    },
+    {
+      "n": 32,
+      "moving": false,
+      "force_modes": 90,
+      "nonlinear_modes": 84,
+      "max_low_abs": 0.0,
+      "low_modes_above_tolerance": 0,
+      "min_force_radius": 32.0,
+      "max_force_radius": 285.3226244096321,
+      "low_examples": []
+    },
+    {
+      "n": 32,
+      "moving": true,
+      "force_modes": 90,
+      "nonlinear_modes": 84,
+      "max_low_abs": 0.0,
+      "low_modes_above_tolerance": 0,
+      "min_force_radius": 32.0,
+      "max_force_radius": 285.3226244096321,
+      "low_examples": []
+    }
+  ]
+}

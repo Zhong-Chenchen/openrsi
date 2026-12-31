@@ -1,0 +1,86 @@
+PC-1335 local author checks. Expert review V6.
+python -B baseline_repro.py
+rho=1
+disk_radius=0.24
+wall_width=0.08
+source_reported_chi2=0.24
+source_reported_K=3.473286021879685
+source_reported_wavelength=1.809003136395669
+cell_target_chi2=pi^2/32=0.3084251375340424
+cell_target_K=3.937402486430605
+cell_target_wavelength=1.595769121605731
+honeycomb_bond_length=0.8773826753016617
+honeycomb_primitive_area=2
+honeycomb_vertex_density_check=0.9999999999999998
+honeycomb_mean_cell_area=2
+honeycomb_equivalent_circle_diameter=1.595769121605731
+honeycomb_first_honeycomb_bragg_k=4.774188415956813
+honeycomb_first_bragg_chi2=0.4534498410585543
+honeycomb_bond_cv=0
+honeycomb_bond_angle_rms_deg=0
+honeycomb_small_cell_fraction=0
+python -B independent_threshold_check.py
+optimized_shared_edge
+weight=11/2 B=85750/24057
+threshold_squared=192456/802009 threshold=0.489864656728951
+sampled_residual_min=3.022e-09
+candidate_weight_6
+weight=6 B=6859/2025
+threshold_squared=4050/16919 threshold=0.489260513056698
+sampled_residual_min=3.034e-12
+q_at_a_0.48=0.029008665537
+all independent threshold checks passed
+python -B equality_endpoint_check.py
+cos6_at_y_11_over_108=-7267/19683
+required_y0_proportion=7267/26950
+six-site_multiple=21801/13475
+endpoint equality contradiction passed
+python -B stationarity_pair_check.py
+L=13/8
+threshold_squared=192456/802009
+threshold=0.489864656728951
+q_endpoint=0
+shell_squared_radii=[1, 2, 4, 5]
+shell_pair_counts=[10, 6, 2, 2]
+direct_abs_sum_squared=2.162411990349351
+diagonal_plus_real_shells=2.162411990349351
+shell_expansion_error=4.441e-16
+cover_boxes=37
+unit_box_second_moment_bound=11/3
+window_count_second_moment_bound=15059/3
+stationarity pair checks passed
+python -B geometry_audit_check.py
+SymPy 1.13.2
+area = sqrt(3)*(p*q + p*r + q*r - t**2)/2
+area centroid relative to vertex mean = (p*t*(q - r)/(2*(p*q + p*r + q*r - t**2)), sqrt(3)*t*(p*q + p*r - 2*q*r)/(6*(p*q + p*r + q*r - t**2)))
+centroid norm bound certified by nonnegative remainder
+edge RMS, side-zero components, mean normal and both component energies verified
+weight 11/2, angular residual = -(27*y - 29)*(108*y - 11)**2/2187
+CV threshold = sqrt(192456/802009) = 0.489864656728951
+weight 6, angular residual = -2*(15*y - 16)*(60*y - 7)**2/675
+CV threshold = sqrt(4050/16919) = 0.489260513056698
+disk upper radius, patch and flank lower radii = 1.07014954901637 1.10239637961025 1.23066243270259
+Delaunay CV threshold = 1/sqrt(2310) = 0.0208062594644120
+large alternating face inradius lower bound = 0.506557123767728
+All exact identities and constant comparisons passed.
+python -B parity_check.py
+triples 156849 good [(5, 6, 7), (5, 7, 7), (6, 6, 6), (6, 6, 7)] minimum bad gap 2
+sides 5 cyclic words with labeled start 11 residual sums [-1, 1, 3]
+sides 7 cyclic words with labeled start 57 residual sums [-3, -1, 1, 3]
+minimum reflex reserve 340/3
+b^2/pi^2 per unit p 199/60690 inverse 60690/199
+relative reduction in p upper bound 0.031825795644891124
+p 1/2 old minimum degrees 7.171371656006362 new minimum degrees 7.288287179093806
+p 1 old minimum degrees 10.1418510567422 new minimum degrees 10.307194575144408
+p 73/250 old minimum degrees 5.480354524507125 new minimum degrees 5.569701241798056
+parity check PASS
+pinned input signed maximum 7.615863547681648e-16 modes above 1e-12 0
+pinned input union maximum 2.9279648521981043e-07 modes above 1e-12 1234
+{"sample": "repaired", "modes": 1234, "disk_pairs": 6, "a": 0.1532755486449249, "b_deg": 12.369445683720757, "c": 0.0, "p": 0.292, "area_max_chi": 1.2743314529722623e-29, "boundary_max_chi": 1.1697192909948219e-29, "max_amplitude_difference": 2.6657342073108242e-14}
+{"sample": "repaired_101", "modes": 494, "disk_pairs": 0, "a": 0.15352217011074118, "b_deg": 12.625125492991812, "c": 0.0, "p": 0.325, "area_max_chi": 7.152908628279054e-30, "boundary_max_chi": 6.565343031950479e-30, "max_amplitude_difference": 1.0781076267271262e-14}
+{"sample": "repaired_102", "modes": 494, "disk_pairs": 1, "a": 0.15129256658559093, "b_deg": 11.870340163404196, "c": 0.0, "p": 0.32, "area_max_chi": 4.4322988220850834e-30, "boundary_max_chi": 4.136177222744581e-30, "max_amplitude_difference": 9.68458068802966e-15}
+{"sample": "repaired_103", "modes": 494, "disk_pairs": 4, "a": 0.16260443644571385, "b_deg": 13.258897454126377, "c": 0.0, "p": 0.3675, "area_max_chi": 8.923988268088969e-30, "boundary_max_chi": 8.837437698611933e-30, "max_amplitude_difference": 1.1638833707119457e-14}
+{"sample": "repaired_104", "modes": 494, "disk_pairs": 5, "a": 0.15731023560262852, "b_deg": 12.819952674605368, "c": 0.0, "p": 0.335, "area_max_chi": 4.256167473104768e-30, "boundary_max_chi": 3.422720326706218e-30, "max_amplitude_difference": 1.1720742833163935e-14}
+{"sample": "repaired_105", "modes": 494, "disk_pairs": 2, "a": 0.1648000578641947, "b_deg": 13.183959290110502, "c": 0.0, "p": 0.345, "area_max_chi": 5.894268574935855e-26, "boundary_max_chi": 5.899984313424733e-26, "max_amplitude_difference": 1.3038918351256273e-14}
+{"sample": "repaired_106", "modes": 494, "disk_pairs": 0, "a": 0.1504688813010834, "b_deg": 12.611757437913429, "c": 0.0, "p": 0.345, "area_max_chi": 6.211408521473824e-30, "boundary_max_chi": 6.1568744759753366e-30, "max_amplitude_difference": 1.1406292171041281e-14}
+PASS. Old coordinates require the pinned download to rerun their integrals.

@@ -1,0 +1,13 @@
+SymPy 1.13.2
+area = sqrt(3)*(p*q + p*r + q*r - t**2)/2
+area centroid relative to vertex mean = (p*t*(q - r)/(2*(p*q + p*r + q*r - t**2)), sqrt(3)*t*(p*q + p*r - 2*q*r)/(6*(p*q + p*r + q*r - t**2)))
+centroid norm bound certified by nonnegative remainder
+edge RMS, side-zero components, mean normal and both component energies verified
+weight 11/2, angular residual = -(27*y - 29)*(108*y - 11)**2/2187
+CV threshold = sqrt(192456/802009) = 0.489864656728951
+weight 6, angular residual = -2*(15*y - 16)*(60*y - 7)**2/675
+CV threshold = sqrt(4050/16919) = 0.489260513056698
+disk upper radius, patch and flank lower radii = 1.07014954901637 1.10239637961025 1.23066243270259
+Delaunay CV threshold = 1/sqrt(2310) = 0.0208062594644120
+large alternating face inradius lower bound = 0.506557123767728
+All exact identities and constant comparisons passed.

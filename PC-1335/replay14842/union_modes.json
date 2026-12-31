@@ -1,0 +1,62 @@
+{
+  "sample": "N2000_s201_unreg_src_cell",
+  "contacts": {
+    "disk_pairs": [
+      [
+        336,
+        703
+      ],
+      [
+        375,
+        376
+      ],
+      [
+        464,
+        1222
+      ],
+      [
+        533,
+        534
+      ],
+      [
+        1098,
+        1099
+      ],
+      [
+        1111,
+        1112
+      ]
+    ],
+    "nonincident_vertex_candidates": 101,
+    "nonincident_rectangle_candidates": 2098,
+    "min_angle_deg": 76.96883764593349,
+    "min_bond": 0.39346833992442376
+  },
+  "independent_modes": 1234,
+  "amplitude_discrepancy_Q8_Q12": [
+    2.6645352591003757e-15,
+    1.8610729195778455e-14
+  ],
+  "additive": {
+    "max_chi": 7.615863547681648e-16,
+    "argmax": [
+      22,
+      12
+    ],
+    "chi_1_0": 1.4243090826492372e-16,
+    "min_chi": 2.8013782460208404e-19,
+    "median_chi": 1.0638921446921588e-16,
+    "count_gt_1e-12": 0
+  },
+  "union": {
+    "max_chi": 2.9279648521981043e-07,
+    "argmax": [
+      19,
+      18
+    ],
+    "chi_1_0": 2.0466945531368322e-07,
+    "min_chi": 2.1301152310970696e-11,
+    "median_chi": 6.452763338459078e-08,
+    "count_gt_1e-12": 1234
+  }
+}

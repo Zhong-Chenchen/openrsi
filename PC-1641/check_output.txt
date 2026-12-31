@@ -1,0 +1,380 @@
+{
+  "problem": "PC-1641",
+  "official_checker": "none; expert review",
+  "utc": "2026-12-31T17:30:42.563897+00:00",
+  "python": "3.10.15",
+  "checks": [
+    {
+      "check": "challenge baseline",
+      "command": "src/baseline.py",
+      "reference": "results/baseline.json",
+      "status": "pass"
+    },
+    {
+      "check": "stationary phase corners",
+      "command": "src/steady.py",
+      "reference": "results/steady.json",
+      "status": "pass"
+    },
+    {
+      "check": "symbolic phases and motion",
+      "command": "src/phase_check.py",
+      "reference": "results/phase_check.json",
+      "status": "pass"
+    },
+    {
+      "check": "independent exact growth witness",
+      "status": "pass",
+      "details": {
+        "method": "independent exact bilinear convolution",
+        "theta_cos_sin": [
+          "-5/13",
+          "12/13"
+        ],
+        "psi_cos_sin": [
+          "3/5",
+          "4/5"
+        ],
+        "cases": [
+          {
+            "n": 16,
+            "moving": false,
+            "rayleigh_exact": "568829246047/374407168",
+            "rayleigh_decimal": 1519.2797966063513,
+            "k_squared": 11426
+          },
+          {
+            "n": 16,
+            "moving": true,
+            "rayleigh_exact": "568829246047/374407168",
+            "rayleigh_decimal": 1519.2797966063513,
+            "k_squared": 11426
+          },
+          {
+            "n": 32,
+            "moving": false,
+            "rayleigh_exact": "147036369758399/24059576320",
+            "rayleigh_decimal": 6111.34492988441,
+            "k_squared": 45890
+          },
+          {
+            "n": 32,
+            "moving": true,
+            "rayleigh_exact": "147036369758399/24059576320",
+            "rayleigh_decimal": 6111.34492988441,
+            "k_squared": 45890
+          },
+          {
+            "n": 64,
+            "moving": false,
+            "rayleigh_exact": "37820632802042239/1542983778304",
+            "rayleigh_decimal": 24511.36125592552,
+            "k_squared": 183938
+          },
+          {
+            "n": 64,
+            "moving": true,
+            "rayleigh_exact": "37820632802042239/1542983778304",
+            "rayleigh_decimal": 24511.36125592552,
+            "k_squared": 183938
+          },
+          {
+            "n": 128,
+            "moving": false,
+            "rayleigh_exact": "9704952530874827519/98853235720192",
+            "rayleigh_decimal": 98175.36532992283,
+            "k_squared": 736514
+          },
+          {
+            "n": 128,
+            "moving": true,
+            "rayleigh_exact": "9704952530874827519/98853235720192",
+            "rayleigh_decimal": 98175.36532992283,
+            "k_squared": 736514
+          }
+        ]
+      }
+    },
+    {
+      "check": "independent white-forcing controls",
+      "status": "pass",
+      "details": {
+        "ou_shear": {
+          "r": "1/2",
+          "increment": "17/16",
+          "lambda": "1/16",
+          "B_larger_width_over_M2": "9/4",
+          "B_pump_over_qM": "33/8",
+          "S_pump_over_qM": "3",
+          "both_nonlinear_exports": "0",
+          "bound": 0.0
+        },
+        "illustration": {
+          "r": 0.5,
+          "c": 0.99,
+          "B_larger_width_over_M2": 3.0,
+          "increment_upper_bound": 0.0251646701746715,
+          "new_bound": 0.002218825645099951,
+          "previous_bound": 0.0
+        },
+        "random_feasible_algebra_cases": 7787,
+        "random_spectrum_checks": {
+          "cases": 1000,
+          "maximum_actual_to_upper_ratio": 0.8433698667388018
+        },
+        "root_check": "closed form agrees with independent bisection"
+      }
+    },
+    {
+      "check": "projection-corrected budgets and independent convolution",
+      "status": "pass",
+      "details": {
+        "status": "pass",
+        "synthetic_direct_convolution": {
+          "grid": 18,
+          "direct_convolution_max_error": 8.881784197001252e-16,
+          "old_B_max_error": 3.3306690738754696e-16,
+          "max_correction_to_gram": 1.0440308628378239
+        },
+        "exact_stationary_ou": {
+          "e": 1.0625,
+          "F_B": 2.25,
+          "gram_slack": 1.125,
+          "residuals": 0
+        },
+        "actual_snapshot_checks": [
+          {
+            "run": "base",
+            "times": [
+              100.0,
+              350.0,
+              600.0
+            ],
+            "two_sided_grid": 161,
+            "max_B_error": 1.1937117960769683e-12,
+            "min_corrected_gram_slack": 0.014528669753539206,
+            "min_uncorrected_gram_slack": 0.0033925403949693553,
+            "example": null
+          },
+          {
+            "run": "fine60",
+            "times": [
+              100.0,
+              350.0,
+              600.0
+            ],
+            "two_sided_grid": 241,
+            "max_B_error": 2.3021584638627246e-12,
+            "min_corrected_gram_slack": 0.018044833822648196,
+            "min_uncorrected_gram_slack": -0.017333399017970208,
+            "example": {
+              "time": 350,
+              "K": 40,
+              "uncorrected": -0.017333399017970208,
+              "corrected": 0.018044833822648196
+            }
+          },
+          {
+            "run": "halfdt",
+            "times": [
+              100.0,
+              350.0,
+              600.0
+            ],
+            "two_sided_grid": 161,
+            "max_B_error": 8.384404281969182e-13,
+            "min_corrected_gram_slack": 0.012081646865759556,
+            "min_uncorrected_gram_slack": -0.031768795614902715,
+            "example": null
+          }
+        ],
+        "stored_independent_comparisons": [
+          {
+            "run": "base",
+            "rows": 12,
+            "max_B_error": 1.9895196601282805e-12,
+            "nonzero_bounds": 0
+          },
+          {
+            "run": "fine60",
+            "rows": 12,
+            "max_B_error": 3.154809746774845e-12,
+            "nonzero_bounds": 0
+          },
+          {
+            "run": "halfdt",
+            "rows": 12,
+            "max_B_error": 1.7337242752546445e-12,
+            "nonzero_bounds": 0
+          }
+        ]
+      }
+    },
+    {
+      "check": "viscous transfer bounds from independent loss columns",
+      "status": "pass",
+      "details": {
+        "status": "pass",
+        "cases": 396,
+        "roots": 1188,
+        "min_gram_determinant": 0.011689948598479943,
+        "max_root_error": 7.955170810286516e-15,
+        "positive_counts_whole_then_blocks": {
+          "measured": [
+            1,
+            14
+          ],
+          "centered": [
+            2,
+            24
+          ],
+          "viscous": [
+            8,
+            81
+          ]
+        },
+        "positive_viscous_whole_run_K_bound_m": [
+          [
+            "base",
+            20,
+            0.0002059293232059001,
+            0.058532376622607706
+          ],
+          [
+            "base",
+            24,
+            0.00020881578739543696,
+            0.045330698727586
+          ],
+          [
+            "fine60",
+            20,
+            0.0009719027371745682,
+            0.05800866871169961
+          ],
+          [
+            "fine60",
+            24,
+            0.0009678558679004357,
+            0.04571281177799014
+          ],
+          [
+            "fine60",
+            32,
+            0.0005763734438463675,
+            0.02966947732185874
+          ],
+          [
+            "fine60",
+            40,
+            0.00030796174168007395,
+            0.020428208448577186
+          ],
+          [
+            "halfdt",
+            20,
+            0.00033554431312904365,
+            0.05738997914058362
+          ],
+          [
+            "halfdt",
+            24,
+            0.000311391784503956,
+            0.044505350590746166
+          ]
+        ]
+      }
+    },
+    {
+      "check": "corrected profile forcing support",
+      "status": "pass",
+      "details": {
+        "cases": [
+          {
+            "n": 16,
+            "moving": false,
+            "force_modes": 90,
+            "nonlinear_modes": 84,
+            "max_low_abs": 0.0,
+            "low_modes_above_tolerance": 0,
+            "min_force_radius": 16.0,
+            "max_force_radius": 142.21462653327893,
+            "low_examples": []
+          },
+          {
+            "n": 16,
+            "moving": true,
+            "force_modes": 90,
+            "nonlinear_modes": 84,
+            "max_low_abs": 0.0,
+            "low_modes_above_tolerance": 0,
+            "min_force_radius": 16.0,
+            "max_force_radius": 142.21462653327893,
+            "low_examples": []
+          },
+          {
+            "n": 32,
+            "moving": false,
+            "force_modes": 90,
+            "nonlinear_modes": 84,
+            "max_low_abs": 0.0,
+            "low_modes_above_tolerance": 0,
+            "min_force_radius": 32.0,
+            "max_force_radius": 285.3226244096321,
+            "low_examples": []
+          },
+          {
+            "n": 32,
+            "moving": true,
+            "force_modes": 90,
+            "nonlinear_modes": 84,
+            "max_low_abs": 0.0,
+            "low_modes_above_tolerance": 0,
+            "min_force_radius": 32.0,
+            "max_force_radius": 285.3226244096321,
+            "low_examples": []
+          }
+        ]
+      }
+    },
+    {
+      "check": "corrected full-disk numerical abscissae",
+      "status": "pass",
+      "details": {
+        "cases": [
+          {
+            "n": 16,
+            "Lambda": 112,
+            "moving": false,
+            "dimension": 39380,
+            "nnz": 486472,
+            "numerical_abscissa": 2283.237723467673,
+            "leading": [
+              2283.237723467673,
+              2283.2377234676683,
+              1709.2527566835527,
+              1709.252756683546
+            ],
+            "leading_residual": 2.1198585602354608e-12
+          },
+          {
+            "n": 16,
+            "Lambda": 112,
+            "moving": true,
+            "dimension": 39380,
+            "nnz": 486472,
+            "numerical_abscissa": 2291.882022588652,
+            "leading": [
+              2291.882022588652,
+              2291.8820225886484,
+              1709.262792729526,
+              1709.262792729517
+            ],
+            "leading_residual": 1.639989645430692e-12
+          }
+        ]
+      }
+    }
+  ],
+  "status": "pass"
+}

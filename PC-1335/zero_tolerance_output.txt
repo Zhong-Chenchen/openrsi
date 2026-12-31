@@ -1,0 +1,6 @@
+face_sides_from_120deg=5.999999999999999
+edge_length_rho1=0.8773826753016617
+first_reciprocal_magnitude=4.774188415956813
+ordered_honeycomb_chi2=0.4534498410585543
+cell_target_chi2=0.3084251375340424
+zero_tolerance_conclusion=empty admissible set for every c under the stated planar embedding assumptions

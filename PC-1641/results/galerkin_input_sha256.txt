@@ -1,0 +1,6 @@
+944c8405fc3e7db90cceaa3d7653d80aac41252786215d5694928013d05d067a  .private/dns/base.npz
+9b6c6ced63e461be02f6f1b765ad4964271bf811a012ed9f753e51fd422cde06  .private/dns/base_diag.npz
+d97548ac07d696c3cda93d11baaf3d39687f58ff2691e3403db9d94b6ed8ae73  .private/dns/fine60.npz
+5f1fd32a3dcc3e86a89d0dfa4ea1ad5c00836d842b5e904a2e1a426bf0f1ab08  .private/dns/fine60_diag.npz
+d050eac3bec2c769dd6cca46af4ec502102a164477ee24dc58f3b9af860aebcb  .private/dns/halfdt.npz
+6b03264298779b9a8139f9527adfa199e98d86baaa294c60540d51209869aca7  .private/dns/halfdt_diag.npz

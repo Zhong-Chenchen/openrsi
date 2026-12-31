@@ -1,0 +1,66 @@
+PC-1335 defect-bound audit
+angle convention: cyclic sector angles in radians
+
+1. Suggested integer inequality
+   N        d^2/N       (6|d|-d)/35       slack
+    3           3               3/5        12/5
+    4           1               2/5         3/5
+    5         1/5               1/5           0
+    6           0                 0           0
+    7         1/7               1/7           0
+    8         1/2               2/7        3/14
+    9           1               3/7         4/7
+   10         8/5               4/7       36/35
+   11       25/11               5/7      120/77
+   12           3               6/7        15/7
+   checked range: N=3,...,10000
+   equality cases: [5, 6, 7]
+   negative cases: []
+   minimum slack in checked range: 0
+   symbolic cases: d=-k gives 6*k*(k-1)/(5*(6-k)); d=k gives 6*k*(k-1)/(7*(6+k))
+
+2. Face/Cauchy constants
+   E_face[N]=6
+   E_face[d^2/N] <= 54 b^2/pi^2
+   old indicator cost: 1/7
+   suggested affine cost after E[d]=0: 6/35
+   old p_nonhex constant: 378 / pi^2 = 38.2994074168
+   suggested p_nonhex constant: 315 / pi^2 = 31.9161728473
+   b where the old bound reaches 1: 0.161586090222
+   b where the suggested bound reaches 1: 0.177008693187
+
+3. Zero-mean two-point check
+   d=(-1,1) cost/defect = 6/35 = 0.171428571429
+   d=(-1,2) cost/defect = 3/10 = 0.3
+   d=(-1,3) cost/defect = 2/5 = 0.4
+   d=(-2,1) cost/defect = 3/7 = 0.428571428571
+   d=(-1,4) cost/defect = 12/25 = 0.48
+   d=(-1,5) cost/defect = 6/11 = 0.545454545455
+   the minimum is 6/35 at d=(-1,+1), so E[d]=0 alone cannot improve 6/35
+
+4. Trivalent-vertex certificate
+   s_N=(N-6)/N, q=sum_i s_Ni
+   A=sum_i s_Ni^2/27 + q^2/81, P=2 sum_i 1_{N_i!=6}/N_i
+   b^2/pi^2 >= E_vertex[A], p_nonhex=E_vertex[P], E_vertex[q]=0
+   certificate: A - (43/13230) P + (17/19845) q >= 0
+   g(6)=0, and for N!=6
+     g(N)=[752 N^2 - 9051 N + 26460]/(19845 N^2)
+   g(N) is positive for N<=5 and N>=8, g(5)=1/99225, g(7)=-1/19845
+   exact zero certificate types: (5,6,7), (5,7,7), (6,6,6)
+   (5, 5, 7): q=-9/35, A=2/441, P=38/35, slack=26/33075
+   (5, 6, 7): q=-2/35, A=226/99225, P=24/35, slack=0
+   (6, 6, 7): q=1/7, A=4/3969, P=2/7, slack=4/19845
+   (5, 7, 7): q=3/35, A=34/11025, P=34/35, slack=0
+   (6, 7, 7): q=2/7, A=10/3969, P=4/7, slack=2/2205
+   (7, 7, 7): q=3/7, A=2/441, P=6/7, slack=2/945
+   exhaustive check: 82160 triples with 3<=N_i<=80
+   checked zeros: [(5, 6, 7), (5, 7, 7), (6, 6, 6)]
+   minimum checked slack: 0
+   improved p_nonhex constant: 13230/43 / pi^2 = 31.1739362695
+   b where improved bound reaches 1: 0.179103543539
+
+5. Interpretation and limits
+   The 13230/43 certificate uses only face means, residual Cauchy, and the local three-sector sum.
+   It is tight for the relaxed distribution of vertex types with weights 3/5 on (5,6,7) and 2/5 on (5,7,7).
+   Actual planar realizability of that extremal mixture is not asserted.
+   The bound does not prove six-fold decorrelation or a PC-1335 construction.

@@ -1,0 +1,40 @@
+{
+  "start": 100.0,
+  "end": 600.0,
+  "meaning": "snapshot algebra, not a test of stationary ensemble averages",
+  "runs": {
+    "base": {
+      "frames": 1001,
+      "widths": 12,
+      "negative_uncorrected_count": 874,
+      "comparison_count": 12012,
+      "minimum_uncorrected": -0.2730510939311975,
+      "minimum_uncorrected_time": 152.5,
+      "minimum_uncorrected_K": 40.0,
+      "corrected_at_that_point": 0.05494895132929004,
+      "minimum_corrected": 0.005655663181057255
+    },
+    "fine60": {
+      "frames": 1001,
+      "widths": 12,
+      "negative_uncorrected_count": 667,
+      "comparison_count": 12012,
+      "minimum_uncorrected": -0.23147644663132141,
+      "minimum_uncorrected_time": 133.0,
+      "minimum_uncorrected_K": 40.0,
+      "corrected_at_that_point": 0.00717662865497374,
+      "minimum_corrected": 0.004857457063360657
+    },
+    "halfdt": {
+      "frames": 2001,
+      "widths": 12,
+      "negative_uncorrected_count": 2066,
+      "comparison_count": 24012,
+      "minimum_uncorrected": -0.8048967792944796,
+      "minimum_uncorrected_time": 330.5,
+      "minimum_uncorrected_K": 40.0,
+      "corrected_at_that_point": 0.12358472787828562,
+      "minimum_corrected": 0.004361351206124113
+    }
+  }
+}

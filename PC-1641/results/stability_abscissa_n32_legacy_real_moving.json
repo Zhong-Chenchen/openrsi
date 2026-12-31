@@ -1,0 +1,30 @@
+{
+  "cases": [
+    {
+      "n": 32,
+      "Lambda": 224,
+      "moving": false,
+      "dimension": 157584,
+      "nnz": 1947716,
+      "numerical_abscissa": 9175.446885130588,
+      "leading": [
+        9175.446885130588,
+        9175.446885130581
+      ],
+      "leading_residual": 1.1376340903837867e-11
+    },
+    {
+      "n": 32,
+      "Lambda": 224,
+      "moving": true,
+      "dimension": 157584,
+      "nnz": 1947716,
+      "numerical_abscissa": 9175.44688513063,
+      "leading": [
+        9175.44688513063,
+        9175.446885130585
+      ],
+      "leading_residual": 6.576953055509613e-06
+    }
+  ]
+}

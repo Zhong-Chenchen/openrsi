@@ -1,0 +1,11 @@
+{
+  "README.md": "79d1a2c5befe58872a348f135f6991ef499d468968a07d16e3851f19940a91e2",
+  "verify_output.txt": "81274597839c2ad1892e922c814ff8248b3e464d97b35674e38130e70dca0033",
+  "submission/CHANGES.md": "ab63881cdbe7bc28c9f71e104ff378323d9c9576d3484d7a1e628aa08791b71e",
+  "submission/SOLUTION.md": "2ca677b223a838ab500df6e3976de0e94ae59f40d865027a48884deb35a47763",
+  "submission/engine.py": "d59cf814bbb1c5bb1d5f2fc0595ec8c27ad83e60bdf44575b82b9456dda4901c",
+  "submission/run_amorphous_suite.py": "d260bfae9f04aba75035390db7c118045109e72851174e4e80c599a95666bb2b",
+  "submission/save_n2000_witnesses.py": "2f463dc12e20af8ba35485c45cdbd90dd2916daf43c4a0cc61b11fa0431ed74c",
+  "submission/verify.py": "912a527f4b1ae2dd1e08828e68aad5ed1ce2356de3975ab1bb075345816776da",
+  "submission/witnesses.npz": "fd47dd65f363ec9d6a722f68b37dbdc6390e2f96fcb8c1c7cea11b662842bc51"
+}

@@ -1,0 +1,168 @@
+{
+  "analytic_boolean_poisson_disk_obstruction": {
+    "covariance_at_zero_positive": true,
+    "covariance_samples": {
+      "0.0": 0.13812828437688948,
+      "0.24": 0.05105403408840764,
+      "0.48": 0.0,
+      "0.504": 0.0
+    },
+    "covariance_zero_outside_two_radius": true,
+    "intensity": 1.0,
+    "radius": 0.24,
+    "spectrum_samples": {
+      "0.0": 0.023784022100579224,
+      "1.0": 0.023449171828295732,
+      "10.0": 0.004692649830704122,
+      "20.0": 0.00040107312767380783,
+      "40.0": 2.5977232885513908e-05,
+      "5.0": 0.016516629795889887
+    },
+    "theorem": "For bounded grain G in a Poisson Boolean union, C(r)=exp(-2 lambda |G|)(exp(lambda |G cap (G+r)|)-1) is compactly supported and nonzero. Its Fourier transform is real-analytic. It cannot vanish on any open wave-number ball, so this independent-grain route has no stealth gap K>0."
+  },
+  "centroid_vs_face_adjacency": {
+    "centroid_delaunay_edges": 601,
+    "centroid_delaunay_extra_edges": 75,
+    "conclusion": "A centroid-based Delaunay graph is not the Voronoi face adjacency on this sample.",
+    "example_extra_edge": [
+      2,
+      94
+    ],
+    "example_missing_edge": [
+      2,
+      52
+    ],
+    "face_adjacency_edges": 546,
+    "face_edges_missing_after_centroid_delaunay": 20,
+    "seed": 20261230,
+    "selected_cells": 205
+  },
+  "finite_poisson_voronoi_diagnostic_warning": "The following values are finite-window diagnostics only. They do not prove an infinite-volume construction, no-Bragg property, g6 decay, or spectral gap.",
+  "finite_poisson_voronoi_samples": [
+    {
+      "b_deg": 28.84847319597001,
+      "b_rad": 0.503500841443008,
+      "bond_cv": 0.6312416999155918,
+      "cells": 494,
+      "g6_bins": [
+        {
+          "mean_re_g6": 0.012122066519964477,
+          "pairs": 6226,
+          "r_hi": 2.9333333333333336,
+          "r_lo": 0.0
+        },
+        {
+          "mean_re_g6": 0.0037029319425372566,
+          "pairs": 15455,
+          "r_hi": 5.866666666666667,
+          "r_lo": 2.9333333333333336
+        },
+        {
+          "mean_re_g6": -0.0034531432505573384,
+          "pairs": 20750,
+          "r_hi": 8.8,
+          "r_lo": 5.866666666666667
+        },
+        {
+          "mean_re_g6": -0.0036296015298317454,
+          "pairs": 22642,
+          "r_hi": 11.733333333333334,
+          "r_lo": 8.8
+        },
+        {
+          "mean_re_g6": 0.001068039106072249,
+          "pairs": 21615,
+          "r_hi": 14.666666666666668,
+          "r_lo": 11.733333333333334
+        },
+        {
+          "mean_re_g6": -0.0011512630971483313,
+          "pairs": 17705,
+          "r_hi": 17.6,
+          "r_lo": 14.666666666666668
+        }
+      ],
+      "g6_far_pairs": 79340,
+      "g6_far_re": -0.000693117648859593,
+      "graph_edges": 1707,
+      "graph_vertices": 1177,
+      "mean_abs_psi6": 0.43097557882992743,
+      "mean_area": 0.9503418031849882,
+      "mean_sides": 6.008097165991903,
+      "nonhex_fraction": 0.6902834008097166,
+      "seed": 20261230,
+      "small_cell_fraction": 0.15789473684210525
+    },
+    {
+      "b_deg": 30.17460338659658,
+      "b_rad": 0.5266461795795417,
+      "bond_cv": 0.6691860907124068,
+      "cells": 487,
+      "g6_bins": [
+        {
+          "mean_re_g6": 0.009842206187031442,
+          "pairs": 6239,
+          "r_hi": 2.9333333333333336,
+          "r_lo": 0.0
+        },
+        {
+          "mean_re_g6": -0.001147841707611477,
+          "pairs": 15887,
+          "r_hi": 5.866666666666667,
+          "r_lo": 2.9333333333333336
+        },
+        {
+          "mean_re_g6": -0.0021411336983950444,
+          "pairs": 21245,
+          "r_hi": 8.8,
+          "r_lo": 5.866666666666667
+        },
+        {
+          "mean_re_g6": -0.001396993428651413,
+          "pairs": 22806,
+          "r_hi": 11.733333333333334,
+          "r_lo": 8.8
+        },
+        {
+          "mean_re_g6": 0.0020706075074517064,
+          "pairs": 21232,
+          "r_hi": 14.666666666666668,
+          "r_lo": 11.733333333333334
+        },
+        {
+          "mean_re_g6": -0.0028863040451797576,
+          "pairs": 16836,
+          "r_hi": 17.6,
+          "r_lo": 14.666666666666668
+        }
+      ],
+      "g6_far_pairs": 74970,
+      "g6_far_re": -0.0003501829838551863,
+      "graph_edges": 1710,
+      "graph_vertices": 1178,
+      "mean_abs_psi6": 0.40616231585917806,
+      "mean_area": 0.9389338681404517,
+      "mean_sides": 6.014373716632443,
+      "nonhex_fraction": 0.6919917864476386,
+      "seed": 20261231,
+      "small_cell_fraction": 0.16632443531827515
+    }
+  ],
+  "triangular_jitter_bragg_obstruction": {
+    "bounded_jitter_bragg_weight_lower_bound": 0.40607497965417105,
+    "bounded_jitter_characteristic_lower_bound": 0.6372401271531565,
+    "bounded_jitter_radius": 0.05,
+    "first_reciprocal_magnitude": 7.255197456936871,
+    "gaussian_bragg_weight_relative_to_undisturbed": 0.876696225849463,
+    "gaussian_characteristic_modulus": 0.9363205785677591,
+    "gaussian_sigma": 0.05,
+    "spacing": 1.0
+  },
+  "triangular_local_perimeter_check": {
+    "base_local_ridge_length": 38.105117766515285,
+    "delta": 0.01,
+    "moved_local_ridge_length": 38.10520437392679,
+    "quadratic_coefficient": 0.8660741150379181,
+    "warning": "finite local geometry check only, not an infinite-volume theorem"
+  }
+}

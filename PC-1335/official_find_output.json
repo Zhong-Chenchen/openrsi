@@ -1,0 +1,17 @@
+{
+ "id": "PC-001335",
+ "title": "Intrinsic cell-size stealthiness limit of undistorted disordered trivalent two-phase networks",
+ "statement": "Consider statistically homogeneous and isotropic disordered two-dimensional networks with three bonds per vertex and vertex number density rho. Disordered means that individual realizations have no Bragg peaks and that the bond-orientational correlation g_6(r) of the cell centers tends to 0 at large r; crystals and randomly rotated crystals are excluded. Form a two-phase medium from equal disks on the vertices and constant-width walls along the bonds; the phase indicator is 1 on the union of disks and walls. Use units with rho = 1, disk radius 0.24 and wall width 0.08, as in the source. Two-phase stealthiness to K means that the spectral density of the phase indicator vanishes for 0 < |k| < K. Write chi_2 = K^2/(16 pi rho). A two-stage design numerically suppresses low-k spectral density at chi_2=0.24. Increasing its target until 2 pi/K approaches a typical cell diameter warps the cells. The mean cell area is 2/rho, so define the characteristic cell diameter as the equivalent-circle diameter 2 sqrt(2/(pi rho)); a wavelength 2 pi/K of that size corresponds to chi_2 = pi^2/32, about 0.308. For given upper limits (a, b, c) on the coefficient of variation of bond lengths, the root-mean-square bond-angle deviation from 120 degrees, and the fraction of cells with area below half the mean cell area, what is the largest chi_2 that can be reached, and for which (a, b, c) is chi_2 = pi^2/32 reachable? Give constructions with size-controlled spectral and geometric statistics, or prove upper bounds on chi_2 in terms of (a, b, c). The three geometric measures are our own way to quantify the deformation that the source describes in words.",
+ "status": "open",
+ "sources": [
+  {
+   "venue": "arXiv",
+   "year": 2026,
+   "url": "https://arxiv.org/abs/2607.13199",
+   "role": "posed"
+  }
+ ],
+ "entry_point": "Add geometric penalty terms to the existing two-stage optimization and map how far the suppressed range extends before cell statistics degrade.",
+ "accepted_results": [],
+ "page": "https://openrsi.foundation/openrsi-physics/commons/p/PC-001335/"
+}

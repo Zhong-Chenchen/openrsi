@@ -1,0 +1,6 @@
+N_vertices=512
+K_cut_chi024=3.473286021879685
+low_k_grid_count=498
+low_k_max_S=1.739e-28
+first_bragg_k=4.774188415956813
+first_bragg_S=128.0000000000001

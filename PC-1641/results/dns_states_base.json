@@ -1,0 +1,61 @@
+{
+  "parameters": {
+    "M": 40,
+    "nu": 0.003,
+    "alpha": 0.04,
+    "dt": 0.01,
+    "q": 2.0,
+    "seed": 164101,
+    "kmin": 4.5,
+    "kmax": 5.5
+  },
+  "duration": 600.0,
+  "steps": 60000,
+  "interval": 0.5,
+  "snapshots": 1201,
+  "grid": 125,
+  "full_modes": 5024,
+  "full_forced_modes": 28,
+  "finite": true,
+  "max_dt_M_speed": 1.1927437060835355,
+  "max_CFL": 0.7723503595818483,
+  "integrated_budget": {
+    "E": {
+      "initial": 0.0,
+      "final": 0.24422725636473544,
+      "damping": -22.817788566748323,
+      "actual_kick": 23.06201529949749,
+      "kick_cross": 0.3007288808462859,
+      "kick_square": 22.761286418651203,
+      "mean_ito_expected": 22.790450928381958,
+      "signed_defect": 5.236155686816346e-07,
+      "largest_abs_step_defect": 5.0401718605999624e-11,
+      "sum_abs_step_defects": 5.236153061585516e-07
+    },
+    "Z": {
+      "initial": 0.0,
+      "final": 3.302169766871854,
+      "damping": -603.4646377694404,
+      "actual_kick": 606.766709341088,
+      "kick_cross": 7.517069864126045,
+      "kick_square": 599.249639476962,
+      "mean_ito_expected": 600.0,
+      "signed_defect": 9.819522426823823e-05,
+      "largest_abs_step_defect": 9.009795777503715e-09,
+      "sum_abs_step_defects": 9.819919968917555e-05
+    }
+  },
+  "run": {
+    "start_utc": "2026-12-29T17:22:37.885028+00:00",
+    "wall_s": 695.7806518375874,
+    "cpu_s": 683.165398442,
+    "cpu_ms_step": 11.386089974033332,
+    "peak_rss_kib": 82828,
+    "python": "3.10.15",
+    "numpy": "2.0.1",
+    "scipy": "1.14.1",
+    "nice": 12,
+    "fft_workers": 1,
+    "code_sha256": "b27d0c1231be67e43d1b8f3e890668d16bcf5fd7805a744d1fe67768ac9486e7"
+  }
+}

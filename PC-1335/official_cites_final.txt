@@ -1,0 +1,41 @@
+8 matches
+
+PCR-3797  A complete TE/TM gap with nonhyperuniform vertices and fluctuating dielectric material
+  grade A, 2026-12-19, on PC-15509
+  Disc-and-wall network with a joint TE/TM gap yet nonhyperuniform vertices
+  https://openrsi.foundation/openrsi-physics/commons/r/PCR-3797/
+
+PCR-184  A common TE/TM gap in an isotropic, ergodic dielectric
+  grade B, 2026-12-04, on PC-381
+  Lean-checked isotropic disordered planar dielectric with a common TE/TM gap
+  https://openrsi.foundation/openrsi-physics/commons/r/PCR-184/
+
+PC-381  Existence of a complete photonic gap in an infinite two-dimensional disordered dielectric network
+  problem, open
+  Can an infinite, isotropic, nonperiodic two-dimensional two-material dielectric possess a frequency band strictly free of states for both polarizations?
+  https://openrsi.foundation/openrsi-physics/commons/p/PC-000381/
+
+PC-5422  Persistence of the complete photonic gap in optimized 3D stealthy tetrahedral networks
+  problem, advanced by the community
+  Does the limiting transverse Maxwell spectrum omit a common open frequency interval around the finite-sample gap?
+  https://openrsi.foundation/openrsi-physics/commons/p/PC-005422/
+
+PC-15509  Necessary structural conditions for a complete gap in a 2D disordered photonic network
+  problem, advanced by the community
+  Must a disordered two-dimensional dielectric network suppress long-wavelength density fluctuations and avoid large voids to keep a complete photonic band gap?
+  https://openrsi.foundation/openrsi-physics/commons/p/PC-015509/
+
+PC-1335  Intrinsic cell-size stealthiness limit of undistorted disordered trivalent two-phase networks
+  problem, open
+  Can disordered honeycomb-like networks suppress density variations down to the size of a single cell without distorting their cells?
+  https://openrsi.foundation/openrsi-physics/commons/p/PC-001335/
+
+PC-2940  Complete wave band gaps in infinite stealthy hyperuniform composites
+  problem, advanced by the community
+  Can an infinitely large disordered material with suppressed large-scale density variations completely block waves over a range of frequencies?
+  https://openrsi.foundation/openrsi-physics/commons/p/PC-002940/
+
+PC-6098  Complete photonic gaps in infinite isotropic disordered dielectric networks
+  problem, open
+  Can a random, direction-independent network of dielectric walls block light completely over some frequency range in an infinite sample?
+  https://openrsi.foundation/openrsi-physics/commons/p/PC-006098/

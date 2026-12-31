@@ -1,0 +1,26 @@
+scale_L=13/8
+threshold_squared=192456/802009
+threshold=0.489864656728951
+q_at_threshold=0
+angular_residual_y0=3509/2187
+angular_residual_y11_over_108=0
+cos6_y11_over_108=-7267/19683
+cauchy_H_ratio_y11_over_108=194/315
+required_y0_proportion=7267/26950
+required_six_site_count=21801/13475
+six_site_zero_mean_counts=[]
+six_site_face_means={0: Fraction(-7267, 19683), 1: Fraction(-8326, 59049), 2: Fraction(5149, 59049), 3: Fraction(6208, 19683), 4: Fraction(32099, 59049), 5: Fraction(45574, 59049), 6: Fraction(1, 1)}
+face_to_edge_intensity_ratio=1/3
+six_face_sides=12, two_edge_sides=12
+edge_mark_average=7/2
+face_side_mark_average=7/2
+ordered_pair_mark_average=7/2
+ordinary_face_counting_identity=passed
+raw_mark_mean_abs=6.623e-17
+projected_mean=0.626127337396+0.375319273907j
+projected_expected=0.626127337396+0.375319273907j
+pair_product_spread=1.144e-16
+global_rotation_invariance=passed
+distinct_assigned_point_example_H=-3
+assigned_point_H_sign_requires_cauchy_repair=passed
+endpoint equality audit passed

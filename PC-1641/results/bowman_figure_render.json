@@ -1,0 +1,74 @@
+{
+  "source_sha256": "ff64b64edba8144f26ff1d22a70a7957e9b5450718e9d67ed85a74380b4fc9ab",
+  "dpi": 576,
+  "figures": {
+    "4": {
+      "pixels_per_decade": 539.0,
+      "pixels_per_unit": 4390.0,
+      "window_columns": 438,
+      "pi": {
+        "compared_columns": 185,
+        "mean_abs_error_px": 0.31361591,
+        "max_abs_error_px": 0.49125989,
+        "max_abs_error_units": 0.0001119
+      },
+      "eta": {
+        "compared_columns": 245,
+        "mean_abs_error_px": 0.0198408,
+        "max_abs_error_px": 0.50759591,
+        "max_abs_error_units": 0.00011563
+      }
+    },
+    "5": {
+      "pixels_per_decade": 543.5,
+      "pixels_per_unit": 69.14285714,
+      "window_columns": 442,
+      "pi": {
+        "compared_columns": 191,
+        "mean_abs_error_px": 0.37743943,
+        "max_abs_error_px": 1.63440156,
+        "max_abs_error_units": 0.02363804
+      },
+      "eta": {
+        "compared_columns": 244,
+        "mean_abs_error_px": 0.23578404,
+        "max_abs_error_px": 0.76822741,
+        "max_abs_error_units": 0.01111073
+      }
+    },
+    "9": {
+      "pixels_per_decade": 491.33333333,
+      "pixels_per_unit": 1149.0,
+      "window_columns": 292,
+      "pi": {
+        "compared_columns": 130,
+        "mean_abs_error_px": 0.26721559,
+        "max_abs_error_px": 0.51395843,
+        "max_abs_error_units": 0.00044731
+      },
+      "eta": {
+        "compared_columns": 153,
+        "mean_abs_error_px": 0.15797848,
+        "max_abs_error_px": 0.15797848,
+        "max_abs_error_units": 0.00013749
+      }
+    },
+    "10": {
+      "pixels_per_decade": 488.33333333,
+      "pixels_per_unit": 5.675,
+      "window_columns": 290,
+      "pi": {
+        "compared_columns": 149,
+        "mean_abs_error_px": 0.49599097,
+        "max_abs_error_px": 0.99163415,
+        "max_abs_error_units": 0.17473729
+      },
+      "eta": {
+        "compared_columns": 136,
+        "mean_abs_error_px": 0.64841388,
+        "max_abs_error_px": 1.16791773,
+        "max_abs_error_units": 0.20580048
+      }
+    }
+  }
+}

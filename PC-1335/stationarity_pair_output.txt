@@ -1,0 +1,13 @@
+L=13/8
+threshold_squared=192456/802009
+threshold=0.489864656728951
+q_endpoint=0
+shell_squared_radii=[1, 2, 4, 5]
+shell_pair_counts=[10, 6, 2, 2]
+direct_abs_sum_squared=2.162411990349351
+diagonal_plus_real_shells=2.162411990349351
+shell_expansion_error=4.441e-16
+cover_boxes=37
+unit_box_second_moment_bound=11/3
+window_count_second_moment_bound=15059/3
+stationarity pair checks passed

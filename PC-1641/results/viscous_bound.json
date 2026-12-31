@@ -1,0 +1,3566 @@
+[
+  {
+    "run": "base",
+    "block": 0,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 0,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 0,
+    "K": 4,
+    "m": 0.022069884557250143,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 0,
+    "K": 6,
+    "m": 0.08141849749139023,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 0,
+    "K": 8,
+    "m": 0.10277675626675666,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 0,
+    "K": 10,
+    "m": 0.10311159316284574,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 0,
+    "K": 12,
+    "m": 0.0955011019155506,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 0,
+    "K": 16,
+    "m": 0.07572636244063528,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 0,
+    "K": 20,
+    "m": 0.058532376622607706,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00020592932321075058
+  },
+  {
+    "run": "base",
+    "block": 0,
+    "K": 24,
+    "m": 0.045330698727586,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00020881578739123622
+  },
+  {
+    "run": "base",
+    "block": 0,
+    "K": 32,
+    "m": 0.027919220003440083,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 0,
+    "K": 40,
+    "m": 0.01777588591480034,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 1,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 1,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 1,
+    "K": 4,
+    "m": 0.019161848900466242,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 1,
+    "K": 6,
+    "m": 0.06895071887937325,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 1,
+    "K": 8,
+    "m": 0.08630449279854097,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 1,
+    "K": 10,
+    "m": 0.08608385379842874,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 1,
+    "K": 12,
+    "m": 0.07940355937265228,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 1,
+    "K": 16,
+    "m": 0.06265636286354453,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 1,
+    "K": 20,
+    "m": 0.04832932020658856,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00017675156467788784
+  },
+  {
+    "run": "base",
+    "block": 1,
+    "K": 24,
+    "m": 0.03741636928156532,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0001884451401077296
+  },
+  {
+    "run": "base",
+    "block": 1,
+    "K": 32,
+    "m": 0.02311118222782961,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 1,
+    "K": 40,
+    "m": 0.014815368107915361,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 2,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 2,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 2,
+    "K": 4,
+    "m": 0.019042421683238785,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 2,
+    "K": 6,
+    "m": 0.07744440485043079,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 2,
+    "K": 8,
+    "m": 0.09927794667355115,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 2,
+    "K": 10,
+    "m": 0.10024386566227035,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 2,
+    "K": 12,
+    "m": 0.0931553087359876,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 2,
+    "K": 16,
+    "m": 0.07411177633072269,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 2,
+    "K": 20,
+    "m": 0.057394511406485986,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00015081533067300647
+  },
+  {
+    "run": "base",
+    "block": 2,
+    "K": 24,
+    "m": 0.04452237830682177,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00018418445733425735
+  },
+  {
+    "run": "base",
+    "block": 2,
+    "K": 32,
+    "m": 0.027518931904559674,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 2,
+    "K": 40,
+    "m": 0.017603427092487488,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 3,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 3,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 3,
+    "K": 4,
+    "m": 0.022466082685336685,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 3,
+    "K": 6,
+    "m": 0.08245755948090076,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 3,
+    "K": 8,
+    "m": 0.10400422098693374,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 3,
+    "K": 10,
+    "m": 0.10433559113763452,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 3,
+    "K": 12,
+    "m": 0.09665849332590523,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 3,
+    "K": 16,
+    "m": 0.07669052020997809,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 3,
+    "K": 20,
+    "m": 0.05930953741033303,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00018967576498437363
+  },
+  {
+    "run": "base",
+    "block": 3,
+    "K": 24,
+    "m": 0.0459616830099031,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00022340994683519867
+  },
+  {
+    "run": "base",
+    "block": 3,
+    "K": 32,
+    "m": 0.02836759961083368,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 3,
+    "K": 40,
+    "m": 0.018128913522666552,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 4,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 4,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 4,
+    "K": 4,
+    "m": 0.02205900385563156,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 4,
+    "K": 6,
+    "m": 0.08819313221156959,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 4,
+    "K": 8,
+    "m": 0.11253600282016886,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 4,
+    "K": 10,
+    "m": 0.1134904523571894,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 4,
+    "K": 12,
+    "m": 0.10544149198754754,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 4,
+    "K": 16,
+    "m": 0.08385353972283864,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 4,
+    "K": 20,
+    "m": 0.06483819945454822,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00018160404159054023
+  },
+  {
+    "run": "base",
+    "block": 4,
+    "K": 24,
+    "m": 0.05014798577711704,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0001560615216733627
+  },
+  {
+    "run": "base",
+    "block": 4,
+    "K": 32,
+    "m": 0.030675975039377048,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 4,
+    "K": 40,
+    "m": 0.019284938352269437,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 5,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 5,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 5,
+    "K": 4,
+    "m": 0.02491347735725597,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 5,
+    "K": 6,
+    "m": 0.08064174097422883,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 5,
+    "K": 8,
+    "m": 0.10031045306130187,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 5,
+    "K": 10,
+    "m": 0.10027932538576399,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 5,
+    "K": 12,
+    "m": 0.09276140700314005,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 5,
+    "K": 16,
+    "m": 0.0734484125864593,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 5,
+    "K": 20,
+    "m": 0.05672624253132452,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0003009668232223501
+  },
+  {
+    "run": "base",
+    "block": 5,
+    "K": 24,
+    "m": 0.043952401702288445,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00032407124748461987
+  },
+  {
+    "run": "base",
+    "block": 5,
+    "K": 32,
+    "m": 0.02723474675398995,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 5,
+    "K": 40,
+    "m": 0.01757878087282848,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 6,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 6,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 6,
+    "K": 4,
+    "m": 0.029335073408965285,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 6,
+    "K": 6,
+    "m": 0.09162042627867488,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 6,
+    "K": 8,
+    "m": 0.11287811895601792,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 6,
+    "K": 10,
+    "m": 0.11204617170501323,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 6,
+    "K": 12,
+    "m": 0.10311356436417773,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 6,
+    "K": 16,
+    "m": 0.08120719847413387,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 6,
+    "K": 20,
+    "m": 0.0626288208565524,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0005876402282905484
+  },
+  {
+    "run": "base",
+    "block": 6,
+    "K": 24,
+    "m": 0.0485370021012642,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0005108948890169912
+  },
+  {
+    "run": "base",
+    "block": 6,
+    "K": 32,
+    "m": 0.030131618327644546,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 2.1562718795741282e-05
+  },
+  {
+    "run": "base",
+    "block": 6,
+    "K": 40,
+    "m": 0.019492145772186536,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 7,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 7,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 7,
+    "K": 4,
+    "m": 0.022267203865662222,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 7,
+    "K": 6,
+    "m": 0.07802036382720055,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 7,
+    "K": 8,
+    "m": 0.09740788798182275,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 7,
+    "K": 10,
+    "m": 0.09719464067629478,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 7,
+    "K": 12,
+    "m": 0.08973430107361495,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 7,
+    "K": 16,
+    "m": 0.0709221854678987,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 7,
+    "K": 20,
+    "m": 0.0547523364008717,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00040634000421981497
+  },
+  {
+    "run": "base",
+    "block": 7,
+    "K": 24,
+    "m": 0.042401328875051054,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00034408667768521254
+  },
+  {
+    "run": "base",
+    "block": 7,
+    "K": 32,
+    "m": 0.02618010659536074,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 7,
+    "K": 40,
+    "m": 0.01676315397540406,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 8,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 8,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 8,
+    "K": 4,
+    "m": 0.018835739674761376,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 8,
+    "K": 6,
+    "m": 0.08077787138812101,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 8,
+    "K": 8,
+    "m": 0.1035825834385815,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 8,
+    "K": 10,
+    "m": 0.10453152126513732,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 8,
+    "K": 12,
+    "m": 0.09718233830924626,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 8,
+    "K": 16,
+    "m": 0.07750775479333841,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 8,
+    "K": 20,
+    "m": 0.060165042539596765,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 8,
+    "K": 24,
+    "m": 0.046728288879183184,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 8.285824751478532e-05
+  },
+  {
+    "run": "base",
+    "block": 8,
+    "K": 32,
+    "m": 0.028852474147465744,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 8,
+    "K": 40,
+    "m": 0.01836213641114926,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 9,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 9,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 9,
+    "K": 4,
+    "m": 0.02425401623330927,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 9,
+    "K": 6,
+    "m": 0.08593324095516566,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 9,
+    "K": 8,
+    "m": 0.10834730361721528,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 9,
+    "K": 10,
+    "m": 0.10880970792259656,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 9,
+    "K": 12,
+    "m": 0.10089193800637321,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 9,
+    "K": 16,
+    "m": 0.08011709073364512,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 9,
+    "K": 20,
+    "m": 0.061944210146046196,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00020442209094068435
+  },
+  {
+    "run": "base",
+    "block": 9,
+    "K": 24,
+    "m": 0.04793605912327199,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00016850325216378196
+  },
+  {
+    "run": "base",
+    "block": 9,
+    "K": 32,
+    "m": 0.02938689357648916,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 9,
+    "K": 40,
+    "m": 0.018539519149462044,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 10,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 10,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 10,
+    "K": 4,
+    "m": 0.01883801617990156,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 10,
+    "K": 6,
+    "m": 0.07915011754564735,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 10,
+    "K": 8,
+    "m": 0.10139302600990646,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 10,
+    "K": 10,
+    "m": 0.10217821933314046,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 10,
+    "K": 12,
+    "m": 0.09478843617577085,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 10,
+    "K": 16,
+    "m": 0.0751770058193553,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 10,
+    "K": 20,
+    "m": 0.05800407841301102,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 10,
+    "K": 24,
+    "m": 0.044764788252153534,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 10,
+    "K": 32,
+    "m": 0.027220278396827436,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "base",
+    "block": 10,
+    "K": 40,
+    "m": 0.016947813822014796,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 0,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 0,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 0,
+    "K": 4,
+    "m": 0.020454343895151102,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 0,
+    "K": 6,
+    "m": 0.07791431254500085,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 0,
+    "K": 8,
+    "m": 0.09893165173048009,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 0,
+    "K": 10,
+    "m": 0.09964538755425177,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 0,
+    "K": 12,
+    "m": 0.09264272236300858,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 0,
+    "K": 16,
+    "m": 0.07412219987916274,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 0,
+    "K": 20,
+    "m": 0.05800866871169961,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0009719027371797034
+  },
+  {
+    "run": "fine60",
+    "block": 0,
+    "K": 24,
+    "m": 0.04571281177799014,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.000967855867897659
+  },
+  {
+    "run": "fine60",
+    "block": 0,
+    "K": 32,
+    "m": 0.02966947732185874,
+    "measured": 0.0,
+    "centered": 0.0001677336888639683,
+    "viscous": 0.000576373443842424
+  },
+  {
+    "run": "fine60",
+    "block": 0,
+    "K": 40,
+    "m": 0.020428208448577186,
+    "measured": 3.2520765960425464e-05,
+    "centered": 0.0001128600141151236,
+    "viscous": 0.0003079617416747725
+  },
+  {
+    "run": "fine60",
+    "block": 1,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 1,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 1,
+    "K": 4,
+    "m": 0.01669079255071116,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 1,
+    "K": 6,
+    "m": 0.06818679529598566,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 1,
+    "K": 8,
+    "m": 0.08716875628947765,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 1,
+    "K": 10,
+    "m": 0.08801198862923089,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 1,
+    "K": 12,
+    "m": 0.08190770302555114,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 1,
+    "K": 16,
+    "m": 0.06551803201729918,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 1,
+    "K": 20,
+    "m": 0.051199526372983396,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0007946450863801592
+  },
+  {
+    "run": "fine60",
+    "block": 1,
+    "K": 24,
+    "m": 0.04028023369148234,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.000817452560351667
+  },
+  {
+    "run": "fine60",
+    "block": 1,
+    "K": 32,
+    "m": 0.02607575159276424,
+    "measured": 0.0,
+    "centered": 0.0001373207010119512,
+    "viscous": 0.0004922867261748389
+  },
+  {
+    "run": "fine60",
+    "block": 1,
+    "K": 40,
+    "m": 0.01792763952632613,
+    "measured": 2.188207721705656e-05,
+    "centered": 9.568386076249458e-05,
+    "viscous": 0.0002645011931454383
+  },
+  {
+    "run": "fine60",
+    "block": 2,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 2,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 2,
+    "K": 4,
+    "m": 0.018162205974712277,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 2,
+    "K": 6,
+    "m": 0.07070970372615569,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 2,
+    "K": 8,
+    "m": 0.09034434737979172,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 2,
+    "K": 10,
+    "m": 0.09119448815499939,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 2,
+    "K": 12,
+    "m": 0.08482704312325548,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 2,
+    "K": 16,
+    "m": 0.06783718539079216,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 2,
+    "K": 20,
+    "m": 0.053061612601674364,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0007813343323863334
+  },
+  {
+    "run": "fine60",
+    "block": 2,
+    "K": 24,
+    "m": 0.04180147454066262,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0008227769100127232
+  },
+  {
+    "run": "fine60",
+    "block": 2,
+    "K": 32,
+    "m": 0.0271188277307248,
+    "measured": 0.0,
+    "centered": 0.00011829065407557367,
+    "viscous": 0.0004995661827474256
+  },
+  {
+    "run": "fine60",
+    "block": 2,
+    "K": 40,
+    "m": 0.018659876353368157,
+    "measured": 7.873689007785336e-06,
+    "centered": 8.329932739484614e-05,
+    "viscous": 0.00026515040412470513
+  },
+  {
+    "run": "fine60",
+    "block": 3,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 3,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 3,
+    "K": 4,
+    "m": 0.019874989120145414,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 3,
+    "K": 6,
+    "m": 0.0795808970230536,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 3,
+    "K": 8,
+    "m": 0.1012309440481892,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 3,
+    "K": 10,
+    "m": 0.10176114141345775,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 3,
+    "K": 12,
+    "m": 0.09439980400651715,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 3,
+    "K": 16,
+    "m": 0.07529294093706176,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 3,
+    "K": 20,
+    "m": 0.05883427730668661,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0009610413698882838
+  },
+  {
+    "run": "fine60",
+    "block": 3,
+    "K": 24,
+    "m": 0.04633183074091746,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0009601992652677103
+  },
+  {
+    "run": "fine60",
+    "block": 3,
+    "K": 32,
+    "m": 0.030059700903225444,
+    "measured": 0.0,
+    "centered": 0.00014565458773576926,
+    "viscous": 0.000571644291259882
+  },
+  {
+    "run": "fine60",
+    "block": 3,
+    "K": 40,
+    "m": 0.020694968907236332,
+    "measured": 2.2443316709329635e-05,
+    "centered": 0.00010067623127290543,
+    "viscous": 0.0003040694176760091
+  },
+  {
+    "run": "fine60",
+    "block": 4,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 4,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 4,
+    "K": 4,
+    "m": 0.02087504308855373,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 4,
+    "K": 6,
+    "m": 0.08148638083527138,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 4,
+    "K": 8,
+    "m": 0.10408131309388972,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 4,
+    "K": 10,
+    "m": 0.10525160897058737,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 4,
+    "K": 12,
+    "m": 0.09816676880830447,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 4,
+    "K": 16,
+    "m": 0.07892607297548286,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.000175876189429932
+  },
+  {
+    "run": "fine60",
+    "block": 4,
+    "K": 20,
+    "m": 0.06198584808029117,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0011452154982791818
+  },
+  {
+    "run": "fine60",
+    "block": 4,
+    "K": 24,
+    "m": 0.048975767637312435,
+    "measured": 0.0,
+    "centered": 8.845769208545345e-05,
+    "viscous": 0.0010909972168556892
+  },
+  {
+    "run": "fine60",
+    "block": 4,
+    "K": 32,
+    "m": 0.03190567546951128,
+    "measured": 4.5365682038488346e-05,
+    "centered": 0.00022276611644278044,
+    "viscous": 0.0006399781567509933
+  },
+  {
+    "run": "fine60",
+    "block": 4,
+    "K": 40,
+    "m": 0.02202480999283939,
+    "measured": 5.846326985801883e-05,
+    "centered": 0.00014341961554643117,
+    "viscous": 0.00034325277621237194
+  },
+  {
+    "run": "fine60",
+    "block": 5,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 5,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 5,
+    "K": 4,
+    "m": 0.022149366395647584,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 5,
+    "K": 6,
+    "m": 0.0797373548013067,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 5,
+    "K": 8,
+    "m": 0.10078616984393779,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 5,
+    "K": 10,
+    "m": 0.10147254642443689,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 5,
+    "K": 12,
+    "m": 0.09438135306203024,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 5,
+    "K": 16,
+    "m": 0.07559779442889294,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 5,
+    "K": 20,
+    "m": 0.05921579152111022,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0009588128414791947
+  },
+  {
+    "run": "fine60",
+    "block": 5,
+    "K": 24,
+    "m": 0.046692798154720896,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0009678033099027021
+  },
+  {
+    "run": "fine60",
+    "block": 5,
+    "K": 32,
+    "m": 0.030325510246967096,
+    "measured": 0.0,
+    "centered": 0.0001635223739838687,
+    "viscous": 0.0005791978970040342
+  },
+  {
+    "run": "fine60",
+    "block": 5,
+    "K": 40,
+    "m": 0.02088347625190291,
+    "measured": 2.796066351087664e-05,
+    "centered": 0.00011024960021250385,
+    "viscous": 0.00030857211041195135
+  },
+  {
+    "run": "fine60",
+    "block": 6,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 6,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 6,
+    "K": 4,
+    "m": 0.019041646476940684,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 6,
+    "K": 6,
+    "m": 0.07755497111976828,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 6,
+    "K": 8,
+    "m": 0.0994351227191321,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 6,
+    "K": 10,
+    "m": 0.10062159236304107,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 6,
+    "K": 12,
+    "m": 0.09383190334911631,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 6,
+    "K": 16,
+    "m": 0.07534358926608346,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00010480356232896295
+  },
+  {
+    "run": "fine60",
+    "block": 6,
+    "K": 20,
+    "m": 0.05907341276692936,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0011021077626698279
+  },
+  {
+    "run": "fine60",
+    "block": 6,
+    "K": 24,
+    "m": 0.04659685107069477,
+    "measured": 0.0,
+    "centered": 5.632006965005965e-05,
+    "viscous": 0.001063691558650957
+  },
+  {
+    "run": "fine60",
+    "block": 6,
+    "K": 32,
+    "m": 0.030266933846933654,
+    "measured": 3.067994920088908e-05,
+    "centered": 0.00020681851355101996,
+    "viscous": 0.000627339271094309
+  },
+  {
+    "run": "fine60",
+    "block": 6,
+    "K": 40,
+    "m": 0.020844320415104655,
+    "measured": 4.9635850448833475e-05,
+    "centered": 0.00013422930505255185,
+    "viscous": 0.00033609222925253424
+  },
+  {
+    "run": "fine60",
+    "block": 7,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 7,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 7,
+    "K": 4,
+    "m": 0.022039562096771933,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 7,
+    "K": 6,
+    "m": 0.07895774554731848,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 7,
+    "K": 8,
+    "m": 0.09937064604185938,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 7,
+    "K": 10,
+    "m": 0.09962321763055004,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 7,
+    "K": 12,
+    "m": 0.09228828478756894,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 7,
+    "K": 16,
+    "m": 0.0733975755167765,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00011775739063466577
+  },
+  {
+    "run": "fine60",
+    "block": 7,
+    "K": 20,
+    "m": 0.0571714822704293,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0010439748681337247
+  },
+  {
+    "run": "fine60",
+    "block": 7,
+    "K": 24,
+    "m": 0.0448902929830672,
+    "measured": 0.0,
+    "centered": 4.5319923139123795e-05,
+    "viscous": 0.0009964925018678807
+  },
+  {
+    "run": "fine60",
+    "block": 7,
+    "K": 32,
+    "m": 0.028995630732155008,
+    "measured": 2.4035555023466175e-05,
+    "centered": 0.00019021088260200974,
+    "viscous": 0.0005810459793564327
+  },
+  {
+    "run": "fine60",
+    "block": 7,
+    "K": 40,
+    "m": 0.01991113840338864,
+    "measured": 4.5534864316368586e-05,
+    "centered": 0.00012449089123066015,
+    "viscous": 0.0003101425439951601
+  },
+  {
+    "run": "fine60",
+    "block": 8,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 8,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 8,
+    "K": 4,
+    "m": 0.02430656266816608,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 8,
+    "K": 6,
+    "m": 0.08410773477136856,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 8,
+    "K": 8,
+    "m": 0.10541544804110195,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 8,
+    "K": 10,
+    "m": 0.1056575706702968,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 8,
+    "K": 12,
+    "m": 0.09798580476144675,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 8,
+    "K": 16,
+    "m": 0.07821181332601924,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 8,
+    "K": 20,
+    "m": 0.061144888948540706,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0010305215702874496
+  },
+  {
+    "run": "fine60",
+    "block": 8,
+    "K": 24,
+    "m": 0.04815203172748457,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0010210391569185635
+  },
+  {
+    "run": "fine60",
+    "block": 8,
+    "K": 32,
+    "m": 0.03121692730219329,
+    "measured": 0.0,
+    "centered": 0.00016434385069769489,
+    "viscous": 0.0006045995529697623
+  },
+  {
+    "run": "fine60",
+    "block": 8,
+    "K": 40,
+    "m": 0.02146746098173625,
+    "measured": 2.6181092950682838e-05,
+    "centered": 0.00010857852269317486,
+    "viscous": 0.00031939673991152094
+  },
+  {
+    "run": "fine60",
+    "block": 9,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 9,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 9,
+    "K": 4,
+    "m": 0.020190185446744755,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 9,
+    "K": 6,
+    "m": 0.0806892652893049,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 9,
+    "K": 8,
+    "m": 0.10266682367549011,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 9,
+    "K": 10,
+    "m": 0.1034402255786333,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 9,
+    "K": 12,
+    "m": 0.09622934974908058,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 9,
+    "K": 16,
+    "m": 0.07713884345656336,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 9,
+    "K": 20,
+    "m": 0.06048557326185645,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0008523623966954268
+  },
+  {
+    "run": "fine60",
+    "block": 9,
+    "K": 24,
+    "m": 0.0477407311622452,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0009206018845690528
+  },
+  {
+    "run": "fine60",
+    "block": 9,
+    "K": 32,
+    "m": 0.031057611186844913,
+    "measured": 0.0,
+    "centered": 0.00014023765806933753,
+    "viscous": 0.000570222656070815
+  },
+  {
+    "run": "fine60",
+    "block": 9,
+    "K": 40,
+    "m": 0.021418245232280777,
+    "measured": 2.242198829093015e-05,
+    "centered": 0.00010420903587777351,
+    "viscous": 0.00030943826191881616
+  },
+  {
+    "run": "fine60",
+    "block": 10,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 10,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 10,
+    "K": 4,
+    "m": 0.02094426096671923,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 10,
+    "K": 6,
+    "m": 0.07717375446633033,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 10,
+    "K": 8,
+    "m": 0.09762684811550137,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 10,
+    "K": 10,
+    "m": 0.0982335849737728,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 10,
+    "K": 12,
+    "m": 0.09130880234939681,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "fine60",
+    "block": 10,
+    "K": 16,
+    "m": 0.07306876857336031,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 5.5389763991257107e-05
+  },
+  {
+    "run": "fine60",
+    "block": 10,
+    "K": 20,
+    "m": 0.057207275999496626,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0010431612232790425
+  },
+  {
+    "run": "fine60",
+    "block": 10,
+    "K": 24,
+    "m": 0.045100677957382665,
+    "measured": 0.0,
+    "centered": 3.3796589181952703e-05,
+    "viscous": 0.0010108778073040002
+  },
+  {
+    "run": "fine60",
+    "block": 10,
+    "K": 32,
+    "m": 0.029296763089005876,
+    "measured": 2.0356849445026162e-05,
+    "centered": 0.0001908218231526944,
+    "viscous": 0.0005936908566897551
+  },
+  {
+    "run": "fine60",
+    "block": 10,
+    "K": 40,
+    "m": 0.020187656547907225,
+    "measured": 4.341314919592672e-05,
+    "centered": 0.00012479439529485903,
+    "viscous": 0.00031677182820529014
+  },
+  {
+    "run": "halfdt",
+    "block": 0,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 0,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 0,
+    "K": 4,
+    "m": 0.022267526629017067,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 0,
+    "K": 6,
+    "m": 0.07998119124874989,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 0,
+    "K": 8,
+    "m": 0.10066114427761882,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 0,
+    "K": 10,
+    "m": 0.1009210111141301,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 0,
+    "K": 12,
+    "m": 0.09347487122018432,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 0,
+    "K": 16,
+    "m": 0.07417275454952629,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 0,
+    "K": 20,
+    "m": 0.05738997914058362,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00033554431312267277
+  },
+  {
+    "run": "halfdt",
+    "block": 0,
+    "K": 24,
+    "m": 0.044505350590746166,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0003113917844960008
+  },
+  {
+    "run": "halfdt",
+    "block": 0,
+    "K": 32,
+    "m": 0.027524029049380897,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 0,
+    "K": 40,
+    "m": 0.017642457109188114,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 1,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 1,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 1,
+    "K": 4,
+    "m": 0.021672306077269953,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 1,
+    "K": 6,
+    "m": 0.07562457003208459,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 1,
+    "K": 8,
+    "m": 0.09508371739224648,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 1,
+    "K": 10,
+    "m": 0.09537598713884213,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 1,
+    "K": 12,
+    "m": 0.08838427281404301,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 1,
+    "K": 16,
+    "m": 0.07017753772384512,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 1,
+    "K": 20,
+    "m": 0.054325400601892136,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0003715504833726308
+  },
+  {
+    "run": "halfdt",
+    "block": 1,
+    "K": 24,
+    "m": 0.042158930873285455,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00035595544875927435
+  },
+  {
+    "run": "halfdt",
+    "block": 1,
+    "K": 32,
+    "m": 0.026141481863745587,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 1,
+    "K": 40,
+    "m": 0.016833492750138984,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 2,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 2,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 2,
+    "K": 4,
+    "m": 0.0220850825197442,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 2,
+    "K": 6,
+    "m": 0.0802393770023192,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 2,
+    "K": 8,
+    "m": 0.10134894851951791,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 2,
+    "K": 10,
+    "m": 0.10178180487690858,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 2,
+    "K": 12,
+    "m": 0.09434257873825143,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 2,
+    "K": 16,
+    "m": 0.07490346343710455,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 2,
+    "K": 20,
+    "m": 0.057992608551971525,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0004309862984368258
+  },
+  {
+    "run": "halfdt",
+    "block": 2,
+    "K": 24,
+    "m": 0.04502509911964195,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00039051354174756
+  },
+  {
+    "run": "halfdt",
+    "block": 2,
+    "K": 32,
+    "m": 0.027959696119009263,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 2,
+    "K": 40,
+    "m": 0.01804165477674983,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 3,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 3,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 3,
+    "K": 4,
+    "m": 0.018838849629309103,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 3,
+    "K": 6,
+    "m": 0.0746471825852533,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 3,
+    "K": 8,
+    "m": 0.09491772870121272,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 3,
+    "K": 10,
+    "m": 0.09542025251522498,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 3,
+    "K": 12,
+    "m": 0.08844214494439351,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 3,
+    "K": 16,
+    "m": 0.07014701721841808,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 3,
+    "K": 20,
+    "m": 0.05420356813591485,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00014973962086146835
+  },
+  {
+    "run": "halfdt",
+    "block": 3,
+    "K": 24,
+    "m": 0.04195928754783179,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00017545470468572665
+  },
+  {
+    "run": "halfdt",
+    "block": 3,
+    "K": 32,
+    "m": 0.025817744319280134,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 3,
+    "K": 40,
+    "m": 0.016420880223276563,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 4,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 4,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 4,
+    "K": 4,
+    "m": 0.022250639520913437,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 4,
+    "K": 6,
+    "m": 0.07962948422835232,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 4,
+    "K": 8,
+    "m": 0.10004354906640327,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 4,
+    "K": 10,
+    "m": 0.10011543910519367,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 4,
+    "K": 12,
+    "m": 0.0925588035793429,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 4,
+    "K": 16,
+    "m": 0.07321521092478381,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 4,
+    "K": 20,
+    "m": 0.05651517932715532,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0002414334981069149
+  },
+  {
+    "run": "halfdt",
+    "block": 4,
+    "K": 24,
+    "m": 0.04374818360207493,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0002387104029254407
+  },
+  {
+    "run": "halfdt",
+    "block": 4,
+    "K": 32,
+    "m": 0.026981147997033127,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 4,
+    "K": 40,
+    "m": 0.017250369746167456,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 5,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 5,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 5,
+    "K": 4,
+    "m": 0.023505821793666067,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 5,
+    "K": 6,
+    "m": 0.08381447569725389,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 5,
+    "K": 8,
+    "m": 0.10534340363077463,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 5,
+    "K": 10,
+    "m": 0.10561618747598603,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 5,
+    "K": 12,
+    "m": 0.09788036808255603,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 5,
+    "K": 16,
+    "m": 0.07780372793476059,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 5,
+    "K": 20,
+    "m": 0.06030039815230372,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0003339378353693442
+  },
+  {
+    "run": "halfdt",
+    "block": 5,
+    "K": 24,
+    "m": 0.046823614959521226,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00031999328073209195
+  },
+  {
+    "run": "halfdt",
+    "block": 5,
+    "K": 32,
+    "m": 0.029005172766450576,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 5,
+    "K": 40,
+    "m": 0.01860704113910921,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 6,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 6,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 6,
+    "K": 4,
+    "m": 0.02129740595099563,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 6,
+    "K": 6,
+    "m": 0.073284080295811,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 6,
+    "K": 8,
+    "m": 0.09143880894087365,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 6,
+    "K": 10,
+    "m": 0.09124870329175307,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 6,
+    "K": 12,
+    "m": 0.08424292709898192,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 6,
+    "K": 16,
+    "m": 0.06653352117275527,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 6,
+    "K": 20,
+    "m": 0.05129446995641737,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00021944754414539883
+  },
+  {
+    "run": "halfdt",
+    "block": 6,
+    "K": 24,
+    "m": 0.03966034895015632,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00022475976592980894
+  },
+  {
+    "run": "halfdt",
+    "block": 6,
+    "K": 32,
+    "m": 0.024407299937163757,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 6,
+    "K": 40,
+    "m": 0.01557287693884721,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 7,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 7,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 7,
+    "K": 4,
+    "m": 0.021312454863829346,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 7,
+    "K": 6,
+    "m": 0.07650534190384962,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 7,
+    "K": 8,
+    "m": 0.09593415211787437,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 7,
+    "K": 10,
+    "m": 0.0959866410285948,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 7,
+    "K": 12,
+    "m": 0.08882784104582965,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 7,
+    "K": 16,
+    "m": 0.07048807437094728,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 7,
+    "K": 20,
+    "m": 0.0545922547955502,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0001499704101880309
+  },
+  {
+    "run": "halfdt",
+    "block": 7,
+    "K": 24,
+    "m": 0.04239225222351802,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.00021083550365977015
+  },
+  {
+    "run": "halfdt",
+    "block": 7,
+    "K": 32,
+    "m": 0.026306374423805564,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 7,
+    "K": 40,
+    "m": 0.016939914347919215,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 8,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 8,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 8,
+    "K": 4,
+    "m": 0.027845051382244804,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 8,
+    "K": 6,
+    "m": 0.10020619027481362,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 8,
+    "K": 8,
+    "m": 0.12659098484302486,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 8,
+    "K": 10,
+    "m": 0.12745088656028858,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 8,
+    "K": 12,
+    "m": 0.1185038693663913,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 8,
+    "K": 16,
+    "m": 0.09461439269775483,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 8,
+    "K": 20,
+    "m": 0.0735218658181919,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0009039405605194757
+  },
+  {
+    "run": "halfdt",
+    "block": 8,
+    "K": 24,
+    "m": 0.0571865448974995,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0006939204206746559
+  },
+  {
+    "run": "halfdt",
+    "block": 8,
+    "K": 32,
+    "m": 0.03550178373559005,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 8,
+    "K": 40,
+    "m": 0.02281363174569161,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 9,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 9,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 9,
+    "K": 4,
+    "m": 0.019603354727880683,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 9,
+    "K": 6,
+    "m": 0.07401248512682333,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 9,
+    "K": 8,
+    "m": 0.09361111511905298,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 9,
+    "K": 10,
+    "m": 0.093881292320589,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 9,
+    "K": 12,
+    "m": 0.08687601317918855,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 9,
+    "K": 16,
+    "m": 0.06876039342178324,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 9,
+    "K": 20,
+    "m": 0.05306274685490595,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 9,
+    "K": 24,
+    "m": 0.041038875990459495,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 4.3793656542045e-05
+  },
+  {
+    "run": "halfdt",
+    "block": 9,
+    "K": 32,
+    "m": 0.02521886087724862,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 9,
+    "K": 40,
+    "m": 0.01602247006705576,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 10,
+    "K": 2,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 10,
+    "K": 3,
+    "m": 0.0,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 10,
+    "K": 4,
+    "m": 0.023725726297541938,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 10,
+    "K": 6,
+    "m": 0.07955872615773102,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 10,
+    "K": 8,
+    "m": 0.09931008045308197,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 10,
+    "K": 10,
+    "m": 0.09926189935890313,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 10,
+    "K": 12,
+    "m": 0.09179132407444993,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 10,
+    "K": 16,
+    "m": 0.0727208308346292,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 10,
+    "K": 20,
+    "m": 0.05622951113540077,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0005713628742195619
+  },
+  {
+    "run": "halfdt",
+    "block": 10,
+    "K": 24,
+    "m": 0.043599076368695616,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0004564000377295016
+  },
+  {
+    "run": "halfdt",
+    "block": 10,
+    "K": 32,
+    "m": 0.026984650610696992,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  },
+  {
+    "run": "halfdt",
+    "block": 10,
+    "K": 40,
+    "m": 0.017331578443649954,
+    "measured": 0.0,
+    "centered": 0.0,
+    "viscous": 0.0
+  }
+]

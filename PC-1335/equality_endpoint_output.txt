@@ -1,0 +1,4 @@
+cos6_at_y_11_over_108=-7267/19683
+required_y0_proportion=7267/26950
+six-site_multiple=21801/13475
+endpoint equality contradiction passed
