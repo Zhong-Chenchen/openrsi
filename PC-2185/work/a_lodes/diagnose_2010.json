@@ -1,0 +1,98 @@
+{
+  "year": 2010,
+  "exclusions": {
+    "resident_jobs_without_geometry": 131,
+    "city_internal_jobs_without_either_geometry": 113,
+    "resident_jobs_by_missing_tract": {
+      "36081990100": 131
+    },
+    "internal_work_jobs_by_missing_tract": {}
+  },
+  "models": [
+    {
+      "groups": 64,
+      "band": "2_50_km",
+      "jobs_in_band": 2398937,
+      "resident_jobs": 3170237,
+      "zero_origin_indices": [],
+      "zero_destination_indices": [],
+      "min_origin": 21351,
+      "max_origin": 77285,
+      "min_destination": 2102,
+      "max_destination": 338573,
+      "zero_cells": 0,
+      "gamma": 1.1298312524883831,
+      "gradient": 8.021288571003781e-14,
+      "solver_success": true
+    },
+    {
+      "groups": 64,
+      "band": "1_10_mile",
+      "jobs_in_band": 1972936,
+      "resident_jobs": 3170237,
+      "zero_origin_indices": [],
+      "zero_destination_indices": [],
+      "min_origin": 8354,
+      "max_origin": 76138,
+      "min_destination": 1454,
+      "max_destination": 301884,
+      "zero_cells": 0,
+      "gamma": 0.9762329388950348,
+      "gradient": 1.3589849750962993e-15,
+      "solver_success": true
+    },
+    {
+      "groups": 96,
+      "band": "2_50_km",
+      "jobs_in_band": 2403260,
+      "resident_jobs": 3170237,
+      "zero_origin_indices": [],
+      "zero_destination_indices": [],
+      "min_origin": 12175,
+      "max_origin": 63631,
+      "min_destination": 1850,
+      "max_destination": 338573,
+      "zero_cells": 4,
+      "error": "destination fit did not converge: The iteration is not making good progress, as measured by the \n  improvement from the last five Jacobian evaluations., 0.01018752057278298",
+      "conditional_newton": {
+        "gamma": 1.169100820357798,
+        "n_trips": 2403260,
+        "n_origins": 96,
+        "n_destinations": 96,
+        "n_cells": 9074,
+        "n_zero_cells": 4,
+        "support_connected_components": 1,
+        "iterations": 7,
+        "converged": true,
+        "message": "gradient and destination margins converged",
+        "max_absolute_gradient_per_trip": 1.0785599144715284e-16,
+        "max_relative_destination_margin_error": 4.557868647886136e-14,
+        "conditional_objective_per_trip": 3.240239118923892
+      },
+      "ipf": {
+        "gamma": 1.169100820349714,
+        "score": 0.0,
+        "max_row_margin_abs_error": 1.1230076779611409e-06,
+        "max_col_margin_abs_error": 1.1641532182693481e-10,
+        "difference_from_newton": -8.083977931505615e-12
+      }
+    },
+    {
+      "groups": 96,
+      "band": "1_10_mile",
+      "jobs_in_band": 2015956,
+      "resident_jobs": 3170237,
+      "zero_origin_indices": [],
+      "zero_destination_indices": [],
+      "min_origin": 4376,
+      "max_origin": 61224,
+      "min_destination": 1465,
+      "max_destination": 307422,
+      "zero_cells": 1,
+      "gamma": 1.0022274065253622,
+      "gradient": 3.479871096485263e-13,
+      "solver_success": true
+    }
+  ],
+  "elapsed_seconds": 7.006453046575189
+}

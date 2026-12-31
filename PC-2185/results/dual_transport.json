@@ -1,0 +1,2668 @@
+{
+  "complete": true,
+  "pilot": false,
+  "checks": {
+    "London": [
+      {
+        "block": -1,
+        "sample": "commute",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 3.643174650846959e-11,
+        "component_error": 3.666966730264676e-11,
+        "margin": 2.7500076023198965e-14,
+        "moment": 3.945119774055107e-15,
+        "max_score": 1.1247205688570121e-13
+      },
+      {
+        "block": 0,
+        "sample": "commute",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 1.0018208485007563e-11,
+        "component_error": 5.779487999291177e-12,
+        "margin": 1.975149674701982e-14,
+        "moment": 3.1236271187673326e-15,
+        "max_score": 1.5775300948884079e-13
+      },
+      {
+        "block": 1,
+        "sample": "commute",
+        "pair_error": 4.163336342344337e-17,
+        "table_error": 2.3426816042615428e-11,
+        "component_error": 1.0362821711851211e-12,
+        "margin": 1.680723624152672e-14,
+        "moment": 3.0588799534109093e-15,
+        "max_score": 1.2500993261862773e-13
+      },
+      {
+        "block": 2,
+        "sample": "commute",
+        "pair_error": 6.938893903907228e-17,
+        "table_error": 1.3654410935259875e-11,
+        "component_error": 1.5973888878306752e-12,
+        "margin": 1.644674468333373e-14,
+        "moment": 2.7268355353048738e-15,
+        "max_score": 1.7568641801899002e-13
+      },
+      {
+        "block": 3,
+        "sample": "commute",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 1.461186727169661e-11,
+        "component_error": 1.0538458994346911e-11,
+        "margin": 1.7938357414778564e-14,
+        "moment": 6.516758749033733e-15,
+        "max_score": 1.087621094839376e-13
+      },
+      {
+        "block": 4,
+        "sample": "commute",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 3.133626691464997e-11,
+        "component_error": 1.694733242629809e-11,
+        "margin": 3.898994851304009e-15,
+        "moment": 2.0383751752136253e-16,
+        "max_score": 3.7289887830063837e-13
+      },
+      {
+        "block": 5,
+        "sample": "commute",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 3.838040996129166e-11,
+        "component_error": 2.2108315178570592e-11,
+        "margin": 4.3758371821704824e-14,
+        "moment": 5.081685604646003e-15,
+        "max_score": 1.591921401142746e-12
+      },
+      {
+        "block": 6,
+        "sample": "commute",
+        "pair_error": 6.938893903907228e-17,
+        "table_error": 3.9966252529666235e-11,
+        "component_error": 2.194100456875958e-11,
+        "margin": 4.859248974553028e-14,
+        "moment": 7.25327117269247e-15,
+        "max_score": 7.949392986974259e-14
+      },
+      {
+        "block": 7,
+        "sample": "commute",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 2.283595534890992e-11,
+        "component_error": 1.2723933018321532e-11,
+        "margin": 8.372530843971842e-13,
+        "moment": 3.2564319506686086e-14,
+        "max_score": 1.4407910665622177e-12
+      }
+    ],
+    "NYC_01_2019_2023": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 1.1102230246251565e-14,
+        "table_error": 8.348877145181177e-14,
+        "component_error": 3.2529534621517087e-14,
+        "margin": 7.894919286223335e-16,
+        "moment": 8.464285609395434e-19,
+        "max_score": 1.288324040490649e-13
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.4710455076283324e-14,
+        "table_error": 1.0502709812953981e-13,
+        "component_error": 1.2501111257279263e-13,
+        "margin": 8.789086797187169e-16,
+        "moment": 1.4050830919539105e-18,
+        "max_score": 5.50025141208073e-13
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 6.714628852932947e-13,
+        "table_error": 3.05124814303781e-11,
+        "component_error": 2.6978863587601154e-11,
+        "margin": 3.397282455352979e-14,
+        "moment": 2.8962246314494576e-19,
+        "max_score": 1.9983967364416585e-13
+      },
+      {
+        "block": 0,
+        "sample": "filtered",
+        "pair_error": 1.709743457922741e-14,
+        "table_error": 4.04343225568482e-13,
+        "component_error": 2.453592884421596e-13,
+        "margin": 8.3104413539193e-16,
+        "moment": 7.42755095822032e-19,
+        "max_score": 3.9421809239098327e-13
+      },
+      {
+        "block": 0,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.353672812205332e-14,
+        "table_error": 5.115907697472721e-12,
+        "component_error": 2.6902924332716793e-12,
+        "margin": 1.0071923607673623e-15,
+        "moment": 1.5168094725655338e-18,
+        "max_score": 2.3420537760294583e-15
+      },
+      {
+        "block": 0,
+        "sample": "all_zone_trips",
+        "pair_error": 9.52377066099075e-13,
+        "table_error": 4.851408164086024e-11,
+        "component_error": 2.5455859642420364e-11,
+        "margin": 3.175237850427948e-14,
+        "moment": 1.8651237481258627e-18,
+        "max_score": 1.2886309532505961e-17
+      },
+      {
+        "block": 1,
+        "sample": "filtered",
+        "pair_error": 1.4210854715202004e-14,
+        "table_error": 1.9413359808595487e-12,
+        "component_error": 1.043165553937797e-12,
+        "margin": 9.708525851547056e-16,
+        "moment": 5.1867851160840095e-18,
+        "max_score": 2.0753151224353942e-13
+      },
+      {
+        "block": 1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.9595436384634013e-14,
+        "table_error": 3.0104807535735745e-12,
+        "component_error": 1.5054624213917123e-12,
+        "margin": 9.353733648675984e-16,
+        "moment": 9.289051028010592e-19,
+        "max_score": 5.032858739327478e-13
+      },
+      {
+        "block": 1,
+        "sample": "all_zone_trips",
+        "pair_error": 8.686384944667225e-13,
+        "table_error": 5.023981231033758e-12,
+        "component_error": 3.4583447217073626e-12,
+        "margin": 3.086420008457935e-14,
+        "moment": 1.8360164451999315e-18,
+        "max_score": 1.528218449009809e-13
+      },
+      {
+        "block": 2,
+        "sample": "filtered",
+        "pair_error": 1.3988810110276972e-14,
+        "table_error": 4.366285111245816e-12,
+        "component_error": 2.3234747459355276e-12,
+        "margin": 8.754962635388367e-16,
+        "moment": 1.3243019599360815e-18,
+        "max_score": 7.721456211059369e-13
+      },
+      {
+        "block": 2,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.887379141862766e-14,
+        "table_error": 6.610267888618182e-13,
+        "component_error": 3.8180569816859133e-13,
+        "margin": 1.095958308482343e-15,
+        "moment": 4.089892528252556e-18,
+        "max_score": 9.130059499033909e-14
+      },
+      {
+        "block": 2,
+        "sample": "all_zone_trips",
+        "pair_error": 7.639999743958015e-13,
+        "table_error": 1.6866508190105378e-12,
+        "component_error": 1.095679103002567e-12,
+        "margin": 3.1530333899354446e-14,
+        "moment": 6.267620037373109e-18,
+        "max_score": 3.5357113044659035e-13
+      },
+      {
+        "block": 3,
+        "sample": "filtered",
+        "pair_error": 1.2434497875801753e-14,
+        "table_error": 7.72715225139109e-13,
+        "component_error": 5.215827769688985e-13,
+        "margin": 8.700523295021635e-16,
+        "moment": 7.229927717045147e-19,
+        "max_score": 7.57775150625917e-13
+      },
+      {
+        "block": 3,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.9262369477246466e-14,
+        "table_error": 2.1338486533295509e-13,
+        "component_error": 1.1102230246251565e-13,
+        "margin": 8.533846603546124e-16,
+        "moment": 2.150114149637142e-18,
+        "max_score": 1.1973008968955562e-13
+      },
+      {
+        "block": 3,
+        "sample": "all_zone_trips",
+        "pair_error": 1.0100253966527362e-13,
+        "table_error": 3.637090628672013e-13,
+        "component_error": 1.5265566588595902e-13,
+        "margin": 9.86864910777917e-16,
+        "moment": 2.278036337089286e-18,
+        "max_score": 2.5849100850792708e-14
+      },
+      {
+        "block": 4,
+        "sample": "filtered",
+        "pair_error": 1.3072876114961218e-14,
+        "table_error": 5.28577182024037e-12,
+        "component_error": 3.020694805400126e-12,
+        "margin": 7.894919286223335e-16,
+        "moment": 5.6565955596561294e-18,
+        "max_score": 9.881986363003415e-13
+      },
+      {
+        "block": 4,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.7486012637846216e-14,
+        "table_error": 7.984723993104126e-13,
+        "component_error": 4.0178971261184415e-13,
+        "margin": 8.596358239819738e-16,
+        "moment": 2.0876165532015668e-18,
+        "max_score": 1.2651557545968795e-13
+      },
+      {
+        "block": 4,
+        "sample": "all_zone_trips",
+        "pair_error": 4.119204977115487e-13,
+        "table_error": 1.510125358095138e-12,
+        "component_error": 9.678924328682115e-13,
+        "margin": 9.769962616701378e-15,
+        "moment": 1.267255332682977e-18,
+        "max_score": 2.3841044802093117e-14
+      },
+      {
+        "block": 5,
+        "sample": "filtered",
+        "pair_error": 1.0622058788101185e-13,
+        "table_error": 1.7531087692645997e-11,
+        "component_error": 9.828027280889273e-12,
+        "margin": 8.733754460384565e-15,
+        "moment": 2.4509925345294935e-18,
+        "max_score": 1.1782107195965e-14
+      },
+      {
+        "block": 5,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.163291685202239e-12,
+        "table_error": 1.9285240071553744e-11,
+        "component_error": 1.1791123633031475e-11,
+        "margin": 1.1487107561454954e-13,
+        "moment": 1.9505016989760788e-18,
+        "max_score": 1.4981855702287103e-14
+      },
+      {
+        "block": 5,
+        "sample": "all_zone_trips",
+        "pair_error": 1.6903145549918008e-13,
+        "table_error": 1.762079371303571e-11,
+        "component_error": 1.3945067323106741e-11,
+        "margin": 2.220446049250313e-14,
+        "moment": 3.0337978369148236e-18,
+        "max_score": 2.1991553430208754e-14
+      },
+      {
+        "block": 6,
+        "sample": "filtered",
+        "pair_error": 1.4932499681208355e-14,
+        "table_error": 3.608224830031759e-13,
+        "component_error": 2.324807013565078e-13,
+        "margin": 9.4215611371505e-16,
+        "moment": 3.4886015405922724e-18,
+        "max_score": 6.773643349048844e-13
+      },
+      {
+        "block": 6,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.0566881531181025e-14,
+        "table_error": 9.237055564881302e-14,
+        "component_error": 7.904787935331115e-14,
+        "margin": 8.274151217002622e-16,
+        "moment": 1.2644463286415413e-18,
+        "max_score": 2.0721871649855856e-13
+      },
+      {
+        "block": 6,
+        "sample": "all_zone_trips",
+        "pair_error": 5.461742169643458e-13,
+        "table_error": 7.134293156241256e-13,
+        "component_error": 4.235500838944972e-13,
+        "margin": 1.0436096431476471e-14,
+        "moment": 1.409178377773533e-18,
+        "max_score": 3.4870786463553434e-14
+      },
+      {
+        "block": 7,
+        "sample": "filtered",
+        "pair_error": 1.0630385460785874e-14,
+        "table_error": 8.304468224196171e-14,
+        "component_error": 9.026113190202523e-14,
+        "margin": 7.292292349045288e-16,
+        "moment": 3.2474501200643336e-18,
+        "max_score": 1.1431024422626455e-17
+      },
+      {
+        "block": 7,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.3322676295501878e-14,
+        "table_error": 1.8607337892717624e-13,
+        "component_error": 1.908473379330644e-13,
+        "margin": 7.549762327943511e-16,
+        "moment": 1.9690407513520835e-18,
+        "max_score": 2.1416083677627156e-17
+      },
+      {
+        "block": 7,
+        "sample": "all_zone_trips",
+        "pair_error": 2.0289325775024736e-14,
+        "table_error": 3.2018832030189515e-13,
+        "component_error": 3.2029934260435766e-13,
+        "margin": 8.649497877060659e-16,
+        "moment": 1.1172915278749772e-18,
+        "max_score": 6.531900270054014e-13
+      }
+    ],
+    "NYC_01_2023_2025": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 8.326672684688674e-17,
+        "table_error": 5.087041898832467e-12,
+        "component_error": 4.806377518207228e-12,
+        "margin": 3.1108449149996886e-12,
+        "moment": 9.446449399899544e-19,
+        "max_score": 1.945996835417717e-16
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.970645868709653e-15,
+        "table_error": 3.7347902548390266e-13,
+        "component_error": 3.2929214910382143e-13,
+        "margin": 1.0969003483296547e-13,
+        "moment": 1.885537935192412e-18,
+        "max_score": 3.5005175878043244e-15
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 3.1197489036571824e-11,
+        "component_error": 1.5675349906985048e-11,
+        "margin": 1.3653522756840175e-12,
+        "moment": 6.710569084460019e-19,
+        "max_score": 2.625926209578219e-13
+      },
+      {
+        "block": 0,
+        "sample": "filtered",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 2.8247404415537858e-11,
+        "component_error": 1.4141909865372781e-11,
+        "margin": 3.1545877021699198e-12,
+        "moment": 1.5363878909449582e-18,
+        "max_score": 3.4192652172780036e-15
+      },
+      {
+        "block": 0,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.6645352591003757e-15,
+        "table_error": 1.3808953980287697e-12,
+        "component_error": 1.1959322421262186e-12,
+        "margin": 1.0058620603103918e-13,
+        "moment": 4.762546954289031e-19,
+        "max_score": 3.0040876175134067e-14
+      },
+      {
+        "block": 0,
+        "sample": "all_zone_trips",
+        "pair_error": 1.6653345369377348e-16,
+        "table_error": 1.481925693269659e-12,
+        "component_error": 1.2881917754725691e-12,
+        "margin": 1.2243539515566226e-12,
+        "moment": 2.3737938612510983e-18,
+        "max_score": 4.388501543367636e-16
+      },
+      {
+        "block": 1,
+        "sample": "filtered",
+        "pair_error": 5.551115123125783e-17,
+        "table_error": 1.4921397450962104e-13,
+        "component_error": 1.3911094498553211e-13,
+        "margin": 3.1794566979215233e-12,
+        "moment": 6.998753422956002e-18,
+        "max_score": 3.116199692821782e-16
+      },
+      {
+        "block": 1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.7269853042355408e-15,
+        "table_error": 5.17808018685173e-13,
+        "component_error": 6.232792060245629e-13,
+        "margin": 1.0480505352461478e-13,
+        "moment": 4.9696422999856666e-18,
+        "max_score": 6.288139470553546e-15
+      },
+      {
+        "block": 1,
+        "sample": "all_zone_trips",
+        "pair_error": 7.632783294297951e-17,
+        "table_error": 2.2994939286036242e-12,
+        "component_error": 2.9467539519600905e-12,
+        "margin": 1.3629097850298422e-12,
+        "moment": 1.9671604769999266e-18,
+        "max_score": 7.969185665713037e-14
+      },
+      {
+        "block": 2,
+        "sample": "filtered",
+        "pair_error": 0.0,
+        "table_error": 3.303446405311661e-11,
+        "component_error": 2.560396339390536e-11,
+        "margin": 2.9607427620703675e-12,
+        "moment": 2.9789973555064386e-18,
+        "max_score": 5.525180536529102e-15
+      },
+      {
+        "block": 2,
+        "sample": "filtered_plus_flex",
+        "pair_error": 4.066191827689636e-15,
+        "table_error": 3.658184866139891e-12,
+        "component_error": 1.4529488723269424e-12,
+        "margin": 1.0880185641326534e-13,
+        "moment": 5.5165992241546106e-18,
+        "max_score": 2.0586475132465126e-15
+      },
+      {
+        "block": 2,
+        "sample": "all_zone_trips",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 3.0142555118573e-12,
+        "component_error": 1.011302153131055e-12,
+        "margin": 1.3602452497707418e-12,
+        "moment": 2.820429016817899e-18,
+        "max_score": 3.793808316107764e-14
+      },
+      {
+        "block": 3,
+        "sample": "filtered",
+        "pair_error": 8.326672684688674e-17,
+        "table_error": 2.117483965946576e-11,
+        "component_error": 1.6731616092613422e-11,
+        "margin": 2.751576744230988e-12,
+        "moment": 6.955762533749818e-19,
+        "max_score": 3.319093344585905e-16
+      },
+      {
+        "block": 3,
+        "sample": "filtered_plus_flex",
+        "pair_error": 3.427813588530171e-15,
+        "table_error": 1.0935696792557792e-12,
+        "component_error": 2.958744360626042e-13,
+        "margin": 1.0769163338864018e-13,
+        "moment": 3.1803771796716054e-18,
+        "max_score": 2.8606283330488015e-15
+      },
+      {
+        "block": 3,
+        "sample": "all_zone_trips",
+        "pair_error": 6.938893903907228e-18,
+        "table_error": 2.6831870059140783e-12,
+        "component_error": 8.818501484597618e-13,
+        "margin": 1.0658141036401503e-12,
+        "moment": 4.134214093236112e-18,
+        "max_score": 5.938047636659597e-14
+      },
+      {
+        "block": 4,
+        "sample": "filtered",
+        "pair_error": 0.0,
+        "table_error": 3.3270497468151916e-11,
+        "component_error": 2.5531465830397337e-11,
+        "margin": 2.914335439641036e-12,
+        "moment": 7.646270033166114e-18,
+        "max_score": 2.9678494078885933e-15
+      },
+      {
+        "block": 4,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.4710455076283324e-15,
+        "table_error": 4.051869950671971e-12,
+        "component_error": 1.3212764216063988e-12,
+        "margin": 8.038014698286133e-14,
+        "moment": 1.2135826720147414e-18,
+        "max_score": 7.369319960270116e-15
+      },
+      {
+        "block": 4,
+        "sample": "all_zone_trips",
+        "pair_error": 1.0408340855860843e-16,
+        "table_error": 3.909761403519951e-12,
+        "component_error": 2.4658053376924727e-12,
+        "margin": 1.2252421299763228e-12,
+        "moment": 6.152118192876139e-19,
+        "max_score": 2.4321256739299995e-14
+      },
+      {
+        "block": 5,
+        "sample": "filtered",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 3.478439758453078e-11,
+        "component_error": 3.052658126279084e-11,
+        "margin": 5.26111006612003e-10,
+        "moment": 2.5271255021869284e-15,
+        "max_score": 1.2318791096047925e-15
+      },
+      {
+        "block": 5,
+        "sample": "filtered_plus_flex",
+        "pair_error": 6.938893903907228e-17,
+        "table_error": 8.3295592645527e-12,
+        "component_error": 6.276756892020785e-12,
+        "margin": 1.466763218819064e-13,
+        "moment": 4.237227402965104e-18,
+        "max_score": 3.720317623236162e-12
+      },
+      {
+        "block": 5,
+        "sample": "all_zone_trips",
+        "pair_error": 9.020562075079397e-17,
+        "table_error": 8.526290784516277e-12,
+        "component_error": 4.595657188133373e-12,
+        "margin": 2.8377300509419e-13,
+        "moment": 1.3968608487694317e-18,
+        "max_score": 3.963501862428093e-12
+      },
+      {
+        "block": 6,
+        "sample": "filtered",
+        "pair_error": 1.1102230246251565e-16,
+        "table_error": 1.0014211682118912e-13,
+        "component_error": 1.1513012765362873e-13,
+        "margin": 3.020694805400126e-12,
+        "moment": 5.731937813341768e-18,
+        "max_score": 3.319758203795647e-16
+      },
+      {
+        "block": 6,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.9637069748057456e-15,
+        "table_error": 4.6418424659577795e-12,
+        "component_error": 4.0137893009273284e-12,
+        "margin": 9.836575998178887e-14,
+        "moment": 3.2313628398617165e-18,
+        "max_score": 3.8213642897433065e-15
+      },
+      {
+        "block": 6,
+        "sample": "all_zone_trips",
+        "pair_error": 4.85722573273506e-17,
+        "table_error": 8.037126519866433e-12,
+        "component_error": 5.591638263524601e-12,
+        "margin": 1.3893330930159209e-12,
+        "moment": 1.1910200906720495e-18,
+        "max_score": 8.729171514327333e-14
+      },
+      {
+        "block": 7,
+        "sample": "filtered",
+        "pair_error": 0.0,
+        "table_error": 9.192646643896296e-14,
+        "component_error": 1.2789769243681803e-13,
+        "margin": 2.7680080449954403e-12,
+        "moment": 2.793283013282442e-18,
+        "max_score": 4.903044843712281e-16
+      },
+      {
+        "block": 7,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.3850032232198828e-14,
+        "table_error": 3.5997871350446076e-12,
+        "component_error": 2.7812196989884796e-12,
+        "margin": 8.815170815523743e-14,
+        "moment": 1.0071789763291388e-18,
+        "max_score": 3.5926774375824114e-15
+      },
+      {
+        "block": 7,
+        "sample": "all_zone_trips",
+        "pair_error": 7.438494264988549e-15,
+        "table_error": 4.866329561536986e-12,
+        "component_error": 3.5410563370419368e-12,
+        "margin": 8.108904259744368e-16,
+        "moment": 9.508864067021083e-20,
+        "max_score": 5.457422860563472e-16
+      }
+    ],
+    "NYC_01_2019_2025": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 5.086819854227542e-12,
+        "component_error": 2.6154634014119438e-12,
+        "margin": 1.4127869244854688e-10,
+        "moment": 5.046371989838003e-16,
+        "max_score": 2.7939781683556247e-13
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.754185768338857e-13,
+        "table_error": 2.6034063793645146e-11,
+        "component_error": 1.3060885706295267e-11,
+        "margin": 5.755396159656811e-14,
+        "moment": 5.362751470337042e-19,
+        "max_score": 5.50025141208073e-13
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 2.2959190104643312e-11,
+        "component_error": 1.6292633908676635e-11,
+        "margin": 1.1328715743275097e-12,
+        "moment": 7.751021987571442e-18,
+        "max_score": 5.679023838412398e-13
+      },
+      {
+        "block": 0,
+        "sample": "filtered",
+        "pair_error": 5.551115123125783e-17,
+        "table_error": 9.969802761133906e-14,
+        "component_error": 9.703349235223868e-14,
+        "margin": 3.670755455870324e-13,
+        "moment": 2.2665648253245313e-17,
+        "max_score": 5.385528126079989e-16
+      },
+      {
+        "block": 0,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 1.1570966407248306e-11,
+        "component_error": 8.692047082092813e-12,
+        "margin": 3.737163422888243e-10,
+        "moment": 1.2060189714767856e-13,
+        "max_score": 1.078987080310339e-12
+      },
+      {
+        "block": 0,
+        "sample": "all_zone_trips",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 4.864819658223496e-11,
+        "component_error": 3.282318861153044e-11,
+        "margin": 3.2465505031805975e-11,
+        "moment": 1.0495958100511551e-14,
+        "max_score": 1.1414612747218219e-14
+      },
+      {
+        "block": 1,
+        "sample": "filtered",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 1.9774848425413438e-11,
+        "component_error": 9.919620680420849e-12,
+        "margin": 3.938928036786233e-13,
+        "moment": 2.6727123578969658e-17,
+        "max_score": 4.591455633463339e-13
+      },
+      {
+        "block": 1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 7.133182933216631e-13,
+        "table_error": 1.1257661469699087e-12,
+        "component_error": 8.802958362252866e-13,
+        "margin": 1.307102574325351e-13,
+        "moment": 6.958472244557265e-18,
+        "max_score": 5.673510155054369e-13
+      },
+      {
+        "block": 1,
+        "sample": "all_zone_trips",
+        "pair_error": 1.1102230246251565e-16,
+        "table_error": 3.8458125573015423e-13,
+        "component_error": 3.133049375492192e-13,
+        "margin": 2.273979523200372e-10,
+        "moment": 9.700853119861987e-16,
+        "max_score": 1.0191168281548699e-12
+      },
+      {
+        "block": 2,
+        "sample": "filtered",
+        "pair_error": 1.6514567491299204e-15,
+        "table_error": 3.303601836535108e-11,
+        "component_error": 1.8110846156105254e-11,
+        "margin": 9.593825968068862e-16,
+        "moment": 2.4470335420231458e-18,
+        "max_score": 7.721456211059369e-13
+      },
+      {
+        "block": 2,
+        "sample": "filtered_plus_flex",
+        "pair_error": 8.881784197001252e-16,
+        "table_error": 9.607870055106105e-12,
+        "component_error": 6.105338457018661e-12,
+        "margin": 9.580351493394609e-16,
+        "moment": 6.009506343814532e-18,
+        "max_score": 6.697573475386361e-13
+      },
+      {
+        "block": 2,
+        "sample": "all_zone_trips",
+        "pair_error": 0.0,
+        "table_error": 7.69007080236861e-12,
+        "component_error": 4.6063153291697745e-12,
+        "margin": 2.5634605549385014e-11,
+        "moment": 2.6128876073383784e-16,
+        "max_score": 1.4089103634548234e-13
+      },
+      {
+        "block": 3,
+        "sample": "filtered",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 2.117528374867561e-11,
+        "component_error": 1.0573875108832453e-11,
+        "margin": 4.683956926025227e-11,
+        "moment": 7.777204546269791e-16,
+        "max_score": 7.57775150625917e-13
+      },
+      {
+        "block": 3,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.7785772854495008e-13,
+        "table_error": 4.838129896711507e-12,
+        "component_error": 3.206546139722377e-12,
+        "margin": 1.1191048088221578e-14,
+        "moment": 8.277170545799954e-19,
+        "max_score": 7.99756094346648e-13
+      },
+      {
+        "block": 3,
+        "sample": "all_zone_trips",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 3.5695890687748033e-12,
+        "component_error": 2.240874152903416e-12,
+        "margin": 1.0490867434024647e-12,
+        "moment": 9.351983689117004e-18,
+        "max_score": 1.7287281960032431e-13
+      },
+      {
+        "block": 4,
+        "sample": "filtered",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 3.3270053378942066e-11,
+        "component_error": 1.670685811916428e-11,
+        "margin": 1.7097286549490793e-11,
+        "moment": 7.960500308501708e-17,
+        "max_score": 9.525441515097426e-13
+      },
+      {
+        "block": 4,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.7286172493413687e-13,
+        "table_error": 1.1780576514297536e-11,
+        "component_error": 6.860179091461305e-12,
+        "margin": 7.460698725481052e-15,
+        "moment": 1.3975384566604962e-18,
+        "max_score": 6.318582850398364e-13
+      },
+      {
+        "block": 4,
+        "sample": "all_zone_trips",
+        "pair_error": 5.551115123125783e-17,
+        "table_error": 9.054978988842777e-12,
+        "component_error": 5.21427345745451e-12,
+        "margin": 5.906386491005833e-13,
+        "moment": 3.6776686646472595e-18,
+        "max_score": 1.3168878111004267e-13
+      },
+      {
+        "block": 5,
+        "sample": "filtered",
+        "pair_error": 0.0,
+        "table_error": 4.746358861495992e-11,
+        "component_error": 2.565470058613073e-11,
+        "margin": 3.929656600121234e-11,
+        "moment": 1.7781475090748821e-16,
+        "max_score": 6.2027866193180445e-15
+      },
+      {
+        "block": 5,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.023659018135504e-13,
+        "table_error": 8.524514427676877e-12,
+        "component_error": 6.817546527315699e-12,
+        "margin": 1.0658141036401502e-15,
+        "moment": 3.190043182982145e-18,
+        "max_score": 1.0032099684267924e-13
+      },
+      {
+        "block": 5,
+        "sample": "all_zone_trips",
+        "pair_error": 1.4238610290817633e-14,
+        "table_error": 1.1464384996884291e-11,
+        "component_error": 8.20377099586267e-12,
+        "margin": 7.639602702838541e-16,
+        "moment": 2.335306834325804e-18,
+        "max_score": 8.544505568966108e-15
+      },
+      {
+        "block": 6,
+        "sample": "filtered",
+        "pair_error": 3.469446951953614e-17,
+        "table_error": 1.3589129821411916e-13,
+        "component_error": 1.2656542480726785e-13,
+        "margin": 7.207701102629471e-11,
+        "moment": 3.2520871187925837e-16,
+        "max_score": 6.771296034975231e-13
+      },
+      {
+        "block": 6,
+        "sample": "filtered_plus_flex",
+        "pair_error": 3.5388358909926865e-13,
+        "table_error": 3.1787905641067482e-12,
+        "component_error": 2.0106138975961585e-12,
+        "margin": 5.0803805606847166e-14,
+        "moment": 2.0314096947244044e-18,
+        "max_score": 1.3949823061093618e-12
+      },
+      {
+        "block": 6,
+        "sample": "all_zone_trips",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 2.4279023236317698e-11,
+        "component_error": 1.3946066523828904e-11,
+        "margin": 1.0456820594602807e-12,
+        "moment": 9.277178428265803e-18,
+        "max_score": 2.5874534140633547e-13
+      },
+      {
+        "block": 7,
+        "sample": "filtered",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 5.628830734849544e-13,
+        "component_error": 2.916555885690286e-13,
+        "margin": 9.160222802506724e-10,
+        "moment": 8.337036591912941e-15,
+        "max_score": 5.819682315305218e-15
+      },
+      {
+        "block": 7,
+        "sample": "filtered_plus_flex",
+        "pair_error": 4.758970995055734e-13,
+        "table_error": 1.1286305223734416e-11,
+        "component_error": 6.440958877362846e-12,
+        "margin": 5.240252676230739e-14,
+        "moment": 1.441116997789474e-18,
+        "max_score": 8.97805214682118e-15
+      },
+      {
+        "block": 7,
+        "sample": "all_zone_trips",
+        "pair_error": 4.163336342344337e-17,
+        "table_error": 4.723998969780041e-11,
+        "component_error": 2.454392244999326e-11,
+        "margin": 1.0376884536829796e-12,
+        "moment": 1.3395476141692383e-17,
+        "max_score": 2.659441062549469e-14
+      }
+    ],
+    "NYC_01_2024_2025": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 5.918876500032866e-15,
+        "table_error": 5.07216491030249e-12,
+        "component_error": 4.620637206187439e-12,
+        "margin": 2.220446049250313e-15,
+        "moment": 5.091611626417209e-18,
+        "max_score": 6.846989168606908e-16
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 3.8163916471489756e-17,
+        "table_error": 8.473222123939195e-13,
+        "component_error": 7.618350394977824e-13,
+        "margin": 1.0912870607171498e-11,
+        "moment": 6.903618779478548e-17,
+        "max_score": 7.084960799668137e-16
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 1.6479873021779667e-17,
+        "table_error": 3.8036240823657863e-13,
+        "component_error": 2.3447910280083306e-13,
+        "margin": 4.475172669085543e-14,
+        "moment": 7.701886836819245e-18,
+        "max_score": 1.3466924277834209e-14
+      },
+      {
+        "block": 0,
+        "sample": "filtered",
+        "pair_error": 1.0658141036401503e-14,
+        "table_error": 7.30526750203353e-14,
+        "component_error": 5.362377208939506e-14,
+        "margin": 1.9984014443252818e-15,
+        "moment": 3.2635652849941722e-18,
+        "max_score": 1.4445206132140057e-17
+      },
+      {
+        "block": 0,
+        "sample": "filtered_plus_flex",
+        "pair_error": 3.382710778154774e-17,
+        "table_error": 8.784084570834239e-13,
+        "component_error": 5.396794122702886e-13,
+        "margin": 1.0684253481940686e-11,
+        "moment": 8.511872123674614e-17,
+        "max_score": 3.0248840725471354e-14
+      },
+      {
+        "block": 0,
+        "sample": "all_zone_trips",
+        "pair_error": 1.734723475976807e-17,
+        "table_error": 1.2536638394067268e-12,
+        "component_error": 1.2564393969682897e-12,
+        "margin": 3.166278155843253e-14,
+        "moment": 3.5562055819230024e-18,
+        "max_score": 1.0705463961862731e-14
+      },
+      {
+        "block": 1,
+        "sample": "filtered",
+        "pair_error": 1.527250548249981e-14,
+        "table_error": 2.375877272697835e-13,
+        "component_error": 1.928457393773897e-13,
+        "margin": 3.1086244689504383e-15,
+        "moment": 2.6942664898154896e-18,
+        "max_score": 9.081144068621187e-17
+      },
+      {
+        "block": 1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 3.469446951953614e-18,
+        "table_error": 1.0227374502846942e-12,
+        "component_error": 1.195599175218831e-12,
+        "margin": 8.186340494376054e-12,
+        "moment": 6.618195604068022e-17,
+        "max_score": 5.374266747957773e-16
+      },
+      {
+        "block": 1,
+        "sample": "all_zone_trips",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 4.204636638860393e-12,
+        "component_error": 2.6302293676394584e-12,
+        "margin": 3.1288811697506166e-14,
+        "moment": 6.0884904283341334e-18,
+        "max_score": 2.233730828668592e-14
+      },
+      {
+        "block": 2,
+        "sample": "filtered",
+        "pair_error": 3.1356861551756765e-14,
+        "table_error": 3.303668449916586e-11,
+        "component_error": 3.963585015753779e-11,
+        "margin": 3.3306690738754696e-15,
+        "moment": 2.5708323262984425e-18,
+        "max_score": 2.4273107758398882e-15
+      },
+      {
+        "block": 2,
+        "sample": "filtered_plus_flex",
+        "pair_error": 5.204170427930421e-18,
+        "table_error": 4.587219493146222e-12,
+        "component_error": 4.41591208044656e-12,
+        "margin": 1.1189627002750057e-11,
+        "moment": 9.0989402450306e-17,
+        "max_score": 2.6667056429928607e-16
+      },
+      {
+        "block": 2,
+        "sample": "all_zone_trips",
+        "pair_error": 3.642919299551295e-17,
+        "table_error": 2.1118662374419728e-12,
+        "component_error": 1.1036727087798681e-12,
+        "margin": 4.263256414560601e-14,
+        "moment": 2.72381381498566e-18,
+        "max_score": 1.069855321812573e-14
+      },
+      {
+        "block": 3,
+        "sample": "filtered",
+        "pair_error": 7.570333249162786e-15,
+        "table_error": 2.1193935495489313e-11,
+        "component_error": 2.6921576079530496e-11,
+        "margin": 2.220446049250313e-15,
+        "moment": 1.6612461302079384e-18,
+        "max_score": 3.3630439608358073e-16
+      },
+      {
+        "block": 3,
+        "sample": "filtered_plus_flex",
+        "pair_error": 4.85722573273506e-17,
+        "table_error": 2.424727085781342e-12,
+        "component_error": 1.599720356182388e-12,
+        "margin": 1.0817835516263585e-11,
+        "moment": 8.50341636019253e-17,
+        "max_score": 2.8677430638223235e-16
+      },
+      {
+        "block": 3,
+        "sample": "all_zone_trips",
+        "pair_error": 5.4643789493269423e-17,
+        "table_error": 1.5063505998114124e-12,
+        "component_error": 1.1514122988387498e-12,
+        "margin": 4.1510654562826905e-14,
+        "moment": 1.500162059096976e-18,
+        "max_score": 1.361007472936951e-14
+      },
+      {
+        "block": 4,
+        "sample": "filtered",
+        "pair_error": 6.439293542825908e-15,
+        "table_error": 3.3285818545891743e-11,
+        "component_error": 4.6003645337577836e-11,
+        "margin": 2.220446049250313e-15,
+        "moment": 2.25853010397458e-19,
+        "max_score": 1.9602046676728183e-15
+      },
+      {
+        "block": 4,
+        "sample": "filtered_plus_flex",
+        "pair_error": 8.153200337090993e-17,
+        "table_error": 5.979883255236018e-12,
+        "component_error": 6.108558103790074e-12,
+        "margin": 9.529799172014464e-12,
+        "moment": 8.19448578044407e-17,
+        "max_score": 1.5861558771421573e-16
+      },
+      {
+        "block": 4,
+        "sample": "all_zone_trips",
+        "pair_error": 2.862293735361732e-17,
+        "table_error": 4.4710901647704304e-12,
+        "component_error": 4.317213253557384e-12,
+        "margin": 5.754231335499828e-14,
+        "moment": 5.726663324798213e-18,
+        "max_score": 1.5668448461912946e-14
+      },
+      {
+        "block": 5,
+        "sample": "filtered",
+        "pair_error": 0.0,
+        "table_error": 3.112354818313179e-11,
+        "component_error": 2.5135782344420932e-11,
+        "margin": 1.921796055626146e-12,
+        "moment": 2.7810398075497946e-18,
+        "max_score": 4.9610817060384654e-15
+      },
+      {
+        "block": 5,
+        "sample": "filtered_plus_flex",
+        "pair_error": 4.0929065692196787e-14,
+        "table_error": 2.6219026949547697e-12,
+        "component_error": 1.4779288903810084e-12,
+        "margin": 5.572172885035682e-16,
+        "moment": 6.225244297172354e-19,
+        "max_score": 1.4059888143144e-17
+      },
+      {
+        "block": 5,
+        "sample": "all_zone_trips",
+        "pair_error": 5.724587470723463e-17,
+        "table_error": 7.041034422172743e-13,
+        "component_error": 3.710365348297273e-13,
+        "margin": 3.0961433417076023e-10,
+        "moment": 1.5689751186784379e-15,
+        "max_score": 3.813895935880719e-14
+      },
+      {
+        "block": 6,
+        "sample": "filtered",
+        "pair_error": 9.131584377541913e-15,
+        "table_error": 5.639932965095795e-14,
+        "component_error": 5.96189764223709e-14,
+        "margin": 1.7763568394002505e-15,
+        "moment": 1.6935239762980127e-18,
+        "max_score": 9.93400606092375e-16
+      },
+      {
+        "block": 6,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.42861286636753e-17,
+        "table_error": 3.26227933555856e-12,
+        "component_error": 1.6321388685014426e-12,
+        "margin": 1.099209612220875e-11,
+        "moment": 8.652167423026974e-17,
+        "max_score": 2.934696724029042e-16
+      },
+      {
+        "block": 6,
+        "sample": "all_zone_trips",
+        "pair_error": 3.9898639947466563e-17,
+        "table_error": 2.759792394613214e-12,
+        "component_error": 3.4100500201361683e-12,
+        "margin": 4.300653400653238e-14,
+        "moment": 5.917771416229273e-18,
+        "max_score": 1.0774056621742087e-14
+      },
+      {
+        "block": 7,
+        "sample": "filtered",
+        "pair_error": 1.0241807402167069e-14,
+        "table_error": 2.1094237467877974e-14,
+        "component_error": 2.0539125955565396e-14,
+        "margin": 2.220446049250313e-15,
+        "moment": 4.404812741738225e-18,
+        "max_score": 8.520483012821117e-16
+      },
+      {
+        "block": 7,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.3418766925686896e-17,
+        "table_error": 1.7581491817963979e-12,
+        "component_error": 1.0368372826974337e-12,
+        "margin": 8.15312262147927e-12,
+        "moment": 7.600072210175567e-17,
+        "max_score": 2.431666097484888e-15
+      },
+      {
+        "block": 7,
+        "sample": "all_zone_trips",
+        "pair_error": 3.122502256758253e-17,
+        "table_error": 2.2148949341271873e-12,
+        "component_error": 2.821964883992223e-12,
+        "margin": 3.095936205811865e-14,
+        "moment": 4.486878710422464e-19,
+        "max_score": 1.0181764761472759e-13
+      }
+    ],
+    "NYC_04_2019_2023": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 4.9897863618753036e-12,
+        "component_error": 3.095190770352474e-12,
+        "margin": 1.6613377340490842e-12,
+        "moment": 4.3869085122074436e-18,
+        "max_score": 4.1202888789079783e-13
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 0.0,
+        "table_error": 1.8423040870629848e-11,
+        "component_error": 1.0147660489678856e-11,
+        "margin": 3.459705855135553e-10,
+        "moment": 8.675801504365136e-16,
+        "max_score": 3.2704668493670346e-13
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 4.2549297418759124e-13,
+        "table_error": 2.620281769338817e-11,
+        "component_error": 1.3113288233057574e-11,
+        "margin": 4.39648317751562e-14,
+        "moment": 2.643610747626237e-18,
+        "max_score": 2.540244003127335e-13
+      },
+      {
+        "block": 0,
+        "sample": "filtered",
+        "pair_error": 5.551115123125783e-17,
+        "table_error": 9.583445148564351e-13,
+        "component_error": 5.523359547510154e-13,
+        "margin": 1.0658141036401503e-14,
+        "moment": 4.6065513053934046e-18,
+        "max_score": 2.8188251566468815e-13
+      },
+      {
+        "block": 0,
+        "sample": "filtered_plus_flex",
+        "pair_error": 0.0,
+        "table_error": 1.177946629127291e-12,
+        "component_error": 6.125100426856989e-13,
+        "margin": 6.4900465953802e-13,
+        "moment": 1.201510497129332e-17,
+        "max_score": 4.580928166298799e-15
+      },
+      {
+        "block": 0,
+        "sample": "all_zone_trips",
+        "pair_error": 8.508194149214887e-13,
+        "table_error": 2.5082158572331537e-12,
+        "component_error": 1.720068532051755e-12,
+        "margin": 9.3842961489898e-16,
+        "moment": 3.797805426144776e-18,
+        "max_score": 4.0838038486783353e-13
+      },
+      {
+        "block": 1,
+        "sample": "filtered",
+        "pair_error": 8.326672684688674e-17,
+        "table_error": 1.2077006061872453e-12,
+        "component_error": 6.623590564913684e-13,
+        "margin": 1.6117995826903098e-11,
+        "moment": 2.714665506173237e-17,
+        "max_score": 1.560771541120379e-13
+      },
+      {
+        "block": 1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 6.388223283693151e-13,
+        "component_error": 3.560485239972877e-13,
+        "margin": 1.0398186376977075e-15,
+        "moment": 1.5682469320685526e-18,
+        "max_score": 2.9877838063781444e-13
+      },
+      {
+        "block": 1,
+        "sample": "all_zone_trips",
+        "pair_error": 3.686217997511676e-13,
+        "table_error": 1.9693136010801027e-12,
+        "component_error": 1.2324585796363863e-12,
+        "margin": 1.1842378929335002e-15,
+        "moment": 7.462144515981023e-18,
+        "max_score": 1.9760843457570508e-13
+      },
+      {
+        "block": 2,
+        "sample": "filtered",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 2.457256620402859e-11,
+        "component_error": 1.4538259485163962e-11,
+        "margin": 1.802114013571554e-12,
+        "moment": 5.431374460053702e-18,
+        "max_score": 4.953852059916319e-13
+      },
+      {
+        "block": 2,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 1.8800738743607326e-11,
+        "component_error": 9.875211759435842e-12,
+        "margin": 3.417615079825964e-10,
+        "moment": 1.1617304408245227e-15,
+        "max_score": 6.905704009350037e-13
+      },
+      {
+        "block": 2,
+        "sample": "all_zone_trips",
+        "pair_error": 6.388778395205463e-13,
+        "table_error": 6.678657626935092e-12,
+        "component_error": 4.921396623558394e-12,
+        "margin": 4.929390229335695e-14,
+        "moment": 3.2253320081192298e-18,
+        "max_score": 5.781919614589234e-13
+      },
+      {
+        "block": 3,
+        "sample": "filtered",
+        "pair_error": 0.0,
+        "table_error": 1.461319953932616e-11,
+        "component_error": 7.772449350795796e-12,
+        "margin": 1.3853362901272703e-12,
+        "moment": 7.939986875941983e-18,
+        "max_score": 4.142756503725311e-13
+      },
+      {
+        "block": 3,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 1.0771605829518194e-11,
+        "component_error": 5.847655693003162e-12,
+        "margin": 3.0302627074263455e-10,
+        "moment": 9.71660451831681e-16,
+        "max_score": 5.411886270190097e-14
+      },
+      {
+        "block": 3,
+        "sample": "all_zone_trips",
+        "pair_error": 3.770872503139344e-13,
+        "table_error": 3.3988367675874542e-12,
+        "component_error": 2.345124094915718e-12,
+        "margin": 3.708144902248023e-14,
+        "moment": 2.356188296898511e-18,
+        "max_score": 1.0774484776145561e-12
+      },
+      {
+        "block": 4,
+        "sample": "filtered",
+        "pair_error": 6.827871601444713e-15,
+        "table_error": 2.2928547949163658e-11,
+        "component_error": 1.2739476140666284e-11,
+        "margin": 7.771561172376096e-15,
+        "moment": 1.541400877036914e-18,
+        "max_score": 6.089497969706485e-13
+      },
+      {
+        "block": 4,
+        "sample": "filtered_plus_flex",
+        "pair_error": 7.097100684916313e-14,
+        "table_error": 1.6677992320524027e-11,
+        "component_error": 8.888667579753928e-12,
+        "margin": 3.388844760365828e-12,
+        "moment": 5.756258186472397e-18,
+        "max_score": 6.738850236996674e-14
+      },
+      {
+        "block": 4,
+        "sample": "all_zone_trips",
+        "pair_error": 0.0,
+        "table_error": 6.594058632458655e-12,
+        "component_error": 4.133693387586845e-12,
+        "margin": 2.1807296709160557e-11,
+        "moment": 1.0010495707378098e-16,
+        "max_score": 9.501332614172161e-13
+      },
+      {
+        "block": 5,
+        "sample": "filtered",
+        "pair_error": 5.841993555577574e-13,
+        "table_error": 3.152789140870027e-11,
+        "component_error": 2.991396019780268e-11,
+        "margin": 3.170796958329447e-13,
+        "moment": 1.8104490297423345e-18,
+        "max_score": 1.306731109254237e-15
+      },
+      {
+        "block": 5,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 2.5650592760939617e-11,
+        "component_error": 2.483291350330319e-11,
+        "margin": 1.5139001163788635e-12,
+        "moment": 1.1107017753904111e-17,
+        "max_score": 1.5201391919373002e-15
+      },
+      {
+        "block": 5,
+        "sample": "all_zone_trips",
+        "pair_error": 7.488454301096681e-14,
+        "table_error": 2.5684565585493147e-11,
+        "component_error": 2.53506104996859e-11,
+        "margin": 8.691446608910607e-16,
+        "moment": 3.2243855791056054e-18,
+        "max_score": 1.7485842995489695e-15
+      },
+      {
+        "block": 6,
+        "sample": "filtered",
+        "pair_error": 1.0408340855860843e-14,
+        "table_error": 1.1302070390684094e-13,
+        "component_error": 7.505107646466058e-14,
+        "margin": 1.887311862347474e-09,
+        "moment": 3.0874035454720005e-15,
+        "max_score": 2.473621855239745e-13
+      },
+      {
+        "block": 6,
+        "sample": "filtered_plus_flex",
+        "pair_error": 8.326672684688674e-17,
+        "table_error": 1.2989609388114332e-13,
+        "component_error": 1.078026556911027e-13,
+        "margin": 3.119895453096433e-10,
+        "moment": 1.914599635833011e-15,
+        "max_score": 6.17009818576456e-14
+      },
+      {
+        "block": 6,
+        "sample": "all_zone_trips",
+        "pair_error": 4.843070389171089e-13,
+        "table_error": 1.2256862191861728e-12,
+        "component_error": 8.384404281969182e-13,
+        "margin": 4.063416270128073e-14,
+        "moment": 3.236546138458491e-18,
+        "max_score": 1.1697437125543376e-12
+      },
+      {
+        "block": 7,
+        "sample": "filtered",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 9.348077867343818e-13,
+        "component_error": 4.796163466380676e-13,
+        "margin": 1.5121237595394632e-12,
+        "moment": 8.201378248135874e-18,
+        "max_score": 1.1885420278366597e-13
+      },
+      {
+        "block": 7,
+        "sample": "filtered_plus_flex",
+        "pair_error": 8.326672684688674e-17,
+        "table_error": 1.4921397450962104e-13,
+        "component_error": 8.637535131583718e-14,
+        "margin": 3.186195751680998e-10,
+        "moment": 1.1032850273813562e-15,
+        "max_score": 3.514344111048366e-16
+      },
+      {
+        "block": 7,
+        "sample": "all_zone_trips",
+        "pair_error": 1.550065631406028e-12,
+        "table_error": 2.6365576388798218e-12,
+        "component_error": 1.457389764425443e-12,
+        "margin": 4.196643033083092e-14,
+        "moment": 7.595515845212291e-19,
+        "max_score": 1.47331011173266e-15
+      }
+    ],
+    "NYC_04_2023_2025": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 1.6681100944992977e-14,
+        "table_error": 1.7852386235972517e-13,
+        "component_error": 1.6331380692236053e-13,
+        "margin": 6.789807404053216e-16,
+        "moment": 5.76369220863311e-19,
+        "max_score": 2.452716609161385e-16
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 3.122502256758253e-17,
+        "table_error": 1.8424373138259398e-11,
+        "component_error": 1.388633652510407e-11,
+        "margin": 1.6457105308139337e-10,
+        "moment": 1.896438249073819e-14,
+        "max_score": 8.242905187098163e-15
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 8.847089727481716e-17,
+        "table_error": 3.922595581684618e-11,
+        "component_error": 3.408040516461597e-11,
+        "margin": 4.02288995766347e-12,
+        "moment": 6.001152823783016e-16,
+        "max_score": 1.3505453333066023e-13
+      },
+      {
+        "block": 0,
+        "sample": "filtered",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 1.6586731987899839e-13,
+        "component_error": 1.1246559239452836e-13,
+        "margin": 8.040235144335384e-13,
+        "moment": 6.342353246556136e-18,
+        "max_score": 2.2537799140519087e-16
+      },
+      {
+        "block": 0,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.0816681711721685e-17,
+        "table_error": 3.7907454952801345e-12,
+        "component_error": 2.056355086210715e-12,
+        "margin": 3.049741259530947e-09,
+        "moment": 1.141769663497644e-13,
+        "max_score": 4.996030674619157e-14
+      },
+      {
+        "block": 0,
+        "sample": "all_zone_trips",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 1.091571277811454e-12,
+        "component_error": 1.7040813204971528e-12,
+        "margin": 1.1206908417144795e-10,
+        "moment": 3.3505245945886925e-15,
+        "max_score": 4.0838038486783353e-13
+      },
+      {
+        "block": 1,
+        "sample": "filtered",
+        "pair_error": 5.273559366969494e-16,
+        "table_error": 2.1338486533295509e-13,
+        "component_error": 2.1538326677728037e-13,
+        "margin": 6.676292978825334e-16,
+        "moment": 1.7460364627093383e-18,
+        "max_score": 5.547307184436445e-16
+      },
+      {
+        "block": 1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.0035722253221024e-13,
+        "table_error": 3.2318592246838307e-12,
+        "component_error": 2.0073942508247455e-12,
+        "margin": 4.440892098500626e-15,
+        "moment": 2.7444321311199672e-18,
+        "max_score": 1.4114222388616973e-17
+      },
+      {
+        "block": 1,
+        "sample": "all_zone_trips",
+        "pair_error": 1.0755285551056204e-16,
+        "table_error": 3.61843888185831e-12,
+        "component_error": 2.1807000649687325e-12,
+        "margin": 7.538636381809738e-12,
+        "moment": 1.0424861893589752e-15,
+        "max_score": 6.04405825254513e-14
+      },
+      {
+        "block": 2,
+        "sample": "filtered",
+        "pair_error": 9.700573677662305e-15,
+        "table_error": 9.167111514329918e-12,
+        "component_error": 6.709965916229521e-12,
+        "margin": 6.418641115814473e-16,
+        "moment": 5.7621540138842955e-19,
+        "max_score": 5.274941373600225e-16
+      },
+      {
+        "block": 2,
+        "sample": "filtered_plus_flex",
+        "pair_error": 5.0306980803327406e-17,
+        "table_error": 1.376010416720419e-12,
+        "component_error": 9.353628982466944e-13,
+        "margin": 1.3673637037451651e-10,
+        "moment": 1.9673695021196598e-14,
+        "max_score": 8.475000629675598e-15
+      },
+      {
+        "block": 2,
+        "sample": "all_zone_trips",
+        "pair_error": 1.1102230246251565e-16,
+        "table_error": 1.45461420686388e-12,
+        "component_error": 9.703349235223868e-13,
+        "margin": 1.8638099881793588e-11,
+        "moment": 2.7538889983610228e-15,
+        "max_score": 2.261116909920552e-14
+      },
+      {
+        "block": 3,
+        "sample": "filtered",
+        "pair_error": 1.3739009929736312e-14,
+        "table_error": 3.825162409043514e-12,
+        "component_error": 2.7883251263460807e-12,
+        "margin": 7.169843924106647e-16,
+        "moment": 1.3889191031176973e-18,
+        "max_score": 4.567123770031e-16
+      },
+      {
+        "block": 3,
+        "sample": "filtered_plus_flex",
+        "pair_error": 4.5102810375396984e-17,
+        "table_error": 8.01581023779363e-13,
+        "component_error": 3.8191672047105385e-13,
+        "margin": 1.3819717856850253e-10,
+        "moment": 2.0450616451622206e-14,
+        "max_score": 8.772213928591775e-15
+      },
+      {
+        "block": 3,
+        "sample": "all_zone_trips",
+        "pair_error": 1.0755285551056204e-16,
+        "table_error": 5.799805080641818e-13,
+        "component_error": 3.3639757646142243e-13,
+        "margin": 6.652210406453098e-12,
+        "moment": 1.0903013845127176e-15,
+        "max_score": 3.346864496245896e-14
+      },
+      {
+        "block": 4,
+        "sample": "filtered",
+        "pair_error": 1.39194211712379e-14,
+        "table_error": 9.103828801926284e-12,
+        "component_error": 7.571721027943568e-12,
+        "margin": 6.441180607456999e-16,
+        "moment": 2.9184612193897455e-18,
+        "max_score": 7.455349086894898e-17
+      },
+      {
+        "block": 4,
+        "sample": "filtered_plus_flex",
+        "pair_error": 4.85722573273506e-17,
+        "table_error": 1.4992451724538114e-12,
+        "component_error": 1.0123013538532177e-12,
+        "margin": 1.000136506945637e-08,
+        "moment": 4.2752880802567786e-14,
+        "max_score": 1.8450925483898835e-14
+      },
+      {
+        "block": 4,
+        "sample": "all_zone_trips",
+        "pair_error": 5.551115123125783e-17,
+        "table_error": 2.014077793432989e-11,
+        "component_error": 9.705236614365731e-12,
+        "margin": 7.1035100200600615e-12,
+        "moment": 1.1380266907541907e-15,
+        "max_score": 2.6824120207400174e-14
+      },
+      {
+        "block": 5,
+        "sample": "filtered",
+        "pair_error": 1.1284029266533935e-13,
+        "table_error": 1.624478329631529e-12,
+        "component_error": 5.164757510556228e-13,
+        "margin": 1.924386576016938e-15,
+        "moment": 1.060407681352256e-18,
+        "max_score": 1.2187412980704496e-16
+      },
+      {
+        "block": 5,
+        "sample": "filtered_plus_flex",
+        "pair_error": 3.234842949062511e-13,
+        "table_error": 1.5767387395726473e-12,
+        "component_error": 1.0456080445919724e-12,
+        "margin": 1.3322676295501878e-15,
+        "moment": 1.8724474374397735e-18,
+        "max_score": 2.1085740198167972e-16
+      },
+      {
+        "block": 5,
+        "sample": "all_zone_trips",
+        "pair_error": 5.551115123125783e-17,
+        "table_error": 1.7408297026122455e-12,
+        "component_error": 8.903988657493755e-13,
+        "margin": 5.938519775295796e-14,
+        "moment": 1.231312243020953e-17,
+        "max_score": 2.989068873839035e-16
+      },
+      {
+        "block": 6,
+        "sample": "filtered",
+        "pair_error": 2.6256774532384952e-14,
+        "table_error": 5.8824056736739294e-12,
+        "component_error": 2.9958258096485224e-12,
+        "margin": 6.661338147750939e-16,
+        "moment": 2.126272765793773e-18,
+        "max_score": 2.802399139561018e-16
+      },
+      {
+        "block": 6,
+        "sample": "filtered_plus_flex",
+        "pair_error": 4.336808689942018e-17,
+        "table_error": 2.7495783427866627e-12,
+        "component_error": 1.934896687316723e-12,
+        "margin": 1.4602588767805476e-10,
+        "moment": 2.305778449610548e-14,
+        "max_score": 9.848613961212652e-15
+      },
+      {
+        "block": 6,
+        "sample": "all_zone_trips",
+        "pair_error": 9.8879238130678e-17,
+        "table_error": 1.8351986597053838e-12,
+        "component_error": 2.0629054020560034e-12,
+        "margin": 2.6579410135670626e-12,
+        "moment": 5.616841463071635e-16,
+        "max_score": 3.253097589596937e-14
+      },
+      {
+        "block": 7,
+        "sample": "filtered",
+        "pair_error": 2.711719737646945e-14,
+        "table_error": 7.394085344003543e-14,
+        "component_error": 3.2529534621517087e-14,
+        "margin": 8.224766700786112e-16,
+        "moment": 2.806055221243914e-18,
+        "max_score": 1.8903998052834407e-16
+      },
+      {
+        "block": 7,
+        "sample": "filtered_plus_flex",
+        "pair_error": 3.469446951953614e-18,
+        "table_error": 6.374234473582874e-12,
+        "component_error": 4.6558312760680565e-12,
+        "margin": 3.6063451388858945e-10,
+        "moment": 4.4521283256332657e-14,
+        "max_score": 1.943161084542951e-14
+      },
+      {
+        "block": 7,
+        "sample": "all_zone_trips",
+        "pair_error": 1.734723475976807e-17,
+        "table_error": 5.2380322301814886e-12,
+        "component_error": 4.246047957678911e-12,
+        "margin": 5.645682440065988e-10,
+        "moment": 5.723633013864507e-15,
+        "max_score": 2.5101761611547437e-15
+      }
+    ],
+    "NYC_04_2019_2025": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 0.0,
+        "table_error": 3.214095656289828e-12,
+        "component_error": 1.9486634528220748e-12,
+        "margin": 3.4458362089632524e-12,
+        "moment": 2.193696186073693e-17,
+        "max_score": 4.1202888789079783e-13
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 5.775935285612377e-14,
+        "table_error": 6.992628698299086e-12,
+        "component_error": 3.2949198924825396e-12,
+        "margin": 8.484092367284778e-16,
+        "moment": 2.040527883427246e-19,
+        "max_score": 3.2704668493670346e-13
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 1.3944401189291966e-13,
+        "table_error": 1.0305090114570703e-12,
+        "component_error": 4.461986335968504e-13,
+        "margin": 2.4107699963289115e-15,
+        "moment": 2.308873433380819e-19,
+        "max_score": 1.6050785975300416e-13
+      },
+      {
+        "block": 0,
+        "sample": "filtered",
+        "pair_error": 5.551115123125783e-17,
+        "table_error": 1.7119639039719914e-13,
+        "component_error": 1.155742168634788e-13,
+        "margin": 4.5711582667233115e-12,
+        "moment": 3.287631392768572e-17,
+        "max_score": 1.0406175265960723e-15
+      },
+      {
+        "block": 0,
+        "sample": "filtered_plus_flex",
+        "pair_error": 8.326672684688674e-17,
+        "table_error": 1.262989712813578e-12,
+        "component_error": 8.363310044501304e-13,
+        "margin": 1.082985553087686e-12,
+        "moment": 6.823029294217526e-17,
+        "max_score": 5.192288699373336e-16
+      },
+      {
+        "block": 0,
+        "sample": "all_zone_trips",
+        "pair_error": 8.326672684688674e-17,
+        "table_error": 1.5145662501936386e-12,
+        "component_error": 1.1902701047006303e-12,
+        "margin": 4.161750309452015e-13,
+        "moment": 2.275585035166439e-17,
+        "max_score": 1.80276903341519e-16
+      },
+      {
+        "block": 1,
+        "sample": "filtered",
+        "pair_error": 1.3877787807814457e-16,
+        "table_error": 6.179501355063621e-13,
+        "component_error": 4.3243186809149847e-13,
+        "margin": 4.87017833468902e-12,
+        "moment": 3.414975211480862e-17,
+        "max_score": 2.6506735857728764e-13
+      },
+      {
+        "block": 1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.1102230246251565e-16,
+        "table_error": 2.0470292128038636e-12,
+        "component_error": 5.28133092814187e-13,
+        "margin": 2.4030895791800805e-10,
+        "moment": 1.7630406081272583e-15,
+        "max_score": 5.449536496827513e-13
+      },
+      {
+        "block": 1,
+        "sample": "all_zone_trips",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 2.218447647805988e-12,
+        "component_error": 8.003597784522753e-13,
+        "margin": 8.806860426110082e-10,
+        "moment": 6.2657697822219254e-15,
+        "max_score": 2.7170218935036733e-13
+      },
+      {
+        "block": 2,
+        "sample": "filtered",
+        "pair_error": 5.551115123125783e-17,
+        "table_error": 3.223177280631262e-11,
+        "component_error": 1.0351941526209885e-11,
+        "margin": 3.707996872511406e-12,
+        "moment": 2.832024824054722e-17,
+        "max_score": 4.953852059916319e-13
+      },
+      {
+        "block": 2,
+        "sample": "filtered_plus_flex",
+        "pair_error": 6.544764730165298e-14,
+        "table_error": 2.794653397586444e-12,
+        "component_error": 9.550138457825597e-13,
+        "margin": 8.808665392473881e-16,
+        "moment": 1.6834384045140923e-18,
+        "max_score": 6.905704009350037e-13
+      },
+      {
+        "block": 2,
+        "sample": "all_zone_trips",
+        "pair_error": 1.5246137685664962e-13,
+        "table_error": 1.1954881529163686e-12,
+        "component_error": 5.189182417097982e-13,
+        "margin": 1.9032394707859826e-15,
+        "moment": 1.697393099750562e-18,
+        "max_score": 5.781919614589234e-13
+      },
+      {
+        "block": 3,
+        "sample": "filtered",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 1.804223437318342e-11,
+        "component_error": 6.051603662626803e-12,
+        "margin": 3.231489150342289e-12,
+        "moment": 2.923106391870859e-17,
+        "max_score": 4.142756503725311e-13
+      },
+      {
+        "block": 3,
+        "sample": "filtered_plus_flex",
+        "pair_error": 5.900835375882707e-14,
+        "table_error": 2.3572255258841324e-12,
+        "component_error": 1.6172618799714655e-12,
+        "margin": 8.902068859115121e-16,
+        "moment": 1.8951859879187944e-18,
+        "max_score": 7.604097350446726e-14
+      },
+      {
+        "block": 3,
+        "sample": "all_zone_trips",
+        "pair_error": 1.4335754805472334e-13,
+        "table_error": 7.58948459633757e-13,
+        "component_error": 8.005818230572004e-13,
+        "margin": 2.0301221021717147e-15,
+        "moment": 1.6535471415825754e-19,
+        "max_score": 1.0774484776145561e-12
+      },
+      {
+        "block": 4,
+        "sample": "filtered",
+        "pair_error": 6.938893903907228e-17,
+        "table_error": 3.196976017250108e-11,
+        "component_error": 1.0634937375186837e-11,
+        "margin": 4.4069932888154044e-12,
+        "moment": 3.7874169110478577e-17,
+        "max_score": 6.089497969706485e-13
+      },
+      {
+        "block": 4,
+        "sample": "filtered_plus_flex",
+        "pair_error": 5.2707838094079307e-14,
+        "table_error": 1.4175327578413999e-12,
+        "component_error": 1.0483836021535353e-12,
+        "margin": 8.476185477846488e-16,
+        "moment": 2.4409313134471277e-18,
+        "max_score": 8.915417296397616e-14
+      },
+      {
+        "block": 4,
+        "sample": "all_zone_trips",
+        "pair_error": 1.3078427230084344e-13,
+        "table_error": 1.5514256546111937e-12,
+        "component_error": 1.3485879080121776e-12,
+        "margin": 1.0150610510858574e-15,
+        "moment": 2.4632657561731567e-18,
+        "max_score": 9.501332614172161e-13
+      },
+      {
+        "block": 5,
+        "sample": "filtered",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 3.223399325236187e-11,
+        "component_error": 2.277811272932695e-11,
+        "margin": 3.7978509226377355e-12,
+        "moment": 2.050119923749359e-17,
+        "max_score": 1.7033426793156938e-15
+      },
+      {
+        "block": 5,
+        "sample": "filtered_plus_flex",
+        "pair_error": 0.0,
+        "table_error": 3.631850375995782e-11,
+        "component_error": 3.114697388895138e-11,
+        "margin": 1.1643486175216822e-10,
+        "moment": 2.626818161886808e-15,
+        "max_score": 1.9764993359025466e-15
+      },
+      {
+        "block": 5,
+        "sample": "all_zone_trips",
+        "pair_error": 5.551115123125783e-17,
+        "table_error": 3.54729579044033e-11,
+        "component_error": 3.0362934388961094e-11,
+        "margin": 8.030749398812986e-10,
+        "moment": 6.389496888475375e-15,
+        "max_score": 2.3455511842941275e-15
+      },
+      {
+        "block": 6,
+        "sample": "filtered",
+        "pair_error": 3.469446951953614e-17,
+        "table_error": 1.1746159600534156e-13,
+        "component_error": 1.2112533198660458e-13,
+        "margin": 3.387660522472894e-12,
+        "moment": 3.5910384488961496e-17,
+        "max_score": 2.473621855239745e-13
+      },
+      {
+        "block": 6,
+        "sample": "filtered_plus_flex",
+        "pair_error": 6.872280522429719e-14,
+        "table_error": 1.2418954753457001e-12,
+        "component_error": 1.5091261573729753e-12,
+        "margin": 8.676314827311502e-16,
+        "moment": 2.0115236196720853e-18,
+        "max_score": 1.1351316210049901e-13
+      },
+      {
+        "block": 6,
+        "sample": "all_zone_trips",
+        "pair_error": 1.6284196213689484e-13,
+        "table_error": 9.228173780684301e-13,
+        "component_error": 1.4159784456069247e-12,
+        "margin": 1.7763568394002505e-15,
+        "moment": 6.533751103203764e-18,
+        "max_score": 1.1697437125543376e-12
+      },
+      {
+        "block": 7,
+        "sample": "filtered",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 5.129230373768223e-14,
+        "component_error": 5.440092820663267e-14,
+        "margin": 2.7996864086314113e-12,
+        "moment": 2.3212644042970932e-17,
+        "max_score": 8.869288074216105e-16
+      },
+      {
+        "block": 7,
+        "sample": "filtered_plus_flex",
+        "pair_error": 9.051093208256589e-14,
+        "table_error": 2.9125590828016357e-12,
+        "component_error": 1.7966739207508908e-12,
+        "margin": 8.223279401201883e-16,
+        "moment": 9.955805617897656e-19,
+        "max_score": 2.680717332216029e-16
+      },
+      {
+        "block": 7,
+        "sample": "all_zone_trips",
+        "pair_error": 2.1248280912544715e-13,
+        "table_error": 2.332134485527604e-12,
+        "component_error": 1.7047474543119279e-12,
+        "margin": 1.9032394707859826e-15,
+        "moment": 9.821780446417582e-19,
+        "max_score": 3.9044154281100743e-16
+      }
+    ],
+    "NYC_04_2024_2025": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 5.204170427930421e-18,
+        "table_error": 1.4521717162097048e-13,
+        "component_error": 8.926193117986259e-14,
+        "margin": 6.228759730220191e-11,
+        "moment": 2.2532892002024e-16,
+        "max_score": 1.1030475338097277e-16
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 8.673617379884035e-19,
+        "table_error": 3.99145161367187e-11,
+        "component_error": 3.6316061269303646e-11,
+        "margin": 3.2983634655928175e-12,
+        "moment": 1.508272255989046e-16,
+        "max_score": 4.201652704631651e-14
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 3.469446951953614e-18,
+        "table_error": 4.71467309637319e-11,
+        "component_error": 3.1470714922932075e-11,
+        "margin": 5.3221044129482014e-14,
+        "moment": 1.5868386290370476e-18,
+        "max_score": 6.4917383876686095e-15
+      },
+      {
+        "block": 0,
+        "sample": "filtered",
+        "pair_error": 1.214306433183765e-17,
+        "table_error": 2.19824158875781e-14,
+        "component_error": 3.552713678800501e-15,
+        "margin": 6.003375574437086e-11,
+        "moment": 2.783831854852146e-16,
+        "max_score": 1.3695146841935375e-16
+      },
+      {
+        "block": 0,
+        "sample": "filtered_plus_flex",
+        "pair_error": 3.469446951953614e-17,
+        "table_error": 2.2222224060897133e-12,
+        "component_error": 2.300271084720862e-12,
+        "margin": 3.1657689652416533e-12,
+        "moment": 1.9048062014421004e-16,
+        "max_score": 2.1333840401683377e-14
+      },
+      {
+        "block": 0,
+        "sample": "all_zone_trips",
+        "pair_error": 1.0408340855860843e-17,
+        "table_error": 5.2373660963667135e-12,
+        "component_error": 2.8970159604568835e-12,
+        "margin": 4.834477045269701e-14,
+        "moment": 4.629194217450025e-18,
+        "max_score": 1.6160907427088188e-14
+      },
+      {
+        "block": 1,
+        "sample": "filtered",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 1.5987211554602254e-13,
+        "component_error": 2.55351295663786e-15,
+        "margin": 6.285514331239029e-11,
+        "moment": 2.922885331401653e-16,
+        "max_score": 1.4282632110625179e-16
+      },
+      {
+        "block": 1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.949029909160572e-17,
+        "table_error": 2.3874235921539366e-12,
+        "component_error": 2.245870156514229e-12,
+        "margin": 3.3384669793230065e-12,
+        "moment": 1.9865829207150083e-16,
+        "max_score": 4.0208146790195076e-14
+      },
+      {
+        "block": 1,
+        "sample": "all_zone_trips",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 6.014744258209248e-12,
+        "component_error": 6.019518217215136e-12,
+        "margin": 5.1270534658768014e-14,
+        "moment": 5.5041852386558345e-18,
+        "max_score": 6.238199687541057e-15
+      },
+      {
+        "block": 2,
+        "sample": "filtered",
+        "pair_error": 2.211772431870429e-17,
+        "table_error": 7.450262629049575e-12,
+        "component_error": 2.6673108166619386e-12,
+        "margin": 5.923563861642833e-11,
+        "moment": 2.8490700557747283e-16,
+        "max_score": 1.392377338106359e-16
+      },
+      {
+        "block": 2,
+        "sample": "filtered_plus_flex",
+        "pair_error": 5.637851296924623e-17,
+        "table_error": 2.4837909506914002e-12,
+        "component_error": 2.1141977057936856e-12,
+        "margin": 1.2227567886089163e-12,
+        "moment": 8.456707254681576e-17,
+        "max_score": 2.962076058673597e-14
+      },
+      {
+        "block": 2,
+        "sample": "all_zone_trips",
+        "pair_error": 6.938893903907228e-18,
+        "table_error": 1.0253575766228096e-11,
+        "component_error": 5.970890448736554e-12,
+        "margin": 4.3886463091065013e-14,
+        "moment": 2.539089558768646e-18,
+        "max_score": 3.4748159115628175e-13
+      },
+      {
+        "block": 3,
+        "sample": "filtered",
+        "pair_error": 1.3010426069826053e-17,
+        "table_error": 3.707700813038173e-12,
+        "component_error": 1.273314786942592e-12,
+        "margin": 6.327542934059238e-11,
+        "moment": 2.912107908607443e-16,
+        "max_score": 1.4208468499613071e-16
+      },
+      {
+        "block": 3,
+        "sample": "filtered_plus_flex",
+        "pair_error": 6.245004513516506e-17,
+        "table_error": 1.694644424787839e-12,
+        "component_error": 1.2474465904688259e-12,
+        "margin": 2.689911785377522e-12,
+        "moment": 1.455067558441378e-16,
+        "max_score": 2.7972698307467095e-14
+      },
+      {
+        "block": 3,
+        "sample": "all_zone_trips",
+        "pair_error": 3.642919299551295e-17,
+        "table_error": 4.631850458736153e-13,
+        "component_error": 5.069278330438465e-13,
+        "margin": 3.6832215282258254e-14,
+        "moment": 2.4813643794562864e-18,
+        "max_score": 7.15652695545158e-15
+      },
+      {
+        "block": 4,
+        "sample": "filtered",
+        "pair_error": 4.336808689942018e-18,
+        "table_error": 9.265033185101856e-12,
+        "component_error": 3.187561326001287e-12,
+        "margin": 6.378098049708569e-11,
+        "moment": 2.980715868080296e-16,
+        "max_score": 1.465729006174241e-16
+      },
+      {
+        "block": 4,
+        "sample": "filtered_plus_flex",
+        "pair_error": 4.336808689942018e-18,
+        "table_error": 3.2087665857716274e-12,
+        "component_error": 2.475131211099324e-12,
+        "margin": 1.9642484703753034e-11,
+        "moment": 1.039095891954173e-15,
+        "max_score": 3.2290715818158964e-14
+      },
+      {
+        "block": 4,
+        "sample": "all_zone_trips",
+        "pair_error": 3.469446951953614e-17,
+        "table_error": 1.4137579995576743e-12,
+        "component_error": 1.5868417690967362e-12,
+        "margin": 3.1611901305245274e-14,
+        "moment": 1.5098061546682227e-18,
+        "max_score": 7.932180232567802e-15
+      },
+      {
+        "block": 5,
+        "sample": "filtered",
+        "pair_error": 1.3683932459374049e-13,
+        "table_error": 1.6011636461144008e-12,
+        "component_error": 8.483214131160821e-13,
+        "margin": 1.1250259982868252e-14,
+        "moment": 3.8660937121133956e-20,
+        "max_score": 9.970349319508748e-16
+      },
+      {
+        "block": 5,
+        "sample": "filtered_plus_flex",
+        "pair_error": 8.673617379884035e-18,
+        "table_error": 5.542233338928781e-13,
+        "component_error": 5.683231663056176e-13,
+        "margin": 2.373894278430178e-11,
+        "moment": 1.0981656569637651e-15,
+        "max_score": 5.106757510237456e-16
+      },
+      {
+        "block": 5,
+        "sample": "all_zone_trips",
+        "pair_error": 2.2985086056692694e-17,
+        "table_error": 1.1104450692300816e-12,
+        "component_error": 6.671330154972566e-13,
+        "margin": 2.8286367956925894e-13,
+        "moment": 1.0674918526377294e-17,
+        "max_score": 9.26617984151423e-15
+      },
+      {
+        "block": 6,
+        "sample": "filtered",
+        "pair_error": 9.540979117872439e-18,
+        "table_error": 6.94999613415348e-14,
+        "component_error": 1.63202784619898e-14,
+        "margin": 6.083062942252581e-11,
+        "moment": 2.909016163571858e-16,
+        "max_score": 1.4161543042200475e-16
+      },
+      {
+        "block": 6,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.8214596497756474e-17,
+        "table_error": 1.8551826741486366e-12,
+        "component_error": 2.0885515539248445e-12,
+        "margin": 2.274498050220635e-12,
+        "moment": 1.535606844671802e-16,
+        "max_score": 3.6539066666562795e-14
+      },
+      {
+        "block": 6,
+        "sample": "all_zone_trips",
+        "pair_error": 1.0408340855860843e-17,
+        "table_error": 1.0791145754751597e-11,
+        "component_error": 5.676237258001038e-12,
+        "margin": 4.815053504965518e-12,
+        "moment": 1.8842484090521217e-16,
+        "max_score": 2.87490798773451e-13
+      },
+      {
+        "block": 7,
+        "sample": "filtered",
+        "pair_error": 3.0574501264091225e-17,
+        "table_error": 6.261657858885883e-14,
+        "component_error": 3.3639757646142243e-14,
+        "margin": 4.26924273710938e-11,
+        "moment": 2.0487832939421992e-16,
+        "max_score": 9.998855274921017e-17
+      },
+      {
+        "block": 7,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 7.602807272633072e-12,
+        "component_error": 6.481037928551814e-12,
+        "margin": 2.9765561995863327e-13,
+        "moment": 9.145873941234687e-18,
+        "max_score": 6.119225187374626e-14
+      },
+      {
+        "block": 7,
+        "sample": "all_zone_trips",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 2.312594560294201e-12,
+        "component_error": 1.4419576643831533e-12,
+        "margin": 8.946378991161262e-14,
+        "moment": 1.844672024300178e-18,
+        "max_score": 1.1645411483696057e-14
+      }
+    ],
+    "Q2_2023_2024_4": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 1.9939605522267811e-13,
+        "component_error": 1.9706458687096529e-13,
+        "margin": 1.54681600861295e-10,
+        "moment": 4.180373857728187e-16,
+        "max_score": 2.317159398819274e-16
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.734723475976807e-18,
+        "table_error": 4.1102232728462695e-11,
+        "component_error": 5.701894512100125e-11,
+        "margin": 8.878409119006392e-11,
+        "moment": 2.387110486063082e-16,
+        "max_score": 1.1445567612655737e-16
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 2.9154234582051686e-11,
+        "component_error": 1.6575962824560975e-11,
+        "margin": 2.7363191712481694e-09,
+        "moment": 1.1146465643406474e-12,
+        "max_score": 5.322646378651314e-13
+      }
+    ],
+    "Q2_2023_2024_5": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 7.507883204027621e-15,
+        "table_error": 7.038813976123492e-14,
+        "component_error": 7.227551890309769e-14,
+        "margin": 6.735002234692892e-16,
+        "moment": 2.3751984203446548e-18,
+        "max_score": 2.671347992203891e-16
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 4.494515870590021e-11,
+        "component_error": 3.407218951423374e-11,
+        "margin": 1.373053115649725e-08,
+        "moment": 3.7723061878046736e-14,
+        "max_score": 1.885476523322307e-13
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 2.699663409488906e-17,
+        "table_error": 1.7902568316685574e-11,
+        "component_error": 1.7878698521656133e-11,
+        "margin": 2.334849869001232e-09,
+        "moment": 3.034132221247862e-14,
+        "max_score": 1.3453881361758886e-13
+      }
+    ],
+    "Q2_2023_2024_6": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 3.4264258097493894e-14,
+        "table_error": 1.2212453270876722e-13,
+        "component_error": 1.3067324999838092e-13,
+        "margin": 1.1102230246251565e-14,
+        "moment": 1.0502019279832744e-18,
+        "max_score": 1.536089343590987e-17
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 9.72043626146224e-14,
+        "table_error": 3.3909097751916306e-11,
+        "component_error": 2.546796107338878e-11,
+        "margin": 1.6653345369377348e-14,
+        "moment": 3.2207295134384928e-18,
+        "max_score": 4.714222502072215e-14
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 7.26415455565288e-18,
+        "table_error": 3.9917180671977803e-11,
+        "component_error": 3.862621333894367e-11,
+        "margin": 6.25675807460387e-11,
+        "moment": 1.4789381920322813e-16,
+        "max_score": 1.37685070604764e-13
+      }
+    ],
+    "Q2_2023_2024_quarter": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 4.2521541843143495e-14,
+        "table_error": 2.353672812205332e-14,
+        "component_error": 3.2085445411667024e-14,
+        "margin": 6.533726305840002e-16,
+        "moment": 1.859253487210511e-18,
+        "max_score": 1.1406186936179149e-17
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 3.122502256758253e-17,
+        "table_error": 4.71813699221002e-11,
+        "component_error": 4.656208751896429e-11,
+        "margin": 3.836930773104541e-13,
+        "moment": 2.335516796233122e-18,
+        "max_score": 2.8251880824910345e-13
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 1.8831409522024334e-11,
+        "table_error": 4.300804157253424e-11,
+        "component_error": 3.403011206160045e-11,
+        "margin": 3.0000693287648675e-14,
+        "moment": 2.898289065062677e-18,
+        "max_score": 1.3576157474372042e-13
+      }
+    ],
+    "Q2_2023_2025_4": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 1.6764367671839864e-14,
+        "table_error": 1.794120407794253e-13,
+        "component_error": 1.6198153929281034e-13,
+        "margin": 6.418452376661456e-16,
+        "moment": 9.499361432106047e-19,
+        "max_score": 2.6010351314113056e-16
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 3.122502256758253e-17,
+        "table_error": 1.7252643758070008e-11,
+        "component_error": 1.2825851491982121e-11,
+        "margin": 1.6130565243310273e-10,
+        "moment": 1.791615080102677e-14,
+        "max_score": 7.788300750656301e-15
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 6.418476861114186e-17,
+        "table_error": 3.994249375693926e-11,
+        "component_error": 3.433520134876744e-11,
+        "margin": 3.958535087024627e-12,
+        "moment": 5.834968548713103e-16,
+        "max_score": 1.3540956524437255e-13
+      }
+    ],
+    "Q2_2023_2025_5": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 1.8829382497642655e-13,
+        "component_error": 2.30593322214645e-13,
+        "margin": 1.798210469416972e-10,
+        "moment": 3.4749869576657806e-16,
+        "max_score": 4.1623277247703784e-16
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 6.878386749065157e-13,
+        "table_error": 7.648326416642703e-12,
+        "component_error": 9.493406061267251e-12,
+        "margin": 2.381586991110193e-13,
+        "moment": 4.530735853454237e-18,
+        "max_score": 1.6881645919719894e-17
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 1.0776796122158316e-12,
+        "table_error": 1.640754199172534e-11,
+        "component_error": 8.084866109925315e-12,
+        "margin": 7.851497230149108e-14,
+        "moment": 4.630021517819301e-18,
+        "max_score": 1.3397078616758044e-13
+      }
+    ],
+    "Q2_2023_2025_6": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 4.6407322429331543e-14,
+        "component_error": 7.061018436615996e-14,
+        "margin": 6.238779715062037e-09,
+        "moment": 8.564055167186437e-15,
+        "max_score": 4.146020927926008e-15
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 1.3877787807814457e-16,
+        "table_error": 2.0524471011640344e-11,
+        "component_error": 1.1089795748375764e-11,
+        "margin": 1.2257767245671403e-08,
+        "moment": 2.8277639890622466e-14,
+        "max_score": 1.1397453622475338e-14
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 1.1102230246251565e-16,
+        "table_error": 3.991251773527438e-11,
+        "component_error": 2.1264323635250548e-11,
+        "margin": 3.503410495042658e-08,
+        "moment": 1.00465732141848e-13,
+        "max_score": 1.37685070604764e-13
+      }
+    ],
+    "Q2_2023_2025_quarter": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 1.0519363158323358e-14,
+        "table_error": 7.66053886991358e-14,
+        "component_error": 1.1957101975212936e-13,
+        "margin": 8.164225330098099e-16,
+        "moment": 7.197541256535764e-19,
+        "max_score": 1.6226212252019003e-17
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 3.8066771956835055e-14,
+        "table_error": 4.2825520907285863e-11,
+        "component_error": 2.665556664283031e-11,
+        "margin": 5.329070518200751e-15,
+        "moment": 1.0812577760338528e-18,
+        "max_score": 1.8616495938978128e-17
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 1.1102230246251565e-16,
+        "table_error": 3.236033663256421e-11,
+        "component_error": 1.6771362076895002e-11,
+        "margin": 2.29296048814831e-10,
+        "moment": 1.4507773714412327e-14,
+        "max_score": 1.3576157474372042e-13
+      }
+    ],
+    "Q2_2024_2025_4": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 1.1709383462843448e-17,
+        "table_error": 1.4210854715202004e-13,
+        "component_error": 8.659739592076221e-14,
+        "margin": 6.215330472514324e-11,
+        "moment": 2.223379639940772e-16,
+        "max_score": 1.0857525394218568e-16
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 3.209238430557093e-17,
+        "table_error": 4.1101344550042995e-11,
+        "component_error": 3.7294833887813184e-11,
+        "margin": 2.52483533139161e-12,
+        "moment": 1.1891764148214988e-16,
+        "max_score": 4.2182773688173567e-14
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 0.0,
+        "table_error": 2.3949286998004027e-11,
+        "component_error": 1.2797318760249254e-11,
+        "margin": 5.2942399919380015e-14,
+        "moment": 3.5171012415845175e-18,
+        "max_score": 6.559535722676002e-15
+      }
+    ],
+    "Q2_2024_2025_5": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 2.2551405187698492e-17,
+        "table_error": 1.6631140908884845e-13,
+        "component_error": 1.0635936575909e-13,
+        "margin": 1.46781401847799e-10,
+        "moment": 5.716310864962802e-16,
+        "max_score": 2.83948967284575e-16
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 6.181583023234793e-13,
+        "table_error": 2.367706031236594e-11,
+        "component_error": 1.3328116388322542e-11,
+        "margin": 2.6778579353958776e-13,
+        "moment": 3.125904095769981e-18,
+        "max_score": 1.885476523322307e-13
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 1.9875212586839552e-12,
+        "component_error": 1.3006262733483709e-12,
+        "margin": 6.4639651655953555e-12,
+        "moment": 9.644745288449351e-17,
+        "max_score": 1.2750830109716925e-14
+      }
+    ],
+    "Q2_2024_2025_6": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 0.0,
+        "table_error": 1.5987211554602254e-14,
+        "component_error": 1.3322676295501878e-14,
+        "margin": 1.247222480849075e-08,
+        "moment": 9.313757570103692e-15,
+        "max_score": 4.6024439630853565e-15
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 5.551115123125783e-17,
+        "table_error": 3.721467578543525e-12,
+        "component_error": 2.5447421947433213e-12,
+        "margin": 6.749009567827961e-11,
+        "moment": 1.3833154885675582e-14,
+        "max_score": 4.714222502072215e-14
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 2.7755575615628914e-17,
+        "table_error": 6.965539256498232e-13,
+        "component_error": 8.102407633714392e-13,
+        "margin": 2.1301911545562914e-12,
+        "moment": 5.234556117723152e-16,
+        "max_score": 8.336092347188623e-15
+      }
+    ],
+    "Q2_2024_2025_quarter": [
+      {
+        "block": -1,
+        "sample": "filtered",
+        "pair_error": 4.969453668013379e-13,
+        "table_error": 5.535572000781031e-13,
+        "component_error": 4.4875214655348827e-13,
+        "margin": 3.218340626678101e-14,
+        "moment": 4.198192637233469e-18,
+        "max_score": 1.6356077538425243e-14
+      },
+      {
+        "block": -1,
+        "sample": "filtered_plus_flex",
+        "pair_error": 4.163336342344337e-17,
+        "table_error": 2.6276758546828205e-11,
+        "component_error": 1.4735324072034928e-11,
+        "margin": 4.24877886820195e-13,
+        "moment": 1.1032013739679722e-16,
+        "max_score": 2.8251880824910345e-13
+      },
+      {
+        "block": -1,
+        "sample": "all_zone_trips",
+        "pair_error": 1.3877787807814457e-17,
+        "table_error": 2.5348612098241574e-12,
+        "component_error": 1.4918066781888228e-12,
+        "margin": 8.606573982446284e-15,
+        "moment": 9.258860649329699e-18,
+        "max_score": 8.080494106970733e-15
+      }
+    ]
+  },
+  "max_jackknife_error": 2.7755575615628914e-17,
+  "maxima": {
+    "pair_error": 1.8831409522024334e-11,
+    "table_error": 4.864819658223496e-11,
+    "component_error": 5.701894512100125e-11,
+    "margin": 3.503410495042658e-08,
+    "moment": 1.1146465643406474e-12,
+    "max_score": 3.963501862428093e-12
+  },
+  "fit_count": 261
+}

@@ -1,0 +1,16 @@
+{
+  "least_squares_slopes": [
+    -0.07877715987275297,
+    -0.08736042110776643
+  ],
+  "paired_hc3_interval": [
+    -0.2641994250960269,
+    0.2813659475660538
+  ],
+  "valid_bootstrap_draws": 10000,
+  "bootstrap_interval_max_abs_errors": {
+    "pns_slope_percentile_95": 7.771561172376096e-16,
+    "phone_slope_percentile_95": 8.881784197001252e-16,
+    "difference_percentile_95": 1.2490009027033011e-15
+  }
+}

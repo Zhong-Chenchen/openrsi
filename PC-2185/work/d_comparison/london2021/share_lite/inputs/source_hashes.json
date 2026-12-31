@@ -1,0 +1,49 @@
+{
+  "description": "Expected hashes of external source inputs and saved intermediate analysis",
+  "files": {
+    "2011_msoa_boundary_zip": {
+      "bytes": 28666674,
+      "sha256": "d672e19a97ef9e1472cba6eb6855b7b545a5c9fd1e0545def54d0993de767949"
+    },
+    "2021_msoa_boundary_zip": {
+      "bytes": 8960034,
+      "sha256": "8bbc983630d0906fbe2eb782d11646dc24278016b59e23966d22febaae574ded"
+    },
+    "2011_gla_lookup_csv": {
+      "bytes": 2360937,
+      "sha256": "68a2d55d288c80189fc41f460f4167eb51cfe7c5aa5d8b7b974db6c4326f2537"
+    },
+    "2021_lookup_derived_from_boundary_zip_csv": {
+      "bytes": 45723,
+      "sha256": "eb0de6947523dd245f6b723b4324193ae3fe386ac3d9f77f6e946890078d466b"
+    },
+    "2011_wu02ew_v2_zip": {
+      "bytes": 12232636,
+      "sha256": "bd2bdcd90d467f648ebf6cafc608ffca28591ddffd351dd1f0c056bba5bde963"
+    },
+    "external_analysis_json": {
+      "bytes": 90984,
+      "sha256": "b0cc5b52ba215c12998f625417f4649bd3d75398f114f58fdbb08c8472b86860"
+    },
+    "prior_baseline_fits_json": {
+      "bytes": 15119,
+      "sha256": "7fe8075e82431da0254b1ededd619abfa0ebf7946195413cd31235be8472fd9e"
+    },
+    "ons_chunk_manifest_json": {
+      "bytes": 33966,
+      "sha256": "5cf979139076ce8e8ec2b5f616957373d1218254e4484441298b06b607c6635e"
+    },
+    "2011_wu03ew_v2_zip_optional": {
+      "bytes": 12409884,
+      "sha256": "9b0bea04a8c0f20ead0dd7b6b5f40d4eecae29cf807e435d8c62264ca1e7254a"
+    },
+    "gla_population_workbook": {
+      "bytes": 39914,
+      "sha256": "5f09c894ab19b526acef428971d17ea9bccbfaa1c32068492803a716ee2a8915"
+    },
+    "third_party_centroid_geojson": {
+      "bytes": 1346444,
+      "sha256": "860354d4f305dec3269913e6ff62c9d11fc76d23673d6fcf1bf8fca5b4aa873c"
+    }
+  }
+}

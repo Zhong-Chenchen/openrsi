@@ -1,0 +1,6 @@
+arXiv workbook SHA-256: 947dd17948360bb6977fa0a7333c073f11cd50300acbd7f1b8c47c7d8bea9c50
+Journal and arXiv workbook bytes match: True
+All 99 codes, names, Users, K and 2010 population match.
+Workbook N equals Users, and Detected Users exceeds Users, in all 99 cities.
+The workbook values alone do not establish field inclusion rules.
+Journal and arXiv copies contain the same underlying source data.

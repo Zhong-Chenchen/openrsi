@@ -1,0 +1,37 @@
+{
+  "checks": {
+    "source_files_checked": 129,
+    "chunks_checked": 120,
+    "common_polygon_area_identities_checked": 963,
+    "nested_matrices_checked": 6,
+    "borough_coverage_rows": 198,
+    "full_992_cells_positive_in_each_year_and_scenario": true,
+    "all_solver_success_flags_true": true,
+    "maximum_fit_gradient": 3.295992790796703e-13,
+    "logged_run_artifact_hashes_checked": true
+  },
+  "resource_summary": {
+    "inspect": {
+      "peak_rss_kib": 59448,
+      "return_code": 0
+    },
+    "geography": {
+      "peak_rss_kib": 93564,
+      "return_code": 0
+    },
+    "aggregate": {
+      "peak_rss_kib": 52780,
+      "return_code": 0
+    },
+    "fit": {
+      "peak_rss_kib": 114008,
+      "return_code": 0
+    }
+  },
+  "scenario_counts": {
+    "common_stable": 963,
+    "iou_ge_0_90": 920,
+    "iou_ge_0_95": 900
+  },
+  "city_of_london_iou": 0.9146964364947162
+}

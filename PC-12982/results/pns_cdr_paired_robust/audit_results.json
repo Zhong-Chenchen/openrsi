@@ -1,0 +1,208 @@
+{
+  "metadata": {
+    "input_sha256": {
+      "paired": "77bb482aca9ff2b0451d01a07780d7ff2575fae3a78657697eb2bcfe067804a6",
+      "paired_results": "1ae76a25852c0c5042877da43d089a2f9824884a2bf32d82352d30c5cefbebd1",
+      "pns_summary": "3d9e9e405007764d1e2021fc40d2416ee0b85b40b04ac2eaf24605a5f1f8e565",
+      "joint_city": "04ff9152924ec698a4b19835bce0a4e5baf7a49d5eebd58f47bedec58908dfe8",
+      "joint_covariance": "5e4acafa6d3309e65fc7a83f9fdf6c8966cd647f633c209f86c6dfde526c44e1",
+      "fixed_weight_covariance": "c80b1c36c6a1c38afad90cdc7703f8c619b075edb729950b41d06fb4d37c6343",
+      "fixed_target_covariance": "d1d7f0237728941aafd08a0b731fa731944613c124213ccb58ac272cd0d08a43",
+      "alternative_city_results": "34166cdcc03c54a15ff7b838288ea1dca72e1e64eb794d25f3c27a510a4e8c0c",
+      "phone_witness": "bfd75d0ea3a0284552194d4f27d6392430e4387f2a17bd284afd50839117b4f3",
+      "linkage": "274225b68c63f75a6fac78dba567d95f947cce85fbf8f053d2d185312d0ad93b",
+      "population_census_2010": "a50678b4d23ae08eb5c24872cca72b64f8a52586e66b559d395a10cc0e1b3c48",
+      "population_estimates": "fabc449c11d2dfa26eb44ecf278b5ebcb25a9b16a6ee5e0dd9e237b268d0e52f",
+      "urban_area": "0ab948c793ca5e52c580a9b53000e23db3e12798d63a3130454895c7ba92fea2",
+      "phone_archive": "98172632e431385c72f1cd2612bc6c5310083354e84a1576a45a1de64d50d9a9",
+      "pns_archive": "623137c58238293f065a51dc96c490656ce8fcbcfaa777abacc5aa5b94cfb913",
+      "plan": "0b64f7d0818cc2d047d3eeeaa11f621e9c9f61e718532af9a48a2bee6b9756c7",
+      "audit_code": "27eff984c5d7ae5190c3dc7173b5fdc3596723d0fa87c955d3ebdabb5cdbda96"
+    },
+    "random_seed": null,
+    "thread_limits": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1"
+    },
+    "python": "3.10.15",
+    "numpy": "2.0.1",
+    "scipy": "1.14.1",
+    "openpyxl": "3.1.5"
+  },
+  "checks": {
+    "cities": 26,
+    "survey_complete_interviews": 25206,
+    "maximum_raw_aggregate_mean_difference": 9.769962616701378e-15,
+    "maximum_finite_difference_gradient_error": 5.739957120720618e-12,
+    "fwl_difference_area_slope": 0.008583261235017495,
+    "paired_hc3_slope_covariance": 0.00393258808198308,
+    "paired_hc3_variance_identity_error": 9.367506770274758e-17,
+    "max_leverage": 0.32582857099598833,
+    "max_leverage_city": "São Paulo - SP"
+  },
+  "population_year_sensitivity": {
+    "2010": {
+      "pns": {
+        "population_slope": 0.05389476036122817,
+        "area_slope": -0.07725109028896976,
+        "hc3_se": 0.15335941424297445,
+        "hc3_df": 23,
+        "hc3_t95": [
+          -0.39449920969210506,
+          0.23999702911416554
+        ]
+      },
+      "phone": {
+        "population_slope": 0.27618392298235217,
+        "area_slope": -0.08664438991255125,
+        "hc3_se": 0.04317062846266424,
+        "hc3_df": 23,
+        "hc3_t95": [
+          -0.17594963902841448,
+          0.0026608592033119938
+        ]
+      },
+      "difference": {
+        "population_slope": -0.22228916262112397,
+        "area_slope": 0.00939329962358132,
+        "hc3_se": 0.1315790757916534,
+        "hc3_df": 23,
+        "hc3_t95": [
+          -0.26279875688472626,
+          0.2815853561318889
+        ]
+      }
+    },
+    "2013": {
+      "pns": {
+        "population_slope": 0.0557833871354879,
+        "area_slope": -0.07877715987275297,
+        "hc3_se": 0.1525576999480497,
+        "hc3_df": 23,
+        "hc3_t95": [
+          -0.3943668068983105,
+          0.23681248715280456
+        ]
+      },
+      "phone": {
+        "population_slope": 0.2801248591069607,
+        "area_slope": -0.08736042110776637,
+        "hc3_se": 0.044492631732166846,
+        "hc3_df": 23,
+        "hc3_t95": [
+          -0.17940044234808503,
+          0.004679600132552281
+        ]
+      },
+      "difference": {
+        "population_slope": -0.2243414719714727,
+        "area_slope": 0.008583261235013455,
+        "hc3_se": 0.13186458936320672,
+        "hc3_df": 23,
+        "hc3_t95": [
+          -0.2641994250959658,
+          0.2813659475659927
+        ]
+      }
+    },
+    "2019": {
+      "pns": {
+        "population_slope": 0.05632757496447634,
+        "area_slope": -0.07804735624189321,
+        "hc3_se": 0.15772014186334302,
+        "hc3_df": 23,
+        "hc3_t95": [
+          -0.4043163280238685,
+          0.24822161554008207
+        ]
+      },
+      "phone": {
+        "population_slope": 0.30040459420241944,
+        "area_slope": -0.10498610386452026,
+        "hc3_se": 0.04688199899263869,
+        "hc3_df": 23,
+        "hc3_t95": [
+          -0.20196890787230007,
+          -0.008003299856740448
+        ]
+      },
+      "difference": {
+        "population_slope": -0.24407701923794312,
+        "area_slope": 0.026938747622627122,
+        "hc3_se": 0.1354469061667022,
+        "hc3_df": 23,
+        "hc3_t95": [
+          -0.2532545256268351,
+          0.3071320208720893
+        ]
+      }
+    }
+  },
+  "survey_design_sensitivity": {
+    "joint_estimated_targets": {
+      "max_asymmetry": 0.0,
+      "minimum_eigenvalue": 0.035330855963322416,
+      "maximum_absolute_off_diagonal": 0.0,
+      "maximum_city_se_difference": 0.0,
+      "slope_design_se": 0.037073869570198356,
+      "slope_design_normal_95": [
+        -0.06408018789011077,
+        0.0812467103601377
+      ]
+    },
+    "fixed_weights": {
+      "max_asymmetry": 0.0,
+      "minimum_eigenvalue": 0.036981278339839885,
+      "maximum_absolute_off_diagonal": 0.0,
+      "maximum_city_se_difference": 0.0,
+      "slope_design_se": 0.0375274929866672,
+      "slope_design_normal_95": [
+        -0.06496927344893372,
+        0.08213579591896064
+      ]
+    },
+    "fixed_adult_targets": {
+      "max_asymmetry": 0.0,
+      "minimum_eigenvalue": 0.03541134004479883,
+      "maximum_absolute_off_diagonal": 0.0,
+      "maximum_city_se_difference": 0.0,
+      "slope_design_se": 0.03688821505751264,
+      "slope_design_normal_95": [
+        -0.06371631173167944,
+        0.08088283420170636
+      ]
+    }
+  },
+  "leave_one_out": {
+    "minimum_difference": -0.03821274782018785,
+    "maximum_difference": 0.10472554732122138,
+    "negative_difference_count": 8,
+    "confidence_interval_includes_zero_count": 26,
+    "most_influential": {
+      "excluded_city": "Vitória - ES",
+      "ibge_code": "3205309",
+      "area_slope_difference": 0.10472554732122138,
+      "hc3_se": 0.09539664877769595,
+      "hc3_t95_lower": -0.09311499334714068,
+      "hc3_t95_upper": 0.30256608798958345,
+      "baseline_leverage": 0.2423189708316246
+    }
+  },
+  "hypothetical_98_sensitivity": {
+    "recorded_98_individuals": 2,
+    "recorded_98_fields": 3,
+    "affected_cities": 1,
+    "affected_city_area_weight_signs": {
+      "positive": 1,
+      "negative": 0
+    },
+    "all_98_replaced_by_zero": 0.005847645583228596,
+    "bound_when_each_98_in_0_to_98": [
+      0.005847645583228596,
+      0.008583261235013455
+    ],
+    "interpretation": "Hypothetical recoding, with observed survey weights and all other responses fixed"
+  }
+}

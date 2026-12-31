@@ -1,0 +1,5 @@
+PNS archive SHA-256 623137c58238293f065a51dc96c490656ce8fcbcfaa777abacc5aa5b94cfb913
+Phone archive SHA-256 98172632e431385c72f1cd2612bc6c5310083354e84a1576a45a1de64d50d9a9
+Paired table SHA-256 3a9ee6b5165937c76b50042b5e7bf8668950465c05c978d2e6cdc970e5cb73e7
+26 unique capital codes agree with phone workbook K and Users
+PNS records were not processed by this file-hash check

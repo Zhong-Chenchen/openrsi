@@ -1,0 +1,35 @@
+{
+  "city_source_crs": "epsg:4326",
+  "tiger_source_crs": "epsg:4326",
+  "city_invalid_geometries": 0,
+  "tiger_invalid_geometries": 0,
+  "city_empty_geometries": 0,
+  "tiger_empty_geometries": 0,
+  "matched_tracts": 2325,
+  "city_only": [],
+  "tiger_only": [
+    "36047990100",
+    "36081990100"
+  ],
+  "centroid_shift_feet": {
+    "median": 1.638280824869168,
+    "p95": 903.5692438965066,
+    "p99": 1760.989855395972,
+    "max": 24338.72365426892,
+    "largest_five": {
+      "36085990100": 24338.72365426892,
+      "36047005302": 5124.371140663718,
+      "36005013800": 4334.755693720219,
+      "36005050400": 3976.3593244804133,
+      "36005016000": 3917.7128789822696
+    }
+  },
+  "common_home_tract_centroid_shift_feet": {
+    "tracts": 2279,
+    "median": 1.5965071408933045,
+    "p95": 895.0502878472577,
+    "p99": 1725.2772863085536,
+    "max": 5124.371140663718,
+    "over_1000_feet": 86
+  }
+}

@@ -1,0 +1,17 @@
+control,graph= (2010, 2010) R before,at= -8.45020833e-9 7.9964937e-9 rho before,at= -1.75202533e-9 5.06451192e-9 center 1000 at= 1.67048497e-11 guaranteed R before,at= -2.52819603e-9 3.11050255e-9 same-sample negative= -0.0786006758
+  Directed-rounding intervals certify all area-weight and twelve slope signs.
+control,graph= (2013, 2010) R before,at= -4.429686e-10 1.85685291e-9 rho before,at= -2.54483789e-9 9.84379403e-10 center 1000 at= 2.63104203e-12 guaranteed R before,at= -7.5145491e-9 6.24147766e-9 same-sample negative= -0.0847429073
+  Directed-rounding intervals certify all area-weight and twelve slope signs.
+control,graph= (2013, 2013) R before,at= -3.04149531e-9 1.54415456e-9 rho before,at= -2.05575489e-8 3.86981048e-8 center 1000 at= 5.70911594e-12 guaranteed R before,at= -3.22696277e-9 1.08977839e-8 same-sample negative= -0.0847427671
+  Directed-rounding intervals certify all area-weight and twelve slope signs.
+control,graph= (2019, 2010) R before,at= -2.71075556e-10 4.13875284e-9 rho before,at= -3.78608575e-9 7.4160225e-9 center 1000 at= 1.62736905e-11 guaranteed R before,at= -3.67643702e-8 1.50740281e-9 same-sample negative= -0.095453126
+  Directed-rounding intervals certify all area-weight and twelve slope signs.
+control,graph= (2019, 2019) R before,at= -4.08406324e-9 2.79590351e-9 rho before,at= -3.14464798e-9 9.87608788e-9 center 1000 at= 7.22344572e-12 guaranteed R before,at= -1.83396383e-8 2.19003224e-8 same-sample negative= -0.0954530918
+  Directed-rounding intervals certify all area-weight and twelve slope signs.
+control,graph= (2022, 2010) R before,at= -1.41347483e-10 8.32044201e-10 rho before,at= -7.21130408e-10 2.79587525e-9 center 1000 at= 1.30150625e-11 guaranteed R before,at= -3.85646766e-9 1.62966071e-8 same-sample negative= -0.110245004
+  Directed-rounding intervals certify all area-weight and twelve slope signs.
+control,graph= (2022, 2022) R before,at= -9.58386469e-9 1.90504083e-8 rho before,at= -5.51892935e-9 1.00503832e-8 center 1000 at= 2.99867866e-11 guaranteed R before,at= -5.85159534e-9 2.94740554e-9 same-sample negative= -0.110244898
+  Directed-rounding intervals certify all area-weight and twelve slope signs.
+Interleaved cycle checks= 8316 minimum N-2U, T-L-N, unused outside-only capacity= 177954 546753 40291591690
+Small strong graphs checked for n<=4, all sample sizes and L>=U-1: 12
+The four-vertex bidirectional star is strongly connected without a Hamilton cycle.

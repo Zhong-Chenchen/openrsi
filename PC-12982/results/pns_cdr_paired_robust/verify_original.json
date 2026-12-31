@@ -1,0 +1,17 @@
+{
+  "maximum_absolute_difference": 8.101158632811689e-16,
+  "comparisons": 79,
+  "maximum_population_and_area_unit_conversion_difference": 4.3021142204224816e-16,
+  "method": "centered scalar OLS, leverage and HC3, direct full survey covariance",
+  "input_sha256": {
+    "paired": "77bb482aca9ff2b0451d01a07780d7ff2575fae3a78657697eb2bcfe067804a6",
+    "witness": "bfd75d0ea3a0284552194d4f27d6392430e4387f2a17bd284afd50839117b4f3",
+    "joint": "5e4acafa6d3309e65fc7a83f9fdf6c8966cd647f633c209f86c6dfde526c44e1",
+    "fixed_weight": "c80b1c36c6a1c38afad90cdc7703f8c619b075edb729950b41d06fb4d37c6343",
+    "fixed_target": "d1d7f0237728941aafd08a0b731fa731944613c124213ccb58ac272cd0d08a43",
+    "results": "3f98d39c410f2a0d24e0de4930475c3147ca23555ff71e8da076489e7d9e8c9a",
+    "leave_one_out": "8a226c55e449d17b34d6477be382f9a92b4547245d079133935b6ce9c19d9ca9",
+    "verifier": "1a6f559e7949c8d69027849e339a4b9162cfc552142bd00e080bd0dfda20b7ef"
+  },
+  "random_seed": null
+}

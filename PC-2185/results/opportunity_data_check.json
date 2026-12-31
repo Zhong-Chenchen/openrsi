@@ -1,0 +1,371 @@
+{
+  "flow_rows": 27570,
+  "worker_rows": 64515,
+  "worker_disagreements": [],
+  "invalid_flows": [],
+  "geometries": {
+    "nyc_2020_simplified": {
+      "features": 2325,
+      "unique_geoid": 2325,
+      "duplicate_geoid": [],
+      "missing_geometry": 0
+    },
+    "nyc_2023_tiger_mirror": {
+      "features": 2327,
+      "unique_geoid": 2327,
+      "duplicate_geoid": [],
+      "missing_geometry": 0
+    }
+  },
+  "all_year_support_size_2020_geometry": 2279,
+  "yearly_observed": {
+    "2009": {
+      "home_tracts": 2296,
+      "positive_exposure": 2296,
+      "missing_2020_geometry": [],
+      "missing_2023_geometry": [],
+      "zero_cells_by_destination": {
+        "hy_9901": 1230,
+        "hy_9902": 1045,
+        "hy_9903": 1003
+      }
+    },
+    "2010": {
+      "home_tracts": 2298,
+      "positive_exposure": 2298,
+      "missing_2020_geometry": [],
+      "missing_2023_geometry": [],
+      "zero_cells_by_destination": {
+        "hy_9901": 1168,
+        "hy_9902": 886,
+        "hy_9903": 968
+      }
+    },
+    "2011": {
+      "home_tracts": 2296,
+      "positive_exposure": 2296,
+      "missing_2020_geometry": [],
+      "missing_2023_geometry": [],
+      "zero_cells_by_destination": {
+        "hy_9901": 635,
+        "hy_9902": 803,
+        "hy_9903": 893
+      }
+    },
+    "2012": {
+      "home_tracts": 2294,
+      "positive_exposure": 2294,
+      "missing_2020_geometry": [],
+      "missing_2023_geometry": [],
+      "zero_cells_by_destination": {
+        "hy_9901": 584,
+        "hy_9902": 566,
+        "hy_9903": 745
+      }
+    },
+    "2013": {
+      "home_tracts": 2294,
+      "positive_exposure": 2294,
+      "missing_2020_geometry": [],
+      "missing_2023_geometry": [],
+      "zero_cells_by_destination": {
+        "hy_9901": 587,
+        "hy_9902": 570,
+        "hy_9903": 802
+      }
+    },
+    "2014": {
+      "home_tracts": 2295,
+      "positive_exposure": 2295,
+      "missing_2020_geometry": [],
+      "missing_2023_geometry": [],
+      "zero_cells_by_destination": {
+        "hy_9901": 587,
+        "hy_9902": 672,
+        "hy_9903": 652
+      }
+    },
+    "2015": {
+      "home_tracts": 2294,
+      "positive_exposure": 2294,
+      "missing_2020_geometry": [],
+      "missing_2023_geometry": [],
+      "zero_cells_by_destination": {
+        "hy_9901": 464,
+        "hy_9902": 633,
+        "hy_9903": 759
+      }
+    },
+    "2016": {
+      "home_tracts": 2294,
+      "positive_exposure": 2294,
+      "missing_2020_geometry": [],
+      "missing_2023_geometry": [],
+      "zero_cells_by_destination": {
+        "hy_9901": 543,
+        "hy_9902": 668,
+        "hy_9903": 796
+      }
+    },
+    "2017": {
+      "home_tracts": 2296,
+      "positive_exposure": 2296,
+      "missing_2020_geometry": [],
+      "missing_2023_geometry": [],
+      "zero_cells_by_destination": {
+        "hy_9901": 598,
+        "hy_9902": 664,
+        "hy_9903": 821
+      }
+    },
+    "2018": {
+      "home_tracts": 2294,
+      "positive_exposure": 2294,
+      "missing_2020_geometry": [],
+      "missing_2023_geometry": [],
+      "zero_cells_by_destination": {
+        "hy_9901": 548,
+        "hy_9902": 228,
+        "hy_9903": 861
+      }
+    },
+    "2019": {
+      "home_tracts": 2295,
+      "positive_exposure": 2295,
+      "missing_2020_geometry": [],
+      "missing_2023_geometry": [],
+      "zero_cells_by_destination": {
+        "hy_9901": 558,
+        "hy_9902": 338,
+        "hy_9903": 804
+      }
+    },
+    "2020": {
+      "home_tracts": 2324,
+      "positive_exposure": 2324,
+      "missing_2020_geometry": [],
+      "missing_2023_geometry": [],
+      "zero_cells_by_destination": {
+        "hy_9901": 774,
+        "hy_9902": 786,
+        "hy_9903": 1098
+      }
+    }
+  },
+  "yearly_common_support": {
+    "2009": {
+      "home_tracts": 2279,
+      "tract_pairs": 2595781,
+      "positive_tract_pairs": 1407246,
+      "workers": 2718713,
+      "destination_totals": {
+        "hy_9901": 2320,
+        "hy_9902": 3035,
+        "hy_9903": 3184
+      },
+      "worker_pairs": 3693588623593,
+      "same_target_tract_pairs": 12347823,
+      "pair_fraction": 3.3430422979775286e-06
+    },
+    "2010": {
+      "home_tracts": 2279,
+      "tract_pairs": 2595781,
+      "positive_tract_pairs": 1580114,
+      "workers": 2781981,
+      "destination_totals": {
+        "hy_9901": 2353,
+        "hy_9902": 3675,
+        "hy_9903": 3249
+      },
+      "worker_pairs": 3867521156523,
+      "same_target_tract_pairs": 14778219,
+      "pair_fraction": 3.821108767582282e-06
+    },
+    "2011": {
+      "home_tracts": 2279,
+      "tract_pairs": 2595781,
+      "positive_tract_pairs": 1881718,
+      "workers": 2828011,
+      "destination_totals": {
+        "hy_9901": 7027,
+        "hy_9902": 4460,
+        "hy_9903": 3638
+      },
+      "worker_pairs": 3996550589655,
+      "same_target_tract_pairs": 41191526,
+      "pair_fraction": 1.030676956939405e-05
+    },
+    "2012": {
+      "home_tracts": 2279,
+      "tract_pairs": 2595781,
+      "positive_tract_pairs": 2056628,
+      "workers": 2837953,
+      "destination_totals": {
+        "hy_9901": 7448,
+        "hy_9902": 6493,
+        "hy_9903": 4338
+      },
+      "worker_pairs": 4024687492344,
+      "same_target_tract_pairs": 58147433,
+      "pair_fraction": 1.4447688947430454e-05
+    },
+    "2013": {
+      "home_tracts": 2279,
+      "tract_pairs": 2595781,
+      "positive_tract_pairs": 2055076,
+      "workers": 2869634,
+      "destination_totals": {
+        "hy_9901": 7514,
+        "hy_9902": 6247,
+        "hy_9903": 3865
+      },
+      "worker_pairs": 4115041023856,
+      "same_target_tract_pairs": 55138339,
+      "pair_fraction": 1.3399219759984946e-05
+    },
+    "2014": {
+      "home_tracts": 2279,
+      "tract_pairs": 2595781,
+      "positive_tract_pairs": 2084452,
+      "workers": 2966900,
+      "destination_totals": {
+        "hy_9901": 7272,
+        "hy_9902": 4957,
+        "hy_9903": 5429
+      },
+      "worker_pairs": 4398738459642,
+      "same_target_tract_pairs": 53392852,
+      "pair_fraction": 1.213821928488685e-05
+    },
+    "2015": {
+      "home_tracts": 2279,
+      "tract_pairs": 2595781,
+      "positive_tract_pairs": 2104210,
+      "workers": 3103644,
+      "destination_totals": {
+        "hy_9901": 9081,
+        "hy_9902": 5375,
+        "hy_9903": 4552
+      },
+      "worker_pairs": 4813593373796,
+      "same_target_tract_pairs": 65957601,
+      "pair_fraction": 1.3702362430332547e-05
+    },
+    "2016": {
+      "home_tracts": 2279,
+      "tract_pairs": 2595781,
+      "positive_tract_pairs": 2078943,
+      "workers": 3187856,
+      "destination_totals": {
+        "hy_9901": 7006,
+        "hy_9902": 4990,
+        "hy_9903": 3740
+      },
+      "worker_pairs": 5078379012563,
+      "same_target_tract_pairs": 43933476,
+      "pair_fraction": 8.65108253860463e-06
+    },
+    "2017": {
+      "home_tracts": 2279,
+      "tract_pairs": 2595781,
+      "positive_tract_pairs": 2013174,
+      "workers": 3233312,
+      "destination_totals": {
+        "hy_9901": 6683,
+        "hy_9902": 4891,
+        "hy_9903": 3706
+      },
+      "worker_pairs": 5224246952838,
+      "same_target_tract_pairs": 41110657,
+      "pair_fraction": 7.869202465183466e-06
+    },
+    "2018": {
+      "home_tracts": 2279,
+      "tract_pairs": 2595781,
+      "positive_tract_pairs": 2300734,
+      "workers": 3296341,
+      "destination_totals": {
+        "hy_9901": 7984,
+        "hy_9902": 22730,
+        "hy_9903": 3819
+      },
+      "worker_pairs": 5429920902860,
+      "same_target_tract_pairs": 297089136,
+      "pair_fraction": 5.471334505876869e-05
+    },
+    "2019": {
+      "home_tracts": 2279,
+      "tract_pairs": 2595781,
+      "positive_tract_pairs": 2220180,
+      "workers": 3343335,
+      "destination_totals": {
+        "hy_9901": 6865,
+        "hy_9902": 12563,
+        "hy_9903": 3827
+      },
+      "worker_pairs": 5585846357986,
+      "same_target_tract_pairs": 109666873,
+      "pair_fraction": 1.9632991309045035e-05
+    },
+    "2020": {
+      "home_tracts": 2279,
+      "tract_pairs": 2595781,
+      "positive_tract_pairs": 1880994,
+      "workers": 2985349,
+      "destination_totals": {
+        "hy_9901": 5524,
+        "hy_9902": 4870,
+        "hy_9903": 3049
+      },
+      "worker_pairs": 4453688973247,
+      "same_target_tract_pairs": 31721931,
+      "pair_fraction": 7.122619291681892e-06
+    }
+  },
+  "example_tract_pair": {
+    "2019": {
+      "workers": [
+        2051,
+        2186
+      ],
+      "destination_counts": [
+        [
+          3,
+          4
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ]
+      ],
+      "worker_pairs": 4483486,
+      "same_target_tract_pairs": 22
+    },
+    "2020": {
+      "workers": [
+        1934,
+        2001
+      ],
+      "destination_counts": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "worker_pairs": 3869934,
+      "same_target_tract_pairs": 3
+    }
+  }
+}

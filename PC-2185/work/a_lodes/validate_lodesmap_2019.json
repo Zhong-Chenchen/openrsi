@@ -1,0 +1,102 @@
+{
+  "time_utc": "2026-12-30T06:56:04.190869+00:00",
+  "method": "one-thread streamed local parquet validation",
+  "geometry": ".cache/opportunity_nyc_tracts_2020_simplified.geojson",
+  "results": {
+    "ny_home": {
+      "file": "work/a_lodes/lodes-2019-tract-h_geo-ny.parquet",
+      "bytes": 20428352,
+      "sha256": "58945bc7fb696be305dc48c70c846e11675c09ab8bd5a0abf753b8c42312d7f8",
+      "md5": "4a466c171930def0d97c5330d96fa40e",
+      "head_etag": "4a466c171930def0d97c5330d96fa40e",
+      "parquet_rows": 2934867,
+      "parquet_row_groups": 30,
+      "year_from_file_path": 2019,
+      "source_type": "JT00 all jobs",
+      "null_rows": 0,
+      "negative_s000_rows": 0,
+      "zero_s000_rows": 0,
+      "wrong_state_prefix_rows": 0,
+      "cross_state_rows": 323336,
+      "cross_state_jobs": 396270,
+      "all_jobs": 9144614,
+      "segment_mismatch_rows": {
+        "age": 0,
+        "earnings": 0,
+        "industry": 0
+      },
+      "nyc_home_rows": 1491216,
+      "nyc_home_jobs": 3902621,
+      "nyc_internal_rows": 1055491,
+      "nyc_internal_jobs": 3317975,
+      "nyc_internal_unmapped_rows": 0,
+      "nyc_internal_unmapped_jobs": 0,
+      "example_rows_omitted": 5
+    },
+    "ny_work": {
+      "file": "work/a_lodes/lodes-2019-tract-w_geo-ny.parquet",
+      "bytes": 20772883,
+      "sha256": "f48694cd5d1042998492e139bc2e8b434a0824a02513c00103f1a873f8c023e6",
+      "md5": "d33ec40ceb5a33268db82e9703cc1df2",
+      "head_etag": "d33ec40ceb5a33268db82e9703cc1df2",
+      "parquet_rows": 3092951,
+      "parquet_row_groups": 31,
+      "year_from_file_path": 2019,
+      "source_type": "JT00 all jobs",
+      "null_rows": 0,
+      "negative_s000_rows": 0,
+      "zero_s000_rows": 0,
+      "wrong_state_prefix_rows": 0,
+      "cross_state_rows": 481420,
+      "cross_state_jobs": 799432,
+      "all_jobs": 9547776,
+      "segment_mismatch_rows": {
+        "age": 0,
+        "earnings": 0,
+        "industry": 0
+      },
+      "nyc_home_rows": 1314285,
+      "nyc_home_jobs": 3695461,
+      "nyc_internal_rows": 1055491,
+      "nyc_internal_jobs": 3317975,
+      "nyc_internal_unmapped_rows": 0,
+      "nyc_internal_unmapped_jobs": 0,
+      "example_rows_omitted": 5
+    },
+    "il_home": {
+      "file": "work/a_lodes/lodes-2019-tract-h_geo-il.parquet",
+      "bytes": 11858269,
+      "sha256": "e31b304500bfc1cf7261e5aaf496801cae63b06a4cbd01c6b75b12f99443aef7",
+      "md5": "2fc13a9d7e02826d40b471868e8df724",
+      "head_etag": "2fc13a9d7e02826d40b471868e8df724",
+      "parquet_rows": 1638189,
+      "parquet_row_groups": 17,
+      "year_from_file_path": 2019,
+      "source_type": "JT00 all jobs",
+      "null_rows": 0,
+      "negative_s000_rows": 0,
+      "zero_s000_rows": 0,
+      "wrong_state_prefix_rows": 0,
+      "cross_state_rows": 180893,
+      "cross_state_jobs": 303850,
+      "all_jobs": 5946583,
+      "segment_mismatch_rows": {
+        "age": 0,
+        "earnings": 0,
+        "industry": 0
+      }
+    }
+  },
+  "nyc_tract_matrix_crosscheck": {
+    "mapped_tracts": 2325,
+    "geometry_sha256": "a7c747bedc37fefc67ddeb14a68edf3c6812b71c81d31c28d0d5594c95a7ea33",
+    "matrix_cells": 5405625,
+    "nonzero_home_matrix_cells": 1055491,
+    "nonzero_work_matrix_cells": 1055491,
+    "different_cells": 0,
+    "total_absolute_difference": 0,
+    "examples": []
+  },
+  "elapsed_seconds": 8.094113998115063,
+  "peak_rss_kib": 347992
+}

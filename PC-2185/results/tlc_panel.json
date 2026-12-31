@@ -1,0 +1,255 @@
+{
+  "samples": [
+    "filtered",
+    "filtered_plus_flex",
+    "all_zone_trips"
+  ],
+  "implementation_sha256": "f3744e510f07144245c87d12e27f8e13f68fb45f6b4b55ebe84d432faeb434d4",
+  "records": [
+    {
+      "year": 2019,
+      "month": 1,
+      "raw_rows": 7696617,
+      "raw_sha256": "3ad95f39714bfc9864219e69e577f119925c6ba32d384ac68d40bdad1dc7726d",
+      "panel_sha256": "be24f7479f2607ac0831642e5c5dc02d247a792aef0a9525953c78ac05cd6e67",
+      "checked": [
+        "filtered",
+        "all_zone_trips"
+      ],
+      "april_exact_match": null,
+      "counts_1_10": [
+        3539692,
+        3561077,
+        3926620
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "raw_rows": 7475949,
+      "raw_sha256": "0903fb6c20ef49f1bc1238ac5e7ea00d963477b14cf62f2440c090ac920d8013",
+      "panel_sha256": "854484a1c7d47354e2a40fb42344d97d4d41717828a26d8b0f2d3c1bdf309dcb",
+      "checked": [
+        "filtered",
+        "all_zone_trips"
+      ],
+      "april_exact_match": null,
+      "counts_1_10": [
+        3573915,
+        3605792,
+        3973686
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "raw_rows": 6405008,
+      "raw_sha256": "0c32c1d5ef0d37ac3ff1a3f1880f247cc40165edf18626e5a86866296a4a5b93",
+      "panel_sha256": "352497b1bb4a8bd8be2b40f3502eff9d20669c6ce732a54b108add52aec2b42e",
+      "checked": [
+        "filtered",
+        "all_zone_trips"
+      ],
+      "april_exact_match": null,
+      "counts_1_10": [
+        3078695,
+        3128840,
+        3404603
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "raw_rows": 238073,
+      "raw_sha256": "3104e1e5548ade630988a4a8b9ec76c51a057b88159f78676c7d344f48491450",
+      "panel_sha256": "8b498166af79480314924dc6b70ed277f39ab39452d978dc850dc4dc35e7ecf5",
+      "checked": [
+        "filtered",
+        "all_zone_trips"
+      ],
+      "april_exact_match": null,
+      "counts_1_10": [
+        119029,
+        133866,
+        144569
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 1,
+      "raw_rows": 1369769,
+      "raw_sha256": "66af41de61fcd2d86f8b3365576cc44486dba5559812d2a3ed334d76437422dd",
+      "panel_sha256": "51bf6e690cf27b643c3d285a035d263b167c2ed4289e5aed45523ddc2303214e",
+      "checked": [
+        "filtered",
+        "all_zone_trips"
+      ],
+      "april_exact_match": null,
+      "counts_1_10": [
+        674616,
+        741090,
+        793207
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 4,
+      "raw_rows": 2171187,
+      "raw_sha256": "e09ae9aef913a5a2bab4bf9920e86d3c3ea228a09b264676606875be4ff6b901",
+      "panel_sha256": "9306e2aef23127ac0f9772e541623cb9c5b16adc6bd0fb0699ba21104b7a0c73",
+      "checked": [
+        "filtered",
+        "all_zone_trips"
+      ],
+      "april_exact_match": null,
+      "counts_1_10": [
+        1119145,
+        1206776,
+        1288059
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 1,
+      "raw_rows": 2463931,
+      "raw_sha256": "797d6f008e67c3e3371b7f957ab97dbc2b38a9fb0ac083cb5eae4b0297b32372",
+      "panel_sha256": "3fa93cb975583000e4b7d8761937fc2c88548f982b7b469bec30ba56fc7ab112",
+      "checked": [
+        "filtered",
+        "all_zone_trips"
+      ],
+      "april_exact_match": null,
+      "counts_1_10": [
+        1245815,
+        1295268,
+        1385021
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 4,
+      "raw_rows": 3599920,
+      "raw_sha256": "8c4162f28244098bd40f150f5f639cc1f41673e0f0df47e6399d7d374c224049",
+      "panel_sha256": "a398ee7093aa0a75a4c2e088328d7606121e35ad0ab0057d87d6f86cb9127261",
+      "checked": [
+        "filtered",
+        "all_zone_trips"
+      ],
+      "april_exact_match": null,
+      "counts_1_10": [
+        1883882,
+        1971114,
+        2096694
+      ]
+    },
+    {
+      "year": 2023,
+      "month": 1,
+      "raw_rows": 3066766,
+      "raw_sha256": "32df6f67578fa86c484a6b5ef23a5281992ff085521082340b0f9e5889e9a572",
+      "panel_sha256": "d932622d30b9294268fca9ace742e001a5e2ae6cd08a1b40ad51eea1c7ad2869",
+      "checked": [
+        "filtered",
+        "filtered_plus_flex",
+        "all_zone_trips"
+      ],
+      "april_exact_match": null,
+      "counts_1_10": [
+        1544740,
+        1597949,
+        1694487
+      ]
+    },
+    {
+      "year": 2023,
+      "month": 4,
+      "raw_rows": 3288250,
+      "raw_sha256": "95c01c53c865e06489179bdecce3a59603697a1557c4d5d183c20ae13a144dc6",
+      "panel_sha256": "4a55efa082f7af483db2bf5acbee3295366fe32f784f833f1338f7b1ac97abbe",
+      "checked": [
+        "filtered",
+        "filtered_plus_flex",
+        "all_zone_trips"
+      ],
+      "april_exact_match": true,
+      "counts_1_10": [
+        1645742,
+        1713643,
+        1817331
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "raw_rows": 2964624,
+      "raw_sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+      "panel_sha256": "40c04648d28c5a576a087b773bfdd6644f55dfdf303e87182a01fd2b8711e562",
+      "checked": [
+        "filtered",
+        "filtered_plus_flex",
+        "all_zone_trips"
+      ],
+      "april_exact_match": null,
+      "counts_1_10": [
+        1410571,
+        1511185,
+        1603113
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "raw_rows": 3514289,
+      "raw_sha256": "ce37f736c7cf9e92164c850ef2b502a8f7bb590fc1804b6edbcb80293da01b89",
+      "panel_sha256": "cea3458db2c8f7b1aed0b6d92e8f1b8f29dfd1a8d4412e54cc8dc350af0a6b5f",
+      "checked": [
+        "filtered",
+        "filtered_plus_flex",
+        "all_zone_trips"
+      ],
+      "april_exact_match": true,
+      "counts_1_10": [
+        1558604,
+        1880345,
+        1989105
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "raw_rows": 3475226,
+      "raw_sha256": "9af277e4c0d3f9deb30644da822981e1e7df6af58313170fd3aa8a474485488a",
+      "panel_sha256": "43616dfc5c72bc5b23ebbd3baa2bd913cd78adc06771aa6c0eb40e64a3d7c91f",
+      "checked": [
+        "filtered",
+        "filtered_plus_flex",
+        "all_zone_trips"
+      ],
+      "april_exact_match": null,
+      "counts_1_10": [
+        1444294,
+        1855998,
+        1954059
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "raw_rows": 3970553,
+      "raw_sha256": "6f98938de9380a3f85600533816f0dc0e6d9b5b210e485d623952bac599bbe28",
+      "panel_sha256": "1352d9fd24e94eab4abaa0d635daa7ed898946bf771f53638e4917930394f99c",
+      "checked": [
+        "filtered",
+        "filtered_plus_flex",
+        "all_zone_trips"
+      ],
+      "april_exact_match": true,
+      "counts_1_10": [
+        1627421,
+        2230985,
+        2341797
+      ]
+    }
+  ],
+  "complete": true
+}

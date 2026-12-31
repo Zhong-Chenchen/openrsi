@@ -1,0 +1,271 @@
+{
+  "records": [
+    {
+      "year": 2019,
+      "month": 1,
+      "n_days": 31,
+      "n_trips_in_range": 3926620,
+      "n_active_origins": 255,
+      "n_active_destinations": 254,
+      "n_od_cells_in_range": 37442,
+      "n_zero_flow_cells_in_range": 14536,
+      "gamma_mle": 1.6394642311991332,
+      "profile_se": 0.0012439302309968248,
+      "sample": "all_zone_trips",
+      "distance_miles": [
+        1.0,
+        10.0
+      ],
+      "zones": "TLC LocationID 2..263 excluding EWR(1), JFK(132), LGA(138)",
+      "model": "Poisson OD counts with origin and destination fixed effects; all active OD cells including zero counts"
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "n_days": 30,
+      "n_trips_in_range": 3973686,
+      "n_active_origins": 253,
+      "n_active_destinations": 255,
+      "n_od_cells_in_range": 37272,
+      "n_zero_flow_cells_in_range": 13534,
+      "gamma_mle": 1.5536315988160807,
+      "profile_se": 0.0012296724079041848,
+      "sample": "all_zone_trips",
+      "distance_miles": [
+        1.0,
+        10.0
+      ],
+      "zones": "TLC LocationID 2..263 excluding EWR(1), JFK(132), LGA(138)",
+      "model": "Poisson OD counts with origin and destination fixed effects; all active OD cells including zero counts"
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "n_days": 31,
+      "n_trips_in_range": 3404603,
+      "n_active_origins": 251,
+      "n_active_destinations": 254,
+      "n_od_cells_in_range": 37144,
+      "n_zero_flow_cells_in_range": 14729,
+      "gamma_mle": 1.5878790646714322,
+      "profile_se": 0.0013354023119717636,
+      "sample": "all_zone_trips",
+      "distance_miles": [
+        1.0,
+        10.0
+      ],
+      "zones": "TLC LocationID 2..263 excluding EWR(1), JFK(132), LGA(138)",
+      "model": "Poisson OD counts with origin and destination fixed effects; all active OD cells including zero counts"
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "n_days": 30,
+      "n_trips_in_range": 144569,
+      "n_active_origins": 236,
+      "n_active_destinations": 244,
+      "n_od_cells_in_range": 34890,
+      "n_zero_flow_cells_in_range": 23543,
+      "gamma_mle": 1.5088494850968175,
+      "profile_se": 0.005586518167722908,
+      "sample": "all_zone_trips",
+      "distance_miles": [
+        1.0,
+        10.0
+      ],
+      "zones": "TLC LocationID 2..263 excluding EWR(1), JFK(132), LGA(138)",
+      "model": "Poisson OD counts with origin and destination fixed effects; all active OD cells including zero counts"
+    },
+    {
+      "year": 2021,
+      "month": 1,
+      "n_days": 31,
+      "n_trips_in_range": 793207,
+      "n_active_origins": 252,
+      "n_active_destinations": 254,
+      "n_od_cells_in_range": 36761,
+      "n_zero_flow_cells_in_range": 16875,
+      "gamma_mle": 1.572181640747339,
+      "profile_se": 0.002541279271724494,
+      "sample": "all_zone_trips",
+      "distance_miles": [
+        1.0,
+        10.0
+      ],
+      "zones": "TLC LocationID 2..263 excluding EWR(1), JFK(132), LGA(138)",
+      "model": "Poisson OD counts with origin and destination fixed effects; all active OD cells including zero counts"
+    },
+    {
+      "year": 2021,
+      "month": 4,
+      "n_days": 30,
+      "n_trips_in_range": 1288059,
+      "n_active_origins": 251,
+      "n_active_destinations": 251,
+      "n_od_cells_in_range": 36645,
+      "n_zero_flow_cells_in_range": 14481,
+      "gamma_mle": 1.44323967534957,
+      "profile_se": 0.0020395549900190718,
+      "sample": "all_zone_trips",
+      "distance_miles": [
+        1.0,
+        10.0
+      ],
+      "zones": "TLC LocationID 2..263 excluding EWR(1), JFK(132), LGA(138)",
+      "model": "Poisson OD counts with origin and destination fixed effects; all active OD cells including zero counts"
+    },
+    {
+      "year": 2022,
+      "month": 1,
+      "n_days": 31,
+      "n_trips_in_range": 1385021,
+      "n_active_origins": 241,
+      "n_active_destinations": 247,
+      "n_od_cells_in_range": 36121,
+      "n_zero_flow_cells_in_range": 20598,
+      "gamma_mle": 1.4154244908338094,
+      "profile_se": 0.0021501461160863583,
+      "sample": "all_zone_trips",
+      "distance_miles": [
+        1.0,
+        10.0
+      ],
+      "zones": "TLC LocationID 2..263 excluding EWR(1), JFK(132), LGA(138)",
+      "model": "Poisson OD counts with origin and destination fixed effects; all active OD cells including zero counts"
+    },
+    {
+      "year": 2022,
+      "month": 4,
+      "n_days": 30,
+      "n_trips_in_range": 2096694,
+      "n_active_origins": 242,
+      "n_active_destinations": 248,
+      "n_od_cells_in_range": 36285,
+      "n_zero_flow_cells_in_range": 19244,
+      "gamma_mle": 1.2374059061201508,
+      "profile_se": 0.0017340908916118633,
+      "sample": "all_zone_trips",
+      "distance_miles": [
+        1.0,
+        10.0
+      ],
+      "zones": "TLC LocationID 2..263 excluding EWR(1), JFK(132), LGA(138)",
+      "model": "Poisson OD counts with origin and destination fixed effects; all active OD cells including zero counts"
+    },
+    {
+      "year": 2023,
+      "month": 1,
+      "n_days": 31,
+      "n_trips_in_range": 1694487,
+      "n_active_origins": 247,
+      "n_active_destinations": 250,
+      "n_od_cells_in_range": 36445,
+      "n_zero_flow_cells_in_range": 19947,
+      "gamma_mle": 1.3845052492473129,
+      "profile_se": 0.0019562517309803244,
+      "sample": "all_zone_trips",
+      "distance_miles": [
+        1.0,
+        10.0
+      ],
+      "zones": "TLC LocationID 2..263 excluding EWR(1), JFK(132), LGA(138)",
+      "model": "Poisson OD counts with origin and destination fixed effects; all active OD cells including zero counts"
+    },
+    {
+      "year": 2023,
+      "month": 4,
+      "n_days": 30,
+      "n_trips_in_range": 1817331,
+      "n_active_origins": 242,
+      "n_active_destinations": 249,
+      "n_od_cells_in_range": 36189,
+      "n_zero_flow_cells_in_range": 18519,
+      "gamma_mle": 1.3513102299176052,
+      "profile_se": 0.0018720250463768072,
+      "sample": "all_zone_trips",
+      "distance_miles": [
+        1.0,
+        10.0
+      ],
+      "zones": "TLC LocationID 2..263 excluding EWR(1), JFK(132), LGA(138)",
+      "model": "Poisson OD counts with origin and destination fixed effects; all active OD cells including zero counts"
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "n_days": 31,
+      "n_trips_in_range": 1603113,
+      "n_active_origins": 243,
+      "n_active_destinations": 249,
+      "n_od_cells_in_range": 36402,
+      "n_zero_flow_cells_in_range": 17321,
+      "gamma_mle": 1.466983675786349,
+      "profile_se": 0.00198272718424609,
+      "sample": "all_zone_trips",
+      "distance_miles": [
+        1.0,
+        10.0
+      ],
+      "zones": "TLC LocationID 2..263 excluding EWR(1), JFK(132), LGA(138)",
+      "model": "Poisson OD counts with origin and destination fixed effects; all active OD cells including zero counts"
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "n_days": 30,
+      "n_trips_in_range": 1989105,
+      "n_active_origins": 250,
+      "n_active_destinations": 249,
+      "n_od_cells_in_range": 37081,
+      "n_zero_flow_cells_in_range": 15194,
+      "gamma_mle": 1.378966803588377,
+      "profile_se": 0.0017218201995594352,
+      "sample": "all_zone_trips",
+      "distance_miles": [
+        1.0,
+        10.0
+      ],
+      "zones": "TLC LocationID 2..263 excluding EWR(1), JFK(132), LGA(138)",
+      "model": "Poisson OD counts with origin and destination fixed effects; all active OD cells including zero counts"
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "n_days": 31,
+      "n_trips_in_range": 1954059,
+      "n_active_origins": 254,
+      "n_active_destinations": 251,
+      "n_od_cells_in_range": 37170,
+      "n_zero_flow_cells_in_range": 13053,
+      "gamma_mle": 1.5351376762781304,
+      "profile_se": 0.0016932036245671349,
+      "sample": "all_zone_trips",
+      "distance_miles": [
+        1.0,
+        10.0
+      ],
+      "zones": "TLC LocationID 2..263 excluding EWR(1), JFK(132), LGA(138)",
+      "model": "Poisson OD counts with origin and destination fixed effects; all active OD cells including zero counts"
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "n_days": 30,
+      "n_trips_in_range": 2341797,
+      "n_active_origins": 252,
+      "n_active_destinations": 250,
+      "n_od_cells_in_range": 36937,
+      "n_zero_flow_cells_in_range": 9774,
+      "gamma_mle": 1.5093062205328418,
+      "profile_se": 0.0014603913034031317,
+      "sample": "all_zone_trips",
+      "distance_miles": [
+        1.0,
+        10.0
+      ],
+      "zones": "TLC LocationID 2..263 excluding EWR(1), JFK(132), LGA(138)",
+      "model": "Poisson OD counts with origin and destination fixed effects; all active OD cells including zero counts"
+    }
+  ],
+  "source": "NYC TLC yellow trip records"
+}

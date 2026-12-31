@@ -1,0 +1,9136 @@
+{
+  "time_started_utc": "2026-12-30T07:24:23.841122+00:00",
+  "matrix_file": "work/a_lodes/annual_lodesmap_ny_matrices.npz",
+  "matrix_sha256": "d9248a5874f8cc680940421ebfe090ca2c55073d9d9191e2727348e8a80a51db",
+  "years": [
+    2002,
+    2022
+  ],
+  "groups": 64,
+  "distance_band": [
+    2,
+    50
+  ],
+  "distance_unit": "km",
+  "seed": 2185,
+  "requested_successful_replicates": 500,
+  "method": "eight spatial blocks sampled with replacement in both years; replicate groups on both residential and workplace axes",
+  "blocks": [
+    [
+      0,
+      1,
+      4,
+      2,
+      5,
+      6,
+      3,
+      10
+    ],
+    [
+      12,
+      9,
+      13,
+      8,
+      11,
+      20,
+      18,
+      17
+    ],
+    [
+      32,
+      7,
+      34,
+      33,
+      14,
+      35,
+      40,
+      41
+    ],
+    [
+      15,
+      36,
+      38,
+      44,
+      22,
+      43,
+      42,
+      46
+    ],
+    [
+      37,
+      16,
+      23,
+      19,
+      21,
+      48,
+      28,
+      49
+    ],
+    [
+      25,
+      24,
+      29,
+      52,
+      30,
+      26,
+      27,
+      31
+    ],
+    [
+      39,
+      47,
+      45,
+      50,
+      61,
+      60,
+      56,
+      57
+    ],
+    [
+      62,
+      51,
+      58,
+      63,
+      53,
+      59,
+      54,
+      55
+    ]
+  ],
+  "replicates": [
+    {
+      "attempt": 1,
+      "block_draw": [
+        7,
+        6,
+        5,
+        0,
+        4,
+        5,
+        6,
+        4
+      ],
+      "od_change": -0.24630230300466716,
+      "pair_change": -0.26096479018915375,
+      "opportunity_change": -0.19522245738649435,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 2,
+      "block_draw": [
+        5,
+        5,
+        0,
+        1,
+        7,
+        5,
+        5,
+        4
+      ],
+      "od_change": -0.20181400371319524,
+      "pair_change": -0.216388870659288,
+      "opportunity_change": -0.12252533901297336,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 3,
+      "block_draw": [
+        2,
+        7,
+        6,
+        4,
+        6,
+        7,
+        3,
+        6
+      ],
+      "od_change": -0.0751198552368737,
+      "pair_change": -0.0907057614607029,
+      "opportunity_change": 0.0579536940764849,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 4,
+      "block_draw": [
+        5,
+        3,
+        6,
+        1,
+        7,
+        3,
+        1,
+        0
+      ],
+      "od_change": -0.22463989899640402,
+      "pair_change": -0.21274869311333686,
+      "opportunity_change": -0.17116331224463976,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 5,
+      "block_draw": [
+        3,
+        1,
+        1,
+        3,
+        0,
+        5,
+        1,
+        4
+      ],
+      "od_change": -0.1985277897327573,
+      "pair_change": -0.1880000732202252,
+      "opportunity_change": -0.12036251957457411,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 6,
+      "block_draw": [
+        3,
+        4,
+        0,
+        5,
+        4,
+        1,
+        0,
+        1
+      ],
+      "od_change": -0.2583343376296672,
+      "pair_change": -0.24891339175553254,
+      "opportunity_change": -0.13662162549956158,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 7,
+      "block_draw": [
+        2,
+        2,
+        4,
+        7,
+        2,
+        5,
+        6,
+        1
+      ],
+      "od_change": 0.00982443379917941,
+      "pair_change": -0.06172020940685841,
+      "opportunity_change": 0.08780610600643884,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 8,
+      "block_draw": [
+        0,
+        1,
+        2,
+        7,
+        3,
+        5,
+        0,
+        1
+      ],
+      "od_change": -0.10980347632119791,
+      "pair_change": -0.14586787045097493,
+      "opportunity_change": 0.10388652225345646,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 9,
+      "block_draw": [
+        4,
+        4,
+        5,
+        7,
+        3,
+        6,
+        7,
+        6
+      ],
+      "od_change": -0.1907387720395317,
+      "pair_change": -0.208696568270481,
+      "opportunity_change": -0.17092394972132557,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 10,
+      "block_draw": [
+        6,
+        3,
+        5,
+        2,
+        1,
+        2,
+        3,
+        0
+      ],
+      "od_change": -0.06678914062375352,
+      "pair_change": -0.12722286729988072,
+      "opportunity_change": 0.06809402756147998,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 11,
+      "block_draw": [
+        7,
+        1,
+        3,
+        2,
+        7,
+        3,
+        1,
+        7
+      ],
+      "od_change": 0.009189099835261283,
+      "pair_change": -0.031303668458637114,
+      "opportunity_change": 0.11969949677297215,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 12,
+      "block_draw": [
+        3,
+        2,
+        5,
+        6,
+        4,
+        2,
+        1,
+        0
+      ],
+      "od_change": -0.05390109239325325,
+      "pair_change": -0.12420815562843882,
+      "opportunity_change": 0.07852610591266312,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 13,
+      "block_draw": [
+        3,
+        2,
+        5,
+        1,
+        3,
+        2,
+        5,
+        7
+      ],
+      "od_change": -0.013355564293928257,
+      "pair_change": -0.05710726402357401,
+      "opportunity_change": 0.09576142061081505,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 14,
+      "block_draw": [
+        0,
+        6,
+        0,
+        5,
+        2,
+        0,
+        6,
+        5
+      ],
+      "od_change": -0.20063094460831854,
+      "pair_change": -0.23727472447959128,
+      "opportunity_change": 0.05907047522252051,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 15,
+      "block_draw": [
+        6,
+        1,
+        5,
+        2,
+        5,
+        4,
+        5,
+        1
+      ],
+      "od_change": -0.03438081569607254,
+      "pair_change": -0.08275328603533612,
+      "opportunity_change": 0.1111678030274047,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 16,
+      "block_draw": [
+        5,
+        1,
+        1,
+        5,
+        1,
+        6,
+        6,
+        2
+      ],
+      "od_change": -0.040901585679494756,
+      "pair_change": -0.08972391449326028,
+      "opportunity_change": 0.10439634913730311,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 17,
+      "block_draw": [
+        2,
+        1,
+        4,
+        0,
+        4,
+        4,
+        6,
+        7
+      ],
+      "od_change": -0.12963486017300796,
+      "pair_change": -0.1746145687594081,
+      "opportunity_change": 0.07158017796794575,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 18,
+      "block_draw": [
+        6,
+        6,
+        4,
+        1,
+        2,
+        6,
+        0,
+        7
+      ],
+      "od_change": -0.11623217854452061,
+      "pair_change": -0.15820121162164402,
+      "opportunity_change": 0.05538837406438607,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 19,
+      "block_draw": [
+        6,
+        2,
+        1,
+        1,
+        3,
+        2,
+        5,
+        2
+      ],
+      "od_change": 0.0017538025574718175,
+      "pair_change": -0.08241109641174854,
+      "opportunity_change": 0.058493345324227564,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 20,
+      "block_draw": [
+        4,
+        4,
+        0,
+        6,
+        3,
+        3,
+        5,
+        0
+      ],
+      "od_change": -0.3059769707888029,
+      "pair_change": -0.30549639806298867,
+      "opportunity_change": -0.25506161153695156,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 21,
+      "block_draw": [
+        0,
+        7,
+        4,
+        0,
+        5,
+        6,
+        4,
+        7
+      ],
+      "od_change": -0.2850853668733653,
+      "pair_change": -0.2852795082754174,
+      "opportunity_change": -0.21788953479116357,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 22,
+      "block_draw": [
+        3,
+        2,
+        7,
+        0,
+        5,
+        2,
+        3,
+        4
+      ],
+      "od_change": -0.07709635845881146,
+      "pair_change": -0.11831370606101739,
+      "opportunity_change": 0.08826285959135882,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 23,
+      "block_draw": [
+        2,
+        0,
+        1,
+        1,
+        3,
+        2,
+        2,
+        1
+      ],
+      "od_change": 0.01958324795499089,
+      "pair_change": -0.09500010869672314,
+      "opportunity_change": 0.05575142653303777,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 24,
+      "block_draw": [
+        2,
+        4,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3
+      ],
+      "od_change": -0.10247014384181541,
+      "pair_change": -0.13777447803949516,
+      "opportunity_change": -0.022302001789483328,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 25,
+      "block_draw": [
+        6,
+        1,
+        6,
+        4,
+        6,
+        0,
+        0,
+        0
+      ],
+      "od_change": -0.34402226806903435,
+      "pair_change": -0.33237374431790295,
+      "opportunity_change": -0.2514727579745162,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 26,
+      "block_draw": [
+        1,
+        4,
+        6,
+        1,
+        7,
+        4,
+        2,
+        6
+      ],
+      "od_change": -0.07169578596677884,
+      "pair_change": -0.11950812955876614,
+      "opportunity_change": 0.07184557793868268,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 27,
+      "block_draw": [
+        2,
+        7,
+        3,
+        1,
+        6,
+        7,
+        7,
+        5
+      ],
+      "od_change": 0.0044066799412803,
+      "pair_change": -0.02606397930277407,
+      "opportunity_change": 0.12006258257523919,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 28,
+      "block_draw": [
+        7,
+        2,
+        1,
+        6,
+        7,
+        6,
+        1,
+        5
+      ],
+      "od_change": -0.018044980725576032,
+      "pair_change": -0.06220378802218006,
+      "opportunity_change": 0.08785221391693132,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 29,
+      "block_draw": [
+        2,
+        5,
+        0,
+        2,
+        6,
+        2,
+        5,
+        6
+      ],
+      "od_change": -0.04231685317091405,
+      "pair_change": -0.09869081534933302,
+      "opportunity_change": 0.08610032310719345,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 30,
+      "block_draw": [
+        6,
+        3,
+        7,
+        1,
+        5,
+        6,
+        7,
+        3
+      ],
+      "od_change": -0.16755183702933807,
+      "pair_change": -0.1745615044545539,
+      "opportunity_change": -0.14707068505264598,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 31,
+      "block_draw": [
+        1,
+        7,
+        2,
+        6,
+        2,
+        6,
+        2,
+        5
+      ],
+      "od_change": 0.006873041079501374,
+      "pair_change": -0.0584286715376814,
+      "opportunity_change": 0.07832423288354684,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 32,
+      "block_draw": [
+        5,
+        5,
+        5,
+        1,
+        7,
+        0,
+        7,
+        2
+      ],
+      "od_change": -0.046803445882591665,
+      "pair_change": -0.09071595490176713,
+      "opportunity_change": 0.1327607817815747,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 33,
+      "block_draw": [
+        4,
+        4,
+        4,
+        7,
+        3,
+        3,
+        2,
+        7
+      ],
+      "od_change": -0.11196095541673634,
+      "pair_change": -0.11806812587562028,
+      "opportunity_change": 0.08013160175876621,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 34,
+      "block_draw": [
+        1,
+        7,
+        6,
+        4,
+        7,
+        5,
+        5,
+        6
+      ],
+      "od_change": -0.15473074934904463,
+      "pair_change": -0.17646197897551807,
+      "opportunity_change": -0.1360555357085259,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 35,
+      "block_draw": [
+        1,
+        7,
+        6,
+        2,
+        7,
+        3,
+        4,
+        4
+      ],
+      "od_change": -0.05895115244494531,
+      "pair_change": -0.09171933242122426,
+      "opportunity_change": 0.08993306307730853,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 36,
+      "block_draw": [
+        3,
+        4,
+        5,
+        2,
+        2,
+        2,
+        1,
+        0
+      ],
+      "od_change": -0.032926732152124716,
+      "pair_change": -0.11378545499701892,
+      "opportunity_change": 0.06922759684312163,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 37,
+      "block_draw": [
+        5,
+        7,
+        0,
+        2,
+        3,
+        1,
+        7,
+        1
+      ],
+      "od_change": -0.038993862512492594,
+      "pair_change": -0.08363623350266865,
+      "opportunity_change": 0.12434986867046133,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 38,
+      "block_draw": [
+        4,
+        0,
+        6,
+        4,
+        0,
+        6,
+        1,
+        4
+      ],
+      "od_change": -0.32395663371257566,
+      "pair_change": -0.3093217578417169,
+      "opportunity_change": -0.24536790695736577,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 39,
+      "block_draw": [
+        3,
+        4,
+        7,
+        2,
+        2,
+        3,
+        2,
+        6
+      ],
+      "od_change": -0.06148270408272649,
+      "pair_change": -0.10546541569090083,
+      "opportunity_change": 0.041136299283247635,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 40,
+      "block_draw": [
+        0,
+        6,
+        3,
+        3,
+        3,
+        7,
+        3,
+        1
+      ],
+      "od_change": -0.2778422961508965,
+      "pair_change": -0.26600803282858493,
+      "opportunity_change": -0.21026426530796377,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 41,
+      "block_draw": [
+        3,
+        0,
+        5,
+        2,
+        3,
+        7,
+        4,
+        0
+      ],
+      "od_change": -0.15924942263116448,
+      "pair_change": -0.17969355438823123,
+      "opportunity_change": 0.09370164242419693,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 42,
+      "block_draw": [
+        6,
+        7,
+        1,
+        1,
+        2,
+        0,
+        2,
+        5
+      ],
+      "od_change": -0.0024756173176319063,
+      "pair_change": -0.09200798568072772,
+      "opportunity_change": 0.09555873333245851,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 43,
+      "block_draw": [
+        1,
+        0,
+        4,
+        7,
+        0,
+        5,
+        7,
+        0
+      ],
+      "od_change": -0.2997870511287093,
+      "pair_change": -0.2898248582719428,
+      "opportunity_change": -0.1800704927922836,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 44,
+      "block_draw": [
+        3,
+        4,
+        3,
+        0,
+        6,
+        6,
+        1,
+        2
+      ],
+      "od_change": -0.1410815567338578,
+      "pair_change": -0.17751426677826376,
+      "opportunity_change": 0.06557631876445036,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 45,
+      "block_draw": [
+        4,
+        5,
+        4,
+        6,
+        4,
+        3,
+        0,
+        1
+      ],
+      "od_change": -0.273969173273541,
+      "pair_change": -0.27350115968086636,
+      "opportunity_change": -0.2589447990902708,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 46,
+      "block_draw": [
+        4,
+        1,
+        5,
+        6,
+        0,
+        5,
+        3,
+        2
+      ],
+      "od_change": -0.10180992549473888,
+      "pair_change": -0.13834000799148624,
+      "opportunity_change": 0.09503216757379018,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 47,
+      "block_draw": [
+        6,
+        2,
+        7,
+        3,
+        7,
+        2,
+        3,
+        4
+      ],
+      "od_change": -0.0437522926936974,
+      "pair_change": -0.0740838580864352,
+      "opportunity_change": 0.07118428051839942,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 48,
+      "block_draw": [
+        3,
+        7,
+        2,
+        1,
+        7,
+        6,
+        2,
+        5
+      ],
+      "od_change": 0.015439031141845971,
+      "pair_change": -0.03795798354614969,
+      "opportunity_change": 0.1011716402064396,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 49,
+      "block_draw": [
+        6,
+        4,
+        0,
+        1,
+        6,
+        3,
+        5,
+        2
+      ],
+      "od_change": -0.12097275202985358,
+      "pair_change": -0.15912358778947924,
+      "opportunity_change": 0.07226051402844708,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 50,
+      "block_draw": [
+        6,
+        5,
+        5,
+        4,
+        5,
+        4,
+        4,
+        7
+      ],
+      "od_change": -0.2203428220318031,
+      "pair_change": -0.24446415566947696,
+      "opportunity_change": -0.15564121119796093,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 51,
+      "block_draw": [
+        7,
+        4,
+        3,
+        5,
+        2,
+        2,
+        5,
+        7
+      ],
+      "od_change": -0.0005433413713862301,
+      "pair_change": -0.028802642649857112,
+      "opportunity_change": 0.12381587879986755,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 52,
+      "block_draw": [
+        2,
+        4,
+        2,
+        6,
+        6,
+        2,
+        2,
+        7
+      ],
+      "od_change": -0.029424860055357382,
+      "pair_change": -0.07864984695149078,
+      "opportunity_change": 0.059867503910830844,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 53,
+      "block_draw": [
+        7,
+        5,
+        6,
+        6,
+        2,
+        0,
+        0,
+        6
+      ],
+      "od_change": -0.1731658119874271,
+      "pair_change": -0.20630947881962944,
+      "opportunity_change": 0.051881939673399935,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 54,
+      "block_draw": [
+        1,
+        3,
+        2,
+        6,
+        3,
+        7,
+        6,
+        3
+      ],
+      "od_change": -0.08837018605133784,
+      "pair_change": -0.11552773686555443,
+      "opportunity_change": 0.055327215303748456,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 55,
+      "block_draw": [
+        5,
+        4,
+        5,
+        0,
+        0,
+        7,
+        7,
+        1
+      ],
+      "od_change": -0.2568401516597534,
+      "pair_change": -0.25130185112584985,
+      "opportunity_change": -0.15522771290382897,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 56,
+      "block_draw": [
+        0,
+        5,
+        3,
+        5,
+        7,
+        3,
+        5,
+        4
+      ],
+      "od_change": -0.21516548838214433,
+      "pair_change": -0.21267082690948305,
+      "opportunity_change": -0.19556708140355406,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 57,
+      "block_draw": [
+        0,
+        1,
+        5,
+        7,
+        7,
+        0,
+        3,
+        0
+      ],
+      "od_change": -0.3105408128898568,
+      "pair_change": -0.29455324878323885,
+      "opportunity_change": -0.21809265652796883,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 58,
+      "block_draw": [
+        7,
+        0,
+        4,
+        4,
+        1,
+        6,
+        6,
+        4
+      ],
+      "od_change": -0.29133615155361325,
+      "pair_change": -0.28379022735345005,
+      "opportunity_change": -0.26557866429247445,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 59,
+      "block_draw": [
+        7,
+        2,
+        6,
+        4,
+        6,
+        7,
+        2,
+        6
+      ],
+      "od_change": -0.024496037929910175,
+      "pair_change": -0.05986290491537101,
+      "opportunity_change": 0.05489936792528732,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 60,
+      "block_draw": [
+        5,
+        0,
+        5,
+        3,
+        3,
+        3,
+        1,
+        5
+      ],
+      "od_change": -0.2221180411584045,
+      "pair_change": -0.21295029666909407,
+      "opportunity_change": -0.20405778361780003,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 61,
+      "block_draw": [
+        4,
+        0,
+        7,
+        4,
+        0,
+        7,
+        4,
+        1
+      ],
+      "od_change": -0.28407719588471503,
+      "pair_change": -0.2729542000530012,
+      "opportunity_change": -0.19811920557696278,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 62,
+      "block_draw": [
+        4,
+        6,
+        7,
+        7,
+        7,
+        3,
+        4,
+        4
+      ],
+      "od_change": -0.1987527605607906,
+      "pair_change": -0.21020145783656852,
+      "opportunity_change": -0.18013433160784487,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 63,
+      "block_draw": [
+        2,
+        2,
+        5,
+        4,
+        7,
+        2,
+        4,
+        7
+      ],
+      "od_change": 0.00018389027773457745,
+      "pair_change": -0.050965355806371515,
+      "opportunity_change": 0.09844959803551179,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 64,
+      "block_draw": [
+        4,
+        5,
+        7,
+        0,
+        1,
+        1,
+        7,
+        4
+      ],
+      "od_change": -0.2030179534743315,
+      "pair_change": -0.200455258357722,
+      "opportunity_change": -0.12268236710605063,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 65,
+      "block_draw": [
+        1,
+        0,
+        0,
+        5,
+        5,
+        3,
+        0,
+        0
+      ],
+      "od_change": -0.31436405612020657,
+      "pair_change": -0.3097647503479974,
+      "opportunity_change": -0.15147269991054912,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 66,
+      "block_draw": [
+        0,
+        2,
+        1,
+        6,
+        2,
+        1,
+        5,
+        6
+      ],
+      "od_change": -0.026230184215402574,
+      "pair_change": -0.11216536838143869,
+      "opportunity_change": 0.0749872900115674,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 67,
+      "block_draw": [
+        1,
+        0,
+        1,
+        7,
+        1,
+        0,
+        6,
+        2
+      ],
+      "od_change": -0.1197995086753294,
+      "pair_change": -0.15870855856328284,
+      "opportunity_change": 0.11319622868268472,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 68,
+      "block_draw": [
+        6,
+        5,
+        6,
+        6,
+        4,
+        6,
+        5,
+        2
+      ],
+      "od_change": -0.10068831470187911,
+      "pair_change": -0.12380720885301436,
+      "opportunity_change": 0.03524242993701457,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 69,
+      "block_draw": [
+        5,
+        1,
+        3,
+        3,
+        2,
+        3,
+        7,
+        0
+      ],
+      "od_change": -0.10607812685318752,
+      "pair_change": -0.13194011821139415,
+      "opportunity_change": 0.08848678471044902,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 70,
+      "block_draw": [
+        4,
+        6,
+        4,
+        3,
+        6,
+        5,
+        7,
+        0
+      ],
+      "od_change": -0.2647318335249036,
+      "pair_change": -0.2725877756040383,
+      "opportunity_change": -0.22183286711656836,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 71,
+      "block_draw": [
+        4,
+        2,
+        7,
+        2,
+        0,
+        7,
+        3,
+        5
+      ],
+      "od_change": -0.03082657778450515,
+      "pair_change": -0.08156053893063533,
+      "opportunity_change": 0.1165829305469705,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 72,
+      "block_draw": [
+        6,
+        1,
+        2,
+        4,
+        7,
+        7,
+        6,
+        0
+      ],
+      "od_change": -0.09325262788481781,
+      "pair_change": -0.13381036115638914,
+      "opportunity_change": 0.07255128703554323,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 73,
+      "block_draw": [
+        6,
+        7,
+        7,
+        2,
+        5,
+        1,
+        6,
+        5
+      ],
+      "od_change": -0.02220840486397635,
+      "pair_change": -0.05398400434455593,
+      "opportunity_change": 0.08859983116528694,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 74,
+      "block_draw": [
+        5,
+        1,
+        3,
+        2,
+        2,
+        5,
+        6,
+        4
+      ],
+      "od_change": -0.02765877701515751,
+      "pair_change": -0.08137757098396357,
+      "opportunity_change": 0.08406763215101248,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 75,
+      "block_draw": [
+        6,
+        7,
+        3,
+        0,
+        2,
+        6,
+        5,
+        4
+      ],
+      "od_change": -0.1217623075396248,
+      "pair_change": -0.14595523653640993,
+      "opportunity_change": 0.08009178099024894,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 76,
+      "block_draw": [
+        1,
+        6,
+        7,
+        3,
+        3,
+        3,
+        3,
+        0
+      ],
+      "od_change": -0.277842296150949,
+      "pair_change": -0.266008032828585,
+      "opportunity_change": -0.21026426530797676,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 77,
+      "block_draw": [
+        0,
+        3,
+        6,
+        0,
+        7,
+        1,
+        0,
+        2
+      ],
+      "od_change": -0.18520068167191694,
+      "pair_change": -0.21477715060554076,
+      "opportunity_change": 0.06783512982144063,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 78,
+      "block_draw": [
+        4,
+        1,
+        6,
+        5,
+        5,
+        2,
+        7,
+        6
+      ],
+      "od_change": -0.04914537949130726,
+      "pair_change": -0.08488845402124848,
+      "opportunity_change": 0.07953186165555681,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 79,
+      "block_draw": [
+        5,
+        5,
+        6,
+        4,
+        4,
+        3,
+        3,
+        1
+      ],
+      "od_change": -0.21420638289947025,
+      "pair_change": -0.22731146291517823,
+      "opportunity_change": -0.21323843313599372,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 80,
+      "block_draw": [
+        7,
+        3,
+        2,
+        0,
+        5,
+        0,
+        3,
+        3
+      ],
+      "od_change": -0.1699425385870268,
+      "pair_change": -0.18288743536759197,
+      "opportunity_change": 0.08501241048008312,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 81,
+      "block_draw": [
+        1,
+        6,
+        7,
+        6,
+        7,
+        4,
+        1,
+        4
+      ],
+      "od_change": -0.19248125357172796,
+      "pair_change": -0.19990089324710222,
+      "opportunity_change": -0.20016258506674822,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 82,
+      "block_draw": [
+        0,
+        3,
+        4,
+        7,
+        2,
+        6,
+        7,
+        5
+      ],
+      "od_change": -0.09277595780000003,
+      "pair_change": -0.11474675504717573,
+      "opportunity_change": 0.10452124195478069,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 83,
+      "block_draw": [
+        3,
+        5,
+        5,
+        1,
+        0,
+        5,
+        6,
+        1
+      ],
+      "od_change": -0.20666152188735865,
+      "pair_change": -0.20649174244114735,
+      "opportunity_change": -0.15323304035310936,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 84,
+      "block_draw": [
+        4,
+        4,
+        7,
+        1,
+        0,
+        4,
+        5,
+        6
+      ],
+      "od_change": -0.26103258510838456,
+      "pair_change": -0.2613938757448012,
+      "opportunity_change": -0.23266087717484796,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 85,
+      "block_draw": [
+        1,
+        4,
+        2,
+        6,
+        6,
+        6,
+        7,
+        6
+      ],
+      "od_change": -0.0754033308188774,
+      "pair_change": -0.11395085157151338,
+      "opportunity_change": 0.04163716612827048,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 86,
+      "block_draw": [
+        1,
+        6,
+        4,
+        3,
+        4,
+        0,
+        6,
+        5
+      ],
+      "od_change": -0.27172748877003294,
+      "pair_change": -0.2720030976146245,
+      "opportunity_change": -0.24313975201671184,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 87,
+      "block_draw": [
+        3,
+        1,
+        5,
+        2,
+        0,
+        6,
+        5,
+        6
+      ],
+      "od_change": -0.10709256796004141,
+      "pair_change": -0.13947384134724353,
+      "opportunity_change": 0.08300795691964885,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 88,
+      "block_draw": [
+        3,
+        7,
+        0,
+        2,
+        3,
+        6,
+        0,
+        7
+      ],
+      "od_change": -0.1571527942223514,
+      "pair_change": -0.1760750141598217,
+      "opportunity_change": 0.08691010130394927,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 89,
+      "block_draw": [
+        4,
+        2,
+        2,
+        7,
+        2,
+        7,
+        0,
+        7
+      ],
+      "od_change": 0.006649657284566013,
+      "pair_change": -0.06987597272886072,
+      "opportunity_change": 0.11444599103149938,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 90,
+      "block_draw": [
+        5,
+        7,
+        4,
+        5,
+        2,
+        2,
+        3,
+        7
+      ],
+      "od_change": -0.0005433413713884505,
+      "pair_change": -0.028802642649857078,
+      "opportunity_change": 0.12381587879987777,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 91,
+      "block_draw": [
+        0,
+        3,
+        4,
+        6,
+        4,
+        1,
+        3,
+        3
+      ],
+      "od_change": -0.29693707872118746,
+      "pair_change": -0.28984659445828703,
+      "opportunity_change": -0.24780563329255628,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 92,
+      "block_draw": [
+        0,
+        2,
+        1,
+        1,
+        6,
+        1,
+        5,
+        2
+      ],
+      "od_change": 0.0041075782912063374,
+      "pair_change": -0.09777324415549349,
+      "opportunity_change": 0.08573917283451249,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 93,
+      "block_draw": [
+        4,
+        6,
+        5,
+        3,
+        2,
+        6,
+        1,
+        2
+      ],
+      "od_change": -0.040760819449324415,
+      "pair_change": -0.09669539574168005,
+      "opportunity_change": 0.06108173109497589,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 94,
+      "block_draw": [
+        1,
+        7,
+        7,
+        1,
+        2,
+        6,
+        0,
+        0
+      ],
+      "od_change": -0.12416751389301428,
+      "pair_change": -0.16176297727364117,
+      "opportunity_change": 0.09342406742992654,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 95,
+      "block_draw": [
+        5,
+        2,
+        7,
+        0,
+        5,
+        4,
+        6,
+        6
+      ],
+      "od_change": -0.10798533722044179,
+      "pair_change": -0.13828522345925234,
+      "opportunity_change": 0.07934116868303318,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 96,
+      "block_draw": [
+        6,
+        0,
+        1,
+        2,
+        6,
+        1,
+        2,
+        5
+      ],
+      "od_change": -0.026230184215432772,
+      "pair_change": -0.1121653683814387,
+      "opportunity_change": 0.07498729001155735,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 97,
+      "block_draw": [
+        0,
+        3,
+        2,
+        0,
+        7,
+        4,
+        7,
+        5
+      ],
+      "od_change": -0.1336208435214188,
+      "pair_change": -0.1569297545700946,
+      "opportunity_change": 0.10849095187070845,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 98,
+      "block_draw": [
+        0,
+        4,
+        6,
+        1,
+        1,
+        7,
+        1,
+        3
+      ],
+      "od_change": -0.2221982813408534,
+      "pair_change": -0.20724371341000383,
+      "opportunity_change": -0.1374476832137047,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 99,
+      "block_draw": [
+        3,
+        6,
+        3,
+        3,
+        2,
+        1,
+        3,
+        5
+      ],
+      "od_change": -0.11519123745338034,
+      "pair_change": -0.1387999632009081,
+      "opportunity_change": 0.039524872222157725,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 100,
+      "block_draw": [
+        1,
+        0,
+        1,
+        5,
+        7,
+        3,
+        5,
+        3
+      ],
+      "od_change": -0.1923162452585745,
+      "pair_change": -0.18083767855405591,
+      "opportunity_change": -0.13887501613422892,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 101,
+      "block_draw": [
+        7,
+        2,
+        1,
+        7,
+        3,
+        4,
+        3,
+        2
+      ],
+      "od_change": -0.013846699433997856,
+      "pair_change": -0.0670019181051407,
+      "opportunity_change": 0.08521170060655625,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 102,
+      "block_draw": [
+        7,
+        2,
+        4,
+        3,
+        0,
+        3,
+        4,
+        3
+      ],
+      "od_change": -0.17513576631167593,
+      "pair_change": -0.188001465179882,
+      "opportunity_change": 0.07460671336758085,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 103,
+      "block_draw": [
+        7,
+        0,
+        2,
+        0,
+        1,
+        7,
+        2,
+        2
+      ],
+      "od_change": -0.00763474954665011,
+      "pair_change": -0.10997061178550278,
+      "opportunity_change": 0.09656885197477522,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 104,
+      "block_draw": [
+        7,
+        1,
+        1,
+        2,
+        7,
+        7,
+        3,
+        5
+      ],
+      "od_change": 0.03112186854502319,
+      "pair_change": -0.012983764062371284,
+      "opportunity_change": 0.14282260029903665,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 105,
+      "block_draw": [
+        1,
+        7,
+        0,
+        7,
+        0,
+        0,
+        2,
+        4
+      ],
+      "od_change": -0.16257867843410434,
+      "pair_change": -0.19934929926213135,
+      "opportunity_change": 0.08424367324872734,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 106,
+      "block_draw": [
+        6,
+        3,
+        5,
+        7,
+        7,
+        4,
+        3,
+        3
+      ],
+      "od_change": -0.18554997122950123,
+      "pair_change": -0.18729538237523746,
+      "opportunity_change": -0.16348261303008366,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 107,
+      "block_draw": [
+        5,
+        5,
+        3,
+        5,
+        7,
+        1,
+        7,
+        0
+      ],
+      "od_change": -0.18388161943770354,
+      "pair_change": -0.18407997918678362,
+      "opportunity_change": -0.153276225044367,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 108,
+      "block_draw": [
+        4,
+        6,
+        6,
+        2,
+        0,
+        3,
+        6,
+        7
+      ],
+      "od_change": -0.1365146699160602,
+      "pair_change": -0.16412239470367576,
+      "opportunity_change": 0.06375999725051298,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 109,
+      "block_draw": [
+        6,
+        3,
+        1,
+        5,
+        1,
+        1,
+        4,
+        5
+      ],
+      "od_change": -0.15747204507721846,
+      "pair_change": -0.16511705800241744,
+      "opportunity_change": -0.09769853981314736,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 110,
+      "block_draw": [
+        4,
+        4,
+        4,
+        2,
+        6,
+        1,
+        1,
+        2
+      ],
+      "od_change": -0.03497434411314193,
+      "pair_change": -0.12150747129338024,
+      "opportunity_change": 0.06271019572714254,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 111,
+      "block_draw": [
+        1,
+        7,
+        1,
+        6,
+        6,
+        0,
+        3,
+        7
+      ],
+      "od_change": -0.23103124639071737,
+      "pair_change": -0.22580419912516103,
+      "opportunity_change": -0.21370220727950617,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 112,
+      "block_draw": [
+        7,
+        1,
+        7,
+        3,
+        1,
+        3,
+        4,
+        3
+      ],
+      "od_change": -0.1640190777428019,
+      "pair_change": -0.16105674787139604,
+      "opportunity_change": -0.17156275848591312,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 113,
+      "block_draw": [
+        4,
+        4,
+        0,
+        2,
+        3,
+        3,
+        1,
+        4
+      ],
+      "od_change": -0.16224176066577356,
+      "pair_change": -0.19866522733639966,
+      "opportunity_change": 0.06983180690786708,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 114,
+      "block_draw": [
+        7,
+        2,
+        6,
+        4,
+        3,
+        7,
+        1,
+        3
+      ],
+      "od_change": -0.0553354796233696,
+      "pair_change": -0.08360519487788676,
+      "opportunity_change": 0.08872381132830914,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 115,
+      "block_draw": [
+        3,
+        0,
+        0,
+        5,
+        6,
+        6,
+        4,
+        5
+      ],
+      "od_change": -0.2892100808139815,
+      "pair_change": -0.2938891048163231,
+      "opportunity_change": -0.24592298041852823,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 116,
+      "block_draw": [
+        6,
+        6,
+        7,
+        0,
+        7,
+        3,
+        7,
+        3
+      ],
+      "od_change": -0.22284679251375494,
+      "pair_change": -0.2315252574291981,
+      "opportunity_change": -0.18485637893495022,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 117,
+      "block_draw": [
+        2,
+        6,
+        5,
+        6,
+        6,
+        5,
+        0,
+        0
+      ],
+      "od_change": -0.17126007404200694,
+      "pair_change": -0.20538484388526715,
+      "opportunity_change": 0.05444520661399449,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 118,
+      "block_draw": [
+        5,
+        5,
+        0,
+        5,
+        7,
+        5,
+        5,
+        7
+      ],
+      "od_change": -0.19851422445177014,
+      "pair_change": -0.21011762124220323,
+      "opportunity_change": -0.03922701566236797,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 119,
+      "block_draw": [
+        2,
+        2,
+        7,
+        4,
+        6,
+        7,
+        3,
+        5
+      ],
+      "od_change": -0.016237121626334394,
+      "pair_change": -0.046735083565788045,
+      "opportunity_change": 0.09487596692873235,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 120,
+      "block_draw": [
+        5,
+        6,
+        5,
+        6,
+        2,
+        7,
+        7,
+        4
+      ],
+      "od_change": -0.051649950249850196,
+      "pair_change": -0.06790473679373611,
+      "opportunity_change": 0.07781338745865721,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 121,
+      "block_draw": [
+        7,
+        5,
+        1,
+        3,
+        6,
+        4,
+        2,
+        7
+      ],
+      "od_change": -0.028196172253510454,
+      "pair_change": -0.059077138044588445,
+      "opportunity_change": 0.1045112414184999,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 122,
+      "block_draw": [
+        0,
+        5,
+        4,
+        4,
+        0,
+        4,
+        2,
+        3
+      ],
+      "od_change": -0.168891327450146,
+      "pair_change": -0.20551389317325025,
+      "opportunity_change": 0.0722109530352878,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 123,
+      "block_draw": [
+        1,
+        6,
+        1,
+        7,
+        7,
+        2,
+        2,
+        3
+      ],
+      "od_change": 0.022727294887584626,
+      "pair_change": -0.04924136894254796,
+      "opportunity_change": 0.09144293391675284,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 124,
+      "block_draw": [
+        5,
+        2,
+        6,
+        2,
+        4,
+        0,
+        0,
+        2
+      ],
+      "od_change": -0.05440766683614684,
+      "pair_change": -0.13584277657027577,
+      "opportunity_change": 0.08463970626935285,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 125,
+      "block_draw": [
+        4,
+        6,
+        6,
+        3,
+        3,
+        0,
+        2,
+        4
+      ],
+      "od_change": -0.18012621306991883,
+      "pair_change": -0.20516034180594234,
+      "opportunity_change": 0.06268544041217222,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 126,
+      "block_draw": [
+        4,
+        1,
+        4,
+        0,
+        4,
+        2,
+        1,
+        3
+      ],
+      "od_change": -0.12179065140002598,
+      "pair_change": -0.17108747784040798,
+      "opportunity_change": 0.08043918913062742,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 127,
+      "block_draw": [
+        4,
+        3,
+        6,
+        2,
+        1,
+        7,
+        0,
+        1
+      ],
+      "od_change": -0.09383202949076486,
+      "pair_change": -0.1365805274082579,
+      "opportunity_change": 0.09112118602304614,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 128,
+      "block_draw": [
+        0,
+        1,
+        2,
+        4,
+        7,
+        1,
+        5,
+        7
+      ],
+      "od_change": -0.040935846462917924,
+      "pair_change": -0.09159962417768644,
+      "opportunity_change": 0.12159831654371503,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 129,
+      "block_draw": [
+        1,
+        7,
+        0,
+        7,
+        7,
+        5,
+        7,
+        6
+      ],
+      "od_change": -0.21460065764564784,
+      "pair_change": -0.21867915231035776,
+      "opportunity_change": -0.1515266171343883,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 130,
+      "block_draw": [
+        1,
+        5,
+        4,
+        0,
+        1,
+        4,
+        4,
+        0
+      ],
+      "od_change": -0.2660575515054473,
+      "pair_change": -0.2569093425793544,
+      "opportunity_change": -0.1203170631249908,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 131,
+      "block_draw": [
+        6,
+        1,
+        4,
+        3,
+        5,
+        3,
+        6,
+        3
+      ],
+      "od_change": -0.24006833009322825,
+      "pair_change": -0.24697432779752998,
+      "opportunity_change": -0.19606038931963665,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 132,
+      "block_draw": [
+        6,
+        5,
+        1,
+        2,
+        3,
+        5,
+        3,
+        0
+      ],
+      "od_change": -0.10859676321468936,
+      "pair_change": -0.13641486981598364,
+      "opportunity_change": 0.09038830119119934,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 133,
+      "block_draw": [
+        4,
+        3,
+        6,
+        1,
+        1,
+        3,
+        4,
+        0
+      ],
+      "od_change": -0.2655056306719801,
+      "pair_change": -0.2554644279715104,
+      "opportunity_change": -0.22185351688677535,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 134,
+      "block_draw": [
+        0,
+        2,
+        6,
+        0,
+        3,
+        5,
+        4,
+        0
+      ],
+      "od_change": -0.1936312205539068,
+      "pair_change": -0.228237495717518,
+      "opportunity_change": 0.06279034461849942,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 135,
+      "block_draw": [
+        0,
+        1,
+        6,
+        2,
+        2,
+        7,
+        3,
+        5
+      ],
+      "od_change": -0.03403469468633402,
+      "pair_change": -0.10024553403150305,
+      "opportunity_change": 0.09272794921901184,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 136,
+      "block_draw": [
+        5,
+        5,
+        1,
+        4,
+        2,
+        3,
+        5,
+        5
+      ],
+      "od_change": -0.036931600992061275,
+      "pair_change": -0.06681856286764161,
+      "opportunity_change": 0.12932901909695885,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 137,
+      "block_draw": [
+        4,
+        7,
+        1,
+        1,
+        6,
+        2,
+        0,
+        7
+      ],
+      "od_change": -0.07045446867133687,
+      "pair_change": -0.11638136734767034,
+      "opportunity_change": 0.09761523294609403,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 138,
+      "block_draw": [
+        7,
+        5,
+        5,
+        4,
+        5,
+        7,
+        1,
+        4
+      ],
+      "od_change": -0.14408337224930623,
+      "pair_change": -0.16826762012878285,
+      "opportunity_change": -0.09192590986750171,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 139,
+      "block_draw": [
+        7,
+        3,
+        7,
+        4,
+        5,
+        1,
+        5,
+        6
+      ],
+      "od_change": -0.14434330279763596,
+      "pair_change": -0.15874235366123637,
+      "opportunity_change": -0.13595458800631788,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 140,
+      "block_draw": [
+        4,
+        6,
+        3,
+        5,
+        4,
+        2,
+        5,
+        1
+      ],
+      "od_change": -0.0820239021367608,
+      "pair_change": -0.11807950828448116,
+      "opportunity_change": 0.08493154549947096,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 141,
+      "block_draw": [
+        5,
+        1,
+        4,
+        2,
+        0,
+        6,
+        5,
+        4
+      ],
+      "od_change": -0.10178217967325076,
+      "pair_change": -0.14972474529544694,
+      "opportunity_change": 0.08454399414253921,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 142,
+      "block_draw": [
+        1,
+        7,
+        0,
+        5,
+        3,
+        6,
+        7,
+        3
+      ],
+      "od_change": -0.22263195401340008,
+      "pair_change": -0.21651364129585338,
+      "opportunity_change": -0.19610006363904237,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 143,
+      "block_draw": [
+        2,
+        1,
+        0,
+        1,
+        5,
+        6,
+        5,
+        4
+      ],
+      "od_change": -0.07806501094945162,
+      "pair_change": -0.1290525236453225,
+      "opportunity_change": 0.10075275100080991,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 144,
+      "block_draw": [
+        1,
+        5,
+        7,
+        5,
+        2,
+        5,
+        7,
+        4
+      ],
+      "od_change": 0.004287996355711643,
+      "pair_change": -0.030812688455511193,
+      "opportunity_change": 0.1332587240150372,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 145,
+      "block_draw": [
+        2,
+        4,
+        2,
+        6,
+        2,
+        1,
+        2,
+        2
+      ],
+      "od_change": -0.05428448185321333,
+      "pair_change": -0.10222802524798638,
+      "opportunity_change": 0.03799732031127201,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 146,
+      "block_draw": [
+        0,
+        6,
+        1,
+        7,
+        2,
+        7,
+        5,
+        6
+      ],
+      "od_change": -0.08199268386601588,
+      "pair_change": -0.12197115818031412,
+      "opportunity_change": 0.07913300375354368,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 147,
+      "block_draw": [
+        0,
+        1,
+        4,
+        3,
+        6,
+        7,
+        6,
+        1
+      ],
+      "od_change": -0.2539481835991566,
+      "pair_change": -0.24480596024749507,
+      "opportunity_change": -0.21422463000464154,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 148,
+      "block_draw": [
+        4,
+        4,
+        5,
+        2,
+        6,
+        7,
+        4,
+        0
+      ],
+      "od_change": -0.13386966862591976,
+      "pair_change": -0.1687710812295655,
+      "opportunity_change": 0.07580080453450608,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 149,
+      "block_draw": [
+        3,
+        1,
+        2,
+        7,
+        3,
+        7,
+        7,
+        0
+      ],
+      "od_change": -0.05499809749705875,
+      "pair_change": -0.08908476801943482,
+      "opportunity_change": 0.11682503664379296,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 150,
+      "block_draw": [
+        7,
+        7,
+        1,
+        6,
+        3,
+        6,
+        5,
+        3
+      ],
+      "od_change": -0.16755183702933785,
+      "pair_change": -0.17456150445455393,
+      "opportunity_change": -0.14707068505262816,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 151,
+      "block_draw": [
+        3,
+        1,
+        6,
+        2,
+        7,
+        2,
+        5,
+        3
+      ],
+      "od_change": -0.02699868749038914,
+      "pair_change": -0.07380683275678353,
+      "opportunity_change": 0.07216326496265446,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 152,
+      "block_draw": [
+        5,
+        2,
+        0,
+        2,
+        6,
+        2,
+        4,
+        3
+      ],
+      "od_change": -0.064986449104937,
+      "pair_change": -0.11989327645907624,
+      "opportunity_change": 0.06983338154713176,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 153,
+      "block_draw": [
+        5,
+        2,
+        3,
+        2,
+        6,
+        3,
+        1,
+        2
+      ],
+      "od_change": -0.0428930578499791,
+      "pair_change": -0.09849106500551633,
+      "opportunity_change": 0.03905308748639935,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 154,
+      "block_draw": [
+        2,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        7
+      ],
+      "od_change": -0.13502850467753702,
+      "pair_change": -0.17400909712179866,
+      "opportunity_change": 0.1212902679579689,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 155,
+      "block_draw": [
+        2,
+        1,
+        7,
+        4,
+        4,
+        3,
+        5,
+        7
+      ],
+      "od_change": -0.02838328974213611,
+      "pair_change": -0.06106459469778572,
+      "opportunity_change": 0.11276185774771627,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 156,
+      "block_draw": [
+        0,
+        7,
+        1,
+        4,
+        1,
+        2,
+        0,
+        0
+      ],
+      "od_change": -0.15287694525160966,
+      "pair_change": -0.19413620861165357,
+      "opportunity_change": 0.09590621030366478,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 157,
+      "block_draw": [
+        6,
+        6,
+        0,
+        7,
+        7,
+        2,
+        6,
+        2
+      ],
+      "od_change": -0.05119854137886537,
+      "pair_change": -0.10281160698773541,
+      "opportunity_change": 0.0667410499855754,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 158,
+      "block_draw": [
+        7,
+        1,
+        4,
+        3,
+        4,
+        1,
+        6,
+        6
+      ],
+      "od_change": -0.21767608819445772,
+      "pair_change": -0.22195013670431715,
+      "opportunity_change": -0.21934797397344008,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 159,
+      "block_draw": [
+        2,
+        7,
+        7,
+        7,
+        7,
+        6,
+        5,
+        0
+      ],
+      "od_change": -0.07278388623236154,
+      "pair_change": -0.1047117841780551,
+      "opportunity_change": 0.12147645252454517,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 160,
+      "block_draw": [
+        2,
+        6,
+        7,
+        6,
+        1,
+        3,
+        4,
+        5
+      ],
+      "od_change": -0.06469656583559114,
+      "pair_change": -0.09663696048819546,
+      "opportunity_change": 0.07648910634639244,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 161,
+      "block_draw": [
+        6,
+        7,
+        6,
+        4,
+        3,
+        5,
+        4,
+        5
+      ],
+      "od_change": -0.20171694048017808,
+      "pair_change": -0.22229063146137126,
+      "opportunity_change": -0.1812154198817253,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 162,
+      "block_draw": [
+        4,
+        6,
+        3,
+        0,
+        5,
+        2,
+        0,
+        4
+      ],
+      "od_change": -0.1740063728536443,
+      "pair_change": -0.20708555049348645,
+      "opportunity_change": 0.07269671286542723,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 163,
+      "block_draw": [
+        6,
+        0,
+        0,
+        6,
+        7,
+        2,
+        6,
+        1
+      ],
+      "od_change": -0.16465787177064617,
+      "pair_change": -0.20112373232015063,
+      "opportunity_change": 0.049758461259798104,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 164,
+      "block_draw": [
+        6,
+        2,
+        4,
+        0,
+        7,
+        0,
+        1,
+        0
+      ],
+      "od_change": -0.18480530451810573,
+      "pair_change": -0.22246601858176152,
+      "opportunity_change": 0.06723356201809771,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 165,
+      "block_draw": [
+        5,
+        7,
+        5,
+        3,
+        4,
+        6,
+        5,
+        7
+      ],
+      "od_change": -0.1412616726727387,
+      "pair_change": -0.15542664908617593,
+      "opportunity_change": -0.10588402989504686,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 166,
+      "block_draw": [
+        0,
+        6,
+        1,
+        0,
+        3,
+        0,
+        3,
+        3
+      ],
+      "od_change": -0.3329750288682287,
+      "pair_change": -0.3219369854761546,
+      "opportunity_change": -0.23588944741308104,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 167,
+      "block_draw": [
+        7,
+        4,
+        2,
+        3,
+        5,
+        2,
+        1,
+        6
+      ],
+      "od_change": -0.014998531081156674,
+      "pair_change": -0.07083027603148885,
+      "opportunity_change": 0.08561524161536488,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 168,
+      "block_draw": [
+        0,
+        5,
+        5,
+        6,
+        7,
+        1,
+        7,
+        0
+      ],
+      "od_change": -0.2765714936135877,
+      "pair_change": -0.2695180002358207,
+      "opportunity_change": -0.19971141930273073,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 169,
+      "block_draw": [
+        7,
+        5,
+        2,
+        6,
+        2,
+        2,
+        4,
+        7
+      ],
+      "od_change": 0.00592004769105714,
+      "pair_change": -0.04316134265151719,
+      "opportunity_change": 0.09722463851127483,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 170,
+      "block_draw": [
+        5,
+        0,
+        6,
+        3,
+        7,
+        6,
+        2,
+        4
+      ],
+      "od_change": -0.12176230753962503,
+      "pair_change": -0.14595523653640988,
+      "opportunity_change": 0.08009178099024372,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 171,
+      "block_draw": [
+        0,
+        7,
+        3,
+        6,
+        4,
+        0,
+        4,
+        2
+      ],
+      "od_change": -0.17889769940773914,
+      "pair_change": -0.2090310106837477,
+      "opportunity_change": 0.07485594409564394,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 172,
+      "block_draw": [
+        6,
+        0,
+        6,
+        3,
+        6,
+        0,
+        4,
+        2
+      ],
+      "od_change": -0.1865011891118089,
+      "pair_change": -0.2204121992523262,
+      "opportunity_change": 0.054934819912798194,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 173,
+      "block_draw": [
+        5,
+        0,
+        5,
+        3,
+        0,
+        4,
+        3,
+        4
+      ],
+      "od_change": -0.2777257406302014,
+      "pair_change": -0.2775944683639752,
+      "opportunity_change": -0.23498080340786198,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 174,
+      "block_draw": [
+        6,
+        2,
+        4,
+        1,
+        3,
+        6,
+        2,
+        3
+      ],
+      "od_change": -0.06476071694516394,
+      "pair_change": -0.12011772793090998,
+      "opportunity_change": 0.04481717483951064,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 175,
+      "block_draw": [
+        1,
+        2,
+        7,
+        1,
+        4,
+        1,
+        5,
+        7
+      ],
+      "od_change": 0.020999867173158604,
+      "pair_change": -0.03152686021046124,
+      "opportunity_change": 0.14611444493101833,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 176,
+      "block_draw": [
+        2,
+        4,
+        0,
+        4,
+        3,
+        1,
+        1,
+        3
+      ],
+      "od_change": -0.12150618910447242,
+      "pair_change": -0.16675664589442676,
+      "opportunity_change": 0.07948455784132077,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 177,
+      "block_draw": [
+        1,
+        6,
+        7,
+        1,
+        5,
+        7,
+        4,
+        0
+      ],
+      "od_change": -0.21270421971922748,
+      "pair_change": -0.2086632823531995,
+      "opportunity_change": -0.13897346289094437,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 178,
+      "block_draw": [
+        5,
+        2,
+        4,
+        4,
+        4,
+        1,
+        2,
+        1
+      ],
+      "od_change": -0.007816157009117197,
+      "pair_change": -0.09606098272824888,
+      "opportunity_change": 0.06642603141705963,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 179,
+      "block_draw": [
+        5,
+        4,
+        4,
+        3,
+        2,
+        2,
+        1,
+        4
+      ],
+      "od_change": -0.05629108129315552,
+      "pair_change": -0.11798071282354768,
+      "opportunity_change": 0.05946762133023603,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 180,
+      "block_draw": [
+        5,
+        1,
+        3,
+        7,
+        2,
+        1,
+        2,
+        2
+      ],
+      "od_change": 0.022707354159205773,
+      "pair_change": -0.06260153062035012,
+      "opportunity_change": 0.07758147447881147,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 181,
+      "block_draw": [
+        3,
+        2,
+        0,
+        0,
+        4,
+        2,
+        2,
+        4
+      ],
+      "od_change": -0.08680104396906341,
+      "pair_change": -0.1639396663040613,
+      "opportunity_change": 0.06584921858564319,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 182,
+      "block_draw": [
+        1,
+        7,
+        6,
+        3,
+        7,
+        0,
+        6,
+        0
+      ],
+      "od_change": -0.29796654866605876,
+      "pair_change": -0.2913200563300577,
+      "opportunity_change": -0.26772369523026385,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 183,
+      "block_draw": [
+        6,
+        3,
+        4,
+        0,
+        3,
+        0,
+        4,
+        5
+      ],
+      "od_change": -0.3059769707886424,
+      "pair_change": -0.3054963980629888,
+      "opportunity_change": -0.2550616115369483,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 184,
+      "block_draw": [
+        5,
+        0,
+        0,
+        1,
+        1,
+        7,
+        3,
+        1
+      ],
+      "od_change": -0.23304022957256842,
+      "pair_change": -0.21177855779671956,
+      "opportunity_change": -0.08002787548180457,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 185,
+      "block_draw": [
+        3,
+        3,
+        0,
+        2,
+        3,
+        1,
+        6,
+        4
+      ],
+      "od_change": -0.15198905787961825,
+      "pair_change": -0.18501484848350705,
+      "opportunity_change": 0.06403572698162407,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 186,
+      "block_draw": [
+        3,
+        0,
+        4,
+        5,
+        5,
+        7,
+        7,
+        5
+      ],
+      "od_change": -0.1965778369016964,
+      "pair_change": -0.20042611327713736,
+      "opportunity_change": -0.13572089318256886,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 187,
+      "block_draw": [
+        5,
+        0,
+        5,
+        7,
+        4,
+        3,
+        6,
+        4
+      ],
+      "od_change": -0.24022445577880225,
+      "pair_change": -0.2489341195762633,
+      "opportunity_change": -0.20220695161230418,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 188,
+      "block_draw": [
+        6,
+        4,
+        7,
+        3,
+        7,
+        3,
+        3,
+        0
+      ],
+      "od_change": -0.26011675438415693,
+      "pair_change": -0.25565204020382665,
+      "opportunity_change": -0.20847175157054848,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 189,
+      "block_draw": [
+        0,
+        5,
+        5,
+        3,
+        2,
+        2,
+        7,
+        2
+      ],
+      "od_change": -0.03429467676725395,
+      "pair_change": -0.0879608544778972,
+      "opportunity_change": 0.10126555434633094,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 190,
+      "block_draw": [
+        4,
+        6,
+        1,
+        6,
+        7,
+        6,
+        1,
+        4
+      ],
+      "od_change": -0.2249428142002885,
+      "pair_change": -0.2296733111356995,
+      "opportunity_change": -0.24244087901970646,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 191,
+      "block_draw": [
+        6,
+        6,
+        2,
+        0,
+        5,
+        7,
+        7,
+        6
+      ],
+      "od_change": -0.1054527847673492,
+      "pair_change": -0.13583971982502463,
+      "opportunity_change": 0.0641814453159392,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 192,
+      "block_draw": [
+        4,
+        7,
+        3,
+        4,
+        7,
+        3,
+        6,
+        6
+      ],
+      "od_change": -0.22091077928460923,
+      "pair_change": -0.23181607701868295,
+      "opportunity_change": -0.18828169135184225,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 193,
+      "block_draw": [
+        6,
+        1,
+        4,
+        5,
+        0,
+        6,
+        6,
+        1
+      ],
+      "od_change": -0.2596492358065863,
+      "pair_change": -0.25186399900894757,
+      "opportunity_change": -0.2321160910438449,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 194,
+      "block_draw": [
+        3,
+        5,
+        7,
+        5,
+        7,
+        0,
+        2,
+        4
+      ],
+      "od_change": -0.07119104420397004,
+      "pair_change": -0.09131957306499774,
+      "opportunity_change": 0.13365501991577827,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 195,
+      "block_draw": [
+        3,
+        5,
+        6,
+        0,
+        1,
+        1,
+        0,
+        2
+      ],
+      "od_change": -0.13472627224122502,
+      "pair_change": -0.17101329914586794,
+      "opportunity_change": 0.0830026896361925,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 196,
+      "block_draw": [
+        0,
+        0,
+        2,
+        3,
+        3,
+        0,
+        5,
+        6
+      ],
+      "od_change": -0.20175442432958923,
+      "pair_change": -0.2281750276537839,
+      "opportunity_change": 0.062292215741640455,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 197,
+      "block_draw": [
+        1,
+        3,
+        5,
+        3,
+        1,
+        4,
+        0,
+        4
+      ],
+      "od_change": -0.2329314858271656,
+      "pair_change": -0.2256375527897363,
+      "opportunity_change": -0.19339467733843796,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 198,
+      "block_draw": [
+        0,
+        7,
+        4,
+        0,
+        6,
+        7,
+        3,
+        7
+      ],
+      "od_change": -0.2855940472418572,
+      "pair_change": -0.28594876503167227,
+      "opportunity_change": -0.2517315248529286,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 199,
+      "block_draw": [
+        6,
+        7,
+        5,
+        5,
+        7,
+        4,
+        2,
+        1
+      ],
+      "od_change": -0.01518201724891699,
+      "pair_change": -0.05036614226449201,
+      "opportunity_change": 0.10744920191453569,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 200,
+      "block_draw": [
+        0,
+        5,
+        3,
+        6,
+        6,
+        0,
+        1,
+        5
+      ],
+      "od_change": -0.28787532731789733,
+      "pair_change": -0.28264207848995115,
+      "opportunity_change": -0.23812062338049383,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 201,
+      "block_draw": [
+        0,
+        1,
+        3,
+        1,
+        7,
+        7,
+        2,
+        6
+      ],
+      "od_change": -0.06766539625517454,
+      "pair_change": -0.10874654929392331,
+      "opportunity_change": 0.09925981542166046,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 202,
+      "block_draw": [
+        0,
+        3,
+        2,
+        2,
+        6,
+        6,
+        1,
+        3
+      ],
+      "od_change": -0.07277498545116479,
+      "pair_change": -0.13482534077378222,
+      "opportunity_change": 0.05717622399945471,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 203,
+      "block_draw": [
+        1,
+        7,
+        5,
+        0,
+        4,
+        2,
+        3,
+        4
+      ],
+      "od_change": -0.09194466704018844,
+      "pair_change": -0.13147863983035615,
+      "opportunity_change": 0.09959919253286315,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 204,
+      "block_draw": [
+        0,
+        6,
+        3,
+        1,
+        3,
+        2,
+        2,
+        0
+      ],
+      "od_change": -0.09619555698563564,
+      "pair_change": -0.16187247746455882,
+      "opportunity_change": 0.0640755876757953,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 205,
+      "block_draw": [
+        0,
+        2,
+        6,
+        1,
+        5,
+        4,
+        3,
+        2
+      ],
+      "od_change": -0.05390109239339702,
+      "pair_change": -0.1242081556284388,
+      "opportunity_change": 0.07852610591265397,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 206,
+      "block_draw": [
+        1,
+        7,
+        6,
+        6,
+        1,
+        6,
+        5,
+        0
+      ],
+      "od_change": -0.24805064877069416,
+      "pair_change": -0.24198943367221884,
+      "opportunity_change": -0.23855554308690285,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 207,
+      "block_draw": [
+        4,
+        4,
+        7,
+        0,
+        0,
+        0,
+        7,
+        4
+      ],
+      "od_change": -0.3176442204488803,
+      "pair_change": -0.30895004460597114,
+      "opportunity_change": -0.21047234431038742,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 208,
+      "block_draw": [
+        4,
+        1,
+        4,
+        1,
+        0,
+        3,
+        0,
+        0
+      ],
+      "od_change": -0.29353091341179294,
+      "pair_change": -0.28327692383699404,
+      "opportunity_change": -0.11227672484751972,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 209,
+      "block_draw": [
+        3,
+        7,
+        6,
+        3,
+        7,
+        7,
+        7,
+        3
+      ],
+      "od_change": -0.12495480165969575,
+      "pair_change": -0.13654538519675627,
+      "opportunity_change": -0.10070366529134245,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 210,
+      "block_draw": [
+        1,
+        0,
+        1,
+        2,
+        2,
+        6,
+        6,
+        1
+      ],
+      "od_change": -0.017557677471546462,
+      "pair_change": -0.11034930152036601,
+      "opportunity_change": 0.07255955739238446,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 211,
+      "block_draw": [
+        0,
+        7,
+        7,
+        1,
+        6,
+        0,
+        1,
+        4
+      ],
+      "od_change": -0.27655474427292304,
+      "pair_change": -0.2613924338275455,
+      "opportunity_change": -0.16874207288965382,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 212,
+      "block_draw": [
+        5,
+        7,
+        3,
+        2,
+        1,
+        5,
+        5,
+        6
+      ],
+      "od_change": -0.028850421942002047,
+      "pair_change": -0.052049015858276815,
+      "opportunity_change": 0.12355268956572857,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 213,
+      "block_draw": [
+        1,
+        0,
+        4,
+        0,
+        3,
+        4,
+        3,
+        0
+      ],
+      "od_change": -0.3171090034514583,
+      "pair_change": -0.3082337954501336,
+      "opportunity_change": -0.21678645928276208,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 214,
+      "block_draw": [
+        0,
+        0,
+        7,
+        5,
+        5,
+        6,
+        1,
+        1
+      ],
+      "od_change": -0.2642909995944265,
+      "pair_change": -0.25293835198517983,
+      "opportunity_change": -0.13234817443295988,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 215,
+      "block_draw": [
+        5,
+        7,
+        5,
+        4,
+        3,
+        7,
+        1,
+        5
+      ],
+      "od_change": -0.11686166791054808,
+      "pair_change": -0.1322611277772258,
+      "opportunity_change": -0.10381211748957209,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 216,
+      "block_draw": [
+        4,
+        4,
+        0,
+        6,
+        7,
+        2,
+        6,
+        6
+      ],
+      "od_change": -0.14397778998095534,
+      "pair_change": -0.17891388119468773,
+      "opportunity_change": 0.05380633701112117,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 217,
+      "block_draw": [
+        5,
+        2,
+        7,
+        4,
+        1,
+        5,
+        4,
+        1
+      ],
+      "od_change": -0.015764217315130225,
+      "pair_change": -0.06725235840491214,
+      "opportunity_change": 0.11569558560262108,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 218,
+      "block_draw": [
+        6,
+        7,
+        1,
+        2,
+        7,
+        7,
+        3,
+        5
+      ],
+      "od_change": 0.0044066799412807445,
+      "pair_change": -0.026063979302773987,
+      "opportunity_change": 0.12006258257524563,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 219,
+      "block_draw": [
+        4,
+        4,
+        4,
+        0,
+        3,
+        1,
+        5,
+        7
+      ],
+      "od_change": -0.24514139202086205,
+      "pair_change": -0.24534076137204694,
+      "opportunity_change": -0.23799394935178075,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 220,
+      "block_draw": [
+        5,
+        4,
+        2,
+        2,
+        4,
+        1,
+        6,
+        1
+      ],
+      "od_change": -0.005609523381562953,
+      "pair_change": -0.09191571143761007,
+      "opportunity_change": 0.07566837829601492,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 221,
+      "block_draw": [
+        0,
+        6,
+        2,
+        6,
+        4,
+        3,
+        1,
+        5
+      ],
+      "od_change": -0.12097275202984115,
+      "pair_change": -0.15912358778947924,
+      "opportunity_change": 0.07226051402846884,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 222,
+      "block_draw": [
+        6,
+        4,
+        5,
+        5,
+        7,
+        7,
+        7,
+        5
+      ],
+      "od_change": -0.12671550374896312,
+      "pair_change": -0.14519075193046116,
+      "opportunity_change": -0.024531805541462615,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 223,
+      "block_draw": [
+        1,
+        2,
+        7,
+        5,
+        6,
+        4,
+        3,
+        2
+      ],
+      "od_change": -0.014998531081154787,
+      "pair_change": -0.07083027603148884,
+      "opportunity_change": 0.08561524161537337,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 224,
+      "block_draw": [
+        4,
+        7,
+        4,
+        2,
+        1,
+        1,
+        1,
+        0
+      ],
+      "od_change": -0.0621986632836089,
+      "pair_change": -0.11542025292037725,
+      "opportunity_change": 0.12381729896142557,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 225,
+      "block_draw": [
+        4,
+        4,
+        4,
+        7,
+        6,
+        3,
+        1,
+        4
+      ],
+      "od_change": -0.2657749562647145,
+      "pair_change": -0.27120073646389514,
+      "opportunity_change": -0.3019900638995643,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 226,
+      "block_draw": [
+        5,
+        0,
+        4,
+        6,
+        6,
+        0,
+        7,
+        3
+      ],
+      "od_change": -0.29933033179035085,
+      "pair_change": -0.30146831719545975,
+      "opportunity_change": -0.2617990904390683,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 227,
+      "block_draw": [
+        3,
+        4,
+        2,
+        7,
+        3,
+        7,
+        3,
+        4
+      ],
+      "od_change": -0.10965808782096642,
+      "pair_change": -0.11377275829222568,
+      "opportunity_change": 0.07252720109794225,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 228,
+      "block_draw": [
+        5,
+        6,
+        3,
+        4,
+        4,
+        4,
+        5,
+        6
+      ],
+      "od_change": -0.24383191171177254,
+      "pair_change": -0.26861358642419847,
+      "opportunity_change": -0.22450442683430533,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 229,
+      "block_draw": [
+        7,
+        7,
+        7,
+        3,
+        5,
+        0,
+        5,
+        0
+      ],
+      "od_change": -0.27020260076688407,
+      "pair_change": -0.26137136408286205,
+      "opportunity_change": -0.17713004265493681,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 230,
+      "block_draw": [
+        2,
+        2,
+        0,
+        7,
+        2,
+        5,
+        1,
+        6
+      ],
+      "od_change": -0.0020790809431960877,
+      "pair_change": -0.08894100458162717,
+      "opportunity_change": 0.0936650053531925,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 231,
+      "block_draw": [
+        4,
+        3,
+        7,
+        6,
+        3,
+        5,
+        7,
+        7
+      ],
+      "od_change": -0.14416528924355831,
+      "pair_change": -0.15381320628780576,
+      "opportunity_change": -0.12052455151542607,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 232,
+      "block_draw": [
+        3,
+        1,
+        7,
+        7,
+        5,
+        4,
+        0,
+        5
+      ],
+      "od_change": -0.19588687888889322,
+      "pair_change": -0.1960012804168191,
+      "opportunity_change": -0.1657278070003806,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 233,
+      "block_draw": [
+        7,
+        0,
+        6,
+        1,
+        2,
+        6,
+        0,
+        3
+      ],
+      "od_change": -0.15830343780063294,
+      "pair_change": -0.18940119621203244,
+      "opportunity_change": 0.06813664649360623,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 234,
+      "block_draw": [
+        4,
+        4,
+        5,
+        0,
+        1,
+        5,
+        2,
+        5
+      ],
+      "od_change": -0.07898817296880911,
+      "pair_change": -0.12753078595608444,
+      "opportunity_change": 0.10034219221784194,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 235,
+      "block_draw": [
+        3,
+        3,
+        1,
+        2,
+        4,
+        5,
+        5,
+        5
+      ],
+      "od_change": -0.06234470421629568,
+      "pair_change": -0.08780176046384981,
+      "opportunity_change": 0.10870100729560839,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 236,
+      "block_draw": [
+        1,
+        1,
+        5,
+        5,
+        4,
+        2,
+        6,
+        5
+      ],
+      "od_change": -0.03438081569605966,
+      "pair_change": -0.08275328603533609,
+      "opportunity_change": 0.11116780302741275,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 237,
+      "block_draw": [
+        5,
+        1,
+        1,
+        0,
+        1,
+        2,
+        1,
+        7
+      ],
+      "od_change": -0.012748412581018442,
+      "pair_change": -0.07030631062393258,
+      "opportunity_change": 0.16930974388643338,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 238,
+      "block_draw": [
+        3,
+        4,
+        6,
+        4,
+        7,
+        3,
+        5,
+        5
+      ],
+      "od_change": -0.20130645220820576,
+      "pair_change": -0.21243797678438206,
+      "opportunity_change": -0.1921754666280207,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 239,
+      "block_draw": [
+        7,
+        0,
+        6,
+        4,
+        7,
+        1,
+        5,
+        0
+      ],
+      "od_change": -0.2794399800484124,
+      "pair_change": -0.27169988144511864,
+      "opportunity_change": -0.2113208938156652,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 240,
+      "block_draw": [
+        1,
+        5,
+        5,
+        6,
+        2,
+        4,
+        5,
+        5
+      ],
+      "od_change": -0.04493931520443062,
+      "pair_change": -0.08205766145449368,
+      "opportunity_change": 0.11255919519404975,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 241,
+      "block_draw": [
+        7,
+        5,
+        7,
+        5,
+        2,
+        6,
+        6,
+        4
+      ],
+      "od_change": -0.05164995024985086,
+      "pair_change": -0.06790473679373611,
+      "opportunity_change": 0.07781338745865551,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 242,
+      "block_draw": [
+        6,
+        1,
+        0,
+        6,
+        5,
+        4,
+        0,
+        6
+      ],
+      "od_change": -0.3070016315066808,
+      "pair_change": -0.29919320014995354,
+      "opportunity_change": -0.2704255318659802,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 243,
+      "block_draw": [
+        7,
+        3,
+        7,
+        0,
+        6,
+        7,
+        0,
+        4
+      ],
+      "od_change": -0.2855940472412579,
+      "pair_change": -0.2859487650316722,
+      "opportunity_change": -0.25173152485292416,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 244,
+      "block_draw": [
+        6,
+        0,
+        5,
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      "od_change": -0.1259578042403946,
+      "pair_change": -0.2084519826178406,
+      "opportunity_change": 0.061487961753471265,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 245,
+      "block_draw": [
+        5,
+        4,
+        6,
+        7,
+        1,
+        7,
+        5,
+        5
+      ],
+      "od_change": -0.13434968474566777,
+      "pair_change": -0.15830448316984688,
+      "opportunity_change": -0.09431696609731122,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 246,
+      "block_draw": [
+        3,
+        2,
+        7,
+        6,
+        1,
+        3,
+        3,
+        2
+      ],
+      "od_change": -0.05282943785711158,
+      "pair_change": -0.10068353861676124,
+      "opportunity_change": 0.04820022515134986,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 247,
+      "block_draw": [
+        1,
+        7,
+        4,
+        5,
+        4,
+        2,
+        3,
+        7
+      ],
+      "od_change": -0.028383289742165196,
+      "pair_change": -0.06106459469778574,
+      "opportunity_change": 0.11276185774772501,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 248,
+      "block_draw": [
+        5,
+        2,
+        0,
+        6,
+        3,
+        7,
+        1,
+        1
+      ],
+      "od_change": -0.07502364790767979,
+      "pair_change": -0.11666737922278614,
+      "opportunity_change": 0.09977070714889757,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 249,
+      "block_draw": [
+        1,
+        5,
+        7,
+        6,
+        6,
+        0,
+        0,
+        4
+      ],
+      "od_change": -0.2955804244761213,
+      "pair_change": -0.2878552796337874,
+      "opportunity_change": -0.24574747094989757,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 250,
+      "block_draw": [
+        2,
+        0,
+        2,
+        6,
+        0,
+        6,
+        1,
+        4
+      ],
+      "od_change": -0.08373501243318704,
+      "pair_change": -0.16259531474205727,
+      "opportunity_change": 0.06588392478739002,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 251,
+      "block_draw": [
+        7,
+        0,
+        1,
+        6,
+        6,
+        7,
+        7,
+        1
+      ],
+      "od_change": -0.22334806337705282,
+      "pair_change": -0.22314830434025767,
+      "opportunity_change": -0.2182837512255983,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 252,
+      "block_draw": [
+        1,
+        7,
+        3,
+        2,
+        0,
+        5,
+        5,
+        6
+      ],
+      "od_change": -0.08132247436646534,
+      "pair_change": -0.11342514351144849,
+      "opportunity_change": 0.10905949649466506,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 253,
+      "block_draw": [
+        1,
+        4,
+        2,
+        2,
+        4,
+        2,
+        1,
+        2
+      ],
+      "od_change": -0.007359997645330574,
+      "pair_change": -0.10154869986778206,
+      "opportunity_change": 0.04161243872736203,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 254,
+      "block_draw": [
+        7,
+        7,
+        1,
+        3,
+        3,
+        6,
+        1,
+        3
+      ],
+      "od_change": -0.1702013463390616,
+      "pair_change": -0.1691179661282834,
+      "opportunity_change": -0.1574158985498968,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 255,
+      "block_draw": [
+        6,
+        1,
+        6,
+        3,
+        0,
+        6,
+        0,
+        6
+      ],
+      "od_change": -0.3190275896274928,
+      "pair_change": -0.31899701456001894,
+      "opportunity_change": -0.27861916011265064,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 256,
+      "block_draw": [
+        1,
+        7,
+        6,
+        0,
+        7,
+        2,
+        2,
+        3
+      ],
+      "od_change": -0.02345836839885973,
+      "pair_change": -0.09115847715712959,
+      "opportunity_change": 0.09507748407982797,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 257,
+      "block_draw": [
+        4,
+        5,
+        6,
+        6,
+        5,
+        5,
+        0,
+        1
+      ],
+      "od_change": -0.23666940576455064,
+      "pair_change": -0.24846180634511228,
+      "opportunity_change": -0.2029627985810991,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 258,
+      "block_draw": [
+        5,
+        4,
+        6,
+        1,
+        1,
+        1,
+        4,
+        2
+      ],
+      "od_change": -0.04720761798424311,
+      "pair_change": -0.10508931145184237,
+      "opportunity_change": 0.10518390388127571,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 259,
+      "block_draw": [
+        2,
+        0,
+        5,
+        6,
+        2,
+        7,
+        6,
+        1
+      ],
+      "od_change": -0.031468052124003276,
+      "pair_change": -0.10223772506364631,
+      "opportunity_change": 0.08461066280481794,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 260,
+      "block_draw": [
+        7,
+        4,
+        2,
+        3,
+        4,
+        4,
+        0,
+        2
+      ],
+      "od_change": -0.09754054757496777,
+      "pair_change": -0.14804117525951965,
+      "opportunity_change": 0.07797935308316067,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 261,
+      "block_draw": [
+        6,
+        0,
+        7,
+        6,
+        2,
+        2,
+        1,
+        0
+      ],
+      "od_change": -0.07696738197144826,
+      "pair_change": -0.14997719838575055,
+      "opportunity_change": 0.07262994782973708,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 262,
+      "block_draw": [
+        2,
+        1,
+        4,
+        3,
+        5,
+        1,
+        4,
+        6
+      ],
+      "od_change": -0.07442504920837045,
+      "pair_change": -0.12251983026176622,
+      "opportunity_change": 0.0807911946705285,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 263,
+      "block_draw": [
+        2,
+        4,
+        4,
+        3,
+        5,
+        7,
+        1,
+        7
+      ],
+      "od_change": -0.028383289742164086,
+      "pair_change": -0.06106459469778572,
+      "opportunity_change": 0.11276185774773761,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 264,
+      "block_draw": [
+        3,
+        1,
+        0,
+        0,
+        4,
+        5,
+        2,
+        1
+      ],
+      "od_change": -0.1214197403771371,
+      "pair_change": -0.16212879896328733,
+      "opportunity_change": 0.09019461266120957,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 265,
+      "block_draw": [
+        4,
+        0,
+        4,
+        1,
+        4,
+        4,
+        1,
+        0
+      ],
+      "od_change": -0.30284460679254166,
+      "pair_change": -0.28004324561892624,
+      "opportunity_change": -0.1542235505970807,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 266,
+      "block_draw": [
+        6,
+        6,
+        0,
+        4,
+        7,
+        0,
+        1,
+        2
+      ],
+      "od_change": -0.15977009595183023,
+      "pair_change": -0.19730941663991325,
+      "opportunity_change": 0.060633224420372944,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 267,
+      "block_draw": [
+        1,
+        6,
+        2,
+        1,
+        6,
+        3,
+        6,
+        3
+      ],
+      "od_change": -0.07835966621947443,
+      "pair_change": -0.1206517507741012,
+      "opportunity_change": 0.05251218615275538,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 268,
+      "block_draw": [
+        0,
+        4,
+        5,
+        0,
+        2,
+        0,
+        2,
+        7
+      ],
+      "od_change": -0.09016675949621811,
+      "pair_change": -0.16694053770759398,
+      "opportunity_change": 0.08838721975037706,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 269,
+      "block_draw": [
+        7,
+        0,
+        3,
+        0,
+        1,
+        7,
+        2,
+        5
+      ],
+      "od_change": -0.11528965827540749,
+      "pair_change": -0.14595405682411447,
+      "opportunity_change": 0.10856493364232261,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 270,
+      "block_draw": [
+        6,
+        0,
+        5,
+        1,
+        2,
+        6,
+        3,
+        0
+      ],
+      "od_change": -0.15878883854823433,
+      "pair_change": -0.19166371448144817,
+      "opportunity_change": 0.06616624307584279,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 271,
+      "block_draw": [
+        0,
+        7,
+        1,
+        4,
+        2,
+        5,
+        3,
+        0
+      ],
+      "od_change": -0.12892419605631544,
+      "pair_change": -0.16271528701691323,
+      "opportunity_change": 0.09543592679939078,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 272,
+      "block_draw": [
+        0,
+        4,
+        2,
+        7,
+        7,
+        4,
+        0,
+        2
+      ],
+      "od_change": -0.0710602814108321,
+      "pair_change": -0.13848495222110005,
+      "opportunity_change": 0.096506313623755,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 273,
+      "block_draw": [
+        2,
+        1,
+        0,
+        2,
+        2,
+        4,
+        5,
+        4
+      ],
+      "od_change": -0.016056800088288026,
+      "pair_change": -0.10974157222501785,
+      "opportunity_change": 0.07534662021677202,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 274,
+      "block_draw": [
+        2,
+        6,
+        3,
+        7,
+        3,
+        2,
+        1,
+        6
+      ],
+      "od_change": -0.03678439637379838,
+      "pair_change": -0.0866697475055373,
+      "opportunity_change": 0.05530528175420957,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 275,
+      "block_draw": [
+        6,
+        2,
+        2,
+        0,
+        0,
+        6,
+        1,
+        0
+      ],
+      "od_change": -0.1069528327763487,
+      "pair_change": -0.1852029594291148,
+      "opportunity_change": 0.05832194938470181,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 276,
+      "block_draw": [
+        5,
+        7,
+        7,
+        1,
+        6,
+        1,
+        4,
+        6
+      ],
+      "od_change": -0.1627935910656626,
+      "pair_change": -0.17413035530667892,
+      "opportunity_change": -0.15987310238825736,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 277,
+      "block_draw": [
+        0,
+        5,
+        5,
+        2,
+        6,
+        0,
+        3,
+        4
+      ],
+      "od_change": -0.15753935029664512,
+      "pair_change": -0.1849887073349353,
+      "opportunity_change": 0.08781397742643915,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 278,
+      "block_draw": [
+        0,
+        1,
+        4,
+        1,
+        1,
+        0,
+        1,
+        6
+      ],
+      "od_change": -0.2467095963205932,
+      "pair_change": -0.22273602985523155,
+      "opportunity_change": -0.0745112339265166,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 279,
+      "block_draw": [
+        6,
+        0,
+        4,
+        7,
+        7,
+        5,
+        2,
+        6
+      ],
+      "od_change": -0.09931263915730915,
+      "pair_change": -0.12915939726282932,
+      "opportunity_change": 0.07713975429024064,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 280,
+      "block_draw": [
+        3,
+        3,
+        5,
+        3,
+        2,
+        2,
+        4,
+        1
+      ],
+      "od_change": -0.07931158436211194,
+      "pair_change": -0.12477637015260103,
+      "opportunity_change": 0.04153515903794708,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 281,
+      "block_draw": [
+        2,
+        1,
+        1,
+        1,
+        7,
+        2,
+        5,
+        2
+      ],
+      "od_change": 0.0645817434659367,
+      "pair_change": -0.04966924404781772,
+      "opportunity_change": 0.08694686312902311,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 282,
+      "block_draw": [
+        6,
+        6,
+        2,
+        5,
+        7,
+        4,
+        0,
+        7
+      ],
+      "od_change": -0.09931263915730382,
+      "pair_change": -0.12915939726282955,
+      "opportunity_change": 0.07713975429022002,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 283,
+      "block_draw": [
+        7,
+        7,
+        3,
+        1,
+        3,
+        0,
+        0,
+        0
+      ],
+      "od_change": -0.31496989380036755,
+      "pair_change": -0.29661160006115017,
+      "opportunity_change": -0.2478308480628404,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 284,
+      "block_draw": [
+        5,
+        1,
+        2,
+        1,
+        0,
+        6,
+        3,
+        7
+      ],
+      "od_change": -0.07502364790776239,
+      "pair_change": -0.11666737922278612,
+      "opportunity_change": 0.09977070714889641,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 285,
+      "block_draw": [
+        1,
+        5,
+        2,
+        4,
+        0,
+        3,
+        3,
+        2
+      ],
+      "od_change": -0.0687540769435464,
+      "pair_change": -0.132696895795502,
+      "opportunity_change": 0.07095262055461216,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 286,
+      "block_draw": [
+        5,
+        6,
+        5,
+        0,
+        4,
+        1,
+        4,
+        1
+      ],
+      "od_change": -0.22951709620855687,
+      "pair_change": -0.23204986559691068,
+      "opportunity_change": -0.15166964532077032,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 287,
+      "block_draw": [
+        3,
+        4,
+        3,
+        1,
+        5,
+        3,
+        4,
+        7
+      ],
+      "od_change": -0.20770918706978458,
+      "pair_change": -0.2080018006263499,
+      "opportunity_change": -0.22402677636442714,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 288,
+      "block_draw": [
+        2,
+        2,
+        4,
+        0,
+        1,
+        2,
+        4,
+        3
+      ],
+      "od_change": -0.05325044832601167,
+      "pair_change": -0.1365287607357177,
+      "opportunity_change": 0.05775210050944374,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 289,
+      "block_draw": [
+        6,
+        7,
+        1,
+        0,
+        1,
+        3,
+        5,
+        2
+      ],
+      "od_change": -0.07502364790765781,
+      "pair_change": -0.1166673792227862,
+      "opportunity_change": 0.09977070714891129,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 290,
+      "block_draw": [
+        6,
+        6,
+        2,
+        0,
+        0,
+        1,
+        0,
+        7
+      ],
+      "od_change": -0.1975583977008406,
+      "pair_change": -0.23191512421004323,
+      "opportunity_change": 0.05562425058379761,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 291,
+      "block_draw": [
+        1,
+        0,
+        3,
+        2,
+        6,
+        5,
+        1,
+        3
+      ],
+      "od_change": -0.09765591778321248,
+      "pair_change": -0.1387187762167568,
+      "opportunity_change": 0.08097527583364444,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 292,
+      "block_draw": [
+        5,
+        6,
+        1,
+        1,
+        0,
+        3,
+        0,
+        5
+      ],
+      "od_change": -0.2640583696639278,
+      "pair_change": -0.25087913905833414,
+      "opportunity_change": -0.15026574150588567,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 293,
+      "block_draw": [
+        3,
+        3,
+        5,
+        1,
+        0,
+        2,
+        0,
+        4
+      ],
+      "od_change": -0.15224338068497945,
+      "pair_change": -0.1843233364776772,
+      "opportunity_change": 0.07885523711184955,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 294,
+      "block_draw": [
+        3,
+        7,
+        6,
+        7,
+        5,
+        6,
+        6,
+        4
+      ],
+      "od_change": -0.17921904182988113,
+      "pair_change": -0.19855798264315502,
+      "opportunity_change": -0.1639738782024972,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 295,
+      "block_draw": [
+        2,
+        3,
+        1,
+        6,
+        5,
+        0,
+        1,
+        3
+      ],
+      "od_change": -0.09765591778321314,
+      "pair_change": -0.13871877621675674,
+      "opportunity_change": 0.0809752758336289,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 296,
+      "block_draw": [
+        6,
+        0,
+        0,
+        0,
+        6,
+        0,
+        6,
+        2
+      ],
+      "od_change": -0.2380102080519675,
+      "pair_change": -0.2816134252892192,
+      "opportunity_change": 0.03283755277758699,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 297,
+      "block_draw": [
+        4,
+        1,
+        0,
+        6,
+        4,
+        5,
+        0,
+        0
+      ],
+      "od_change": -0.30027736962066154,
+      "pair_change": -0.2964648214397808,
+      "opportunity_change": -0.18180981061071388,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 298,
+      "block_draw": [
+        3,
+        6,
+        6,
+        7,
+        6,
+        3,
+        6,
+        0
+      ],
+      "od_change": -0.2849530537259882,
+      "pair_change": -0.292273528659904,
+      "opportunity_change": -0.20146043850366357,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 299,
+      "block_draw": [
+        6,
+        3,
+        2,
+        6,
+        0,
+        5,
+        4,
+        3
+      ],
+      "od_change": -0.15209734092687244,
+      "pair_change": -0.17327881863327885,
+      "opportunity_change": 0.06794568373459409,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 300,
+      "block_draw": [
+        3,
+        7,
+        2,
+        2,
+        2,
+        6,
+        2,
+        2
+      ],
+      "od_change": -0.05939398714811428,
+      "pair_change": -0.09719216230527238,
+      "opportunity_change": 0.02915178206307517,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 301,
+      "block_draw": [
+        7,
+        1,
+        2,
+        2,
+        4,
+        7,
+        2,
+        2
+      ],
+      "od_change": 0.008829446797698148,
+      "pair_change": -0.06321074134048721,
+      "opportunity_change": 0.08325649210324348,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 302,
+      "block_draw": [
+        2,
+        5,
+        7,
+        7,
+        2,
+        7,
+        4,
+        2
+      ],
+      "od_change": 0.028932513916279712,
+      "pair_change": -0.02606302396662045,
+      "opportunity_change": 0.11707317930881983,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 303,
+      "block_draw": [
+        3,
+        2,
+        6,
+        4,
+        2,
+        1,
+        1,
+        7
+      ],
+      "od_change": -0.006519828378310777,
+      "pair_change": -0.08123506574703607,
+      "opportunity_change": 0.07854938950019014,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 304,
+      "block_draw": [
+        3,
+        2,
+        0,
+        3,
+        0,
+        4,
+        3,
+        6
+      ],
+      "od_change": -0.20496341345301694,
+      "pair_change": -0.2290401032815473,
+      "opportunity_change": 0.06319738264535912,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 305,
+      "block_draw": [
+        3,
+        0,
+        3,
+        7,
+        1,
+        4,
+        6,
+        3
+      ],
+      "od_change": -0.27523076998228324,
+      "pair_change": -0.2651558417014231,
+      "opportunity_change": -0.2239304939102702,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 306,
+      "block_draw": [
+        2,
+        6,
+        4,
+        7,
+        4,
+        3,
+        3,
+        2
+      ],
+      "od_change": -0.09183632245428386,
+      "pair_change": -0.12312705689966419,
+      "opportunity_change": 0.05426292650690856,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 307,
+      "block_draw": [
+        1,
+        7,
+        5,
+        1,
+        7,
+        5,
+        7,
+        6
+      ],
+      "od_change": -0.11368271296986276,
+      "pair_change": -0.12872177042060448,
+      "opportunity_change": -0.06610979960285357,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 308,
+      "block_draw": [
+        0,
+        6,
+        2,
+        3,
+        2,
+        7,
+        2,
+        3
+      ],
+      "od_change": -0.0674131764909871,
+      "pair_change": -0.11890867486517627,
+      "opportunity_change": 0.06096441815029008,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 309,
+      "block_draw": [
+        4,
+        6,
+        0,
+        2,
+        1,
+        3,
+        5,
+        0
+      ],
+      "od_change": -0.15266056613411383,
+      "pair_change": -0.18835835157604836,
+      "opportunity_change": 0.07566292036064387,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 310,
+      "block_draw": [
+        3,
+        2,
+        4,
+        6,
+        7,
+        5,
+        5,
+        2
+      ],
+      "od_change": -0.03275987354611687,
+      "pair_change": -0.060501438470671604,
+      "opportunity_change": 0.09513394272028597,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 311,
+      "block_draw": [
+        6,
+        4,
+        7,
+        0,
+        1,
+        2,
+        2,
+        1
+      ],
+      "od_change": -0.01490962548285446,
+      "pair_change": -0.10486254234617774,
+      "opportunity_change": 0.08672378980044287,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 312,
+      "block_draw": [
+        6,
+        1,
+        3,
+        0,
+        4,
+        2,
+        2,
+        5
+      ],
+      "od_change": -0.05390109239339236,
+      "pair_change": -0.1242081556284388,
+      "opportunity_change": 0.07852610591265136,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 313,
+      "block_draw": [
+        6,
+        4,
+        5,
+        1,
+        5,
+        7,
+        4,
+        2
+      ],
+      "od_change": -0.050535903208330124,
+      "pair_change": -0.0909608824210605,
+      "opportunity_change": 0.09210606504445598,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 314,
+      "block_draw": [
+        2,
+        3,
+        3,
+        2,
+        1,
+        7,
+        0,
+        7
+      ],
+      "od_change": -0.028867716995113035,
+      "pair_change": -0.09338047474980841,
+      "opportunity_change": 0.09359016872695519,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 315,
+      "block_draw": [
+        3,
+        3,
+        1,
+        5,
+        0,
+        3,
+        4,
+        7
+      ],
+      "od_change": -0.24273536974335896,
+      "pair_change": -0.22976228874384458,
+      "opportunity_change": -0.21987638218353134,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 316,
+      "block_draw": [
+        5,
+        7,
+        0,
+        7,
+        3,
+        4,
+        4,
+        4
+      ],
+      "od_change": -0.23820147393109625,
+      "pair_change": -0.2415135424445237,
+      "opportunity_change": -0.2107740300821389,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 317,
+      "block_draw": [
+        2,
+        5,
+        4,
+        2,
+        0,
+        3,
+        5,
+        3
+      ],
+      "od_change": -0.08402865961763428,
+      "pair_change": -0.12349581069340738,
+      "opportunity_change": 0.08522495531224822,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 318,
+      "block_draw": [
+        1,
+        0,
+        1,
+        4,
+        0,
+        6,
+        1,
+        2
+      ],
+      "od_change": -0.12768664919688089,
+      "pair_change": -0.17116371092797036,
+      "opportunity_change": 0.107421773039172,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 319,
+      "block_draw": [
+        4,
+        5,
+        0,
+        0,
+        7,
+        3,
+        5,
+        7
+      ],
+      "od_change": -0.26250169269133616,
+      "pair_change": -0.25910445709733904,
+      "opportunity_change": -0.2049469666251411,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 320,
+      "block_draw": [
+        7,
+        0,
+        2,
+        4,
+        1,
+        0,
+        3,
+        3
+      ],
+      "od_change": -0.1540430398120216,
+      "pair_change": -0.1839535302391455,
+      "opportunity_change": 0.08374975188931538,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 321,
+      "block_draw": [
+        5,
+        3,
+        3,
+        3,
+        6,
+        0,
+        6,
+        5
+      ],
+      "od_change": -0.2671313029828598,
+      "pair_change": -0.2658579256285663,
+      "opportunity_change": -0.18561498288851258,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 322,
+      "block_draw": [
+        2,
+        4,
+        5,
+        3,
+        2,
+        0,
+        6,
+        7
+      ],
+      "od_change": -0.06131393064057078,
+      "pair_change": -0.1094172866930536,
+      "opportunity_change": 0.09291057068302172,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 323,
+      "block_draw": [
+        2,
+        3,
+        0,
+        3,
+        1,
+        3,
+        4,
+        2
+      ],
+      "od_change": -0.10099353614202489,
+      "pair_change": -0.16097198571536905,
+      "opportunity_change": 0.05151473853766614,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 324,
+      "block_draw": [
+        7,
+        2,
+        0,
+        6,
+        2,
+        7,
+        2,
+        3
+      ],
+      "od_change": -0.029044656505806565,
+      "pair_change": -0.0896723940755078,
+      "opportunity_change": 0.0875860811731497,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 325,
+      "block_draw": [
+        1,
+        0,
+        6,
+        0,
+        3,
+        2,
+        2,
+        1
+      ],
+      "od_change": -0.06441205915508497,
+      "pair_change": -0.14469783862106103,
+      "opportunity_change": 0.0688587239612391,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 326,
+      "block_draw": [
+        3,
+        2,
+        6,
+        0,
+        3,
+        5,
+        2,
+        3
+      ],
+      "od_change": -0.11258886134667623,
+      "pair_change": -0.14664008706034418,
+      "opportunity_change": 0.05313080324789904,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 327,
+      "block_draw": [
+        4,
+        6,
+        1,
+        6,
+        0,
+        1,
+        4,
+        2
+      ],
+      "od_change": -0.12260895842001318,
+      "pair_change": -0.17234006042475777,
+      "opportunity_change": 0.0702139804707067,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 328,
+      "block_draw": [
+        5,
+        7,
+        3,
+        2,
+        1,
+        6,
+        1,
+        2
+      ],
+      "od_change": 0.010995614342120485,
+      "pair_change": -0.060627413187094414,
+      "opportunity_change": 0.08813947779221681,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 329,
+      "block_draw": [
+        0,
+        6,
+        7,
+        1,
+        7,
+        0,
+        1,
+        4
+      ],
+      "od_change": -0.27655474427292326,
+      "pair_change": -0.2613924338275455,
+      "opportunity_change": -0.16874207288964782,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 330,
+      "block_draw": [
+        4,
+        0,
+        5,
+        4,
+        5,
+        2,
+        4,
+        2
+      ],
+      "od_change": -0.057467809971509576,
+      "pair_change": -0.12143759891756885,
+      "opportunity_change": 0.08401745122546544,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 331,
+      "block_draw": [
+        7,
+        5,
+        6,
+        5,
+        4,
+        6,
+        0,
+        1
+      ],
+      "od_change": -0.235586375916208,
+      "pair_change": -0.24142246756499092,
+      "opportunity_change": -0.21093395087548805,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 332,
+      "block_draw": [
+        5,
+        0,
+        4,
+        6,
+        6,
+        6,
+        4,
+        5
+      ],
+      "od_change": -0.2639126215648717,
+      "pair_change": -0.27911964910960607,
+      "opportunity_change": -0.2152959391355872,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 333,
+      "block_draw": [
+        4,
+        4,
+        6,
+        2,
+        7,
+        5,
+        6,
+        0
+      ],
+      "od_change": -0.12662661654512464,
+      "pair_change": -0.16028204509200433,
+      "opportunity_change": 0.06815182925299301,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 334,
+      "block_draw": [
+        2,
+        4,
+        7,
+        1,
+        4,
+        4,
+        7,
+        6
+      ],
+      "od_change": -0.07104104478477913,
+      "pair_change": -0.1100754096864379,
+      "opportunity_change": 0.07818548596841232,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 335,
+      "block_draw": [
+        2,
+        6,
+        3,
+        5,
+        3,
+        2,
+        2,
+        0
+      ],
+      "od_change": -0.08029942164613979,
+      "pair_change": -0.1263310334001195,
+      "opportunity_change": 0.05390622533360334,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 336,
+      "block_draw": [
+        4,
+        4,
+        4,
+        3,
+        2,
+        2,
+        3,
+        0
+      ],
+      "od_change": -0.1438635818596503,
+      "pair_change": -0.18666218765651105,
+      "opportunity_change": 0.05575595475596784,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 337,
+      "block_draw": [
+        1,
+        3,
+        0,
+        0,
+        3,
+        7,
+        0,
+        6
+      ],
+      "od_change": -0.33386948792180116,
+      "pair_change": -0.31882692124116074,
+      "opportunity_change": -0.25033458913038675,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 338,
+      "block_draw": [
+        7,
+        4,
+        5,
+        0,
+        6,
+        1,
+        7,
+        1
+      ],
+      "od_change": -0.21270421971920261,
+      "pair_change": -0.20866328235319953,
+      "opportunity_change": -0.13897346289093082,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 339,
+      "block_draw": [
+        4,
+        0,
+        4,
+        1,
+        4,
+        0,
+        1,
+        5
+      ],
+      "od_change": -0.26605755150529653,
+      "pair_change": -0.25690934257935444,
+      "opportunity_change": -0.12031706312500212,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 340,
+      "block_draw": [
+        5,
+        4,
+        0,
+        3,
+        4,
+        4,
+        3,
+        6
+      ],
+      "od_change": -0.2940808752409665,
+      "pair_change": -0.2953383746540845,
+      "opportunity_change": -0.25395676514156507,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 341,
+      "block_draw": [
+        6,
+        6,
+        3,
+        1,
+        3,
+        1,
+        6,
+        4
+      ],
+      "od_change": -0.2281100972563811,
+      "pair_change": -0.23782879529061457,
+      "opportunity_change": -0.21422889832510195,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 342,
+      "block_draw": [
+        7,
+        4,
+        5,
+        1,
+        1,
+        0,
+        5,
+        7
+      ],
+      "od_change": -0.18417637627963002,
+      "pair_change": -0.18470510922338576,
+      "opportunity_change": -0.08986432216646911,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 343,
+      "block_draw": [
+        4,
+        4,
+        7,
+        4,
+        0,
+        5,
+        3,
+        1
+      ],
+      "od_change": -0.24514139202086938,
+      "pair_change": -0.2453407613720468,
+      "opportunity_change": -0.2379939493517963,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 344,
+      "block_draw": [
+        7,
+        5,
+        1,
+        5,
+        3,
+        7,
+        7,
+        4
+      ],
+      "od_change": -0.10866370419365445,
+      "pair_change": -0.12146243839203734,
+      "opportunity_change": -0.06987864978481739,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 345,
+      "block_draw": [
+        0,
+        5,
+        7,
+        2,
+        0,
+        7,
+        1,
+        1
+      ],
+      "od_change": -0.09947674239541304,
+      "pair_change": -0.14285946877939237,
+      "opportunity_change": 0.11740676640481734,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 346,
+      "block_draw": [
+        3,
+        2,
+        1,
+        3,
+        1,
+        3,
+        2,
+        0
+      ],
+      "od_change": -0.057324171071179486,
+      "pair_change": -0.13189727688646716,
+      "opportunity_change": 0.05233419870271255,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 347,
+      "block_draw": [
+        2,
+        5,
+        2,
+        3,
+        1,
+        2,
+        1,
+        2
+      ],
+      "od_change": -0.010594731383002265,
+      "pair_change": -0.08960080193806508,
+      "opportunity_change": 0.039359258233516214,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 348,
+      "block_draw": [
+        0,
+        6,
+        6,
+        4,
+        6,
+        1,
+        3,
+        1
+      ],
+      "od_change": -0.2682174923601578,
+      "pair_change": -0.26272096159178826,
+      "opportunity_change": -0.2489403991962138,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 349,
+      "block_draw": [
+        4,
+        5,
+        5,
+        7,
+        3,
+        3,
+        4,
+        0
+      ],
+      "od_change": -0.23538842935553683,
+      "pair_change": -0.2346168728249831,
+      "opportunity_change": -0.21366801225314463,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 350,
+      "block_draw": [
+        0,
+        5,
+        6,
+        4,
+        0,
+        0,
+        6,
+        4
+      ],
+      "od_change": -0.32118272968411454,
+      "pair_change": -0.32084628572811524,
+      "opportunity_change": -0.2426821661620101,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 351,
+      "block_draw": [
+        2,
+        0,
+        1,
+        3,
+        3,
+        0,
+        3,
+        7
+      ],
+      "od_change": -0.158041013861683,
+      "pair_change": -0.1825253098379141,
+      "opportunity_change": 0.07659192460313935,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 352,
+      "block_draw": [
+        3,
+        6,
+        2,
+        4,
+        0,
+        6,
+        2,
+        2
+      ],
+      "od_change": -0.0693181805777694,
+      "pair_change": -0.12894566850164194,
+      "opportunity_change": 0.05795647783559543,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 353,
+      "block_draw": [
+        7,
+        5,
+        2,
+        7,
+        5,
+        4,
+        7,
+        3
+      ],
+      "od_change": -0.007276153070985059,
+      "pair_change": -0.013757896335962898,
+      "opportunity_change": 0.14476232025634234,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 354,
+      "block_draw": [
+        1,
+        2,
+        2,
+        3,
+        4,
+        6,
+        7,
+        2
+      ],
+      "od_change": -0.018976383462706026,
+      "pair_change": -0.08531936698987905,
+      "opportunity_change": 0.06451376800636027,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 355,
+      "block_draw": [
+        3,
+        0,
+        0,
+        6,
+        5,
+        0,
+        0,
+        4
+      ],
+      "od_change": -0.3350467032882505,
+      "pair_change": -0.3362032929230221,
+      "opportunity_change": -0.22773655296077866,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 356,
+      "block_draw": [
+        2,
+        4,
+        1,
+        0,
+        3,
+        7,
+        5,
+        5
+      ],
+      "od_change": -0.07002907818096005,
+      "pair_change": -0.10640710355536141,
+      "opportunity_change": 0.11972149407920468,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 357,
+      "block_draw": [
+        3,
+        0,
+        1,
+        7,
+        4,
+        1,
+        7,
+        7
+      ],
+      "od_change": -0.19280343808835654,
+      "pair_change": -0.18725080370746428,
+      "opportunity_change": -0.1502580837698939,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 358,
+      "block_draw": [
+        7,
+        0,
+        4,
+        2,
+        4,
+        1,
+        4,
+        7
+      ],
+      "od_change": -0.09516119222042208,
+      "pair_change": -0.13821106367472497,
+      "opportunity_change": 0.08748074127186045,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 359,
+      "block_draw": [
+        7,
+        7,
+        4,
+        7,
+        0,
+        5,
+        3,
+        5
+      ],
+      "od_change": -0.19391993127257323,
+      "pair_change": -0.19580983940115562,
+      "opportunity_change": -0.11701592882422474,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 360,
+      "block_draw": [
+        4,
+        3,
+        5,
+        6,
+        0,
+        0,
+        3,
+        3
+      ],
+      "od_change": -0.3155259582753187,
+      "pair_change": -0.3104442296730194,
+      "opportunity_change": -0.2477622630367982,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 361,
+      "block_draw": [
+        6,
+        0,
+        7,
+        3,
+        5,
+        5,
+        7,
+        1
+      ],
+      "od_change": -0.2072229688408227,
+      "pair_change": -0.20741507024745753,
+      "opportunity_change": -0.1833494670464444,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 362,
+      "block_draw": [
+        4,
+        0,
+        7,
+        2,
+        0,
+        5,
+        1,
+        0
+      ],
+      "od_change": -0.15905739857286094,
+      "pair_change": -0.19985981494654548,
+      "opportunity_change": 0.08381194501001804,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 363,
+      "block_draw": [
+        2,
+        1,
+        7,
+        6,
+        4,
+        0,
+        2,
+        7
+      ],
+      "od_change": -0.01590862776358226,
+      "pair_change": -0.09163481865430333,
+      "opportunity_change": 0.09723662394566251,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 364,
+      "block_draw": [
+        3,
+        5,
+        6,
+        2,
+        7,
+        2,
+        1,
+        3
+      ],
+      "od_change": -0.02699868749038925,
+      "pair_change": -0.07380683275678347,
+      "opportunity_change": 0.0721632649626468,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 365,
+      "block_draw": [
+        2,
+        2,
+        6,
+        2,
+        3,
+        2,
+        3,
+        7
+      ],
+      "od_change": -0.05428329713104063,
+      "pair_change": -0.10031836013813222,
+      "opportunity_change": 0.024005671495588243,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 366,
+      "block_draw": [
+        1,
+        4,
+        1,
+        1,
+        3,
+        0,
+        1,
+        2
+      ],
+      "od_change": -0.04785449257954566,
+      "pair_change": -0.1013540549385146,
+      "opportunity_change": 0.1281938245774527,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 367,
+      "block_draw": [
+        3,
+        5,
+        7,
+        6,
+        6,
+        7,
+        2,
+        5
+      ],
+      "od_change": -0.045816046848488945,
+      "pair_change": -0.05179663067420121,
+      "opportunity_change": 0.08821422307393526,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 368,
+      "block_draw": [
+        5,
+        1,
+        5,
+        3,
+        4,
+        3,
+        7,
+        6
+      ],
+      "od_change": -0.17749992817532012,
+      "pair_change": -0.1852683340259565,
+      "opportunity_change": -0.17260851082863404,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 369,
+      "block_draw": [
+        4,
+        1,
+        0,
+        2,
+        0,
+        3,
+        3,
+        7
+      ],
+      "od_change": -0.15404303981207756,
+      "pair_change": -0.18395353023914554,
+      "opportunity_change": 0.083749751889299,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 370,
+      "block_draw": [
+        2,
+        5,
+        2,
+        3,
+        2,
+        0,
+        7,
+        2
+      ],
+      "od_change": -0.05931138086256127,
+      "pair_change": -0.10280038372779891,
+      "opportunity_change": 0.07303205806315899,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 371,
+      "block_draw": [
+        0,
+        7,
+        1,
+        5,
+        6,
+        0,
+        0,
+        5
+      ],
+      "od_change": -0.31549481624755327,
+      "pair_change": -0.305740705024336,
+      "opportunity_change": -0.1958104719800302,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 372,
+      "block_draw": [
+        7,
+        4,
+        2,
+        1,
+        4,
+        6,
+        1,
+        4
+      ],
+      "od_change": -0.07838837201321569,
+      "pair_change": -0.12862568153018172,
+      "opportunity_change": 0.0800674663543787,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 373,
+      "block_draw": [
+        5,
+        0,
+        2,
+        0,
+        4,
+        0,
+        6,
+        7
+      ],
+      "od_change": -0.1901515387374444,
+      "pair_change": -0.2254459055858715,
+      "opportunity_change": 0.06687644119060127,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 374,
+      "block_draw": [
+        1,
+        4,
+        2,
+        1,
+        3,
+        4,
+        7,
+        4
+      ],
+      "od_change": -0.07303304976693048,
+      "pair_change": -0.11908736412879134,
+      "opportunity_change": 0.08708338699478882,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 375,
+      "block_draw": [
+        6,
+        7,
+        2,
+        4,
+        6,
+        7,
+        1,
+        6
+      ],
+      "od_change": -0.0502789180237837,
+      "pair_change": -0.08741950361327179,
+      "opportunity_change": 0.058256726433961625,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 376,
+      "block_draw": [
+        1,
+        2,
+        0,
+        0,
+        2,
+        0,
+        4,
+        2
+      ],
+      "od_change": -0.041862173136218095,
+      "pair_change": -0.15273767329084428,
+      "opportunity_change": 0.06583414962984468,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 377,
+      "block_draw": [
+        7,
+        7,
+        2,
+        6,
+        7,
+        1,
+        0,
+        6
+      ],
+      "od_change": -0.07547648269184726,
+      "pair_change": -0.11736730369135241,
+      "opportunity_change": 0.08110131618992966,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 378,
+      "block_draw": [
+        5,
+        2,
+        2,
+        1,
+        1,
+        5,
+        6,
+        3
+      ],
+      "od_change": -0.002238852490614174,
+      "pair_change": -0.07093794878105156,
+      "opportunity_change": 0.08665619242751244,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 379,
+      "block_draw": [
+        2,
+        2,
+        4,
+        0,
+        5,
+        5,
+        3,
+        5
+      ],
+      "od_change": -0.04936072879144815,
+      "pair_change": -0.09729843481710226,
+      "opportunity_change": 0.11609409851356733,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 380,
+      "block_draw": [
+        6,
+        7,
+        6,
+        4,
+        5,
+        2,
+        3,
+        0
+      ],
+      "od_change": -0.12176230753955708,
+      "pair_change": -0.1459552365364099,
+      "opportunity_change": 0.08009178099024489,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 381,
+      "block_draw": [
+        0,
+        1,
+        0,
+        7,
+        3,
+        3,
+        3,
+        6
+      ],
+      "od_change": -0.30880309042154885,
+      "pair_change": -0.29334689225624505,
+      "opportunity_change": -0.23837841311119745,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 382,
+      "block_draw": [
+        1,
+        5,
+        0,
+        0,
+        0,
+        1,
+        3,
+        0
+      ],
+      "od_change": -0.3036627993064229,
+      "pair_change": -0.297045454469548,
+      "opportunity_change": -0.10262346479434792,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 383,
+      "block_draw": [
+        0,
+        1,
+        4,
+        3,
+        2,
+        6,
+        1,
+        7
+      ],
+      "od_change": -0.09383202949075753,
+      "pair_change": -0.13658052740825793,
+      "opportunity_change": 0.09112118602305666,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 384,
+      "block_draw": [
+        0,
+        4,
+        4,
+        7,
+        4,
+        7,
+        3,
+        6
+      ],
+      "od_change": -0.2690585974267581,
+      "pair_change": -0.27049890771094925,
+      "opportunity_change": -0.2361192087952339,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 385,
+      "block_draw": [
+        1,
+        5,
+        4,
+        1,
+        3,
+        2,
+        5,
+        2
+      ],
+      "od_change": 0.003700798139309458,
+      "pair_change": -0.07087866313934052,
+      "opportunity_change": 0.08944967039268048,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 386,
+      "block_draw": [
+        6,
+        0,
+        5,
+        1,
+        0,
+        2,
+        3,
+        5
+      ],
+      "od_change": -0.1427617350409618,
+      "pair_change": -0.17340430386570385,
+      "opportunity_change": 0.0875761676125944,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 387,
+      "block_draw": [
+        7,
+        0,
+        3,
+        5,
+        7,
+        2,
+        2,
+        7
+      ],
+      "od_change": -0.010353941950492773,
+      "pair_change": -0.06371261016323063,
+      "opportunity_change": 0.13183788528737583,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 388,
+      "block_draw": [
+        6,
+        0,
+        6,
+        6,
+        7,
+        2,
+        7,
+        2
+      ],
+      "od_change": -0.051198541378864926,
+      "pair_change": -0.10281160698773543,
+      "opportunity_change": 0.06674104998557573,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 389,
+      "block_draw": [
+        2,
+        6,
+        0,
+        4,
+        3,
+        0,
+        6,
+        7
+      ],
+      "od_change": -0.17676955271218375,
+      "pair_change": -0.20576525319802647,
+      "opportunity_change": 0.06856738862736839,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 390,
+      "block_draw": [
+        7,
+        1,
+        0,
+        2,
+        3,
+        7,
+        7,
+        2
+      ],
+      "od_change": 0.00631799923594456,
+      "pair_change": -0.06838078264599014,
+      "opportunity_change": 0.11701094099164722,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 391,
+      "block_draw": [
+        7,
+        1,
+        6,
+        2,
+        3,
+        4,
+        1,
+        5
+      ],
+      "od_change": -0.039786361482640586,
+      "pair_change": -0.08273217446343774,
+      "opportunity_change": 0.09792172113676142,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 392,
+      "block_draw": [
+        7,
+        7,
+        4,
+        1,
+        1,
+        7,
+        3,
+        2
+      ],
+      "od_change": 0.00904030463771699,
+      "pair_change": -0.033282784171607765,
+      "opportunity_change": 0.12657491380205707,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 393,
+      "block_draw": [
+        7,
+        4,
+        7,
+        0,
+        7,
+        3,
+        1,
+        0
+      ],
+      "od_change": -0.26807902178552756,
+      "pair_change": -0.25855757630008624,
+      "opportunity_change": -0.2231500760618471,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 394,
+      "block_draw": [
+        7,
+        4,
+        4,
+        4,
+        6,
+        1,
+        6,
+        0
+      ],
+      "od_change": -0.29133615155357995,
+      "pair_change": -0.2837902273534501,
+      "opportunity_change": -0.265578664292479,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 395,
+      "block_draw": [
+        2,
+        6,
+        0,
+        6,
+        7,
+        7,
+        4,
+        0
+      ],
+      "od_change": -0.16224363189045699,
+      "pair_change": -0.19354099814238487,
+      "opportunity_change": 0.06313811912141137,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 396,
+      "block_draw": [
+        5,
+        4,
+        1,
+        5,
+        0,
+        5,
+        3,
+        4
+      ],
+      "od_change": -0.2258985320943736,
+      "pair_change": -0.23666894109555262,
+      "opportunity_change": -0.18051853020529118,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 397,
+      "block_draw": [
+        7,
+        6,
+        3,
+        2,
+        6,
+        0,
+        7,
+        0
+      ],
+      "od_change": -0.16008277983579133,
+      "pair_change": -0.18488455862980976,
+      "opportunity_change": 0.07460651081342279,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 398,
+      "block_draw": [
+        3,
+        0,
+        2,
+        5,
+        5,
+        3,
+        4,
+        6
+      ],
+      "od_change": -0.13464650217755536,
+      "pair_change": -0.15167369134610922,
+      "opportunity_change": 0.08892568540932738,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 399,
+      "block_draw": [
+        1,
+        5,
+        3,
+        0,
+        7,
+        1,
+        2,
+        2
+      ],
+      "od_change": -0.0010773351096087236,
+      "pair_change": -0.0866729461454487,
+      "opportunity_change": 0.09718149433672396,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 400,
+      "block_draw": [
+        0,
+        6,
+        7,
+        7,
+        5,
+        1,
+        7,
+        5
+      ],
+      "od_change": -0.20621923771865114,
+      "pair_change": -0.21105977890446187,
+      "opportunity_change": -0.1412255014371696,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 401,
+      "block_draw": [
+        5,
+        6,
+        6,
+        4,
+        6,
+        1,
+        4,
+        1
+      ],
+      "od_change": -0.2252335753784167,
+      "pair_change": -0.23387519802221007,
+      "opportunity_change": -0.23343889621582048,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 402,
+      "block_draw": [
+        5,
+        1,
+        7,
+        2,
+        4,
+        0,
+        6,
+        0
+      ],
+      "od_change": -0.1394445963055222,
+      "pair_change": -0.1781085120681986,
+      "opportunity_change": 0.07965844925065718,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 403,
+      "block_draw": [
+        6,
+        7,
+        5,
+        6,
+        5,
+        5,
+        7,
+        2
+      ],
+      "od_change": -0.04582368964396766,
+      "pair_change": -0.05976096536867962,
+      "opportunity_change": 0.0863727715291808,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 404,
+      "block_draw": [
+        3,
+        7,
+        7,
+        4,
+        5,
+        3,
+        6,
+        6
+      ],
+      "od_change": -0.1820934881742573,
+      "pair_change": -0.19296256288694907,
+      "opportunity_change": -0.15299136748051456,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 405,
+      "block_draw": [
+        1,
+        5,
+        3,
+        2,
+        6,
+        5,
+        6,
+        4
+      ],
+      "od_change": -0.07797443933671944,
+      "pair_change": -0.10939612587209611,
+      "opportunity_change": 0.07666485662755473,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 406,
+      "block_draw": [
+        0,
+        6,
+        4,
+        1,
+        6,
+        5,
+        5,
+        4
+      ],
+      "od_change": -0.25512889729874444,
+      "pair_change": -0.26240539917070616,
+      "opportunity_change": -0.2193586883927527,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 407,
+      "block_draw": [
+        4,
+        4,
+        7,
+        0,
+        3,
+        0,
+        2,
+        6
+      ],
+      "od_change": -0.1788976994077296,
+      "pair_change": -0.20903101068374766,
+      "opportunity_change": 0.07485594409563512,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 408,
+      "block_draw": [
+        6,
+        2,
+        5,
+        5,
+        2,
+        0,
+        2,
+        2
+      ],
+      "od_change": -0.050197858327699296,
+      "pair_change": -0.09890522325713859,
+      "opportunity_change": 0.08187912280357518,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 409,
+      "block_draw": [
+        4,
+        1,
+        0,
+        1,
+        3,
+        4,
+        1,
+        2
+      ],
+      "od_change": -0.08512598706015706,
+      "pair_change": -0.13732665786714404,
+      "opportunity_change": 0.10227957403168636,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 410,
+      "block_draw": [
+        1,
+        5,
+        0,
+        2,
+        3,
+        5,
+        4,
+        0
+      ],
+      "od_change": -0.12821235907176032,
+      "pair_change": -0.1633424562634994,
+      "opportunity_change": 0.0938849728096039,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 411,
+      "block_draw": [
+        1,
+        7,
+        6,
+        6,
+        4,
+        5,
+        6,
+        0
+      ],
+      "od_change": -0.25833253561169944,
+      "pair_change": -0.2599901718759579,
+      "opportunity_change": -0.2581224222390113,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 412,
+      "block_draw": [
+        1,
+        2,
+        6,
+        2,
+        7,
+        5,
+        1,
+        2
+      ],
+      "od_change": 0.03483327919412205,
+      "pair_change": -0.05722528461575676,
+      "opportunity_change": 0.08723671943084427,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 413,
+      "block_draw": [
+        6,
+        1,
+        7,
+        1,
+        7,
+        3,
+        2,
+        0
+      ],
+      "od_change": -0.06766539625517387,
+      "pair_change": -0.10874654929392337,
+      "opportunity_change": 0.09925981542164725,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 414,
+      "block_draw": [
+        6,
+        7,
+        4,
+        5,
+        4,
+        6,
+        0,
+        2
+      ],
+      "od_change": -0.12662661654503005,
+      "pair_change": -0.1602820450920043,
+      "opportunity_change": 0.06815182925298952,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 415,
+      "block_draw": [
+        6,
+        1,
+        1,
+        4,
+        2,
+        6,
+        3,
+        4
+      ],
+      "od_change": -0.09711871802520988,
+      "pair_change": -0.14369378607868527,
+      "opportunity_change": 0.0661401437958036,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 416,
+      "block_draw": [
+        1,
+        7,
+        1,
+        3,
+        1,
+        7,
+        0,
+        6
+      ],
+      "od_change": -0.20162131874025357,
+      "pair_change": -0.19009282795288218,
+      "opportunity_change": -0.12424052012444053,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 417,
+      "block_draw": [
+        6,
+        2,
+        7,
+        1,
+        2,
+        0,
+        2,
+        6
+      ],
+      "od_change": -0.013980122520114158,
+      "pair_change": -0.0977855839261661,
+      "opportunity_change": 0.07795275936990054,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 418,
+      "block_draw": [
+        0,
+        6,
+        3,
+        3,
+        0,
+        0,
+        6,
+        6
+      ],
+      "od_change": -0.34868598120322924,
+      "pair_change": -0.3566869214779284,
+      "opportunity_change": -0.25178904971171073,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 419,
+      "block_draw": [
+        4,
+        1,
+        5,
+        5,
+        2,
+        3,
+        2,
+        5
+      ],
+      "od_change": -0.010646299080714017,
+      "pair_change": -0.06339906238114132,
+      "opportunity_change": 0.1083305659755448,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 420,
+      "block_draw": [
+        3,
+        4,
+        6,
+        3,
+        2,
+        6,
+        4,
+        7
+      ],
+      "od_change": -0.13348031694200402,
+      "pair_change": -0.14836489060292363,
+      "opportunity_change": 0.05579837868285997,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 421,
+      "block_draw": [
+        5,
+        7,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3
+      ],
+      "od_change": -0.1545567984739432,
+      "pair_change": -0.15895690030899406,
+      "opportunity_change": -0.1437091521778857,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 422,
+      "block_draw": [
+        6,
+        0,
+        7,
+        4,
+        6,
+        0,
+        2,
+        5
+      ],
+      "od_change": -0.16396490663550134,
+      "pair_change": -0.19736207981484102,
+      "opportunity_change": 0.062658386100933,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 423,
+      "block_draw": [
+        4,
+        0,
+        0,
+        5,
+        6,
+        4,
+        3,
+        3
+      ],
+      "od_change": -0.3059769707886628,
+      "pair_change": -0.3054963980629888,
+      "opportunity_change": -0.2550616115369481,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 424,
+      "block_draw": [
+        2,
+        4,
+        7,
+        5,
+        0,
+        5,
+        7,
+        3
+      ],
+      "od_change": -0.07119104420373268,
+      "pair_change": -0.09131957306499779,
+      "opportunity_change": 0.133655019915756,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 425,
+      "block_draw": [
+        7,
+        5,
+        0,
+        4,
+        5,
+        4,
+        5,
+        7
+      ],
+      "od_change": -0.21650261574225982,
+      "pair_change": -0.2263716251139088,
+      "opportunity_change": -0.1072412933814233,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 426,
+      "block_draw": [
+        0,
+        0,
+        4,
+        6,
+        6,
+        4,
+        4,
+        7
+      ],
+      "od_change": -0.3268696719327817,
+      "pair_change": -0.32129622580007416,
+      "opportunity_change": -0.2606113433804398,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 427,
+      "block_draw": [
+        6,
+        6,
+        7,
+        5,
+        2,
+        6,
+        1,
+        1
+      ],
+      "od_change": -0.047526383412656914,
+      "pair_change": -0.09030166990802267,
+      "opportunity_change": 0.06303224372964861,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 428,
+      "block_draw": [
+        6,
+        5,
+        6,
+        0,
+        6,
+        5,
+        5,
+        3
+      ],
+      "od_change": -0.2394595035467162,
+      "pair_change": -0.2532744559661597,
+      "opportunity_change": -0.18269109084249313,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 429,
+      "block_draw": [
+        2,
+        4,
+        6,
+        3,
+        1,
+        1,
+        3,
+        3
+      ],
+      "od_change": -0.09814270949980675,
+      "pair_change": -0.14118835362860307,
+      "opportunity_change": 0.05908499577391277,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 430,
+      "block_draw": [
+        0,
+        0,
+        3,
+        4,
+        1,
+        4,
+        2,
+        3
+      ],
+      "od_change": -0.17487480637390784,
+      "pair_change": -0.21072960929984913,
+      "opportunity_change": 0.07102592236345229,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 431,
+      "block_draw": [
+        5,
+        7,
+        0,
+        0,
+        4,
+        2,
+        4,
+        0
+      ],
+      "od_change": -0.17396318466457128,
+      "pair_change": -0.2140543237716178,
+      "opportunity_change": 0.07102455238908822,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 432,
+      "block_draw": [
+        2,
+        1,
+        3,
+        6,
+        5,
+        4,
+        1,
+        7
+      ],
+      "od_change": -0.039786361482636146,
+      "pair_change": -0.0827321744634377,
+      "opportunity_change": 0.09792172113675793,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 433,
+      "block_draw": [
+        0,
+        3,
+        2,
+        0,
+        3,
+        1,
+        2,
+        6
+      ],
+      "od_change": -0.09619555698556714,
+      "pair_change": -0.16187247746455882,
+      "opportunity_change": 0.0640755876757948,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 434,
+      "block_draw": [
+        0,
+        7,
+        4,
+        2,
+        2,
+        7,
+        1,
+        4
+      ],
+      "od_change": -0.014624356449672637,
+      "pair_change": -0.09365411649817103,
+      "opportunity_change": 0.09971073096167271,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 435,
+      "block_draw": [
+        1,
+        0,
+        1,
+        5,
+        4,
+        4,
+        3,
+        6
+      ],
+      "od_change": -0.24442243893598192,
+      "pair_change": -0.23813071857845733,
+      "opportunity_change": -0.1938090320422009,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 436,
+      "block_draw": [
+        3,
+        5,
+        7,
+        2,
+        0,
+        2,
+        3,
+        7
+      ],
+      "od_change": -0.0443727950436259,
+      "pair_change": -0.08680641071991524,
+      "opportunity_change": 0.10533695052156139,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 437,
+      "block_draw": [
+        1,
+        0,
+        0,
+        2,
+        7,
+        7,
+        2,
+        1
+      ],
+      "od_change": -0.02334295354585425,
+      "pair_change": -0.11379883558285508,
+      "opportunity_change": 0.09603003054199571,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 438,
+      "block_draw": [
+        2,
+        7,
+        7,
+        6,
+        3,
+        2,
+        7,
+        0
+      ],
+      "od_change": -0.026859891500108146,
+      "pair_change": -0.0782000985902322,
+      "opportunity_change": 0.10660081226261242,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 439,
+      "block_draw": [
+        4,
+        6,
+        2,
+        5,
+        1,
+        0,
+        0,
+        5
+      ],
+      "od_change": -0.13694407395705155,
+      "pair_change": -0.17877627916594385,
+      "opportunity_change": 0.08195011092498589,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 440,
+      "block_draw": [
+        3,
+        5,
+        0,
+        6,
+        0,
+        3,
+        1,
+        4
+      ],
+      "od_change": -0.2954149493969944,
+      "pair_change": -0.2847195858877733,
+      "opportunity_change": -0.23734176595166784,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 441,
+      "block_draw": [
+        5,
+        1,
+        0,
+        3,
+        6,
+        7,
+        4,
+        0
+      ],
+      "od_change": -0.284721043494806,
+      "pair_change": -0.2754028866082038,
+      "opportunity_change": -0.2313139931003373,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 442,
+      "block_draw": [
+        2,
+        4,
+        1,
+        2,
+        0,
+        2,
+        0,
+        7
+      ],
+      "od_change": -0.021844761955564396,
+      "pair_change": -0.12445515154408855,
+      "opportunity_change": 0.08574976669006712,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 443,
+      "block_draw": [
+        7,
+        3,
+        5,
+        1,
+        4,
+        1,
+        0,
+        7
+      ],
+      "od_change": -0.19032139496794276,
+      "pair_change": -0.184434187151721,
+      "opportunity_change": -0.12499349343271249,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 444,
+      "block_draw": [
+        3,
+        2,
+        1,
+        6,
+        1,
+        7,
+        0,
+        0
+      ],
+      "od_change": -0.13508569166634232,
+      "pair_change": -0.16826503828057027,
+      "opportunity_change": 0.08550144204605992,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 445,
+      "block_draw": [
+        7,
+        5,
+        6,
+        5,
+        5,
+        0,
+        4,
+        3
+      ],
+      "od_change": -0.22023523514954801,
+      "pair_change": -0.229186580125239,
+      "opportunity_change": -0.18564767849083186,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 446,
+      "block_draw": [
+        0,
+        0,
+        0,
+        7,
+        4,
+        1,
+        6,
+        7
+      ],
+      "od_change": -0.32448653136269345,
+      "pair_change": -0.31248843396557513,
+      "opportunity_change": -0.2281335282709609,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 447,
+      "block_draw": [
+        7,
+        6,
+        6,
+        6,
+        2,
+        6,
+        3,
+        7
+      ],
+      "od_change": -0.06822467674966037,
+      "pair_change": -0.08135425151109164,
+      "opportunity_change": 0.042888817496218284,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 448,
+      "block_draw": [
+        6,
+        0,
+        6,
+        6,
+        0,
+        3,
+        1,
+        3
+      ],
+      "od_change": -0.31553833875125514,
+      "pair_change": -0.3143925051035272,
+      "opportunity_change": -0.25396739078089736,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 449,
+      "block_draw": [
+        1,
+        3,
+        1,
+        2,
+        5,
+        4,
+        3,
+        7
+      ],
+      "od_change": -0.039395112646291475,
+      "pair_change": -0.08037457571547654,
+      "opportunity_change": 0.10028132497042636,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 450,
+      "block_draw": [
+        1,
+        1,
+        6,
+        2,
+        1,
+        2,
+        1,
+        3
+      ],
+      "od_change": 0.021635943152042314,
+      "pair_change": -0.07116574604813063,
+      "opportunity_change": 0.07550611257759984,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 451,
+      "block_draw": [
+        5,
+        1,
+        6,
+        7,
+        6,
+        3,
+        4,
+        1
+      ],
+      "od_change": -0.1860137710824723,
+      "pair_change": -0.19274832168370493,
+      "opportunity_change": -0.18075254063351837,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 452,
+      "block_draw": [
+        2,
+        4,
+        0,
+        5,
+        5,
+        0,
+        2,
+        7
+      ],
+      "od_change": -0.059455568888627575,
+      "pair_change": -0.12845148499664838,
+      "opportunity_change": 0.11328693956049907,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 453,
+      "block_draw": [
+        7,
+        0,
+        6,
+        4,
+        1,
+        2,
+        3,
+        1
+      ],
+      "od_change": -0.0938320294907653,
+      "pair_change": -0.13658052740825793,
+      "opportunity_change": 0.09112118602305316,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 454,
+      "block_draw": [
+        5,
+        0,
+        3,
+        2,
+        7,
+        0,
+        3,
+        2
+      ],
+      "od_change": -0.0970424601459301,
+      "pair_change": -0.14647797044683666,
+      "opportunity_change": 0.09070302349466658,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 455,
+      "block_draw": [
+        4,
+        4,
+        3,
+        2,
+        4,
+        5,
+        5,
+        7
+      ],
+      "od_change": -0.09111676938199209,
+      "pair_change": -0.10502453503023146,
+      "opportunity_change": 0.0930449558127846,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 456,
+      "block_draw": [
+        7,
+        7,
+        6,
+        0,
+        5,
+        7,
+        0,
+        3
+      ],
+      "od_change": -0.2825736196647257,
+      "pair_change": -0.2803809137488745,
+      "opportunity_change": -0.2310546522662965,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 457,
+      "block_draw": [
+        6,
+        0,
+        1,
+        5,
+        1,
+        0,
+        0,
+        2
+      ],
+      "od_change": -0.1674715700868652,
+      "pair_change": -0.20823341320367286,
+      "opportunity_change": 0.0835690727337367,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 458,
+      "block_draw": [
+        5,
+        2,
+        2,
+        0,
+        1,
+        2,
+        6,
+        3
+      ],
+      "od_change": -0.03350837792256178,
+      "pair_change": -0.11008083745605138,
+      "opportunity_change": 0.06904754449664591,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 459,
+      "block_draw": [
+        0,
+        7,
+        1,
+        0,
+        4,
+        2,
+        2,
+        4
+      ],
+      "od_change": -0.06187405508076105,
+      "pair_change": -0.1471146934010081,
+      "opportunity_change": 0.08243988439996969,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 460,
+      "block_draw": [
+        3,
+        6,
+        6,
+        2,
+        7,
+        1,
+        5,
+        2
+      ],
+      "od_change": -0.015522845451273581,
+      "pair_change": -0.06530161213223135,
+      "opportunity_change": 0.07367118936428568,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 461,
+      "block_draw": [
+        6,
+        6,
+        1,
+        2,
+        5,
+        2,
+        5,
+        4
+      ],
+      "od_change": -0.018403181866017304,
+      "pair_change": -0.07724885017736074,
+      "opportunity_change": 0.08137134604669449,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 462,
+      "block_draw": [
+        6,
+        6,
+        6,
+        2,
+        2,
+        4,
+        4,
+        4
+      ],
+      "od_change": -0.09401203110868184,
+      "pair_change": -0.13932655302572863,
+      "opportunity_change": 0.0377774344041967,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 463,
+      "block_draw": [
+        5,
+        3,
+        6,
+        3,
+        5,
+        4,
+        6,
+        4
+      ],
+      "od_change": -0.2312650411429763,
+      "pair_change": -0.24887737839362553,
+      "opportunity_change": -0.20063865402903858,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 464,
+      "block_draw": [
+        2,
+        4,
+        5,
+        4,
+        3,
+        0,
+        7,
+        2
+      ],
+      "od_change": -0.06322030112678267,
+      "pair_change": -0.1142086103720239,
+      "opportunity_change": 0.0953993628835817,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 465,
+      "block_draw": [
+        3,
+        0,
+        1,
+        5,
+        0,
+        2,
+        0,
+        1
+      ],
+      "od_change": -0.15087096513692222,
+      "pair_change": -0.18617600160874903,
+      "opportunity_change": 0.0807675380873778,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 466,
+      "block_draw": [
+        6,
+        4,
+        2,
+        3,
+        3,
+        1,
+        1,
+        6
+      ],
+      "od_change": -0.09015084098669557,
+      "pair_change": -0.1340323027005725,
+      "opportunity_change": 0.06244670328035015,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 467,
+      "block_draw": [
+        6,
+        2,
+        4,
+        2,
+        4,
+        5,
+        2,
+        3
+      ],
+      "od_change": -0.06635472209855886,
+      "pair_change": -0.1088090934153171,
+      "opportunity_change": 0.04872179210339317,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 468,
+      "block_draw": [
+        0,
+        1,
+        7,
+        7,
+        3,
+        0,
+        7,
+        5
+      ],
+      "od_change": -0.2676877668490538,
+      "pair_change": -0.2543295748233606,
+      "opportunity_change": -0.20602230254693765,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 469,
+      "block_draw": [
+        2,
+        2,
+        3,
+        3,
+        7,
+        3,
+        5,
+        5
+      ],
+      "od_change": -0.061589207575507565,
+      "pair_change": -0.07659722058730095,
+      "opportunity_change": 0.06898312841703858,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 470,
+      "block_draw": [
+        0,
+        4,
+        2,
+        7,
+        2,
+        3,
+        0,
+        4
+      ],
+      "od_change": -0.10072267355218845,
+      "pair_change": -0.16413017055062687,
+      "opportunity_change": 0.08516467337654304,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 471,
+      "block_draw": [
+        5,
+        6,
+        5,
+        6,
+        1,
+        6,
+        2,
+        3
+      ],
+      "od_change": -0.07540132579204217,
+      "pair_change": -0.10082988328719278,
+      "opportunity_change": 0.06236325449019273,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 472,
+      "block_draw": [
+        4,
+        3,
+        1,
+        2,
+        2,
+        1,
+        4,
+        1
+      ],
+      "od_change": -0.005969623500343024,
+      "pair_change": -0.0975837752105244,
+      "opportunity_change": 0.06782962232550799,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 473,
+      "block_draw": [
+        1,
+        5,
+        1,
+        0,
+        2,
+        6,
+        7,
+        4
+      ],
+      "od_change": -0.07431787178804972,
+      "pair_change": -0.1232728203171146,
+      "opportunity_change": 0.09929173582073558,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 474,
+      "block_draw": [
+        7,
+        3,
+        6,
+        5,
+        5,
+        1,
+        7,
+        7
+      ],
+      "od_change": -0.11277955693313979,
+      "pair_change": -0.1269343480052447,
+      "opportunity_change": -0.07681245668534109,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 475,
+      "block_draw": [
+        1,
+        1,
+        6,
+        0,
+        1,
+        1,
+        2,
+        5
+      ],
+      "od_change": -0.05006091376101196,
+      "pair_change": -0.10556492749149761,
+      "opportunity_change": 0.14446856428632138,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 476,
+      "block_draw": [
+        4,
+        3,
+        7,
+        3,
+        7,
+        6,
+        5,
+        6
+      ],
+      "od_change": -0.18209348817425974,
+      "pair_change": -0.19296256288694918,
+      "opportunity_change": -0.1529913674805206,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 477,
+      "block_draw": [
+        0,
+        3,
+        2,
+        2,
+        1,
+        6,
+        5,
+        5
+      ],
+      "od_change": -0.04317013416228588,
+      "pair_change": -0.10669268123444536,
+      "opportunity_change": 0.09235894112798937,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 478,
+      "block_draw": [
+        3,
+        1,
+        7,
+        7,
+        3,
+        7,
+        2,
+        6
+      ],
+      "od_change": -0.014035346425092632,
+      "pair_change": -0.04292212645170505,
+      "opportunity_change": 0.10223084002074254,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 479,
+      "block_draw": [
+        5,
+        3,
+        0,
+        7,
+        1,
+        3,
+        7,
+        3
+      ],
+      "od_change": -0.21579493874173128,
+      "pair_change": -0.2016893765700174,
+      "opportunity_change": -0.20040587007887595,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 480,
+      "block_draw": [
+        1,
+        7,
+        2,
+        4,
+        2,
+        6,
+        3,
+        4
+      ],
+      "od_change": -0.0419201146620114,
+      "pair_change": -0.10066046447786735,
+      "opportunity_change": 0.07225513904279696,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 481,
+      "block_draw": [
+        3,
+        1,
+        7,
+        4,
+        1,
+        3,
+        1,
+        5
+      ],
+      "od_change": -0.1368528847397783,
+      "pair_change": -0.1363381866773122,
+      "opportunity_change": -0.10537364921047299,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 482,
+      "block_draw": [
+        5,
+        4,
+        5,
+        0,
+        5,
+        6,
+        3,
+        0
+      ],
+      "od_change": -0.27269453530211685,
+      "pair_change": -0.27727639500719853,
+      "opportunity_change": -0.2224547313710712,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 483,
+      "block_draw": [
+        3,
+        0,
+        5,
+        3,
+        3,
+        0,
+        0,
+        3
+      ],
+      "od_change": -0.33880394972609906,
+      "pair_change": -0.3264154495986138,
+      "opportunity_change": -0.25802041568417544,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 484,
+      "block_draw": [
+        5,
+        1,
+        5,
+        7,
+        4,
+        1,
+        1,
+        5
+      ],
+      "od_change": -0.10623735698222392,
+      "pair_change": -0.12392216394076444,
+      "opportunity_change": -0.015973964945625307,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 485,
+      "block_draw": [
+        1,
+        5,
+        4,
+        0,
+        5,
+        1,
+        7,
+        6
+      ],
+      "od_change": -0.2118653403303048,
+      "pair_change": -0.2113462146878013,
+      "opportunity_change": -0.12616229157001824,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 486,
+      "block_draw": [
+        0,
+        3,
+        5,
+        0,
+        0,
+        5,
+        7,
+        5
+      ],
+      "od_change": -0.3073832756392707,
+      "pair_change": -0.29974758524831135,
+      "opportunity_change": -0.18564160855651313,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 487,
+      "block_draw": [
+        5,
+        4,
+        6,
+        6,
+        3,
+        6,
+        1,
+        1
+      ],
+      "od_change": -0.21236737602293232,
+      "pair_change": -0.2208558068714625,
+      "opportunity_change": -0.2153810497150569,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 488,
+      "block_draw": [
+        4,
+        1,
+        5,
+        3,
+        2,
+        4,
+        1,
+        1
+      ],
+      "od_change": -0.03846917814982698,
+      "pair_change": -0.09363525652947698,
+      "opportunity_change": 0.1030070590828378,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 489,
+      "block_draw": [
+        1,
+        5,
+        5,
+        3,
+        0,
+        7,
+        4,
+        4
+      ],
+      "od_change": -0.2190214441283933,
+      "pair_change": -0.2229153660197477,
+      "opportunity_change": -0.19425368938441717,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 490,
+      "block_draw": [
+        3,
+        6,
+        3,
+        3,
+        4,
+        5,
+        4,
+        7
+      ],
+      "od_change": -0.23437744418755946,
+      "pair_change": -0.23817824212271135,
+      "opportunity_change": -0.21370666753000295,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 491,
+      "block_draw": [
+        7,
+        6,
+        1,
+        2,
+        5,
+        7,
+        6,
+        7
+      ],
+      "od_change": -0.00776399761605906,
+      "pair_change": -0.04352529974812779,
+      "opportunity_change": 0.0911110428412259,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 492,
+      "block_draw": [
+        5,
+        5,
+        0,
+        2,
+        5,
+        2,
+        3,
+        1
+      ],
+      "od_change": -0.025767389278280817,
+      "pair_change": -0.09070244368169728,
+      "opportunity_change": 0.11599592002869152,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 493,
+      "block_draw": [
+        0,
+        4,
+        0,
+        1,
+        1,
+        6,
+        0,
+        5
+      ],
+      "od_change": -0.29145946306494364,
+      "pair_change": -0.28278169824794114,
+      "opportunity_change": -0.12764966454976479,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 494,
+      "block_draw": [
+        2,
+        5,
+        7,
+        5,
+        2,
+        6,
+        6,
+        4
+      ],
+      "od_change": -0.026931016888737114,
+      "pair_change": -0.059819673514813994,
+      "opportunity_change": 0.0849210091808224,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 495,
+      "block_draw": [
+        7,
+        0,
+        5,
+        4,
+        6,
+        3,
+        7,
+        1
+      ],
+      "od_change": -0.22292113459625207,
+      "pair_change": -0.2221975332686514,
+      "opportunity_change": -0.19831980977895958,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 496,
+      "block_draw": [
+        7,
+        5,
+        5,
+        2,
+        3,
+        6,
+        0,
+        4
+      ],
+      "od_change": -0.10317440818913948,
+      "pair_change": -0.12445453129363568,
+      "opportunity_change": 0.10670642754254522,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 497,
+      "block_draw": [
+        1,
+        0,
+        5,
+        2,
+        1,
+        2,
+        1,
+        3
+      ],
+      "od_change": 0.005601666499578162,
+      "pair_change": -0.09160573008450165,
+      "opportunity_change": 0.08095337409793835,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 498,
+      "block_draw": [
+        4,
+        0,
+        5,
+        3,
+        6,
+        7,
+        6,
+        1
+      ],
+      "od_change": -0.2510575731195295,
+      "pair_change": -0.2504956606866512,
+      "opportunity_change": -0.22749935530273502,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 499,
+      "block_draw": [
+        3,
+        6,
+        7,
+        1,
+        3,
+        7,
+        6,
+        6
+      ],
+      "od_change": -0.1919795444556387,
+      "pair_change": -0.2018234827703256,
+      "opportunity_change": -0.16032562909817738,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    },
+    {
+      "attempt": 500,
+      "block_draw": [
+        0,
+        0,
+        7,
+        3,
+        1,
+        5,
+        3,
+        1
+      ],
+      "od_change": -0.2598067113969169,
+      "pair_change": -0.23663517605132686,
+      "opportunity_change": -0.1631396102812943,
+      "pair_separated_cells": 0,
+      "pair_margin_pruning_rounds": 0
+    }
+  ],
+  "failures": [],
+  "attempts": 500,
+  "elapsed_seconds": 386.1238194964826,
+  "peak_rss_kib": 284076,
+  "summaries": {
+    "od_change": {
+      "mean": -0.134018357922358,
+      "std": 0.09829867853648101,
+      "percentile_2_5_50_97_5": [
+        -0.3163629377188618,
+        -0.12097275202984736,
+        0.00911842211642774
+      ]
+    },
+    "pair_change": {
+      "mean": -0.1642376955692392,
+      "std": 0.07598075939053173,
+      "percentile_2_5_50_97_5": [
+        -0.30955432890751416,
+        -0.15756548309586932,
+        -0.043035754146615826
+      ]
+    },
+    "opportunity_change": {
+      "mean": -0.014094100083599403,
+      "std": 0.1351154908337713,
+      "percentile_2_5_50_97_5": [
+        -0.25506161153694823,
+        0.06584168410774394,
+        0.12551801736454904
+      ]
+    }
+  },
+  "completed_utc": "2026-12-30T07:30:49.971762+00:00"
+}

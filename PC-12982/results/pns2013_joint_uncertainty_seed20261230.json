@@ -1,0 +1,157 @@
+{
+  "inputs_sha256": {
+    "results/pns2013_capitals.csv": "3d9e9e405007764d1e2021fc40d2416ee0b85b40b04ac2eaf24605a5f1f8e565",
+    ".cache/pns_clean_20261230/joint/joint_results.json": "ecda2c2bacbfa0f2c2067551c5592e9142e1cd9a0fcb9e12373705f7aef80789",
+    "results/pns2013_design_covariance.csv": "5e4acafa6d3309e65fc7a83f9fdf6c8966cd647f633c209f86c6dfde526c44e1",
+    ".cache/pns_clean_20261230/estimates/results.json": "816c3c32f2ef7ea56f4ad0dffdfcb83debb95d24a600181d2503f57d5ab2cf8d"
+  },
+  "configuration": {
+    "cities": 26,
+    "rng": "NumPy Generator PCG64",
+    "seed": 20261230,
+    "draws": 1000000,
+    "batch_size": 2048,
+    "bootstrap_unit": "paired city mean and city log-population/log-area",
+    "federal_district_excluded": true
+  },
+  "point": {
+    "mean": 5.045312296606445,
+    "beta": 0.6095358012191909,
+    "transform": 2.5610542608577536,
+    "difference": 2.4842580357486916
+  },
+  "fixed_city_survey_design": {
+    "variance": 0.0032639364927504154,
+    "se": 0.057130871626034335,
+    "df": 2526,
+    "ci95": [
+      2.37222990570734,
+      2.596286165790043
+    ],
+    "survey_covariance_with_beta": 0.0,
+    "interpretation": "Condition on the 26 cities and treat 2013 population and 2019 area as fixed"
+  },
+  "paired_city_influence": {
+    "mean_se": 0.15874751795210995,
+    "beta_se": 0.0642558438879237,
+    "mean_beta_covariance": 0.003478416242405876,
+    "mean_beta_correlation": 0.34100596425233004,
+    "transform_derivative": 6.5589989270576545,
+    "difference_se": 0.3964774913407701,
+    "difference_ci95_normal": [
+      1.7071764320399911,
+      3.2613396394573924
+    ],
+    "difference_se_if_zero_city_covariance": 0.45036014248984174,
+    "variance_identity_error": 0.0,
+    "meaning": "First-order empirical-city bootstrap influence, no finite-sample multiplier"
+  },
+  "paired_city_bootstrap": {
+    "mean_quantiles": {
+      "0.005": 4.663209318748029,
+      "0.025": 4.748963374703533,
+      "0.5": 5.040335027875891,
+      "0.975": 5.370785362522487,
+      "0.995": 5.482247574416062
+    },
+    "beta_quantiles": {
+      "0.005": 0.38092367587191334,
+      "0.025": 0.44273013320681165,
+      "0.5": 0.6075957584058278,
+      "0.975": 0.7329423287825161,
+      "0.995": 0.7758065960125794
+    },
+    "transform_quantiles": {
+      "0.005": 1.6152655132558622,
+      "0.025": 1.794461580003364,
+      "0.5": 2.548391736020741,
+      "0.975": 3.7444943394445964,
+      "0.995": 4.46025973010965
+    },
+    "difference_quantiles": {
+      "0.005": 0.7502336849008036,
+      "0.025": 1.4026552024687107,
+      "0.5": 2.4811684221678485,
+      "0.975": 3.226279703481666,
+      "0.995": 3.4089382855637895
+    },
+    "mean_se": 0.15879927665352248,
+    "beta_se": 0.07227455864735673,
+    "transform_se": 0.5326740547556944,
+    "difference_se": 0.5028630809419998,
+    "mean_beta_covariance": 0.0038431462790543963,
+    "mean_beta_correlation": 0.3348520383048556,
+    "mean_transform_covariance": 0.028043790350537272,
+    "difference_variance_decomposition_error": 3.3306690738754696e-16,
+    "beta_min": 0.0761985706245012,
+    "beta_max": 1.0163586127602775,
+    "beta_at_or_above_one_count": 1,
+    "beta_at_or_above_one_share": 1e-06,
+    "absolute_distance_from_beta_one_counts": {
+      "0.1": 39,
+      "0.05": 5,
+      "0.02": 2,
+      "0.01": 1,
+      "0.005": 0,
+      "0.001": 0
+    },
+    "maximum_absolute_transform": 152.70982182000108,
+    "zero_crossing_one_sided_95pct_upper_bound": null,
+    "degenerate_log_population_samples": 0,
+    "exact_beta_one_samples": 0
+  },
+  "leave_one_out": {
+    "minimum_beta": {
+      "state": "32",
+      "city": "Vitória - ES",
+      "beta": 0.5745361918930494,
+      "difference": 2.592562073213539
+    },
+    "maximum_beta": {
+      "state": "17",
+      "city": "Palmas - TO",
+      "beta": 0.6377036475987943,
+      "difference": 2.25038489651799
+    },
+    "minimum_difference": {
+      "state": "17",
+      "city": "Palmas - TO",
+      "beta": 0.6377036475987943,
+      "difference": 2.25038489651799
+    },
+    "maximum_difference": {
+      "state": "35",
+      "city": "São Paulo - SP",
+      "beta": 0.5746875125248537,
+      "difference": 2.687049813408053
+    }
+  },
+  "pole_support": {
+    "distinct_population_pairs": 325,
+    "pairs_with_beta_above_one": 68,
+    "two_city_multiset_witness": {
+      "cities": [
+        "Fortaleza - CE",
+        "Rio de Janeiro - RJ"
+      ],
+      "copies_of_each": 13,
+      "beta": 1.0018665756394616,
+      "mean": 4.786511781904748,
+      "transform": -535.7404108672796,
+      "difference": 540.5269226491844,
+      "exact_probability_of_this_two_city_multiset": 1.6894733548450685e-30,
+      "pair_vs_refit_absolute_beta_difference": 2.220446049250313e-16
+    },
+    "probability_all_draws_are_the_same_city": 4.223439727128414e-36,
+    "interpretation": "Pair counts are not bootstrap-event probabilities; witness probability is exact for the specified multiset"
+  },
+  "validation": {
+    "max_city_mean_difference_from_joint_result": 9.769962616701378e-15,
+    "mean_difference_from_joint_result": 8.881784197001252e-16,
+    "survey_se_difference_from_joint_result": 0.0,
+    "beta_difference_from_saved_area_fit": 1.1102230246251565e-16,
+    "maximum_influence_finite_difference_error": 1.1500791985419312e-10,
+    "maximum_scalar_bootstrap_replication_error": 2.6645352591003757e-15,
+    "max_absolute_cross_city_survey_covariance": 0.0
+  }
+}

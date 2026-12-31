@@ -1,0 +1,100 @@
+{
+  "input_sha256": {
+    "pns_archive": "623137c58238293f065a51dc96c490656ce8fcbcfaa777abacc5aa5b94cfb913",
+    "dictionary": "d01f8b68f012d89b43dc3318461411982d39997be10bc3b762128592eddc3f99",
+    "sas_layout": "052fa915d6df7d7a304acb964b33a4438839a99bc84a5e1e7e02dafd5f75fe9e",
+    "paired_table": "3a9ee6b5165937c76b50042b5e7bf8668950465c05c978d2e6cdc970e5cb73e7",
+    "pns_table": "3d9e9e405007764d1e2021fc40d2416ee0b85b40b04ac2eaf24605a5f1f8e565",
+    "design_table": "04ff9152924ec698a4b19835bce0a4e5baf7a49d5eebd58f47bedec58908dfe8",
+    "covariance": "5e4acafa6d3309e65fc7a83f9fdf6c8966cd647f633c209f86c6dfde526c44e1",
+    "paired_results": "1ae76a25852c0c5042877da43d089a2f9824884a2bf32d82352d30c5cefbebd1",
+    "linkage": "274225b68c63f75a6fac78dba567d95f947cce85fbf8f053d2d185312d0ad93b",
+    "phone_paper_text": "7edb050b9a308dc93d5afdeb91d374dd6edf5011bb01d8be59bc604873b71057",
+    "phone_archive": "98172632e431385c72f1cd2612bc6c5310083354e84a1576a45a1de64d50d9a9",
+    "population": "fabc449c11d2dfa26eb44ecf278b5ebcb25a9b16a6ee5e0dd9e237b268d0e52f",
+    "urban_area": "0ab948c793ca5e52c580a9b53000e23db3e12798d63a3130454895c7ba92fea2"
+  },
+  "sample": {
+    "record_counts": {
+      "capital_records": 93959,
+      "selected_adult_records": 27454,
+      "completed_adult_records": 25206,
+      "M014_zero": 3133,
+      "M015_zero": 8425,
+      "both_zero": 1761,
+      "M014_98": 2,
+      "M015_98": 1,
+      "either_98": 2
+    },
+    "selected_adult_household_type_by_interview_status": {
+      "01|1": 25206,
+      "01|3": 1203,
+      "01|2": 1045
+    },
+    "informant_codes_among_complete": {
+      " ": 24999,
+      "2": 89,
+      "1": 97,
+      "3": 21
+    },
+    "census_situation_codes_among_complete": {
+      "1": 24506,
+      "2": 700
+    },
+    "invalid_or_missing": {},
+    "observed_maxima": {
+      "M014": 98,
+      "M015": 98
+    },
+    "maximum_absolute_city_count_error": 0,
+    "maximum_absolute_city_total_mean_error": 0.0,
+    "maximum_absolute_component_mean_error": 0.0,
+    "equal_city_mean": 5.045312296606445,
+    "pooled_weighted_mean_26_capitals": 5.09306646627798
+  },
+  "matches": {
+    "n_cities": 26,
+    "unique_states": 26,
+    "federal_district_excluded": true,
+    "population_2013_area_2019_phone_k_and_users_match_original_inputs": true
+  },
+  "fits": {
+    "pns": {
+      "slope": -0.07877715987271222,
+      "hc3_se": 0.1525576999480537,
+      "hc3_t95": [
+        -0.394366806898278,
+        0.23681248715285358
+      ]
+    },
+    "phone": {
+      "slope": -0.08736042110772199,
+      "hc3_se": 0.044492631732170745,
+      "hc3_t95": [
+        -0.1794004423480487,
+        0.004679600132604725
+      ]
+    },
+    "difference": {
+      "slope": 0.008583261235009874,
+      "hc3_se": 0.13186458936320594,
+      "hc3_t95": [
+        -0.2641994250959678,
+        0.2813659475659875
+      ]
+    }
+  },
+  "delta": {
+    "design_se": 0.03707386957019827,
+    "normal_95": [
+      -0.06408018789011419,
+      0.08124671036013395
+    ]
+  },
+  "bootstrap": {
+    "draws": 0,
+    "seed": 20261230,
+    "singular": 0,
+    "difference_percentile_95": null
+  }
+}

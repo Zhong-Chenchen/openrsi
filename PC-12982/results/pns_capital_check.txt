@@ -1,0 +1,13 @@
+Exploratory capital-domain comparison; area 2019, population and survey 2013
+Survey outcomes are discussion partners and lack a same-city or contact-window restriction.
+26 capitals excluding Federal District
+  n: 26 discussion mean range: 3.709552397 7.604663383 city mean: 5.045312297
+  beta area~population: 0.609535801 city HC3 95%: [0.454310512, 0.764761090]
+  transformed 1/(1-beta): 2.561054261 inverted interval: [+1.832544006, +4.250997424]
+  beta leave-one-out min/max: 0.574536192 0.637703648
+27 including Federal District
+  n: 27 discussion mean range: 3.709552397 7.604663383 city mean: 5.076259048
+  beta area~population: 0.636862288 city HC3 95%: [0.488143659, 0.785580917]
+  transformed 1/(1-beta): 2.753776230 inverted interval: [+1.953673168, +4.663763999]
+  beta leave-one-out min/max: 0.602566744 0.665667313
+No random draws; seed = none.

@@ -1,0 +1,125 @@
+Workbook keys matched=100, different positions=79
+V=I, X=V^0.15 formula, W numeric at cent precision for all rows
+Cascavel region=Northeast lat=-24.958 lon=-53.461
+belem W=6.92
+sao paulo W=9.6
+Phone baseline n=100, totals N=77020827 U=13914703 W=510.38
+Reference for W~N is the indirect 0.19. GDP vintage in Table 1 is unspecified.
+log(y) ~ 1 + log(x)     slope        OLS se     reported   difference
+GDP2010~N             1.123083283  0.078552405      1.12 +0.003083283
+GDP2017~N             1.090789293  0.066691995      1.12 -0.029210707
+U~N                   1.289092077  0.029409417      1.29 -0.000907923
+(U/N)~N               0.289092077  0.029409417      0.35 -0.060907923
+antennas~N            1.108634964  0.058193218      1.11 -0.001365036
+antennas~U            0.836193044  0.044552915      0.84 -0.003806956
+W~U                   0.153954118  0.008141397      0.15 +0.003954118
+UW~U                  1.153954118  0.008141397      1.15 +0.003954118
+UW~N                  1.492976106  0.033204801      1.49 +0.002976106
+W~N                   0.203884029  0.010677035      0.19 +0.013884029
+(trips/U)~U           0.188313805  0.036125606      0.19 -0.001686195
+trips~U               1.188313805  0.036125606      1.19 -0.001686195
+Equation (7) mapped per-capita exponent 0.198461034
+Mapped trips total exponent 1.242753834
+Mapped antenna/user exponent 0.860012240
+n2010.json v93 2010: 5565 numeric, 0 missing
+est.json v9324 2013: 5570 numeric, 1 missing
+est.json v9324 2019: 5570 numeric, 1 missing
+est.json v9324 2020: 5570 numeric, 1 missing
+est.json v9324 2021: 5570 numeric, 1 missing
+n2022.json v93 2022: 5570 numeric, 0 missing
+a2019.json v12749 2019: 5570 numeric, 0 missing
+a2019.json v12747 2019: 5570 numeric, 0 missing
+a2019.json v12748 2019: 5570 numeric, 0 missing
+Area baseline candidates: year threshold n slope OLS_se slope_minus_0.80
+2010 100000 283 0.753137589 0.029436681 -0.046862411
+2010 300000  79 0.757810667 0.062679660 -0.042189333
+2013 100000 298 0.759828558 0.028042227 -0.040171442
+2013 300000  85 0.747435939 0.060246481 -0.052564061
+2019 100000 324 0.771327279 0.026612403 -0.028672721
+2019 300000  91 0.747259538 0.056808508 -0.052740462
+2020 100000 326 0.772099024 0.026475624 -0.027900976
+2020 300000  95 0.730677238 0.055541527 -0.069322762
+2021 100000 326 0.773475200 0.026433030 -0.026524800
+2021 300000  95 0.733490634 0.055387794 -0.066509366
+2022 100000 319 0.795145100 0.025695471 -0.004854900
+2022 300000  93 0.777525342 0.056304913 -0.022474658
+Conflict 2303501 Cascavel - CE workbook=286142
+  2303501 Cascavel - CE N2010=66142 A2019=25.81
+  4104808 Cascavel - PR N2010=286205 A2019=91.24
+Within top 100 N2010: 95
+Below top 100: [('Palmas - TO', 111), ('Camaçari - BA', 103), ('Sumaré - SP', 104), ('Taboão da Serra - SP', 102)]
+Missing top 100: [('Cascavel - PR', 86), ('Governador Valadares - MG', 91), ('Volta Redonda - RJ', 96), ('Foz do Iguaçu - PR', 97), ('Juazeiro do Norte - CE', 100)]
+A - dense - sparse km2: [(-0.01, 15), (0.0, 70), (0.01, 14)]
+Paired results, natural logs, t intervals at 95%
+W arithmetic=5.106666667 geometric=5.032471060 median=4.930000000 min/max=3.54/9.60
+W weighted by N=6.428797916 by U=7.080531564
+Ratios U/N min/max=0.079751857/0.304894781
+Sampled directed edges per resident, max allowing W rounding=2.760822243
+primary                   -0.041350958 HC3 0.016253114 [-0.073613133,-0.009088782] CR1 0.020848710 [-0.084206094,+0.001504179]
+  QR intercept=-1.272820285 logN=0.233936489 logA=-0.041350958 FWL abs diff < 1e-11
+  n=99 df=96 states=27 singleton_states=12
+  HC3 p=0.012548727 CR1 p=0.057979459
+  delete-city min/max=-0.046579912/-0.036738065
+  delete-state min/max=-0.081534971/-0.035842420
+If W rounded to .01, fixed A: slope in [-0.043407050,-0.039294972]
+If A and W rounded to .01, conservative |change| <= 0.002559898, slope in [-0.043910856,-0.038791059]
+logN holding logA         +0.233936489 HC3 0.016140754 [+0.201897346,+0.265975632] CR1 0.018087666 [+0.196756758,+0.271116220]
+sum slopes: density test  +0.192585531 HC3 0.009861350 [+0.173010906,+0.212160157] CR1 0.006731355 [+0.178749032,+0.206422030]
+log(U/N) outcome          +0.064085033 HC3 0.053448086 [-0.042008579,+0.170178646] CR1 0.052815823 [-0.044479445,+0.172649512]
+uniform sampling model    -0.105436311 HC3 0.051543251 [-0.207748855,-0.003123768] CR1 0.045212148 [-0.198371212,-0.012501411]
+dense area                -0.044629343 HC3 0.018739977 [-0.081827903,-0.007430782] CR1 0.023488026 [-0.092909671,+0.003650985]
+administrative area       -0.014820779 HC3 0.004454965 [-0.023663814,-0.005977743] CR1 0.004906123 [-0.024905459,-0.004736098]
+A~N2010                   +0.704944042 HC3 0.048797095 [+0.608095317,+0.801792767] CR1 0.063732729 [+0.573939541,+0.835948544]
+  transform=3.389187620 positive-branch HC3 endpoints=2.551640854/5.045224564
+  beta + 1/mean(W) - 1 = -0.099233504 linearized joint HC3 se=0.048293470
+W~A given N2013           -0.044453633 HC3 0.016793137 [-0.077787746,-0.011119520] CR1 0.022041777 [-0.089761154,+0.000853888]
+A~N2013                   +0.715538880 HC3 0.048639218 [+0.619003495,+0.812074264] CR1 0.062737625 [+0.586579845,+0.844497914]
+  transform=3.515418903 positive-branch HC3 endpoints=2.624695996/5.321250935
+  beta + 1/mean(W) - 1 = -0.088638666 linearized joint HC3 se=0.048238916
+W~A given N2019           -0.049870810 HC3 0.017639623 [-0.084885184,-0.014856435] CR1 0.023903534 [-0.099005228,-0.000736391]
+A~N2019                   +0.734523659 HC3 0.047310495 [+0.640625422,+0.828421895] CR1 0.061114710 [+0.608900572,+0.860146745]
+  transform=3.766814001 positive-branch HC3 endpoints=2.782611966/5.828249466
+  beta + 1/mean(W) - 1 = -0.069653887 linearized joint HC3 se=0.047121265
+W~A given N2020           -0.050588163 HC3 0.017825185 [-0.085970877,-0.015205450] CR1 0.024169631 [-0.100269551,-0.000906775]
+A~N2020                   +0.737377219 HC3 0.047224113 [+0.643650427,+0.831104012] CR1 0.060860639 [+0.612276384,+0.862478054]
+  transform=3.807742793 positive-branch HC3 endpoints=2.806233194/5.920803748
+  beta + 1/mean(W) - 1 = -0.066800326 linearized joint HC3 se=0.047066405
+W~A given N2021           -0.051185698 HC3 0.017995218 [-0.086905923,-0.015465472] CR1 0.024383305 [-0.101306299,-0.001065096]
+A~N2021                   +0.739930562 HC3 0.047151680 [+0.646347529,+0.833513596] CR1 0.060653384 [+0.615255747,+0.864605378]
+  transform=3.845126937 positive-branch HC3 endpoints=2.827634706/6.006496468
+  beta + 1/mean(W) - 1 = -0.064246983 linearized joint HC3 se=0.047020926
+W~A given N2022           -0.057357610 HC3 0.019641546 [-0.096345771,-0.018369450] CR1 0.026403817 [-0.111631433,-0.003083788]
+A~N2022                   +0.773142716 HC3 0.047982859 [+0.677910024,+0.868375408] CR1 0.057229041 [+0.655506738,+0.890778694]
+  transform=4.408057709 positive-branch HC3 endpoints=3.104722514/7.597364469
+  beta + 1/mean(W) - 1 = -0.031034830 linearized joint HC3 se=0.048172003
+Hypothetical directed-graph completions, calculated from compatible integer counts
+  compatible edge-count width min/max=198/31250  observed midpoint max residual=0.000022294958
+  min N=228332 log-density midpoint=8.619512692 rounding error bound=0.0000014625
+  exponent=-0.1 target range=4.556076424/5.487177490 realized area slope=+0.100000010
+  Hamiltonian completion spare edges min=782074
+  exponent=+0.0 target range=5.000000000/5.000000000 realized area slope=-0.000000000
+  Hamiltonian completion spare edges min=808416
+  exponent=+0.1 target range=4.556076424/5.487177490 realized area slope=-0.100000014
+  Hamiltonian completion spare edges min=707054
+Sharp aggregate edge-count partial identification
+  levels: free directed graph; strongly connected graph; calibrated random-edge model
+  N2010 free slope=[-13.599630520,+13.620732724] mean-degree range=[0.281924496,10385649.064]
+  N2010 strong slope=[-12.674931119,+12.679089765] mean-degree range=[1.202176598,10385649.064]
+  N2010 calibration alpha[0,1] slope endpoints=[-0.105436311,-0.041350958] alpha0=-0.041350958 alpha1=-0.105436311
+  N2010 continuous W-rounding fixed-area slope=[-0.043407050,-0.039294972]
+  N2013 free slope=[-13.923397293,+13.922789110] mean-degree range=[0.270895466,10995743.549]
+  N2013 strong slope=[-12.936148979,+12.933080275] mean-degree range=[1.194267346,10995743.549]
+  N2013 calibration alpha[0,1] slope endpoints=[-0.089195313,-0.044453633] alpha0=-0.044453633 alpha1=-0.089195313
+  N2013 continuous W-rounding fixed-area slope=[-0.046541412,-0.042365968]
+  N2019 free slope=[-14.450724273,+14.409499909] mean-degree range=[0.249895603,11454897.670]
+  N2019 strong slope=[-13.374499750,+13.358012478] mean-degree range=[1.179207709,11454897.670]
+  N2019 calibration alpha[0,1] slope endpoints=[-0.058119934,-0.049870810] alpha0=-0.049870810 alpha1=-0.058119934
+  N2019 continuous W-rounding fixed-area slope=[-0.052020822,-0.047720918]
+  N2022 free slope=[-14.977894263,+14.881735352] mean-degree range=[0.237314965,10599187.445]
+  N2022 strong slope=[-13.863519623,+13.827404338] mean-degree range=[1.170185752,10599187.445]
+  N2022 calibration alpha[0,1] slope endpoints=[-0.057357610,-0.016022866] alpha0=-0.057357610 alpha1=-0.016022866
+  N2022 continuous W-rounding fixed-area slope=[-0.059598746,-0.055116606]
+CE area, workbook N       -0.043511074 HC3 0.015696808 [-0.074664892,-0.012357256] CR1 0.020748617 [-0.086160467,-0.000861681]
+PR area, workbook N       -0.039376334 HC3 0.016268220 [-0.071664248,-0.007088420] CR1 0.020417373 [-0.081344846,+0.002592177]
+CE area and N             -0.038733644 HC3 0.016659592 [-0.071798323,-0.005668965] CR1 0.023005400 [-0.086021922,+0.008554634]
+PR area and N             -0.039378278 HC3 0.016268079 [-0.071665913,-0.007090644] CR1 0.020417880 [-0.081347832,+0.002591275]

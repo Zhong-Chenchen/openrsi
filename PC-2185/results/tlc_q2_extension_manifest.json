@@ -1,0 +1,70 @@
+{
+  "files": [
+    {
+      "year": 2023,
+      "month": 5,
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-05.parquet",
+      "path": ".cache/yellow_tripdata_2023-05.parquet",
+      "bytes": 58654627,
+      "sha256": "9bd7d1c557bb9d0413619ba296b4828b884852a70bd07f2230b83f080d9a8591",
+      "rows": 3513649,
+      "checked_utc": "2026-12-30T06:40:03+00:00",
+      "ledger": ".cache/tlc_ranges/yellow_tripdata_2023-05/requests.jsonl"
+    },
+    {
+      "year": 2024,
+      "month": 5,
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-05.parquet",
+      "path": ".cache/yellow_tripdata_2024-05.parquet",
+      "bytes": 62553128,
+      "sha256": "1974230be2b5a3ea92e47b5eb77f32dbf1de896d81ad8df4ab6faba52749ad23",
+      "rows": 3723833,
+      "checked_utc": "2026-12-30T06:40:18+00:00",
+      "ledger": ".cache/tlc_ranges/yellow_tripdata_2024-05/requests.jsonl"
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-05.parquet",
+      "path": ".cache/yellow_tripdata_2025-05.parquet",
+      "bytes": 77837865,
+      "sha256": "7ef46bcd0fceee7f8c0bb38a532be05bceefabb512d4bb0b32a7727dd862b15c",
+      "rows": 4591845,
+      "checked_utc": "2026-12-30T06:41:05+00:00",
+      "ledger": ".cache/tlc_ranges/yellow_tripdata_2025-05/requests.jsonl"
+    },
+    {
+      "year": 2023,
+      "month": 6,
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-06.parquet",
+      "path": ".cache/yellow_tripdata_2023-06.parquet",
+      "bytes": 54999465,
+      "sha256": "3e60e29b5df45683948b68acbfb503aa459d14162c610622585c6580fdbfc73a",
+      "rows": 3307234,
+      "checked_utc": "2026-12-30T06:41:30+00:00",
+      "ledger": ".cache/tlc_ranges/yellow_tripdata_2023-06/requests.jsonl"
+    },
+    {
+      "year": 2024,
+      "month": 6,
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-06.parquet",
+      "path": ".cache/yellow_tripdata_2024-06.parquet",
+      "bytes": 59859922,
+      "sha256": "677cf14c8347f745b583f012fbdba072334c6c4efa17bfd6a64369f2ba30329c",
+      "rows": 3539193,
+      "checked_utc": "2026-12-30T06:41:42+00:00",
+      "ledger": ".cache/tlc_ranges/yellow_tripdata_2024-06/requests.jsonl"
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-06.parquet",
+      "path": ".cache/yellow_tripdata_2025-06.parquet",
+      "bytes": 73542954,
+      "sha256": "1bea7f5b09c744414451fa7fef09fbc5a393ffb1621c859be6ba0df23a14e1b6",
+      "rows": 4322960,
+      "checked_utc": "2026-12-30T06:41:58+00:00",
+      "ledger": ".cache/tlc_ranges/yellow_tripdata_2025-06/requests.jsonl"
+    }
+  ]
+}

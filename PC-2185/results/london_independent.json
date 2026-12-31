@@ -1,0 +1,3124 @@
+{
+  "expected_sha256": {
+    "2001.csv": "2e91abd3680ff84beac88d74c4a1d4a61ab65628de9652bb5212f9af6dd257f6",
+    "2011.xlsx": "09c3ccf3ecfcb151261a6f232320589a61f5b5c0f9928912263b4da3d2c9f70e",
+    "london.json": "860354d4f305dec3269913e6ff62c9d11fc76d23673d6fcf1bf8fca5b4aa873c"
+  },
+  "zones": [
+    "Barking and Dagenham",
+    "Barnet",
+    "Bexley",
+    "Brent",
+    "Bromley",
+    "Camden",
+    "Croydon",
+    "Ealing",
+    "Enfield",
+    "Greenwich",
+    "Hackney",
+    "Hammersmith and Fulham",
+    "Haringey",
+    "Harrow",
+    "Havering",
+    "Hillingdon",
+    "Hounslow",
+    "Islington",
+    "Kensington and Chelsea",
+    "Kingston upon Thames",
+    "Lambeth",
+    "Lewisham",
+    "Merton",
+    "Newham",
+    "Redbridge",
+    "Richmond upon Thames",
+    "Southwark",
+    "Sutton",
+    "Tower Hamlets",
+    "Waltham Forest",
+    "Wandsworth",
+    "Westminster,City of London"
+  ],
+  "count_totals_including_diagonal": [
+    2796999,
+    2926149
+  ],
+  "distance_min_km": 2.0947206098408033,
+  "distance_max_km": 46.17395285366962,
+  "blocks": [
+    [
+      "Hounslow",
+      "Richmond upon Thames",
+      "Kingston upon Thames",
+      "Hammersmith and Fulham"
+    ],
+    [
+      "Merton",
+      "Wandsworth",
+      "Sutton",
+      "Lambeth"
+    ],
+    [
+      "Hillingdon",
+      "Harrow",
+      "Ealing",
+      "Brent"
+    ],
+    [
+      "Barnet",
+      "Kensington and Chelsea",
+      "Camden",
+      "Westminster,City of London"
+    ],
+    [
+      "Croydon",
+      "Southwark",
+      "Tower Hamlets",
+      "Lewisham"
+    ],
+    [
+      "Newham",
+      "Bromley",
+      "Greenwich",
+      "Bexley"
+    ],
+    [
+      "Islington",
+      "Haringey",
+      "Enfield",
+      "Hackney"
+    ],
+    [
+      "Waltham Forest",
+      "Redbridge",
+      "Barking and Dagenham",
+      "Havering"
+    ]
+  ],
+  "bands": [
+    {
+      "band_km": [
+        2,
+        50
+      ],
+      "directed_cells": 992,
+      "positive_cells_by_year": [
+        992,
+        992
+      ],
+      "counts_by_year": [
+        1790290,
+        2086834
+      ],
+      "full": {
+        "values": [
+          2.023451572424077,
+          1.8903271101163976,
+          -0.1331244623076795,
+          -0.0944162530763362
+        ],
+        "max_normalized_gradient": 5.6821797848441546e-14,
+        "optimizer_success": [
+          true,
+          true,
+          true
+        ]
+      },
+      "node_deletions": [
+        {
+          "values": [
+            1.9865373872362044,
+            1.8559070815426,
+            -0.13063030569360445,
+            -0.09277499372751319
+          ],
+          "max_normalized_gradient": 3.751460389672978e-15,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            1.9998104291870822,
+            1.8681014071732207,
+            -0.13170902201386148,
+            -0.0923330601040056
+          ],
+          "max_normalized_gradient": 2.6153633304414294e-15,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            1.994210984292727,
+            1.8603444790085455,
+            -0.13386650528418143,
+            -0.09628981229555686
+          ],
+          "max_normalized_gradient": 5.4546210471971e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.00704174660514,
+            1.8732477841275783,
+            -0.1337939624775617,
+            -0.0932470798213296
+          ],
+          "max_normalized_gradient": 3.848073523184828e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            1.9926675147150117,
+            1.8585438751331296,
+            -0.13412363958188211,
+            -0.09739324424569065
+          ],
+          "max_normalized_gradient": 5.541263239168855e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.1021341871817927,
+            1.9635532891533816,
+            -0.13858089802841111,
+            -0.09840613406273811
+          ],
+          "max_normalized_gradient": 7.140356521082934e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0020052759424996,
+            1.863690465386485,
+            -0.13831481055601458,
+            -0.097223384104584
+          ],
+          "max_normalized_gradient": 7.988022568569199e-15,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0094611902931634,
+            1.8691243562567463,
+            -0.14033683403641706,
+            -0.09994632761803939
+          ],
+          "max_normalized_gradient": 9.719071517681811e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            1.988515970864677,
+            1.8577778873153274,
+            -0.13073808354934946,
+            -0.09266878873337789
+          ],
+          "max_normalized_gradient": 1.5562376363595754e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            1.999658174740153,
+            1.867210643203404,
+            -0.13244753153674904,
+            -0.09477116527051728
+          ],
+          "max_normalized_gradient": 4.489689407304223e-15,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0522182664698683,
+            1.9189541711517766,
+            -0.1332640953180917,
+            -0.09607635592426174
+          ],
+          "max_normalized_gradient": 6.065303178237908e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.082355056745913,
+            1.946260134553053,
+            -0.13609492219286,
+            -0.0934021170047321
+          ],
+          "max_normalized_gradient": 1.660975758457682e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0074402021270474,
+            1.8733405212165106,
+            -0.1340996809105368,
+            -0.09464107097941657
+          ],
+          "max_normalized_gradient": 1.4423528336422628e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            1.9913257654828849,
+            1.8609335163864007,
+            -0.13039224909648417,
+            -0.09202423308566259
+          ],
+          "max_normalized_gradient": 5.1338591713196226e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            1.9929821854192706,
+            1.8586084976397286,
+            -0.13437368777954206,
+            -0.0972627680854376
+          ],
+          "max_normalized_gradient": 6.227289842021368e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            1.9757260914505852,
+            1.8440400741137228,
+            -0.13168601733686236,
+            -0.09538178248072847
+          ],
+          "max_normalized_gradient": 9.199124617421441e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0127481256308006,
+            1.8779642622184034,
+            -0.13478386341239723,
+            -0.09275774107812536
+          ],
+          "max_normalized_gradient": 1.8440460466232643e-15,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0803847267321145,
+            1.9433523703993731,
+            -0.13703235633274136,
+            -0.10029267059304872
+          ],
+          "max_normalized_gradient": 4.3551557317584664e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.1100017020842827,
+            1.9635357033268959,
+            -0.14646599875738686,
+            -0.10236862824023162
+          ],
+          "max_normalized_gradient": 1.1195941277197124e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.006680571408892,
+            1.8747158521234446,
+            -0.1319647192854474,
+            -0.09315929230581124
+          ],
+          "max_normalized_gradient": 6.00644458929641e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.068939752907737,
+            1.929686345179586,
+            -0.13925340772815087,
+            -0.09786204741100966
+          ],
+          "max_normalized_gradient": 3.5704478293857734e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0094586452669545,
+            1.8795096526356991,
+            -0.12994899263125537,
+            -0.08950499913691796
+          ],
+          "max_normalized_gradient": 5.826199499824854e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0015494091679495,
+            1.8675541045651183,
+            -0.13399530460283127,
+            -0.09450785719254293
+          ],
+          "max_normalized_gradient": 9.912313457933813e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.02936969832534,
+            1.9082636316070911,
+            -0.12110606671824908,
+            -0.08242387574792114
+          ],
+          "max_normalized_gradient": 1.858016027589947e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            1.98445274825297,
+            1.854780312131008,
+            -0.1296724361219619,
+            -0.09112671805556828
+          ],
+          "max_normalized_gradient": 1.1800748154749964e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.024775489074059,
+            1.894178524516491,
+            -0.13059696455756797,
+            -0.09041755471381936
+          ],
+          "max_normalized_gradient": 2.698669233909315e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.087290504447672,
+            1.9581919172583973,
+            -0.1290985871892747,
+            -0.09139413717541987
+          ],
+          "max_normalized_gradient": 3.66935281008374e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            1.9892027040476017,
+            1.856608317689326,
+            -0.1325943863582757,
+            -0.09478688803678759
+          ],
+          "max_normalized_gradient": 5.502444762594594e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.083441333603103,
+            1.9705437126301781,
+            -0.11289762097292488,
+            -0.08618741530348818
+          ],
+          "max_normalized_gradient": 1.9840765838890983e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0173602034626024,
+            1.884770059274388,
+            -0.13259014418821446,
+            -0.09069108923545514
+          ],
+          "max_normalized_gradient": 2.7908241132120815e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.031987581582756,
+            1.895641492418596,
+            -0.13634608916416013,
+            -0.09625296175507832
+          ],
+          "max_normalized_gradient": 4.013223127844389e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.083480860933188,
+            1.944078672436873,
+            -0.13940218849631503,
+            -0.11391434062982206
+          ],
+          "max_normalized_gradient": 1.937655261270523e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "block_deletions": [
+        {
+          "values": [
+            2.0482627724946547,
+            1.9162069200499123,
+            -0.13205585244474238,
+            -0.08725217020585277
+          ],
+          "max_normalized_gradient": 1.6032020377617484e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0134013111756937,
+            1.8719720602049141,
+            -0.14142925097077952,
+            -0.10037533592317723
+          ],
+          "max_normalized_gradient": 3.2179312160187874e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            1.91369469015417,
+            1.7836441473231093,
+            -0.13005054283106077,
+            -0.09312732937422435
+          ],
+          "max_normalized_gradient": 7.360792551212905e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2558648326219206,
+            2.098579528457475,
+            -0.15728530416444553,
+            -0.12253616890466475
+          ],
+          "max_normalized_gradient": 8.059611213967238e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.1124809567003706,
+            2.0077034666334277,
+            -0.10477749006694292,
+            -0.07730162961632259
+          ],
+          "max_normalized_gradient": 3.770735065729348e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            1.959085205118645,
+            1.8384537954388092,
+            -0.12063140967983577,
+            -0.08558226499881258
+          ],
+          "max_normalized_gradient": 9.589997923999178e-15,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0656431997259035,
+            1.9294054335042286,
+            -0.13623776622167494,
+            -0.09905076560284204
+          ],
+          "max_normalized_gradient": 7.320007550769749e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            1.9294086339146512,
+            1.8032556827177715,
+            -0.12615295119687975,
+            -0.08646859686673061
+          ],
+          "max_normalized_gradient": 4.124226599692265e-15,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "node_jackknife_se": [
+        0.21857436967578597,
+        0.2148185311248333,
+        0.03158890064626806,
+        0.02914506653537392
+      ],
+      "block_jackknife_se": [
+        0.2774158308252802,
+        0.2634649247320879,
+        0.03797033860359173,
+        0.0341543722655213
+      ]
+    },
+    {
+      "band_km": [
+        5,
+        35
+      ],
+      "directed_cells": 934,
+      "positive_cells_by_year": [
+        934,
+        934
+      ],
+      "counts_by_year": [
+        1573083,
+        1836934
+      ],
+      "full": {
+        "values": [
+          2.290271202860936,
+          2.1427568546903095,
+          -0.1475143481706267,
+          -0.10513026478888088
+        ],
+        "max_normalized_gradient": 8.645467577674734e-14,
+        "optimizer_success": [
+          true,
+          true,
+          true
+        ]
+      },
+      "node_deletions": [
+        {
+          "values": [
+            2.2611454840959357,
+            2.1151752212539896,
+            -0.14597026284194614,
+            -0.1033896618012684
+          ],
+          "max_normalized_gradient": 6.55234744950449e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.264973736408893,
+            2.1190798809844993,
+            -0.1458938554243936,
+            -0.10284286874607827
+          ],
+          "max_normalized_gradient": 2.873882866850648e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2582586281921873,
+            2.1101895612263175,
+            -0.14806906696586974,
+            -0.10776779204872926
+          ],
+          "max_normalized_gradient": 8.528071323445723e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.277480530747046,
+            2.131170542719429,
+            -0.14630998802761708,
+            -0.10378741543436926
+          ],
+          "max_normalized_gradient": 1.8170804795478183e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2607197312996297,
+            2.10946260284834,
+            -0.1512571284512898,
+            -0.10856152094801946
+          ],
+          "max_normalized_gradient": 5.873701869612241e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3394679419894486,
+            2.1850050577952445,
+            -0.15446288419420418,
+            -0.10827651668598018
+          ],
+          "max_normalized_gradient": 1.1866516859951435e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2778990577119074,
+            2.11887365844291,
+            -0.15902539926899717,
+            -0.10990117635566767
+          ],
+          "max_normalized_gradient": 1.1244495459638931e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2976704679507827,
+            2.140066881599665,
+            -0.15760358635111782,
+            -0.11303848132921646
+          ],
+          "max_normalized_gradient": 3.048706782667206e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2488545977652197,
+            2.1040563324107917,
+            -0.14479826535442797,
+            -0.10212571756963569
+          ],
+          "max_normalized_gradient": 1.1289937049540862e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.268388985048527,
+            2.1233653896305635,
+            -0.1450235954179635,
+            -0.10405368901997533
+          ],
+          "max_normalized_gradient": 6.873224556048326e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.315340223571299,
+            2.1626156596825865,
+            -0.1527245638887127,
+            -0.1113780042928764
+          ],
+          "max_normalized_gradient": 1.8511982438813056e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3332665100859757,
+            2.1880538078171314,
+            -0.1452127022688443,
+            -0.10213415806586584
+          ],
+          "max_normalized_gradient": 5.996982641392571e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2791215365817807,
+            2.1314029765931055,
+            -0.14771855998867522,
+            -0.10521778506129528
+          ],
+          "max_normalized_gradient": 3.0307155455744784e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2634512503510327,
+            2.1188296520184706,
+            -0.14462159833256205,
+            -0.10177320596686028
+          ],
+          "max_normalized_gradient": 1.619637382068228e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2701675481005434,
+            2.118975001614876,
+            -0.15119254648566738,
+            -0.10975103978697841
+          ],
+          "max_normalized_gradient": 1.3181506861813317e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2482662159344917,
+            2.1005657526408945,
+            -0.1477004632935972,
+            -0.10688318279284581
+          ],
+          "max_normalized_gradient": 1.027930991869077e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2804823642080243,
+            2.133176814188599,
+            -0.14730555001942536,
+            -0.10444633634071836
+          ],
+          "max_normalized_gradient": 1.024594954281764e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.301265527518114,
+            2.153395447526345,
+            -0.14787007999176893,
+            -0.1042924883053224
+          ],
+          "max_normalized_gradient": 5.974649815117611e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.317305214400228,
+            2.1705383841304866,
+            -0.14676683026974136,
+            -0.10220325269724426
+          ],
+          "max_normalized_gradient": 5.2370238083829834e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.274334977706382,
+            2.1285012489188495,
+            -0.14583372878753265,
+            -0.1027260262864243
+          ],
+          "max_normalized_gradient": 8.052117102084892e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3293435795047692,
+            2.168738101200949,
+            -0.16060547830382044,
+            -0.11157286025583216
+          ],
+          "max_normalized_gradient": 1.294775229686992e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2695188515625517,
+            2.1243469434157842,
+            -0.1451719081467675,
+            -0.10192417140570821
+          ],
+          "max_normalized_gradient": 4.019680676477989e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.272549449852381,
+            2.125026470457192,
+            -0.14752297939518888,
+            -0.10420497829226215
+          ],
+          "max_normalized_gradient": 6.083762014946335e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3153840986205245,
+            2.188166592437123,
+            -0.12721750618340133,
+            -0.08706395574431333
+          ],
+          "max_normalized_gradient": 8.682416504297554e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2536301723072985,
+            2.1100111525728997,
+            -0.14361901973439872,
+            -0.10068558684725203
+          ],
+          "max_normalized_gradient": 1.1564398140737215e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2881959636943643,
+            2.145132756252991,
+            -0.14306320744137313,
+            -0.1014244114014273
+          ],
+          "max_normalized_gradient": 5.868935777839818e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3299588560623405,
+            2.1845617786265787,
+            -0.1453970774357618,
+            -0.10784606677740763
+          ],
+          "max_normalized_gradient": 9.19287199871446e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2579763245975126,
+            2.109216990566455,
+            -0.14875933403105757,
+            -0.10624404107603477
+          ],
+          "max_normalized_gradient": 1.6136922753650484e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3858225174735948,
+            2.264252730161548,
+            -0.1215697873120467,
+            -0.09957074165101827
+          ],
+          "max_normalized_gradient": 1.5453046464888115e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2978786483427416,
+            2.1501470949292565,
+            -0.1477315534134851,
+            -0.10006661528779645
+          ],
+          "max_normalized_gradient": 2.0718869798641024e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3147496724888144,
+            2.1634999231521435,
+            -0.1512497493366709,
+            -0.10876918015554586
+          ],
+          "max_normalized_gradient": 2.7866675968232733e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3995120170273503,
+            2.226970101161466,
+            -0.1725419158658843,
+            -0.13239603494307198
+          ],
+          "max_normalized_gradient": 2.002944155892009e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "block_deletions": [
+        {
+          "values": [
+            2.3029083969405018,
+            2.165483251055266,
+            -0.1374251458852358,
+            -0.09568844517867078
+          ],
+          "max_normalized_gradient": 4.7947422686383125e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.308007436703112,
+            2.1428954433034635,
+            -0.16511199339964833,
+            -0.11509042026331363
+          ],
+          "max_normalized_gradient": 5.883409212404048e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.206783478457567,
+            2.061595865568211,
+            -0.1451876128893561,
+            -0.10513116611736131
+          ],
+          "max_normalized_gradient": 6.763445901775045e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.481937524635623,
+            2.3020063558762005,
+            -0.17993116875942228,
+            -0.13357695866987704
+          ],
+          "max_normalized_gradient": 3.9282994782153115e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.40097437141098,
+            2.271773154639437,
+            -0.12920121677154306,
+            -0.09925652451497977
+          ],
+          "max_normalized_gradient": 4.793254652468382e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2450561203612045,
+            2.1215713040197817,
+            -0.12348481634142283,
+            -0.08527411615926245
+          ],
+          "max_normalized_gradient": 7.781781547864546e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.302326889174469,
+            2.1478684608844025,
+            -0.1544584282900665,
+            -0.10860295414464469
+          ],
+          "max_normalized_gradient": 1.1919100829972223e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.221391309717486,
+            2.0787951008442858,
+            -0.14259620887320024,
+            -0.09473859217784675
+          ],
+          "max_normalized_gradient": 4.929355435955741e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "node_jackknife_se": [
+        0.2053381012571786,
+        0.20674158279220578,
+        0.04736201638757376,
+        0.037648719657805564
+      ],
+      "block_jackknife_se": [
+        0.2303869912461258,
+        0.21096705775157099,
+        0.046319608679213545,
+        0.0367641096192897
+      ]
+    },
+    {
+      "band_km": [
+        8,
+        30
+      ],
+      "directed_cells": 780,
+      "positive_cells_by_year": [
+        780,
+        780
+      ],
+      "counts_by_year": [
+        1102242,
+        1282662
+      ],
+      "full": {
+        "values": [
+          2.479205354644724,
+          2.3398508799401694,
+          -0.13935447470455475,
+          -0.11727024475851712
+        ],
+        "max_normalized_gradient": 1.1559727358109028e-14,
+        "optimizer_success": [
+          true,
+          true,
+          true
+        ]
+      },
+      "node_deletions": [
+        {
+          "values": [
+            2.490699989736268,
+            2.353873292672291,
+            -0.13682669706397688,
+            -0.1128520477976004
+          ],
+          "max_normalized_gradient": 1.4691992078323427e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4559588829414767,
+            2.3171056568045567,
+            -0.13885322613691997,
+            -0.11579494696143643
+          ],
+          "max_normalized_gradient": 2.870540276472875e-15,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.5015470042642924,
+            2.358234997653592,
+            -0.14331200661070032,
+            -0.11965015817219042
+          ],
+          "max_normalized_gradient": 2.398745261729352e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.5071023176482736,
+            2.3700519308456456,
+            -0.13705038680262804,
+            -0.1155340407096796
+          ],
+          "max_normalized_gradient": 6.621938934428781e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4500164337550427,
+            2.2970043335565835,
+            -0.15301210019845923,
+            -0.12037517803189643
+          ],
+          "max_normalized_gradient": 3.1653682599809584e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.497710380232004,
+            2.349007885196729,
+            -0.1487024950352751,
+            -0.12624929466019766
+          ],
+          "max_normalized_gradient": 1.1494968776759285e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4814103114635775,
+            2.3165946243665148,
+            -0.16481568709706274,
+            -0.12991461892277337
+          ],
+          "max_normalized_gradient": 1.0398996492851446e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4778425163483373,
+            2.3315612917304587,
+            -0.14628122461787862,
+            -0.12575981387900226
+          ],
+          "max_normalized_gradient": 8.165206435563698e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.45357059479709,
+            2.312954673266934,
+            -0.14061592153015567,
+            -0.11569446387496711
+          ],
+          "max_normalized_gradient": 8.939022534437196e-15,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4873606783888946,
+            2.355182713899841,
+            -0.1321779644890535,
+            -0.11072368901062338
+          ],
+          "max_normalized_gradient": 1.4106667372935339e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4877325654297677,
+            2.344427855692828,
+            -0.14330470973693954,
+            -0.12127295169450342
+          ],
+          "max_normalized_gradient": 1.1904171145130093e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4742933820607664,
+            2.3432672288159626,
+            -0.13102615324480382,
+            -0.10663185093667471
+          ],
+          "max_normalized_gradient": 5.0507213364133146e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.507341651838571,
+            2.3623841351049593,
+            -0.14495751673361168,
+            -0.12124732198121323
+          ],
+          "max_normalized_gradient": 6.67582567562951e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.464647007308843,
+            2.3307704141167784,
+            -0.13387659319206469,
+            -0.11208195513626891
+          ],
+          "max_normalized_gradient": 8.411057226462288e-15,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4482038492616867,
+            2.3101457014891476,
+            -0.1380581477725391,
+            -0.1189825620453775
+          ],
+          "max_normalized_gradient": 4.628799917550851e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3877143674517876,
+            2.2463684186173456,
+            -0.14134594883444196,
+            -0.12634838876980248
+          ],
+          "max_normalized_gradient": 2.0092803246617564e-16,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.456535547990751,
+            2.318998352136303,
+            -0.13753719585444824,
+            -0.11827355970690756
+          ],
+          "max_normalized_gradient": 3.665608420307093e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4961136922158165,
+            2.3568297456795153,
+            -0.13928394653630116,
+            -0.1153420036338248
+          ],
+          "max_normalized_gradient": 1.7150896474932712e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4830411984727254,
+            2.343893685381938,
+            -0.13914751309078754,
+            -0.11718570835558266
+          ],
+          "max_normalized_gradient": 1.250971081031158e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4637943286735644,
+            2.3227775676913467,
+            -0.14101676098221771,
+            -0.11938327894662051
+          ],
+          "max_normalized_gradient": 2.9667347356463706e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4925324414099075,
+            2.351885197088567,
+            -0.14064724432134046,
+            -0.1180817490175613
+          ],
+          "max_normalized_gradient": 1.3266892652177258e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.460614121793681,
+            2.319177879569628,
+            -0.14143624222405293,
+            -0.11732964761498105
+          ],
+          "max_normalized_gradient": 3.5967376772082966e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4743690597408734,
+            2.3386380640785376,
+            -0.13573099566233582,
+            -0.11382917069047419
+          ],
+          "max_normalized_gradient": 9.431860846547894e-15,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4858716103612,
+            2.357513318705601,
+            -0.1283582916555992,
+            -0.10748182654211572
+          ],
+          "max_normalized_gradient": 1.9148286423515093e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4470618201144223,
+            2.3115451607419017,
+            -0.13551665937252055,
+            -0.11812457322769324
+          ],
+          "max_normalized_gradient": 6.332454849922512e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4961606202301625,
+            2.3625798960120035,
+            -0.13358072421815903,
+            -0.11403384292105449
+          ],
+          "max_normalized_gradient": 1.5548406495778203e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.5388427074463076,
+            2.407609203642341,
+            -0.13123350380396648,
+            -0.11184394925659945
+          ],
+          "max_normalized_gradient": 1.1276293726905281e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.453467809050106,
+            2.3138044593743237,
+            -0.1396633496757822,
+            -0.11798287095057404
+          ],
+          "max_normalized_gradient": 1.4235352652659054e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.5386229272935505,
+            2.4133523882844146,
+            -0.12527053900913598,
+            -0.11406208741029887
+          ],
+          "max_normalized_gradient": 1.378917710957746e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.48969616520583,
+            2.3511522789359476,
+            -0.13854388626988223,
+            -0.11011219939184551
+          ],
+          "max_normalized_gradient": 5.157525627488584e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.457562077445126,
+            2.3165702445409617,
+            -0.1409918329041644,
+            -0.11983577038273313
+          ],
+          "max_normalized_gradient": 1.3242825546643889e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.5709440899505345,
+            2.4078001184734616,
+            -0.16314397147707282,
+            -0.13689680775423044
+          ],
+          "max_normalized_gradient": 2.5502083664694955e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "block_deletions": [
+        {
+          "values": [
+            2.445582645966468,
+            2.3250056454551764,
+            -0.12057700051129139,
+            -0.1050217032085468
+          ],
+          "max_normalized_gradient": 3.2927756625350984e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4284406349800833,
+            2.291094813626952,
+            -0.13734582135313111,
+            -0.11601847680317738
+          ],
+          "max_normalized_gradient": 5.74087233024139e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.398343090562399,
+            2.274532030943602,
+            -0.1238110596187969,
+            -0.11953582496995802
+          ],
+          "max_normalized_gradient": 5.648741114899653e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.57457950801572,
+            2.4027471656345987,
+            -0.17183234238112144,
+            -0.14527936841782021
+          ],
+          "max_normalized_gradient": 3.803476340812972e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.61654850036328,
+            2.472340167891448,
+            -0.14420833247183218,
+            -0.12325553923855936
+          ],
+          "max_normalized_gradient": 3.956114134367321e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.5058109304522307,
+            2.371337364822056,
+            -0.13447356563017454,
+            -0.10212954658111154
+          ],
+          "max_normalized_gradient": 5.508727572061007e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.521521325417996,
+            2.3680001927689336,
+            -0.15352113264906242,
+            -0.12305450293903124
+          ],
+          "max_normalized_gradient": 5.477620206894284e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4700720504097315,
+            2.345366942174879,
+            -0.1247051082348527,
+            -0.09487570594681508
+          ],
+          "max_normalized_gradient": 2.014192472093377e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "node_jackknife_se": [
+        0.1813657537428979,
+        0.1838187564636502,
+        0.04626724538971318,
+        0.03492256303696343
+      ],
+      "block_jackknife_se": [
+        0.18416804057653632,
+        0.15658697027346344,
+        0.04300202048309889,
+        0.038920090441347865
+      ]
+    },
+    {
+      "band_km": [
+        5,
+        20
+      ],
+      "directed_cells": 592,
+      "positive_cells_by_year": [
+        592,
+        592
+      ],
+      "counts_by_year": [
+        1422610,
+        1666912
+      ],
+      "full": {
+        "values": [
+          2.107305378306317,
+          1.9790835107763343,
+          -0.12822186752998288,
+          -0.08924634673518243
+        ],
+        "max_normalized_gradient": 1.9032452146240416e-13,
+        "optimizer_success": [
+          true,
+          true,
+          true
+        ]
+      },
+      "node_deletions": [
+        {
+          "values": [
+            2.0783628282495585,
+            1.9536996110120715,
+            -0.12466321723748708,
+            -0.088209474847626
+          ],
+          "max_normalized_gradient": 1.38059727150066e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.076894652400921,
+            1.9501896315245681,
+            -0.12670502087635294,
+            -0.08837022392787092
+          ],
+          "max_normalized_gradient": 2.7000372555668517e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0612947518757,
+            1.935502962323072,
+            -0.12579178955262815,
+            -0.0908184213613261
+          ],
+          "max_normalized_gradient": 1.225388542435892e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0799584990928675,
+            1.953034443617067,
+            -0.12692405547580043,
+            -0.0884960265070254
+          ],
+          "max_normalized_gradient": 6.344526572766196e-15,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0866267614718366,
+            1.9561143555619733,
+            -0.13051240590986324,
+            -0.09162252406516067
+          ],
+          "max_normalized_gradient": 2.7574751369230237e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.1583686053768467,
+            2.024161704857459,
+            -0.13420690051938777,
+            -0.09085803902170025
+          ],
+          "max_normalized_gradient": 1.190165621063911e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.1071415223309518,
+            1.9674117071262718,
+            -0.13972981520467997,
+            -0.09475844109722072
+          ],
+          "max_normalized_gradient": 2.4818048084216786e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.1084294047319694,
+            1.9691861297853865,
+            -0.13924327494658284,
+            -0.09652934940262593
+          ],
+          "max_normalized_gradient": 3.584108903657165e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0686331231074075,
+            1.9418437657475078,
+            -0.1267893573598997,
+            -0.08795836189191192
+          ],
+          "max_normalized_gradient": 1.1360238460375062e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.067078806971182,
+            1.943118949279643,
+            -0.12395985769153883,
+            -0.08759231626808664
+          ],
+          "max_normalized_gradient": 1.157158979948889e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.1314002175940496,
+            1.9970914482477935,
+            -0.13430876934625613,
+            -0.09610582870001701
+          ],
+          "max_normalized_gradient": 1.688428461834787e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.15606377427407,
+            2.0329512140383286,
+            -0.12311256023574124,
+            -0.08412933928713828
+          ],
+          "max_normalized_gradient": 1.7774990660267027e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.091228522099737,
+            1.9642780034021716,
+            -0.12695051869756524,
+            -0.08848116798672324
+          ],
+          "max_normalized_gradient": 6.600482622309255e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0754621835983253,
+            1.9470612129463025,
+            -0.12840097065202283,
+            -0.08903745523671747
+          ],
+          "max_normalized_gradient": 7.739367008244548e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.101301161924578,
+            1.9684045477180072,
+            -0.13289661420657084,
+            -0.09441136543930653
+          ],
+          "max_normalized_gradient": 3.4920620382494757e-15,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0832977855384707,
+            1.9555913454625131,
+            -0.12770644007595755,
+            -0.08992215193572979
+          ],
+          "max_normalized_gradient": 3.631214818960154e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0950532995131943,
+            1.969740028797921,
+            -0.12531327071527332,
+            -0.08523175705038541
+          ],
+          "max_normalized_gradient": 3.5049115500885946e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.11807476876553,
+            1.9892787985583655,
+            -0.12879597020716438,
+            -0.08873137028217477
+          ],
+          "max_normalized_gradient": 7.437763596132709e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.138326181690534,
+            2.0125822854772717,
+            -0.1257438962132622,
+            -0.08457435122689787
+          ],
+          "max_normalized_gradient": 1.4272572088511771e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.090166574468039,
+            1.9636551872671162,
+            -0.1265113872009227,
+            -0.08683347596241309
+          ],
+          "max_normalized_gradient": 9.749554913025418e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.148978966167186,
+            2.006257656205365,
+            -0.14272130996182097,
+            -0.09624542318656791
+          ],
+          "max_normalized_gradient": 7.766802185769574e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0825496592744503,
+            1.9598999511389374,
+            -0.1226497081355129,
+            -0.08221944908728723
+          ],
+          "max_normalized_gradient": 7.557442805033624e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.088396865506862,
+            1.9598088022341824,
+            -0.1285880632726797,
+            -0.0887398795133893
+          ],
+          "max_normalized_gradient": 2.760096418128023e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.13205014884385,
+            2.023593490074913,
+            -0.10845665876893706,
+            -0.06988148238695902
+          ],
+          "max_normalized_gradient": 1.352252921926648e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0723633224641214,
+            1.9487704997046382,
+            -0.12359282275948313,
+            -0.0846417515916271
+          ],
+          "max_normalized_gradient": 8.910604057990698e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.1040829522945113,
+            1.9784712257470607,
+            -0.12561172654745056,
+            -0.08699623952192974
+          ],
+          "max_normalized_gradient": 9.361375087296308e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.148612441179795,
+            2.0214586929447234,
+            -0.12715374823507153,
+            -0.09402107312339715
+          ],
+          "max_normalized_gradient": 5.363991240740221e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0740292807027867,
+            1.9455017552278848,
+            -0.12852752547490187,
+            -0.0901997083940996
+          ],
+          "max_normalized_gradient": 4.749569144438048e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.207839418527686,
+            2.0990813159615556,
+            -0.10875810256613061,
+            -0.08756697731965392
+          ],
+          "max_normalized_gradient": 5.5876924197723426e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.1166752620981812,
+            1.98861928772923,
+            -0.12805597436895133,
+            -0.08315222548726885
+          ],
+          "max_normalized_gradient": 1.2606505288891927e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.1334239772700685,
+            2.0025893067255636,
+            -0.13083467054450493,
+            -0.09227704940952071
+          ],
+          "max_normalized_gradient": 1.094675565382412e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2216241408684434,
+            2.0632059394267794,
+            -0.15841820144166396,
+            -0.12018229910803101
+          ],
+          "max_normalized_gradient": 1.032295722534084e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "block_deletions": [
+        {
+          "values": [
+            2.1211866571191433,
+            2.005422772069864,
+            -0.11576388504927948,
+            -0.07688920923983572
+          ],
+          "max_normalized_gradient": 6.846498786987906e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.1276472363079595,
+            1.9836004447061757,
+            -0.1440467916017838,
+            -0.09911265910062934
+          ],
+          "max_normalized_gradient": 1.863412965413793e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0237286890324335,
+            1.8924452261160094,
+            -0.13128346291642412,
+            -0.09232045450230378
+          ],
+          "max_normalized_gradient": 1.6955568692261155e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.316214249170033,
+            2.1552321046240253,
+            -0.1609821445460078,
+            -0.11700760790186782
+          ],
+          "max_normalized_gradient": 8.404315706397784e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.222561395105148,
+            2.109208962300765,
+            -0.1133524328043829,
+            -0.08606542065286082
+          ],
+          "max_normalized_gradient": 6.367880159266618e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0428448482522383,
+            1.942491774569449,
+            -0.10035307368278934,
+            -0.06669744478266143
+          ],
+          "max_normalized_gradient": 5.306781411900336e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.120166992781345,
+            1.984052483957815,
+            -0.13611450882352982,
+            -0.09409375616591321
+          ],
+          "max_normalized_gradient": 3.040989041819029e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.0535443621717784,
+            1.9295127976502007,
+            -0.12403156452157771,
+            -0.08256927474851211
+          ],
+          "max_normalized_gradient": 5.986694243019552e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "node_jackknife_se": [
+        0.21630969317092114,
+        0.20999915250123663,
+        0.048211334189757135,
+        0.04141498515659788
+      ],
+      "block_jackknife_se": [
+        0.24417721746527415,
+        0.22218693306225484,
+        0.04738275727597354,
+        0.03761198178089704
+      ]
+    },
+    {
+      "band_km": [
+        15,
+        45
+      ],
+      "directed_cells": 584,
+      "positive_cells_by_year": [
+        584,
+        584
+      ],
+      "counts_by_year": [
+        382506,
+        442877
+      ],
+      "full": {
+        "values": [
+          2.4226698880755713,
+          2.0853425601236832,
+          -0.337327327951888,
+          -0.2943621288113205
+        ],
+        "max_normalized_gradient": 2.7162985535633913e-13,
+        "optimizer_success": [
+          true,
+          true,
+          true
+        ]
+      },
+      "node_deletions": [
+        {
+          "values": [
+            2.4345990800064623,
+            2.08721857722026,
+            -0.34738050278620225,
+            -0.2986415711118938
+          ],
+          "max_normalized_gradient": 6.927736440031162e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.427155843824635,
+            2.0806219246197255,
+            -0.3465339192049095,
+            -0.29538700401845935
+          ],
+          "max_normalized_gradient": 6.462429530868463e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3382233247444297,
+            2.0308854173622226,
+            -0.3073379073822071,
+            -0.27402771213149263
+          ],
+          "max_normalized_gradient": 1.0378503916039242e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.419036126127177,
+            2.0775278238367925,
+            -0.3415083022903844,
+            -0.2993684770552763
+          ],
+          "max_normalized_gradient": 5.751544263436354e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.469233496302222,
+            2.121142498383635,
+            -0.3480909979185869,
+            -0.3270315638358166
+          ],
+          "max_normalized_gradient": 2.64140596193632e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.460644012725846,
+            2.109195808436142,
+            -0.3514482042897038,
+            -0.3078563126356948
+          ],
+          "max_normalized_gradient": 6.886745854426354e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4305591722827864,
+            2.0843389086302064,
+            -0.34622026365257996,
+            -0.30287944589489
+          ],
+          "max_normalized_gradient": 6.603655085047636e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4719072769351365,
+            2.1147669310920163,
+            -0.35714034584312015,
+            -0.31065709236910816
+          ],
+          "max_normalized_gradient": 7.356498503932008e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.400382209912278,
+            2.0611100995489515,
+            -0.3392721103633263,
+            -0.2783723093482022
+          ],
+          "max_normalized_gradient": 7.874859600196634e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4889883831505917,
+            2.1404022483756933,
+            -0.3485861347748984,
+            -0.3032105372503913
+          ],
+          "max_normalized_gradient": 1.2715336127992608e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.43244879258952,
+            2.0920138095575234,
+            -0.3404349830319968,
+            -0.2957145695964814
+          ],
+          "max_normalized_gradient": 6.971123822097462e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3367594509036285,
+            1.9900482963279842,
+            -0.3467111545756443,
+            -0.2935258236350774
+          ],
+          "max_normalized_gradient": 3.286257444298167e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.40927270089473,
+            2.068426228045194,
+            -0.34084647284953595,
+            -0.2983401501230332
+          ],
+          "max_normalized_gradient": 6.370841890968035e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.463060184881676,
+            2.147346045167376,
+            -0.3157141397143004,
+            -0.27799476117839145
+          ],
+          "max_normalized_gradient": 7.672801614199291e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.338704163237252,
+            2.024131829121603,
+            -0.314572334115649,
+            -0.27048357338370826
+          ],
+          "max_normalized_gradient": 2.730765623442097e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.2829080319123576,
+            1.957005938917458,
+            -0.3259020929948995,
+            -0.2829607778189689
+          ],
+          "max_normalized_gradient": 9.443327491909212e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4665928887252075,
+            2.1038490952727904,
+            -0.36274379345241714,
+            -0.32579303360885936
+          ],
+          "max_normalized_gradient": 8.617605585407939e-15,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.443791334257224,
+            2.1122835245474185,
+            -0.33150780970980565,
+            -0.2855158722429644
+          ],
+          "max_normalized_gradient": 7.054436545270173e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3938064368632688,
+            2.0656714177130038,
+            -0.328135019150265,
+            -0.28840809713652427
+          ],
+          "max_normalized_gradient": 1.9031758199661626e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4165984436666106,
+            2.082846380092997,
+            -0.33375206357361353,
+            -0.2913972852108064
+          ],
+          "max_normalized_gradient": 1.5690168701894748e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4228271290800496,
+            2.0765514970499654,
+            -0.34627563203008416,
+            -0.30110398327451365
+          ],
+          "max_normalized_gradient": 1.174597756946891e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4485530407030986,
+            2.0998822895656164,
+            -0.34867075113748225,
+            -0.3038226757995126
+          ],
+          "max_normalized_gradient": 8.018356222279638e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4281197578866727,
+            2.0840203267837403,
+            -0.3440994311029324,
+            -0.29736531153338747
+          ],
+          "max_normalized_gradient": 5.924420938598293e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.445125490535707,
+            2.1126538850560665,
+            -0.3324716054796406,
+            -0.2917803408747874
+          ],
+          "max_normalized_gradient": 1.62266586764024e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.430476677461365,
+            2.0964134430220747,
+            -0.3340632344392902,
+            -0.291943785153498
+          ],
+          "max_normalized_gradient": 1.2706021072486332e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4258602016429855,
+            2.0855988543345347,
+            -0.3402613473084508,
+            -0.29591137741244317
+          ],
+          "max_normalized_gradient": 6.259497843515044e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.410418269318934,
+            2.1004353052938396,
+            -0.3099829640250946,
+            -0.2662923405538318
+          ],
+          "max_normalized_gradient": 6.973541913767156e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3858311960383634,
+            2.0301947003412906,
+            -0.3556364956970728,
+            -0.31182319603144604
+          ],
+          "max_normalized_gradient": 5.341510019051653e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4933727332610642,
+            2.200327885278576,
+            -0.2930448479824883,
+            -0.27242451641958404
+          ],
+          "max_normalized_gradient": 2.3904528326286165e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3622652311859826,
+            2.0298112305375113,
+            -0.3324540006484713,
+            -0.29464781329977624
+          ],
+          "max_normalized_gradient": 7.177784983886648e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4050466739906518,
+            2.0755644971845957,
+            -0.32948217680605607,
+            -0.2858941043311057
+          ],
+          "max_normalized_gradient": 1.997106739130398e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.6599861862850376,
+            2.311175764490325,
+            -0.3488104217947128,
+            -0.28094195860090954
+          ],
+          "max_normalized_gradient": 3.923546162537425e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "block_deletions": [
+        {
+          "values": [
+            2.368416155091991,
+            1.985226819755527,
+            -0.38318933533646415,
+            -0.33240704336067567
+          ],
+          "max_normalized_gradient": 4.669877319801388e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3624179498413826,
+            1.9967742535532873,
+            -0.36564369628809534,
+            -0.31448772600298985
+          ],
+          "max_normalized_gradient": 3.742386741946515e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.3740947392948426,
+            2.051542477985259,
+            -0.3225522613095837,
+            -0.28551295995430764
+          ],
+          "max_normalized_gradient": 7.953991575164034e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.76833352363256,
+            2.4197407305409637,
+            -0.3485927930915964,
+            -0.277334993975617
+          ],
+          "max_normalized_gradient": 1.1397185969994393e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.552016521319573,
+            2.2680707550503985,
+            -0.28394576626917445,
+            -0.25821090091534654
+          ],
+          "max_normalized_gradient": 1.3611466129944322e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.434839790340245,
+            2.0999041037150237,
+            -0.33493568662522133,
+            -0.326962535379773
+          ],
+          "max_normalized_gradient": 6.636994672874599e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.4173720284304356,
+            2.077085025663747,
+            -0.34028700276668866,
+            -0.27252152015197384
+          ],
+          "max_normalized_gradient": 1.0412620833620125e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        },
+        {
+          "values": [
+            2.37788300364084,
+            2.0436655198589464,
+            -0.3342174837818934,
+            -0.27829074060003467
+          ],
+          "max_normalized_gradient": 1.9686900831578987e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ]
+        }
+      ],
+      "node_jackknife_se": [
+        0.34804836495526564,
+        0.33476687055764903,
+        0.085694226692589,
+        0.07905191749672677
+      ],
+      "block_jackknife_se": [
+        0.34742017642101564,
+        0.37162720281885775,
+        0.07303973303008476,
+        0.06819663209298818
+      ]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+primary n= 99 G= 27 bA=-0.041350958 CR1=0.020848710 CR2=0.028457694 df=3.7465 CR2_95=[-0.122516154,0.039814239]
+admin control, 99 n= 99 G= 27 bA=-0.003327520 CR1=0.022282434 CR2=0.028609728 df=5.3663 CR2_95=[-0.075386496,0.068731456]
+admin control, coherent 97 n= 97 G= 27 bA=0.002573974 CR1=0.024045221 CR2=0.031570640 df=5.0470 CR2_95=[-0.078354180,0.083502128]
+2013 population n= 99 G= 27 bA=-0.044453633 CR1=0.022041777 CR2=0.030518470 df=3.6878 CR2_95=[-0.132091432,0.043184166]
+2013 plus admin n= 99 G= 27 bA=-0.004491979 CR1=0.023646562 CR2=0.030629041 df=5.2826 CR2_95=[-0.081976240,0.072992283]
+primary simultaneous rounding interval=[-0.043910856,-0.038791059]
+assumed factor 1.023 stress slope=0.002157530
+sign decision table
+  primary                            -0.041350958 negative
+  administrative 99                  -0.003327520 negative
+  administrative coherent 97         +0.002573974 positive
+  population 2013                    -0.044453633 negative
+  population 2013 plus administrative -0.004491979 negative
+  factor 1.023 stress                +0.002157530 positive

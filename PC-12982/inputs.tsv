@@ -1,0 +1,8 @@
+filename	sha256	url
+mobile-src.tar.gz	98172632e431385c72f1cd2612bc6c5310083354e84a1576a45a1de64d50d9a9	https://arxiv.org/src/2503.00550v1
+a2019.json	0ab948c793ca5e52c580a9b53000e23db3e12798d63a3130454895c7ba92fea2	https://servicodados.ibge.gov.br/api/v3/agregados/8418/periodos/2019/variaveis/12747%7C12748%7C12749?localidades=N6%5Ball%5D
+n2010.json	a50678b4d23ae08eb5c24872cca72b64f8a52586e66b559d395a10cc0e1b3c48	https://servicodados.ibge.gov.br/api/v3/agregados/202/periodos/2010/variaveis/93?localidades=N6%5Ball%5D
+est.json	fabc449c11d2dfa26eb44ecf278b5ebcb25a9b16a6ee5e0dd9e237b268d0e52f	https://servicodados.ibge.gov.br/api/v3/agregados/6579/periodos/2013%7C2019%7C2020%7C2021/variaveis/9324?localidades=N6%5Ball%5D
+n2022.json	de1bdc3d46ce384c2ab6751b51daccdd4e6f1017112c91e5f60789dbd4180547	https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N6%5Ball%5D
+aupdate.json	214302acb55abbe950ac3bc4613e280cd335f352efcaed9fa7a6de84b6a421c6	https://servicodados.ibge.gov.br/api/v3/agregados/10763/periodos/2019%7C2022/variaveis/12749?localidades=N6%5Ball%5D
+AreasUrbanizadasDoBrasil_2015.zip	27fd0b5e07198532c452831c11512b288b9a8339e169915982dbcb428aa70ec0	https://geoftp.ibge.gov.br/organizacao_do_territorio/tipologias_do_territorio/areas_urbanizadas_do_brasil/2015/Shape/AreasUrbanizadasDoBrasil_2015.zip

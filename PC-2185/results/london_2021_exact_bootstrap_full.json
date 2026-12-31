@@ -1,0 +1,52 @@
+{
+  "complete": true,
+  "patterns_recorded": 6435,
+  "source_counts": {
+    "new": 5986,
+    "sample": 449
+  },
+  "maximum_reuse_difference": 0.0,
+  "failures": [],
+  "weight_sum": 16777216,
+  "journal_sha256": "be0fde5e2111479d4b518d3f9f311e09eea4d2ec58f7fe5d132605a4b1d17a8d",
+  "quantiles": {
+    "commute_ppml": {
+      "0.025": {
+        "value": 0.09109375030776024,
+        "mass_below": 416636,
+        "mass_through": 419996,
+        "denominator": 16777216
+      },
+      "0.975": {
+        "value": 0.421663124421106,
+        "mass_below": 16357082,
+        "mass_through": 16360442,
+        "denominator": 16777216
+      }
+    },
+    "commute_directed_pair": {
+      "0.025": {
+        "value": 0.03688086434126357,
+        "mass_below": 418096,
+        "mass_through": 419776,
+        "denominator": 16777216
+      },
+      "0.975": {
+        "value": 0.309196821481597,
+        "mass_below": 16351806,
+        "mass_through": 16361886,
+        "denominator": 16777216
+      }
+    }
+  },
+  "negative_probability": {
+    "commute_ppml": {
+      "numerator": 70426,
+      "denominator": 16777216
+    },
+    "commute_directed_pair": {
+      "numerator": 189398,
+      "denominator": 16777216
+    }
+  }
+}

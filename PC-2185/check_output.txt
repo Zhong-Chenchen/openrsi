@@ -1,0 +1,225 @@
+Physics Commons V6 expert review. Author verification transcript.
+Python 3.10.15 with assertions enabled.
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONNOUSERSITE=1
+
+UTC 2026-12-31T13:11:39.887953+00:00
+$ python3 -B src/review_submission.py
+[stdout]
+{
+  "london": {
+    "baseline": [
+      -0.1331244623076635,
+      -0.09441625307633265
+    ],
+    "age_matched": [
+      -0.13371271003090968,
+      -0.09495828823960843
+    ],
+    "common_2011_2021": [
+      0.32367243498714293,
+      0.21579926386689544
+    ],
+    "commute_ppml_95": [
+      0.09109375030776024,
+      0.421663124421106
+    ],
+    "commute_directed_pair_95": [
+      0.03688086434126357,
+      0.309196821481597
+    ],
+    "patterns": 6435,
+    "patterns_refit": 7
+  },
+  "jobs": {
+    "changes": [
+      -0.0959253438746539,
+      -0.1321272724602565
+    ],
+    "pair_95": [
+      -0.30955432890751416,
+      -0.043035754146615826
+    ],
+    "draws": 500,
+    "refit": 3
+  },
+  "taxis": {
+    "filtered": 0.08165816461489536,
+    "filtered_plus_flex": -0.07920394640524085,
+    "all_zone_trips": -0.07481590930198816,
+    "difference": -0.1564740739168835,
+    "paired_95": [
+      -0.17755311104854798,
+      -0.13444354115641163
+    ],
+    "paired_draws": 500
+  },
+  "broadband": {
+    "years": [
+      2019,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "gamma": [
+      1.661114052588802,
+      1.5121508894409135,
+      1.4216342529503625,
+      1.3835641911101724,
+      1.4588598130750194
+    ],
+    "correlations": [
+      -0.8334095343501275,
+      -0.09206956983577118
+    ]
+  }
+}
+[stderr]
+[exit] 0
+
+UTC 2026-12-31T13:11:41.095588+00:00
+$ python3 -B src/review_submission.py --all-spatial
+[stdout]
+{
+  "london": {
+    "baseline": [
+      -0.1331244623076635,
+      -0.09441625307633265
+    ],
+    "age_matched": [
+      -0.13371271003090968,
+      -0.09495828823960843
+    ],
+    "common_2011_2021": [
+      0.32367243498714293,
+      0.21579926386689544
+    ],
+    "commute_ppml_95": [
+      0.09109375030776024,
+      0.421663124421106
+    ],
+    "commute_directed_pair_95": [
+      0.03688086434126357,
+      0.309196821481597
+    ],
+    "patterns": 6435,
+    "patterns_refit": 6435
+  },
+  "jobs": {
+    "changes": [
+      -0.0959253438746539,
+      -0.1321272724602565
+    ],
+    "pair_95": [
+      -0.30955432890751416,
+      -0.043035754146615826
+    ],
+    "draws": 500,
+    "refit": 500
+  },
+  "taxis": {
+    "filtered": 0.08165816461489536,
+    "filtered_plus_flex": -0.07920394640524085,
+    "all_zone_trips": -0.07481590930198816,
+    "difference": -0.1564740739168835,
+    "paired_95": [
+      -0.17755311104854798,
+      -0.13444354115641163
+    ],
+    "paired_draws": 500
+  },
+  "broadband": {
+    "years": [
+      2019,
+      2021,
+      2022,
+      2023,
+      2024
+    ],
+    "gamma": [
+      1.661114052588802,
+      1.5121508894409135,
+      1.4216342529503625,
+      1.3835641911101724,
+      1.4588598130750194
+    ],
+    "correlations": [
+      -0.8334095343501275,
+      -0.09206956983577118
+    ]
+  }
+}
+[stderr]
+[exit] 0
+
+UTC 2026-12-31T13:12:48.469492+00:00
+$ python3 -B src/review_checkpoint.py
+[stdout]
+{
+  "taxi": {
+    "monthly_coef_draws": 21000,
+    "quarter_ppml_draws": 4500,
+    "quarter_pair_draws": 1500,
+    "inclusive_minus_primary": -0.1564740739168835,
+    "quantiles": [
+      -0.17755311104854798,
+      -0.15611270544914002,
+      -0.13444354115641163
+    ]
+  },
+  "london": {
+    "pcr_14159": [
+      2.023451572424077,
+      1.8903271101163976,
+      -0.1331244623076795,
+      -0.0944162530763362
+    ],
+    "age_matched": [
+      -0.13371271003090968,
+      -0.09495828823960843
+    ],
+    "split_worker": -0.011774417713370178,
+    "merged_worker": 0.010526954385396192,
+    "product_flips": 875
+  },
+  "jobs": {
+    "years": 21,
+    "changes": [
+      -0.09592534387462948,
+      -0.13212727246025732,
+      0.09426805957620282
+    ],
+    "spatial_resamples": 500,
+    "weighted_comparisons": 6000
+  },
+  "acs": {
+    "level_r": [
+      -0.8334095343489786,
+      -0.5498238260312784
+    ],
+    "detrended_r": [
+      -0.092069569799864,
+      0.03826619169326085
+    ]
+  },
+  "validated_files": {
+    "results/temporal_7d.json": "8edaa7d67411304db07e47b85e0e648ca945a9394ec35ba3f840f45b996185bc",
+    "results/q2_7d.json": "9a58134441d300e684dfc0021fa5286a4c7f32f5639459adb3b7ce2a5d2c24c6",
+    "results/q2_pair_7d.json": "40580d3b60e9624c0314ffaaf03674be2acd3ce8144e9021681d72807f3cc04e",
+    "results/q2_draws_check.json": "3c6bdf8adcc58af80a5f9c1242a0e566474b41be177f1262c25447446140cbb1",
+    "results/q2_source_audit.json": "c05c0d32721ac77a40b701318be4ae035a1665ad4698ed1d138027437b1bd6f2",
+    "results/q2_composition.json": "dfc5720305cc68f73dfce843a618776406db938d91cfbfc2c796c9c2f0c6f803",
+    "results/dual_transport.json": "0384213a6e8c9e55f786f02385275b03d79befa8e88b5824321fbe2b2a786966",
+    "results/london_independent.json": "4d4397909b8b7e1cc0f43f98c24f5be27e44808087e093be21be6e024ed563c1",
+    "results/london_crosscheck.json": "a7d8ab89060d257e8eff93f8114d86e46e19d4695a77c3c0eabf166d6dba2e70",
+    "results/london_matched.json": "b903bf14acab2783ab72a3248fc656a9ccf1b913d9856df4608dbf681f8e01d8",
+    "work/a_lodes/annual_lodesmap_ny.json": "457c4872b5fd79109e785618279f08e4a8b8af7319c7ae679b18b9008bb7d4df",
+    "results/ny_jobs_check.json": "1afa7a7e9064af440fbfd0c9a5a3097977339298d23fc0d9179de8cc6874c985",
+    "work/a_lodes/lodesmap_inputs.json": "3fb71433bf37b5a489022d0877654d1e9c4f6d2c8d2c1655a3d504f992a82976",
+    "work/a_lodes/bootstrap_2002_2022_km_500.json": "cf346c4c78f88ba243608338861a6ac5321df1d028bd10191e445282048485bd",
+    "results/job_spatial.json": "195e6866c9edb5ea84722d83242984663e5a484a734d783817adebf7c6655e52",
+    "results/acs_signs.json": "50c5ad2b5e55b639d376b082dd31e0d61cce6f9691453b601f9bf1eeb3d88f5c"
+  }
+}
+[stderr]
+[exit] 0

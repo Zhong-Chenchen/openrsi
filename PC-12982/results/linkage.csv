@@ -1,0 +1,103 @@
+line,source_code,link,code,city,top100
+2,1500800,matched,1500800,Ananindeua - PA,True
+3,5201108,matched,5201108,Anápolis - GO,True
+4,5201405,matched,5201405,Aparecida de Goiânia - GO,True
+5,2800308,matched,2800308,Aracaju - SE,True
+6,3506003,matched,3506003,Bauru - SP,True
+7,1501402,matched,1501402,Belém - PA,True
+8,3300456,matched,3300456,Belford Roxo - RJ,True
+9,3106200,matched,3106200,Belo Horizonte - MG,True
+10,3106705,matched,3106705,Betim - MG,True
+11,4202404,matched,4202404,Blumenau - SC,True
+12,1400100,matched,1400100,Boa Vista - RR,True
+13,5300108,matched,5300108,Brasília - DF,True
+14,2905701,matched,2905701,Camaçari - BA,False
+15,2504009,matched,2504009,Campina Grande - PB,True
+16,3509502,matched,3509502,Campinas - SP,True
+17,5002704,matched,5002704,Campo Grande - MS,True
+18,3301009,matched,3301009,Campos dos Goytacazes - RJ,True
+19,4304606,matched,4304606,Canoas - RS,True
+20,3510609,matched,3510609,Carapicuíba - SP,True
+21,3201308,matched,3201308,Cariacica - ES,True
+22,2604106,matched,2604106,Caruaru - PE,True
+23,2303709,matched,2303709,Caucaia - CE,True
+24,4305108,matched,4305108,Caxias do Sul - RS,True
+25,3118601,matched,3118601,Contagem - MG,True
+26,5103403,matched,5103403,Cuiabá - MT,True
+27,4106902,matched,4106902,Curitiba - PR,True
+28,3513801,matched,3513801,Diadema - SP,True
+29,3301702,matched,3301702,Duque de Caxias - RJ,True
+30,2910800,matched,2910800,Feira de Santana - BA,True
+31,4205407,matched,4205407,Florianópolis - SC,True
+32,2304400,matched,2304400,Fortaleza - CE,True
+33,3516200,matched,3516200,Franca - SP,True
+34,5208707,matched,5208707,Goiânia - GO,True
+35,4309209,matched,4309209,Gravataí - RS,True
+36,3518701,matched,3518701,Guarujá - SP,True
+37,3518800,matched,3518800,Guarulhos - SP,True
+38,3523107,matched,3523107,Itaquaquecetuba - SP,True
+39,2607901,matched,2607901,Jaboatão dos Guararapes - PE,True
+40,2507507,matched,2507507,João Pessoa - PB,True
+41,4209102,matched,4209102,Joinville - SC,True
+42,3136702,matched,3136702,Juiz de Fora - MG,True
+43,3525904,matched,3525904,Jundiaí - SP,True
+44,3526902,matched,3526902,Limeira - SP,True
+45,4113700,matched,4113700,Londrina - PR,True
+46,1600303,matched,1600303,Macapá - AP,True
+47,2704302,matched,2704302,Maceió - AL,True
+48,1302603,matched,1302603,Manaus - AM,True
+49,4115200,matched,4115200,Maringá - PR,True
+50,3529401,matched,3529401,Mauá - SP,True
+51,3530607,matched,3530607,Mogi das Cruzes - SP,True
+52,3143302,matched,3143302,Montes Claros - MG,True
+53,2408003,matched,2408003,Mossoró - RN,True
+54,2408102,matched,2408102,Natal - RN,True
+55,3303302,matched,3303302,Niterói - RJ,True
+56,3303500,matched,3303500,Nova Iguaçu - RJ,True
+57,2609600,matched,2609600,Olinda - PE,True
+58,3534401,matched,3534401,Osasco - SP,True
+59,1721000,matched,1721000,Palmas - TO,False
+60,2610707,matched,2610707,Paulista - PE,True
+61,4314407,matched,4314407,Pelotas - RS,True
+62,2611101,matched,2611101,Petrolina - PE,True
+63,3303906,matched,3303906,Petrópolis - RJ,True
+64,3538709,matched,3538709,Piracicaba - SP,True
+65,4119905,matched,4119905,Ponta Grossa - PR,True
+66,4314902,matched,4314902,Porto Alegre - RS,True
+67,1100205,matched,1100205,Porto Velho - RO,True
+68,3541000,matched,3541000,Praia Grande - SP,True
+69,2611606,matched,2611606,Recife - PE,True
+70,3154606,matched,3154606,Ribeirão das Neves - MG,True
+71,3543402,matched,3543402,Ribeirão Preto - SP,True
+72,1200401,matched,1200401,Rio Branco - AC,True
+73,3304557,matched,3304557,Rio de Janeiro - RJ,True
+74,2927408,matched,2927408,Salvador - BA,True
+75,4316907,matched,4316907,Santa Maria - RS,True
+76,1506807,matched,1506807,Santarém - PA,True
+77,3547809,matched,3547809,Santo André - SP,True
+78,3548500,matched,3548500,Santos - SP,True
+79,3548708,matched,3548708,São Bernardo do Campo - SP,True
+80,3304904,matched,3304904,São Gonçalo - RJ,True
+81,3305109,matched,3305109,São João de Meriti - RJ,True
+82,3549805,matched,3549805,São José do Rio Preto - SP,True
+83,3549904,matched,3549904,São José dos Campos - SP,True
+84,4125506,matched,4125506,São José dos Pinhais - PR,True
+85,2111300,matched,2111300,São Luís - MA,True
+86,3550308,matched,3550308,São Paulo - SP,True
+87,3551009,matched,3551009,São Vicente - SP,True
+88,3205002,matched,3205002,Serra - ES,True
+89,3552205,matched,3552205,Sorocaba - SP,True
+90,3552403,matched,3552403,Sumaré - SP,False
+91,3552502,matched,3552502,Suzano - SP,True
+92,3552809,matched,3552809,Taboão da Serra - SP,False
+93,3554102,matched,3554102,Taubaté - SP,True
+94,2211001,matched,2211001,Teresina - PI,True
+95,3170107,matched,3170107,Uberaba - MG,True
+96,3170206,matched,3170206,Uberlândia - MG,True
+97,5108402,matched,5108402,Várzea Grande - MT,True
+98,3205200,matched,3205200,Vila Velha - ES,True
+99,3205309,matched,3205309,Vitória - ES,True
+100,2933307,matched,2933307,Vitória da Conquista - BA,True
+101,2303501,naive-CE,2303501,Cascavel - CE,False
+101,2303501,census-CE,2303501,Cascavel - CE,False
+101,2303501,census-PR,4104808,Cascavel - PR,True

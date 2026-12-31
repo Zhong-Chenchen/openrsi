@@ -1,0 +1,58 @@
+99 exact-code cities; 2019 municipal urbanized area; natural logarithms
+Results condition on exact reported area, directed simple graph, closed W rounding.
+R constrains 1/R <= (T/N)/(center*L/U) <= R, center=1 unless printed.
+rho constrains 1-rho <= (T/N)/(L/U) <= 1+rho.
+The threshold is the first count-level nonnegative slope, not an assertion of an exactly zero count-level slope.
+control=2010 graph=2010 L1=2.0035593583641
+  continuous W R= 1.019806172235184 integer L, continuous T R= 1.019808907246217 integer L,T R= 1.019809168358357
+  exact R= 59478035694/58322711287 pre-slope= -8.45020833378e-9 at-slope= 7.99649369763e-9 opposite-slope= -0.0827021388299 same-sample-opposite-slope= -0.0786006758486
+  integer symmetric rho= 0.019612975926294 continuous rho= 0.01961274858114669 exact rho= 47278503/2410572632 pre-slope= -1.75202532703e-9 at-slope= 5.06451191575e-9
+  common center 1000 count-level R= 1.019808907492342 exact R= 11278598000000/11059520972153 continuous free-center lower bound= 1.019808907246217 at-slope= 1.67048496899e-11
+  all compatible fixed sample counts R= 1.021898983627801 exact R= 8945234229/8753540587 before= -2.52819602639e-9 at= 3.11050254626e-9 rho= 0.021659265396405 exact rho= 16068615119/741881814776
+control=2013 graph=2010 L1=2.0323206917615
+  continuous W R= 1.021064901265248 integer L, continuous T R= 1.021067633771561 integer L,T R= 1.021067915907286
+  exact R= 2797039861697/2739327931200 pre-slope= -4.42968600021e-10 at-slope= 1.85685290753e-9 opposite-slope= -0.0889075489797 same-sample-opposite-slope= -0.0847429073401
+  integer symmetric rho= 0.020846031256273 continuous rho= 0.02084575939818725 exact rho= 7690333603/368911161480 pre-slope= -2.54483789498e-9 at-slope= 9.84379402677e-10
+  common center 1000 count-level R= 1.021067634013165 exact R= 233702903131/228880923600 continuous free-center lower bound= 1.021067633771561 at-slope= 2.63104202841e-12
+  all compatible fixed sample counts R= 1.023162469611526 exact R= 3067305344/2997867333 before= -7.51454910339e-9 at= 6.241477663e-9 rho= 0.022894242702521 exact rho= 1139914871/49790459803
+control=2013 graph=2013 L1=2.0323206917615
+  continuous W R= 1.021064901265248 integer L, continuous T R= 1.021067633771561 integer L,T R= 1.021067895265042
+  exact R= 269047009/263495709 pre-slope= -3.04149531486e-9 at-slope= 1.54415455588e-9 opposite-slope= -0.0889075811699 same-sample-opposite-slope= -0.0847427670503
+  integer symmetric rho= 0.020846022968756 continuous rho= 0.02084575939818725 exact rho= 521592117/25021181152 pre-slope= -2.05575488982e-8 at-slope= 3.8698104827e-8
+  common center 1000 count-level R= 1.021067634001649 exact R= 15481521602875/15162092193836 continuous free-center lower bound= 1.021067633771561 at-slope= 5.70911593695e-12
+  all compatible fixed sample counts R= 1.023162467885456 exact R= 484025009/473067596 before= -3.22696277165e-9 at= 1.08977839482e-8 rho= 0.022894276754075 exact rho= 1568854834/68526070985
+control=2019 graph=2010 L1=2.0888809843894
+  continuous W R= 1.02310815703264 integer L, continuous T R= 1.023110909669392 integer L,T R= 1.023111203893061
+  exact R= 77157778687/75414850696 pre-slope= -2.7107555635e-10 at-slope= 4.13875284358e-9 opposite-slope= -0.0997419786871 same-sample-opposite-slope= -0.0954531260395
+  integer symmetric rho= 0.022844184909734 continuous rho= 0.02284392228678258 exact rho= 81831/3582137 pre-slope= -3.78608574945e-9 at-slope= 7.41602250399e-9
+  common center 1000 count-level R= 1.023110909980443 exact R= 33835794000000/33071481957559 continuous free-center lower bound= 1.023110909669392 at-slope= 1.62736904819e-11
+  all compatible fixed sample counts R= 1.025213974442186 exact R= 1884615791/1838265804 before= -3.67643702221e-8 at= 1.50740280604e-9 rho= 0.024896158735901 exact rho= 1978033393/79451348860
+control=2019 graph=2019 L1=2.0888809843894
+  continuous W R= 1.02310815703264 integer L, continuous T R= 1.023110909669392 integer L,T R= 1.023111119385619
+  exact R= 266722122051/260697119792 pre-slope= -4.08406323574e-9 at-slope= 2.79590350773e-9 opposite-slope= -0.0997418480784 same-sample-opposite-slope= -0.0954530917979
+  integer symmetric rho= 0.022844138072460 continuous rho= 0.02284392228678258 exact rho= 11507453/503737675 pre-slope= -3.14464798441e-9 at-slope= 9.8760878757e-9
+  common center 1000 count-level R= 1.023110909930421 exact R= 17479043555000/17084211873167 continuous free-center lower bound= 1.023110909669392 at-slope= 7.22344572399e-12
+  all compatible fixed sample counts R= 1.025213911322407 exact R= 71524117142/69765066931 before= -1.83396383278e-8 at= 2.19003224132e-8 rho= 0.024896157268297 exact rho= 67888793/2726878380
+control=2022 graph=2010 L1=2.1725462234979
+  continuous W R= 1.025694136497872 integer L, continuous T R= 1.025696924047955 integer L,T R= 1.025697179341169
+  exact R= 2912059278128/2839102355725 pre-slope= -1.41347482599e-10 at-slope= 8.32044201005e-10 opposite-slope= -0.114715462612 same-sample-opposite-slope= -0.110245003817
+  integer symmetric rho= 0.025367119391123 continuous rho= 0.02536686433951765 exact rho= 1133049769/44666079405 pre-slope= -7.2113040819e-10 at-slope= 2.79587524766e-9
+  common center 1000 count-level R= 1.025696924326483 exact R= 1643570563383/1602393966875 continuous free-center lower bound= 1.025696924047955 at-slope= 1.3015062514e-11
+  all compatible fixed sample counts R= 1.027809946481457 exact R= 12977650337/12626507830 before= -3.85646766259e-9 at= 1.62966071027e-8 rho= 0.027423409011336 exact rho= 1076657213/39260516902
+control=2022 graph=2022 L1=2.1725462234979
+  continuous W R= 1.025694136497872 integer L, continuous T R= 1.025696924047955 integer L,T R= 1.025697127695991
+  exact R= 1937823385/1889274458 pre-slope= -9.58386468843e-9 at-slope= 1.90504083155e-8 opposite-slope= -0.1147154822 same-sample-opposite-slope= -0.110244897524
+  integer symmetric rho= 0.025367123371489 continuous rho= 0.02536686433951765 exact rho= 1452391891/57254891291 pre-slope= -5.51892935481e-9 at-slope= 1.00503831905e-8
+  common center 1000 count-level R= 1.025696924312429 exact R= 25891023842000/25242372506241 continuous free-center lower bound= 1.025696924047955 at-slope= 2.99867866064e-11
+  all compatible fixed sample counts R= 1.027809958046222 exact R= 115007840416/111896016881 before= -5.85159534122e-9 at= 2.94740554022e-9 rho= 0.027423397623470 exact rho= 21477353/783176224
+Rounding endpoints changed from closed: {'half_even': 1, 'open': 1}
+Changed rounding city: 5103403 cuiaba reported W= 4.87 closed= (297816, 298428) open= (297816, 298427)
+rounding=half_even control=graph=2010 R=1.019809229230548
+rounding=half_even control=graph=2013 R=1.021067963929671
+rounding=half_even control=graph=2019 R=1.023111169108843
+rounding=half_even control=graph=2022 R=1.025697195133479
+rounding=open control=graph=2010 R=1.019809229230548
+rounding=open control=graph=2013 R=1.021067963929671
+rounding=open control=graph=2019 R=1.023111169108843
+rounding=open control=graph=2022 R=1.025697195133479
+Witness rows written: 693

@@ -1,0 +1,133 @@
+{
+  "manifest_created_utc": "2026-12-30T04:02:33+00:00",
+  "files": [
+    {
+      "year": 2019,
+      "month": 1,
+      "bytes": 110439634,
+      "rows": 7696617,
+      "sha256": "3ad95f39714bfc9864219e69e577f119925c6ba32d384ac68d40bdad1dc7726d",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2019-01.parquet"
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "bytes": 110139137,
+      "rows": 7475949,
+      "sha256": "0903fb6c20ef49f1bc1238ac5e7ea00d963477b14cf62f2440c090ac920d8013",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2019-04.parquet"
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "bytes": 93562858,
+      "rows": 6405008,
+      "sha256": "0c32c1d5ef0d37ac3ff1a3f1880f247cc40165edf18626e5a86866296a4a5b93",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2020-01.parquet"
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "bytes": 4442620,
+      "rows": 238073,
+      "sha256": "3104e1e5548ade630988a4a8b9ec76c51a057b88159f78676c7d344f48491450",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2020-04.parquet"
+    },
+    {
+      "year": 2021,
+      "month": 1,
+      "bytes": 21686067,
+      "rows": 1369769,
+      "sha256": "66af41de61fcd2d86f8b3365576cc44486dba5559812d2a3ed334d76437422dd",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2021-01.parquet"
+    },
+    {
+      "year": 2021,
+      "month": 4,
+      "bytes": 34018560,
+      "rows": 2171187,
+      "sha256": "e09ae9aef913a5a2bab4bf9920e86d3c3ea228a09b264676606875be4ff6b901",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2021-04.parquet"
+    },
+    {
+      "year": 2022,
+      "month": 1,
+      "bytes": 38139949,
+      "rows": 2463931,
+      "sha256": "797d6f008e67c3e3371b7f957ab97dbc2b38a9fb0ac083cb5eae4b0297b32372",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2022-01.parquet"
+    },
+    {
+      "year": 2022,
+      "month": 4,
+      "bytes": 55222692,
+      "rows": 3599920,
+      "sha256": "8c4162f28244098bd40f150f5f639cc1f41673e0f0df47e6399d7d374c224049",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2022-04.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 1,
+      "bytes": 47673370,
+      "rows": 3066766,
+      "sha256": "32df6f67578fa86c484a6b5ef23a5281992ff085521082340b0f9e5889e9a572",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-01.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 4,
+      "bytes": 54222699,
+      "rows": 3288250,
+      "sha256": "95c01c53c865e06489179bdecce3a59603697a1557c4d5d183c20ae13a144dc6",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-04.parquet"
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "bytes": 49961641,
+      "rows": 2964624,
+      "sha256": "c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-01.parquet"
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "bytes": 59133625,
+      "rows": 3514289,
+      "sha256": "ce37f736c7cf9e92164c850ef2b502a8f7bb590fc1804b6edbcb80293da01b89",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2024-04.parquet"
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "bytes": 59158238,
+      "rows": 3475226,
+      "sha256": "9af277e4c0d3f9deb30644da822981e1e7df6af58313170fd3aa8a474485488a",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-01.parquet"
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "bytes": 67352824,
+      "rows": 3970553,
+      "sha256": "6f98938de9380a3f85600533816f0dc0e6d9b5b210e485d623952bac599bbe28",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2025-04.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 7,
+      "bytes": 48361828,
+      "rows": 2907108,
+      "sha256": "98504ae351d920e9e0b61241f5707f90ee1588cfb199c378459234b5035805ab",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-07.parquet"
+    },
+    {
+      "year": 2023,
+      "month": 10,
+      "bytes": 59009059,
+      "rows": 3522285,
+      "sha256": "dc5f069476d350df802ed8120f3b39ec321c34cfa905381e87f608c78ca0c645",
+      "url": "https://d37ci6vzurychx.cloudfront.net/trip-data/yellow_tripdata_2023-10.parquet"
+    }
+  ]
+}

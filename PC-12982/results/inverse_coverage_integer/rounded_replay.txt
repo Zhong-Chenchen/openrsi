@@ -1,0 +1,111 @@
+Rounded eta=1, C=1 inverse-coverage graph witnesses
+Nearest integer, positive half ties upward; no random numbers
+Regression uses Decimal centered normal equations at 80 and 120 digits
+
+control=2010 graph=2010 rows=99
+  min |area weight|=1.497532796982E-4 80-vs-120-digit max difference=1.516E-79
+  W*N/U prior slope=-0.105435990687030  W/q finite-population slope=-0.105436311464411
+  upper slope with arbitrary common C and |error| <= 0.00000005634 is -0.103385586591419
+  favorable graph slope=-0.103385703070283 ideal slope=-0.103385699471954
+    graph minus ideal=-3.598329712255E-9
+    max |T/a-1|=21384201/379557919057876 = 5.633975719194E-8 city=2604106
+    min N-2U=177954 min T-L-N=7576309 min residual capacity=41258409704
+    adjacent nonincreasing-factor violations=0 examples=[]
+  adverse graph slope=-0.107487221632360 ideal slope=-0.107487219441807
+    graph minus ideal=-2.190552189843E-9
+    max |T/a-1|=79873/1958933305457 = 4.077372097227E-8 city=1100205
+    min N-2U=177954 min T-L-N=7557099 min residual capacity=41258430078
+    adjacent nonincreasing-factor violations=0 examples=[]
+
+control=2013 graph=2010 rows=99
+  min |area weight|=3.504970789648E-4 80-vs-120-digit max difference=1.772E-79
+  W*N/U prior slope=-0.105421692824879  W/q finite-population slope=-0.105421887026880
+  upper slope with arbitrary common C and |error| <= 0.00000005634 is -0.103339545647564
+  favorable graph slope=-0.103339663917593 ideal slope=-0.103339660148512
+    graph minus ideal=-3.769080420430E-9
+    max |T/a-1|=21384201/379557919057876 = 5.633975719194E-8 city=2604106
+    min N-2U=177954 min T-L-N=7576309 min residual capacity=41258409704
+    adjacent nonincreasing-factor violations=0 examples=[]
+  adverse graph slope=-0.107504396001091 ideal slope=-0.107504394127450
+    graph minus ideal=-1.873640509763E-9
+    max |T/a-1|=79873/1958933305457 = 4.077372097227E-8 city=1100205
+    min N-2U=177954 min T-L-N=7557099 min residual capacity=41258430078
+    adjacent nonincreasing-factor violations=0 examples=[]
+
+control=2013 graph=2013 rows=99
+  min |area weight|=3.504970789648E-4 80-vs-120-digit max difference=1.772E-79
+  W*N/U prior slope=-0.089195161997789  W/q finite-population slope=-0.089195313366557
+  upper slope with arbitrary common C and |error| <= 0.00000005634 is -0.087112971987241
+  favorable graph slope=-0.087113087192307 ideal slope=-0.087113086488189
+    graph minus ideal=-7.041176455044E-10
+    max |T/a-1|=66648921/1247249112662695 = 5.343673555134E-8 city=1506807
+    min N-2U=200398 min T-L-N=7251494 min residual capacity=54145195260
+    adjacent nonincreasing-factor violations=0 examples=[]
+  adverse graph slope=-0.091277818697907 ideal slope=-0.091277820467127
+    graph minus ideal=1.769220021938E-9
+    max |T/a-1|=43095823/977813653574183 = 4.407365640935E-8 city=2610707
+    min N-2U=200398 min T-L-N=7233091 min residual capacity=54145221323
+    adjacent nonincreasing-factor violations=0 examples=[]
+
+control=2019 graph=2010 rows=99
+  min |area weight|=8.701460086886E-6 80-vs-120-digit max difference=1.830E-79
+  W*N/U prior slope=-0.104894054185589  W/q finite-population slope=-0.104893981994210
+  upper slope with arbitrary common C and |error| <= 0.00000005634 is -0.102749592350309
+  favorable graph slope=-0.102749714170648 ideal slope=-0.102749710037863
+    graph minus ideal=-4.132784178340E-9
+    max |T/a-1|=21384201/379557919057876 = 5.633975719194E-8 city=2604106
+    min N-2U=177954 min T-L-N=7576309 min residual capacity=41258409704
+    adjacent nonincreasing-factor violations=0 examples=[]
+  adverse graph slope=-0.107038532664415 ideal slope=-0.107038531012013
+    graph minus ideal=-1.652402610157E-9
+    max |T/a-1|=79873/1958933305457 = 4.077372097227E-8 city=1100205
+    min N-2U=177954 min T-L-N=7557099 min residual capacity=41258430078
+    adjacent nonincreasing-factor violations=0 examples=[]
+
+control=2019 graph=2019 rows=99
+  min |area weight|=8.701460086886E-6 80-vs-120-digit max difference=2.222E-79
+  W*N/U prior slope=-0.058120117053935  W/q finite-population slope=-0.058119933591331
+  upper slope with arbitrary common C and |error| <= 0.00000005634 is -0.055975543947429
+  favorable graph slope=-0.055975658086000 ideal slope=-0.055975661634984
+    graph minus ideal=3.548983950008E-9
+    max |T/a-1|=148146277/4349022108720799 = 3.406427313923E-8 city=5201108
+    min N-2U=216525 min T-L-N=8122679 min residual capacity=63151925369
+    adjacent nonincreasing-factor violations=0 examples=[]
+  adverse graph slope=-0.060264484331504 ideal slope=-0.060264482609134
+    graph minus ideal=-1.722370518240E-9
+    max |T/a-1|=66964115/1893019617789687 = 3.537423192592E-8 city=2408003
+    min N-2U=216525 min T-L-N=8102111 min residual capacity=63151951233
+    adjacent nonincreasing-factor violations=0 examples=[]
+
+control=2022 graph=2010 rows=99
+  min |area weight|=1.051042606502E-3 80-vs-120-digit max difference=1.649E-79
+  W*N/U prior slope=-0.108724502469107  W/q finite-population slope=-0.108723962065471
+  upper slope with arbitrary common C and |error| <= 0.00000005634 is -0.106488739912644
+  favorable graph slope=-0.106488866850942 ideal slope=-0.106488862313899
+    graph minus ideal=-4.537042917459E-9
+    max |T/a-1|=21384201/379557919057876 = 5.633975719194E-8 city=2604106
+    min N-2U=177954 min T-L-N=7576309 min residual capacity=41258409704
+    adjacent nonincreasing-factor violations=0 examples=[]
+  adverse graph slope=-0.110959365979142 ideal slope=-0.110959363856477
+    graph minus ideal=-2.122665044995E-9
+    max |T/a-1|=79873/1958933305457 = 4.077372097227E-8 city=1100205
+    min N-2U=177954 min T-L-N=7557099 min residual capacity=41258430078
+    adjacent nonincreasing-factor violations=0 examples=[]
+
+control=2022 graph=2022 rows=99
+  min |area weight|=1.051042606502E-3 80-vs-120-digit max difference=3.073E-79
+  W*N/U prior slope=-0.016023622415554  W/q finite-population slope=-0.016022865777806
+  upper slope with arbitrary common C and |error| <= 0.00000005634 is -0.013787643624979
+  favorable graph slope=-0.013787770690021 ideal slope=-0.013787766026233
+    graph minus ideal=-4.663788011476E-9
+    max |T/a-1|=167221/4256872367088 = 3.928259660611E-8 city=2604106
+    min N-2U=197805 min T-L-N=9084301 min residual capacity=54624866656
+    adjacent nonincreasing-factor violations=0 examples=[]
+  adverse graph slope=-0.018258266032135 ideal slope=-0.018258267568812
+    graph minus ideal=1.536676185705E-9
+    max |T/a-1|=10558979/274055818255635 = 3.852857081162E-8 city=4316907
+    min N-2U=197805 min T-L-N=9062008 min residual capacity=54624888949
+    adjacent nonincreasing-factor violations=0 examples=[]
+
+checked=1386 failures=0 nearest-integer ties=0
+global max relative error=21384201/379557919057876 spec=('2010', '2010') case=favorable code=2604106

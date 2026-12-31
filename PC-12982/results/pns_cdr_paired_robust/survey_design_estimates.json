@@ -1,0 +1,783 @@
+{
+  "methods": {
+    "fixed_weight": "V00291 ratio linearization, stratified respondent PSU ultimate-cluster variance, no FPC",
+    "poststratified_fixed_targets": "same linearization residualized within V00293, with V00292 treated as fixed",
+    "confidence_intervals": "t distribution, domain respondent PSU count minus domain stratum count",
+    "fpc": "not supplied; with-replacement first-stage approximation",
+    "psu_without_completed_adult": "excluded from variance because their outcome contributions are unknown",
+    "city_area": "OLS log 2019 urbanized area on log 2013 population, HC3 with t(n-2) intervals",
+    "transformed_interval": "None endpoint indicates negative or positive infinity by its position"
+  },
+  "checks": {
+    "national_adult_interviews": 60202,
+    "respondent_psus": 6055,
+    "all_record_psus": 6065,
+    "psus_without_adult_response": 10,
+    "poststrata": 616,
+    "maximum_relative_calibration_weight_error": 9.347771445789022e-10,
+    "maximum_mean_difference_from_previous_aggregation": 9.769962616701378e-15,
+    "max_abs_cross_city_covariance_fixed": 0.0,
+    "max_abs_cross_city_covariance_poststratified": 0.0
+  },
+  "city_estimates": [
+    {
+      "state": "11",
+      "code": "1100205",
+      "city": "Porto Velho - RO",
+      "federal_district": false,
+      "sample_n": 837,
+      "psus": 65,
+      "strata": 3,
+      "population_2013": 484992,
+      "urban_area_km2_2019": 143.09,
+      "fixed_weight": {
+        "mean": 3.7095523968737862,
+        "standard_error": 0.2520603550251638,
+        "ci95_lower": 3.2056909266051625,
+        "ci95_upper": 4.2134138671424095,
+        "degrees_of_freedom": 62
+      },
+      "poststratified_fixed_targets": {
+        "mean": 3.7095523968737862,
+        "standard_error": 0.24436600714801351,
+        "ci95_lower": 3.2210717088537324,
+        "ci95_upper": 4.19803308489384,
+        "degrees_of_freedom": 62
+      }
+    },
+    {
+      "state": "12",
+      "code": "1200401",
+      "city": "Rio Branco - AC",
+      "federal_district": false,
+      "sample_n": 919,
+      "psus": 90,
+      "strata": 2,
+      "population_2013": 357194,
+      "urban_area_km2_2019": 87.42,
+      "fixed_weight": {
+        "mean": 4.1481032246636955,
+        "standard_error": 0.23972519063193373,
+        "ci95_lower": 3.6716997829761335,
+        "ci95_upper": 4.624506666351257,
+        "degrees_of_freedom": 88
+      },
+      "poststratified_fixed_targets": {
+        "mean": 4.1481032246636955,
+        "standard_error": 0.23291608433811178,
+        "ci95_lower": 3.6852314509024042,
+        "ci95_upper": 4.610974998424987,
+        "degrees_of_freedom": 88
+      }
+    },
+    {
+      "state": "13",
+      "code": "1302603",
+      "city": "Manaus - AM",
+      "federal_district": false,
+      "sample_n": 1282,
+      "psus": 118,
+      "strata": 7,
+      "population_2013": 1982177,
+      "urban_area_km2_2019": 277.09,
+      "fixed_weight": {
+        "mean": 4.329287729397406,
+        "standard_error": 0.20357925503316252,
+        "ci95_lower": 3.9258818452025412,
+        "ci95_upper": 4.7326936135922715,
+        "degrees_of_freedom": 111
+      },
+      "poststratified_fixed_targets": {
+        "mean": 4.329287729397406,
+        "standard_error": 0.19938353035885525,
+        "ci95_lower": 3.9341959537388034,
+        "ci95_upper": 4.724379505056009,
+        "degrees_of_freedom": 111
+      }
+    },
+    {
+      "state": "14",
+      "code": "1400100",
+      "city": "Boa Vista - RR",
+      "federal_district": false,
+      "sample_n": 957,
+      "psus": 70,
+      "strata": 3,
+      "population_2013": 308996,
+      "urban_area_km2_2019": 116.77,
+      "fixed_weight": {
+        "mean": 4.513881609779846,
+        "standard_error": 0.2409631877518074,
+        "ci95_lower": 4.032917074014672,
+        "ci95_upper": 4.9948461455450195,
+        "degrees_of_freedom": 67
+      },
+      "poststratified_fixed_targets": {
+        "mean": 4.513881609779846,
+        "standard_error": 0.23213268821086366,
+        "ci95_lower": 4.050542824868613,
+        "ci95_upper": 4.977220394691079,
+        "degrees_of_freedom": 67
+      }
+    },
+    {
+      "state": "15",
+      "code": "1501402",
+      "city": "Belém - PA",
+      "federal_district": false,
+      "sample_n": 662,
+      "psus": 107,
+      "strata": 4,
+      "population_2013": 1425922,
+      "urban_area_km2_2019": 147.35,
+      "fixed_weight": {
+        "mean": 4.885333115245319,
+        "standard_error": 0.31075129501547966,
+        "ci95_lower": 4.269031213919009,
+        "ci95_upper": 5.50163501657163,
+        "degrees_of_freedom": 103
+      },
+      "poststratified_fixed_targets": {
+        "mean": 4.885333115245319,
+        "standard_error": 0.29921050563974333,
+        "ci95_lower": 4.291919647689554,
+        "ci95_upper": 5.478746582801085,
+        "degrees_of_freedom": 103
+      }
+    },
+    {
+      "state": "16",
+      "code": "1600303",
+      "city": "Macapá - AP",
+      "federal_district": false,
+      "sample_n": 743,
+      "psus": 60,
+      "strata": 3,
+      "population_2013": 437256,
+      "urban_area_km2_2019": 82.29,
+      "fixed_weight": {
+        "mean": 5.204357085073476,
+        "standard_error": 0.4349882364308038,
+        "ci95_lower": 4.333308166422881,
+        "ci95_upper": 6.075406003724071,
+        "degrees_of_freedom": 57
+      },
+      "poststratified_fixed_targets": {
+        "mean": 5.204357085073476,
+        "standard_error": 0.40068899041317513,
+        "ci95_lower": 4.401991221852907,
+        "ci95_upper": 6.006722948294045,
+        "degrees_of_freedom": 57
+      }
+    },
+    {
+      "state": "17",
+      "code": "1721000",
+      "city": "Palmas - TO",
+      "federal_district": false,
+      "sample_n": 662,
+      "psus": 48,
+      "strata": 2,
+      "population_2013": 257904,
+      "urban_area_km2_2019": 104.46,
+      "fixed_weight": {
+        "mean": 5.914214384274188,
+        "standard_error": 0.315348934612661,
+        "ci95_lower": 5.279449901668432,
+        "ci95_upper": 6.548978866879944,
+        "degrees_of_freedom": 46
+      },
+      "poststratified_fixed_targets": {
+        "mean": 5.914214384274188,
+        "standard_error": 0.3171975390453132,
+        "ci95_lower": 5.2757288539418035,
+        "ci95_upper": 6.552699914606572,
+        "degrees_of_freedom": 46
+      }
+    },
+    {
+      "state": "21",
+      "code": "2111300",
+      "city": "São Luís - MA",
+      "federal_district": false,
+      "sample_n": 854,
+      "psus": 89,
+      "strata": 4,
+      "population_2013": 1053922,
+      "urban_area_km2_2019": 165.96,
+      "fixed_weight": {
+        "mean": 4.93070934292598,
+        "standard_error": 0.30294579329953486,
+        "ci95_lower": 4.328371944403287,
+        "ci95_upper": 5.533046741448674,
+        "degrees_of_freedom": 85
+      },
+      "poststratified_fixed_targets": {
+        "mean": 4.93070934292598,
+        "standard_error": 0.28505971637465805,
+        "ci95_lower": 4.363934257143689,
+        "ci95_upper": 5.497484428708272,
+        "degrees_of_freedom": 85
+      }
+    },
+    {
+      "state": "22",
+      "code": "2211001",
+      "city": "Teresina - PI",
+      "federal_district": false,
+      "sample_n": 856,
+      "psus": 84,
+      "strata": 4,
+      "population_2013": 836475,
+      "urban_area_km2_2019": 172.26,
+      "fixed_weight": {
+        "mean": 4.858514134724748,
+        "standard_error": 0.21290903042854487,
+        "ci95_lower": 4.434811661214152,
+        "ci95_upper": 5.282216608235345,
+        "degrees_of_freedom": 80
+      },
+      "poststratified_fixed_targets": {
+        "mean": 4.858514134724748,
+        "standard_error": 0.21421195237254448,
+        "ci95_lower": 4.432218763912648,
+        "ci95_upper": 5.284809505536849,
+        "degrees_of_freedom": 80
+      }
+    },
+    {
+      "state": "23",
+      "code": "2304400",
+      "city": "Fortaleza - CE",
+      "federal_district": false,
+      "sample_n": 802,
+      "psus": 109,
+      "strata": 6,
+      "population_2013": 2551806,
+      "urban_area_km2_2019": 253.69,
+      "fixed_weight": {
+        "mean": 4.730881712817105,
+        "standard_error": 0.3077803014153999,
+        "ci95_lower": 4.120472076571995,
+        "ci95_upper": 5.341291349062215,
+        "degrees_of_freedom": 103
+      },
+      "poststratified_fixed_targets": {
+        "mean": 4.730881712817105,
+        "standard_error": 0.30826665550745735,
+        "ci95_lower": 4.119507507939585,
+        "ci95_upper": 5.342255917694625,
+        "degrees_of_freedom": 103
+      }
+    },
+    {
+      "state": "24",
+      "code": "2408102",
+      "city": "Natal - RN",
+      "federal_district": false,
+      "sample_n": 748,
+      "psus": 84,
+      "strata": 2,
+      "population_2013": 853928,
+      "urban_area_km2_2019": 99.32,
+      "fixed_weight": {
+        "mean": 5.200039489766456,
+        "standard_error": 0.40550588104043556,
+        "ci95_lower": 4.393359115584702,
+        "ci95_upper": 6.00671986394821,
+        "degrees_of_freedom": 82
+      },
+      "poststratified_fixed_targets": {
+        "mean": 5.200039489766456,
+        "standard_error": 0.3940651154084872,
+        "ci95_lower": 4.416118442964187,
+        "ci95_upper": 5.983960536568725,
+        "degrees_of_freedom": 82
+      }
+    },
+    {
+      "state": "25",
+      "code": "2507507",
+      "city": "João Pessoa - PB",
+      "federal_district": false,
+      "sample_n": 994,
+      "psus": 91,
+      "strata": 4,
+      "population_2013": 769607,
+      "urban_area_km2_2019": 110.82,
+      "fixed_weight": {
+        "mean": 5.018446362823513,
+        "standard_error": 0.25827623642514863,
+        "ci95_lower": 4.505094376367231,
+        "ci95_upper": 5.5317983492797955,
+        "degrees_of_freedom": 87
+      },
+      "poststratified_fixed_targets": {
+        "mean": 5.018446362823513,
+        "standard_error": 0.25233126036418796,
+        "ci95_lower": 4.516910660019845,
+        "ci95_upper": 5.519982065627182,
+        "degrees_of_freedom": 87
+      }
+    },
+    {
+      "state": "26",
+      "code": "2611606",
+      "city": "Recife - PE",
+      "federal_district": false,
+      "sample_n": 777,
+      "psus": 96,
+      "strata": 3,
+      "population_2013": 1599513,
+      "urban_area_km2_2019": 142.99,
+      "fixed_weight": {
+        "mean": 4.431628729681635,
+        "standard_error": 0.2587882969241477,
+        "ci95_lower": 3.917726460118197,
+        "ci95_upper": 4.945530999245073,
+        "degrees_of_freedom": 93
+      },
+      "poststratified_fixed_targets": {
+        "mean": 4.431628729681635,
+        "standard_error": 0.25502520108206544,
+        "ci95_lower": 3.925199222668961,
+        "ci95_upper": 4.938058236694309,
+        "degrees_of_freedom": 93
+      }
+    },
+    {
+      "state": "27",
+      "code": "2704302",
+      "city": "Maceió - AL",
+      "federal_district": false,
+      "sample_n": 834,
+      "psus": 89,
+      "strata": 3,
+      "population_2013": 996733,
+      "urban_area_km2_2019": 115.08,
+      "fixed_weight": {
+        "mean": 4.551154032025908,
+        "standard_error": 0.36496809979858913,
+        "ci95_lower": 3.825621462250236,
+        "ci95_upper": 5.276686601801579,
+        "degrees_of_freedom": 86
+      },
+      "poststratified_fixed_targets": {
+        "mean": 4.551154032025908,
+        "standard_error": 0.3487985170356416,
+        "ci95_lower": 3.857765528925312,
+        "ci95_upper": 5.244542535126503,
+        "degrees_of_freedom": 86
+      }
+    },
+    {
+      "state": "28",
+      "code": "2800308",
+      "city": "Aracaju - SE",
+      "federal_district": false,
+      "sample_n": 520,
+      "psus": 72,
+      "strata": 2,
+      "population_2013": 614577,
+      "urban_area_km2_2019": 84.57,
+      "fixed_weight": {
+        "mean": 4.103339323386627,
+        "standard_error": 0.1986462132688755,
+        "ci95_lower": 3.7071519435303677,
+        "ci95_upper": 4.499526703242886,
+        "degrees_of_freedom": 70
+      },
+      "poststratified_fixed_targets": {
+        "mean": 4.103339323386627,
+        "standard_error": 0.19946582954501985,
+        "ci95_lower": 3.705517270411814,
+        "ci95_upper": 4.5011613763614395,
+        "degrees_of_freedom": 70
+      }
+    },
+    {
+      "state": "29",
+      "code": "2927408",
+      "city": "Salvador - BA",
+      "federal_district": false,
+      "sample_n": 1192,
+      "psus": 119,
+      "strata": 6,
+      "population_2013": 2883682,
+      "urban_area_km2_2019": 196.26,
+      "fixed_weight": {
+        "mean": 5.6562012430895745,
+        "standard_error": 0.38274389268115905,
+        "ci95_lower": 4.89791656023909,
+        "ci95_upper": 6.414485925940059,
+        "degrees_of_freedom": 113
+      },
+      "poststratified_fixed_targets": {
+        "mean": 5.6562012430895745,
+        "standard_error": 0.37462865247148563,
+        "ci95_lower": 4.913994314754102,
+        "ci95_upper": 6.398408171425047,
+        "degrees_of_freedom": 113
+      }
+    },
+    {
+      "state": "31",
+      "code": "3106200",
+      "city": "Belo Horizonte - MG",
+      "federal_district": false,
+      "sample_n": 1604,
+      "psus": 156,
+      "strata": 6,
+      "population_2013": 2479165,
+      "urban_area_km2_2019": 274.04,
+      "fixed_weight": {
+        "mean": 5.599183066321594,
+        "standard_error": 0.21169421753878173,
+        "ci95_lower": 5.180895333368781,
+        "ci95_upper": 6.017470799274406,
+        "degrees_of_freedom": 150
+      },
+      "poststratified_fixed_targets": {
+        "mean": 5.599183066321594,
+        "standard_error": 0.21218061102365535,
+        "ci95_lower": 5.17993426588911,
+        "ci95_upper": 6.018431866754077,
+        "degrees_of_freedom": 150
+      }
+    },
+    {
+      "state": "32",
+      "code": "3205309",
+      "city": "Vitória - ES",
+      "federal_district": false,
+      "sample_n": 754,
+      "psus": 84,
+      "strata": 2,
+      "population_2013": 348268,
+      "urban_area_km2_2019": 46.15,
+      "fixed_weight": {
+        "mean": 7.604663382996068,
+        "standard_error": 0.511804813155571,
+        "ci95_lower": 6.5865205705538745,
+        "ci95_upper": 8.622806195438262,
+        "degrees_of_freedom": 82
+      },
+      "poststratified_fixed_targets": {
+        "mean": 7.604663382996068,
+        "standard_error": 0.5154387565994025,
+        "ci95_lower": 6.579291499425476,
+        "ci95_upper": 8.63003526656666,
+        "degrees_of_freedom": 82
+      }
+    },
+    {
+      "state": "33",
+      "code": "3304557",
+      "city": "Rio de Janeiro - RJ",
+      "federal_district": false,
+      "sample_n": 1641,
+      "psus": 177,
+      "strata": 9,
+      "population_2013": 6429923,
+      "urban_area_km2_2019": 640.34,
+      "fixed_weight": {
+        "mean": 4.842141850992388,
+        "standard_error": 0.22911942423309187,
+        "ci95_lower": 4.389817676669394,
+        "ci95_upper": 5.294466025315383,
+        "degrees_of_freedom": 168
+      },
+      "poststratified_fixed_targets": {
+        "mean": 4.842141850992388,
+        "standard_error": 0.2245207863911941,
+        "ci95_lower": 4.398896239396275,
+        "ci95_upper": 5.285387462588502,
+        "degrees_of_freedom": 168
+      }
+    },
+    {
+      "state": "35",
+      "code": "3550308",
+      "city": "São Paulo - SP",
+      "federal_district": false,
+      "sample_n": 2568,
+      "psus": 271,
+      "strata": 12,
+      "population_2013": 11821873,
+      "urban_area_km2_2019": 914.56,
+      "fixed_weight": {
+        "mean": 5.221564048948815,
+        "standard_error": 0.2270852280386717,
+        "ci95_lower": 4.7743956395374125,
+        "ci95_upper": 5.668732458360217,
+        "degrees_of_freedom": 259
+      },
+      "poststratified_fixed_targets": {
+        "mean": 5.221564048948815,
+        "standard_error": 0.2246996397215619,
+        "ci95_lower": 4.7790932578831145,
+        "ci95_upper": 5.664034840014515,
+        "degrees_of_freedom": 259
+      }
+    },
+    {
+      "state": "41",
+      "code": "4106902",
+      "city": "Curitiba - PR",
+      "federal_district": false,
+      "sample_n": 1113,
+      "psus": 109,
+      "strata": 5,
+      "population_2013": 1848946,
+      "urban_area_km2_2019": 336.51,
+      "fixed_weight": {
+        "mean": 5.541648992008374,
+        "standard_error": 0.19230516982088622,
+        "ci95_lower": 5.160300623728411,
+        "ci95_upper": 5.922997360288337,
+        "degrees_of_freedom": 104
+      },
+      "poststratified_fixed_targets": {
+        "mean": 5.541648992008374,
+        "standard_error": 0.18817901063827186,
+        "ci95_lower": 5.16848295222753,
+        "ci95_upper": 5.914815031789217,
+        "degrees_of_freedom": 104
+      }
+    },
+    {
+      "state": "42",
+      "code": "4205407",
+      "city": "Florianópolis - SC",
+      "federal_district": false,
+      "sample_n": 648,
+      "psus": 83,
+      "strata": 3,
+      "population_2013": 453285,
+      "urban_area_km2_2019": 108.79,
+      "fixed_weight": {
+        "mean": 5.857305653076475,
+        "standard_error": 0.30743883298285163,
+        "ci95_lower": 5.245482877284147,
+        "ci95_upper": 6.469128428868803,
+        "degrees_of_freedom": 80
+      },
+      "poststratified_fixed_targets": {
+        "mean": 5.857305653076475,
+        "standard_error": 0.30234945015174075,
+        "ci95_lower": 5.255611071893101,
+        "ci95_upper": 6.4590002342598485,
+        "degrees_of_freedom": 80
+      }
+    },
+    {
+      "state": "43",
+      "code": "4314902",
+      "city": "Porto Alegre - RS",
+      "federal_district": false,
+      "sample_n": 1034,
+      "psus": 111,
+      "strata": 6,
+      "population_2013": 1467816,
+      "urban_area_km2_2019": 214.91,
+      "fixed_weight": {
+        "mean": 5.241597742764532,
+        "standard_error": 0.20159029816787155,
+        "ci95_lower": 4.84188142052005,
+        "ci95_upper": 5.6413140650090146,
+        "degrees_of_freedom": 105
+      },
+      "poststratified_fixed_targets": {
+        "mean": 5.241597742764532,
+        "standard_error": 0.1968944015037108,
+        "ci95_lower": 4.851192516149639,
+        "ci95_upper": 5.632002969379426,
+        "degrees_of_freedom": 105
+      }
+    },
+    {
+      "state": "50",
+      "code": "5002704",
+      "city": "Campo Grande - MS",
+      "federal_district": false,
+      "sample_n": 865,
+      "psus": 90,
+      "strata": 4,
+      "population_2013": 832352,
+      "urban_area_km2_2019": 252.63,
+      "fixed_weight": {
+        "mean": 5.024189717771228,
+        "standard_error": 0.2530472089308808,
+        "ci95_lower": 4.521148515344218,
+        "ci95_upper": 5.527230920198238,
+        "degrees_of_freedom": 86
+      },
+      "poststratified_fixed_targets": {
+        "mean": 5.024189717771228,
+        "standard_error": 0.25055586544638514,
+        "ci95_lower": 4.526101142276538,
+        "ci95_upper": 5.522278293265918,
+        "degrees_of_freedom": 86
+      }
+    },
+    {
+      "state": "51",
+      "code": "5103403",
+      "city": "Cuiabá - MT",
+      "federal_district": false,
+      "sample_n": 594,
+      "psus": 72,
+      "strata": 3,
+      "population_2013": 569830,
+      "urban_area_km2_2019": 160.59,
+      "fixed_weight": {
+        "mean": 3.8221737485601412,
+        "standard_error": 0.2538805078427037,
+        "ci95_lower": 3.3156959934542423,
+        "ci95_upper": 4.32865150366604,
+        "degrees_of_freedom": 69
+      },
+      "poststratified_fixed_targets": {
+        "mean": 3.8221737485601412,
+        "standard_error": 0.24931189582521252,
+        "ci95_lower": 3.32481012505194,
+        "ci95_upper": 4.319537372068342,
+        "degrees_of_freedom": 69
+      }
+    },
+    {
+      "state": "52",
+      "code": "5208707",
+      "city": "Goiânia - GO",
+      "federal_district": false,
+      "sample_n": 746,
+      "psus": 90,
+      "strata": 4,
+      "population_2013": 1393575,
+      "urban_area_km2_2019": 301.55,
+      "fixed_weight": {
+        "mean": 6.238007591778695,
+        "standard_error": 0.3310918990596967,
+        "ci95_lower": 5.5798186802292875,
+        "ci95_upper": 6.8961965033281025,
+        "degrees_of_freedom": 86
+      },
+      "poststratified_fixed_targets": {
+        "mean": 6.238007591778695,
+        "standard_error": 0.32926440960286707,
+        "ci95_lower": 5.58345160903206,
+        "ci95_upper": 6.89256357452533,
+        "degrees_of_freedom": 86
+      }
+    },
+    {
+      "state": "53",
+      "code": "5300108",
+      "city": "Brasília - DF",
+      "federal_district": true,
+      "sample_n": 1811,
+      "psus": 180,
+      "strata": 8,
+      "population_2013": 2789761,
+      "urban_area_km2_2019": 590.22,
+      "fixed_weight": {
+        "mean": 5.880874597216096,
+        "standard_error": 0.19609572158161834,
+        "ci95_lower": 5.493810631744587,
+        "ci95_upper": 6.267938562687604,
+        "degrees_of_freedom": 172
+      },
+      "poststratified_fixed_targets": {
+        "mean": 5.880874597216096,
+        "standard_error": 0.1909402405583657,
+        "ci95_lower": 5.503986789147097,
+        "ci95_upper": 6.257762405285094,
+        "degrees_of_freedom": 172
+      }
+    }
+  ],
+  "equal_city_means": {
+    "26_states": {
+      "city_count": 26,
+      "psus": 2634,
+      "strata": 112,
+      "fixed_weight": {
+        "mean": 5.045312296606446,
+        "standard_error": 0.05802353803773539,
+        "ci95_lower": 4.931533647304276,
+        "ci95_upper": 5.159090945908616,
+        "degrees_of_freedom": 2522
+      },
+      "poststratified_fixed_targets": {
+        "mean": 5.045312296606446,
+        "standard_error": 0.056746110038100574,
+        "ci95_lower": 4.934038562331772,
+        "ci95_upper": 5.15658603088112,
+        "degrees_of_freedom": 2522
+      }
+    },
+    "27_including_federal_district": {
+      "city_count": 27,
+      "psus": 2814,
+      "strata": 120,
+      "fixed_weight": {
+        "mean": 5.0762590484808765,
+        "standard_error": 0.05634456587213954,
+        "ci95_lower": 4.965776091065445,
+        "ci95_upper": 5.186742005896308,
+        "degrees_of_freedom": 2694
+      },
+      "poststratified_fixed_targets": {
+        "mean": 5.0762590484808765,
+        "standard_error": 0.05510010810209609,
+        "ci95_lower": 4.968216279798552,
+        "ci95_upper": 5.184301817163201,
+        "degrees_of_freedom": 2694
+      }
+    }
+  },
+  "area_regressions": {
+    "26_states": {
+      "city_count": 26,
+      "alpha": -3.324568708130587,
+      "beta": 0.6095358012191908,
+      "hc3_standard_error": 0.07520974711782416,
+      "degrees_of_freedom": 24,
+      "ci95_beta": [
+        0.45431051232230635,
+        0.7647610901160753
+      ],
+      "transformed_point": 2.561054260857753,
+      "transformed_ci95_components": [
+        [
+          1.8325440064013852,
+          4.250997424250247
+        ]
+      ],
+      "r_squared": 0.7547638614684051,
+      "maximum_leverage": 0.3079503234692691,
+      "scalar_hc3_absolute_difference": 3.5110803153770576e-15
+    },
+    "27_including_federal_district": {
+      "city_count": 27,
+      "alpha": -3.680093714938966,
+      "beta": 0.6368622878302931,
+      "hc3_standard_error": 0.07220968452601277,
+      "degrees_of_freedom": 25,
+      "ci95_beta": [
+        0.4881436586668168,
+        0.7855809169937693
+      ],
+      "transformed_point": 2.753776230028858,
+      "transformed_ci95_components": [
+        [
+          1.953673168130331,
+          4.6637639988924935
+        ]
+      ],
+      "r_squared": 0.7522803645036668,
+      "maximum_leverage": 0.28796851153006386,
+      "scalar_hc3_absolute_difference": 9.43689570931383e-16
+    }
+  }
+}

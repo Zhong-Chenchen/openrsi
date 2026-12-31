@@ -1,0 +1,981 @@
+{
+  "started_utc": "2026-12-30T07:31:17.870030+00:00",
+  "matrix_sha256": "d9248a5874f8cc680940421ebfe090ca2c55073d9d9191e2727348e8a80a51db",
+  "years": [
+    2002,
+    2022
+  ],
+  "groups": {
+    "64": {
+      "2_50_km": {
+        "range": [
+          2,
+          50
+        ],
+        "unit": "km",
+        "eligible_directed_cells": 4024,
+        "jobs_in_band": [
+          2105784,
+          2775117
+        ],
+        "zero_cells": [
+          0,
+          0
+        ],
+        "estimate": {
+          "gamma_by_year": [
+            1.154181528864261,
+            1.0582561849896315
+          ],
+          "gamma_change": -0.09592534387462948,
+          "gamma_diagnostics": [
+            {
+              "normalized_gradient": 2.4865911693312225e-15,
+              "optimizer_success": true,
+              "solver_method": "conditional root"
+            },
+            {
+              "normalized_gradient": 8.09241538125384e-14,
+              "optimizer_success": true,
+              "solver_method": "conditional root"
+            }
+          ],
+          "directed_pair_model": {
+            "delta_gamma_later_minus_earlier": -0.13212727246025732,
+            "converged": true,
+            "reason": "normalized gradient and destination margins converged",
+            "iterations": 5,
+            "max_absolute_normalized_gradient": 2.4643739818878427e-13,
+            "max_absolute_destination_residual_over_total_margin": 7.751702645292924e-12,
+            "objective_per_trip": 0.6637697716450092,
+            "max_absolute_parameter": 1.496711144232448,
+            "active_origins": 64,
+            "active_destinations": 64,
+            "informative_graph_components": 1,
+            "geometrically_eligible_cells_after_zero_margin_pruning": 4024,
+            "zero_both_periods_cells": 0,
+            "positive_both_periods_cells": 4024,
+            "early_only_cells": 0,
+            "late_only_cells": 0,
+            "informative_cells_used": 4024,
+            "early_trips_used": 2105784,
+            "late_trips_used": 2775117,
+            "margin_pruning_rounds": 0,
+            "separation_checks": [
+              {
+                "method": "connected both-positive graph and nonadditive distance rectangle",
+                "detected": false,
+                "certificate": {
+                  "both_positive_graph_components_including_isolates": 1,
+                  "both_positive_edges": 4024,
+                  "nonadditive_rectangle": {
+                    "origins_index": [
+                      0,
+                      1
+                    ],
+                    "destinations_index": [
+                      26,
+                      4
+                    ],
+                    "log_distance_cross_difference": 0.7949662455389701
+                  },
+                  "certified": true
+                }
+              }
+            ],
+            "separated_cells_excluded": []
+          },
+          "opportunity_by_year": [
+            {
+              "gamma": 0.2768118178894284,
+              "pairs": 2012,
+              "observed_combinations": 203207183325,
+              "exposure_combinations": 3922441357849.0,
+              "outcome_zero_pairs": 0
+            },
+            {
+              "gamma": 0.3710798774656312,
+              "pairs": 2012,
+              "observed_combinations": 252872517044,
+              "exposure_combinations": 6596028578636.0,
+              "outcome_zero_pairs": 0
+            }
+          ],
+          "opportunity_gamma_change": 0.09426805957620282
+        },
+        "deletion_blocks": [
+          [
+            0,
+            1,
+            4,
+            2,
+            5,
+            6,
+            3,
+            10
+          ],
+          [
+            12,
+            9,
+            13,
+            8,
+            11,
+            20,
+            18,
+            17
+          ],
+          [
+            32,
+            7,
+            34,
+            33,
+            14,
+            35,
+            40,
+            41
+          ],
+          [
+            15,
+            36,
+            38,
+            44,
+            22,
+            43,
+            42,
+            46
+          ],
+          [
+            37,
+            16,
+            23,
+            19,
+            21,
+            48,
+            28,
+            49
+          ],
+          [
+            25,
+            24,
+            29,
+            52,
+            30,
+            26,
+            27,
+            31
+          ],
+          [
+            39,
+            47,
+            45,
+            50,
+            61,
+            60,
+            56,
+            57
+          ],
+          [
+            62,
+            51,
+            58,
+            63,
+            53,
+            59,
+            54,
+            55
+          ]
+        ],
+        "paired_spatial_deletion": {
+          "doubly_constrained_change": {
+            "paired_delete_block_estimates": [
+              -0.04400850549001567,
+              -0.11002604371456703,
+              -0.24450767206981183,
+              -0.08007863458059594,
+              -0.0833726920505542,
+              -0.10400241032119917,
+              -0.07304399240919368,
+              -0.10752123568242
+            ],
+            "jackknife_se": 0.14884434090030524
+          },
+          "directed_pair_change": {
+            "paired_delete_block_estimates": [
+              -0.08117959700470861,
+              -0.13682337816969287,
+              -0.24004134179047004,
+              -0.12944342351019789,
+              -0.12269417320945222,
+              -0.14623273441007387,
+              -0.11688149019552928,
+              -0.15183980321065374
+            ],
+            "jackknife_se": 0.1130239518252975
+          },
+          "opportunity_change": {
+            "paired_delete_block_estimates": [
+              0.09298683618479531,
+              0.0954972893505282,
+              -0.2078478057285012,
+              0.08945300171215814,
+              0.09647487242313663,
+              0.08541331124281826,
+              0.10786742545640166,
+              0.08237748030423825
+            ],
+            "jackknife_se": 0.2638266753704038
+          }
+        },
+        "difference_from_annual_full_fit": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "1_10_mile": {
+        "range": [
+          1,
+          10
+        ],
+        "unit": "mile",
+        "eligible_directed_cells": 2414,
+        "jobs_in_band": [
+          1727588,
+          2308713
+        ],
+        "zero_cells": [
+          0,
+          0
+        ],
+        "estimate": {
+          "gamma_by_year": [
+            1.0246751076649252,
+            0.9516586211146929
+          ],
+          "gamma_change": -0.0730164865502323,
+          "gamma_diagnostics": [
+            {
+              "normalized_gradient": 1.0181610159533658e-15,
+              "optimizer_success": true,
+              "solver_method": "conditional root"
+            },
+            {
+              "normalized_gradient": 7.921434329523009e-14,
+              "optimizer_success": true,
+              "solver_method": "conditional root"
+            }
+          ],
+          "directed_pair_model": {
+            "delta_gamma_later_minus_earlier": -0.12065887553200692,
+            "converged": true,
+            "reason": "normalized gradient and destination margins converged",
+            "iterations": 5,
+            "max_absolute_normalized_gradient": 3.125653183923906e-15,
+            "max_absolute_destination_residual_over_total_margin": 2.0656135460862558e-13,
+            "objective_per_trip": 0.6674576708138735,
+            "max_absolute_parameter": 1.3453869417259487,
+            "active_origins": 64,
+            "active_destinations": 64,
+            "informative_graph_components": 1,
+            "geometrically_eligible_cells_after_zero_margin_pruning": 2414,
+            "zero_both_periods_cells": 0,
+            "positive_both_periods_cells": 2414,
+            "early_only_cells": 0,
+            "late_only_cells": 0,
+            "informative_cells_used": 2414,
+            "early_trips_used": 1727588,
+            "late_trips_used": 2308713,
+            "margin_pruning_rounds": 0,
+            "separation_checks": [
+              {
+                "method": "connected both-positive graph and nonadditive distance rectangle",
+                "detected": false,
+                "certificate": {
+                  "both_positive_graph_components_including_isolates": 1,
+                  "both_positive_edges": 2414,
+                  "nonadditive_rectangle": {
+                    "origins_index": [
+                      37,
+                      39
+                    ],
+                    "destinations_index": [
+                      23,
+                      42
+                    ],
+                    "log_distance_cross_difference": 1.4250763384011638
+                  },
+                  "certified": true
+                }
+              }
+            ],
+            "separated_cells_excluded": []
+          },
+          "opportunity_by_year": [
+            {
+              "gamma": 0.19576896947152037,
+              "pairs": 1207,
+              "observed_combinations": 138112039578,
+              "exposure_combinations": 2361902796632.0,
+              "outcome_zero_pairs": 0
+            },
+            {
+              "gamma": 0.26219664328846976,
+              "pairs": 1207,
+              "observed_combinations": 182409877763,
+              "exposure_combinations": 4072654333700.0,
+              "outcome_zero_pairs": 0
+            }
+          ],
+          "opportunity_gamma_change": 0.06642767381694939
+        },
+        "deletion_blocks": [
+          [
+            0,
+            1,
+            4,
+            2,
+            5,
+            6,
+            3,
+            10
+          ],
+          [
+            12,
+            9,
+            13,
+            8,
+            11,
+            20,
+            18,
+            17
+          ],
+          [
+            32,
+            7,
+            34,
+            33,
+            14,
+            35,
+            40,
+            41
+          ],
+          [
+            15,
+            36,
+            38,
+            44,
+            22,
+            43,
+            42,
+            46
+          ],
+          [
+            37,
+            16,
+            23,
+            19,
+            21,
+            48,
+            28,
+            49
+          ],
+          [
+            25,
+            24,
+            29,
+            52,
+            30,
+            26,
+            27,
+            31
+          ],
+          [
+            39,
+            47,
+            45,
+            50,
+            61,
+            60,
+            56,
+            57
+          ],
+          [
+            62,
+            51,
+            58,
+            63,
+            53,
+            59,
+            54,
+            55
+          ]
+        ],
+        "paired_spatial_deletion": {
+          "doubly_constrained_change": {
+            "paired_delete_block_estimates": [
+              -0.06567651485270798,
+              -0.09313384409633874,
+              -0.18404227547774032,
+              -0.04908278373725239,
+              -0.05123371001743837,
+              -0.07547662647922349,
+              -0.058327596144996274,
+              -0.08068785471572937
+            ],
+            "jackknife_se": 0.10843331113129512
+          },
+          "directed_pair_change": {
+            "paired_delete_block_estimates": [
+              -0.10654590610811529,
+              -0.13000849042210214,
+              -0.20608406172007027,
+              -0.11617797563491222,
+              -0.10426225293931225,
+              -0.13012170554911753,
+              -0.11359468410992098,
+              -0.13625758370486182
+            ],
+            "jackknife_se": 0.0810065623473935
+          },
+          "opportunity_change": {
+            "paired_delete_block_estimates": [
+              0.06470732376030863,
+              0.0659123668733706,
+              -0.07921315745177199,
+              0.05788491031182494,
+              0.06130911116140364,
+              0.05534718333850444,
+              0.0763753343549024,
+              0.052215291972206035
+            ],
+            "jackknife_se": 0.12489245792305363
+          }
+        },
+        "difference_from_annual_full_fit": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "96": {
+      "2_50_km": {
+        "range": [
+          2,
+          50
+        ],
+        "unit": "km",
+        "eligible_directed_cells": 9074,
+        "jobs_in_band": [
+          2109080,
+          2785131
+        ],
+        "zero_cells": [
+          10,
+          0
+        ],
+        "estimate": {
+          "gamma_by_year": [
+            1.201361226135677,
+            1.0762712150311864
+          ],
+          "gamma_change": -0.12509001110449058,
+          "gamma_diagnostics": [
+            {
+              "normalized_gradient": 1.5220115603061637e-14,
+              "optimizer_success": true,
+              "solver_method": "conditional root"
+            },
+            {
+              "normalized_gradient": 7.907915866487541e-14,
+              "optimizer_success": true,
+              "solver_method": "conditional root"
+            }
+          ],
+          "directed_pair_model": {
+            "delta_gamma_later_minus_earlier": -0.1467480466626635,
+            "converged": true,
+            "reason": "normalized gradient and destination margins converged",
+            "iterations": 5,
+            "max_absolute_normalized_gradient": 2.4415334964488955e-12,
+            "max_absolute_destination_residual_over_total_margin": 1.1406013314766577e-10,
+            "objective_per_trip": 0.6610998518708002,
+            "max_absolute_parameter": 1.6881713675933674,
+            "active_origins": 96,
+            "active_destinations": 96,
+            "informative_graph_components": 1,
+            "geometrically_eligible_cells_after_zero_margin_pruning": 9074,
+            "zero_both_periods_cells": 0,
+            "positive_both_periods_cells": 9064,
+            "early_only_cells": 0,
+            "late_only_cells": 10,
+            "informative_cells_used": 9074,
+            "early_trips_used": 2109080,
+            "late_trips_used": 2785131,
+            "margin_pruning_rounds": 0,
+            "separation_checks": [
+              {
+                "method": "connected both-positive graph and nonadditive distance rectangle",
+                "detected": false,
+                "certificate": {
+                  "both_positive_graph_components_including_isolates": 1,
+                  "both_positive_edges": 9064,
+                  "nonadditive_rectangle": {
+                    "origins_index": [
+                      0,
+                      1
+                    ],
+                    "destinations_index": [
+                      69,
+                      3
+                    ],
+                    "log_distance_cross_difference": 0.5733105170295933
+                  },
+                  "certified": true
+                }
+              }
+            ],
+            "separated_cells_excluded": []
+          },
+          "opportunity_by_year": [
+            {
+              "gamma": 0.2728694273429497,
+              "pairs": 4537,
+              "observed_combinations": 196511822939,
+              "exposure_combinations": 3926114672754.0,
+              "outcome_zero_pairs": 0
+            },
+            {
+              "gamma": 0.36941191520881966,
+              "pairs": 4537,
+              "observed_combinations": 244001033862,
+              "exposure_combinations": 6601855278920.0,
+              "outcome_zero_pairs": 0
+            }
+          ],
+          "opportunity_gamma_change": 0.09654248786586994
+        },
+        "deletion_blocks": [
+          [
+            0,
+            2,
+            8,
+            1,
+            3,
+            9,
+            4,
+            10,
+            5,
+            11,
+            7,
+            12
+          ],
+          [
+            6,
+            20,
+            18,
+            15,
+            17,
+            22,
+            19,
+            16,
+            21,
+            27,
+            29,
+            26
+          ],
+          [
+            48,
+            13,
+            14,
+            50,
+            49,
+            23,
+            51,
+            58,
+            60,
+            24,
+            59,
+            52
+          ],
+          [
+            53,
+            61,
+            56,
+            65,
+            63,
+            31,
+            33,
+            67,
+            54,
+            68,
+            55,
+            62
+          ],
+          [
+            25,
+            28,
+            34,
+            30,
+            32,
+            70,
+            43,
+            37,
+            44,
+            71,
+            36,
+            35
+          ],
+          [
+            38,
+            45,
+            74,
+            75,
+            41,
+            46,
+            40,
+            39,
+            78,
+            42,
+            47,
+            80
+          ],
+          [
+            64,
+            57,
+            66,
+            69,
+            72,
+            90,
+            91,
+            89,
+            82,
+            84,
+            83,
+            92
+          ],
+          [
+            93,
+            73,
+            94,
+            86,
+            85,
+            76,
+            95,
+            88,
+            77,
+            87,
+            79,
+            81
+          ]
+        ],
+        "paired_spatial_deletion": {
+          "doubly_constrained_change": {
+            "paired_delete_block_estimates": [
+              -0.07314876245813373,
+              -0.12590107081168833,
+              -0.2449771885689409,
+              -0.10751118003157667,
+              -0.11703155762912587,
+              -0.13928901457223297,
+              -0.10457845552196487,
+              -0.1334328837526575
+            ],
+            "jackknife_se": 0.12508894225295283
+          },
+          "directed_pair_change": {
+            "paired_delete_block_estimates": [
+              -0.10380602359456434,
+              -0.14059743196918398,
+              -0.24427919859179203,
+              -0.13798374034046063,
+              -0.1433787516386671,
+              -0.1633879816718183,
+              -0.13343465627576856,
+              -0.16034498017004525
+            ],
+            "jackknife_se": 0.10147064626529843
+          },
+          "opportunity_change": {
+            "paired_delete_block_estimates": [
+              0.0984899839855704,
+              0.09045800231668616,
+              -0.21631643433412517,
+              0.10644896193822562,
+              0.09710712925634257,
+              0.08704890434969903,
+              0.1107187756867094,
+              0.08589485615790221
+            ],
+            "jackknife_se": 0.2746651379490501
+          }
+        },
+        "difference_from_annual_full_fit": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "1_10_mile": {
+        "range": [
+          1,
+          10
+        ],
+        "unit": "mile",
+        "eligible_directed_cells": 5106,
+        "jobs_in_band": [
+          1767525,
+          2352192
+        ],
+        "zero_cells": [
+          3,
+          0
+        ],
+        "estimate": {
+          "gamma_by_year": [
+            1.0610079015407838,
+            0.9610608668846572
+          ],
+          "gamma_change": -0.09994703465612664,
+          "gamma_diagnostics": [
+            {
+              "normalized_gradient": 5.3230294828764224e-14,
+              "optimizer_success": true,
+              "solver_method": "conditional root"
+            },
+            {
+              "normalized_gradient": 1.7254431466957204e-14,
+              "optimizer_success": true,
+              "solver_method": "conditional root"
+            }
+          ],
+          "directed_pair_model": {
+            "delta_gamma_later_minus_earlier": -0.14272478603413122,
+            "converged": true,
+            "reason": "normalized gradient and destination margins converged",
+            "iterations": 5,
+            "max_absolute_normalized_gradient": 1.1709679687898148e-13,
+            "max_absolute_destination_residual_over_total_margin": 1.4538429245244478e-11,
+            "objective_per_trip": 0.6654012825206288,
+            "max_absolute_parameter": 1.6140229319765662,
+            "active_origins": 96,
+            "active_destinations": 96,
+            "informative_graph_components": 1,
+            "geometrically_eligible_cells_after_zero_margin_pruning": 5106,
+            "zero_both_periods_cells": 0,
+            "positive_both_periods_cells": 5103,
+            "early_only_cells": 0,
+            "late_only_cells": 3,
+            "informative_cells_used": 5106,
+            "early_trips_used": 1767525,
+            "late_trips_used": 2352192,
+            "margin_pruning_rounds": 0,
+            "separation_checks": [
+              {
+                "method": "connected both-positive graph and nonadditive distance rectangle",
+                "detected": false,
+                "certificate": {
+                  "both_positive_graph_components_including_isolates": 1,
+                  "both_positive_edges": 5103,
+                  "nonadditive_rectangle": {
+                    "origins_index": [
+                      54,
+                      43
+                    ],
+                    "destinations_index": [
+                      55,
+                      37
+                    ],
+                    "log_distance_cross_difference": 2.1705597869383118
+                  },
+                  "certified": true
+                }
+              }
+            ],
+            "separated_cells_excluded": []
+          },
+          "opportunity_by_year": [
+            {
+              "gamma": 0.1747710683102785,
+              "pairs": 2553,
+              "observed_combinations": 134679915610,
+              "exposure_combinations": 2382207802552.0,
+              "outcome_zero_pairs": 0
+            },
+            {
+              "gamma": 0.24296280499025624,
+              "pairs": 2553,
+              "observed_combinations": 177515075487,
+              "exposure_combinations": 4100712326522.0,
+              "outcome_zero_pairs": 0
+            }
+          ],
+          "opportunity_gamma_change": 0.06819173667997774
+        },
+        "deletion_blocks": [
+          [
+            0,
+            2,
+            8,
+            1,
+            3,
+            9,
+            4,
+            10,
+            5,
+            11,
+            7,
+            12
+          ],
+          [
+            6,
+            20,
+            18,
+            15,
+            17,
+            22,
+            19,
+            16,
+            21,
+            27,
+            29,
+            26
+          ],
+          [
+            48,
+            13,
+            14,
+            50,
+            49,
+            23,
+            51,
+            58,
+            60,
+            24,
+            59,
+            52
+          ],
+          [
+            53,
+            61,
+            56,
+            65,
+            63,
+            31,
+            33,
+            67,
+            54,
+            68,
+            55,
+            62
+          ],
+          [
+            25,
+            28,
+            34,
+            30,
+            32,
+            70,
+            43,
+            37,
+            44,
+            71,
+            36,
+            35
+          ],
+          [
+            38,
+            45,
+            74,
+            75,
+            41,
+            46,
+            40,
+            39,
+            78,
+            42,
+            47,
+            80
+          ],
+          [
+            64,
+            57,
+            66,
+            69,
+            72,
+            90,
+            91,
+            89,
+            82,
+            84,
+            83,
+            92
+          ],
+          [
+            93,
+            73,
+            94,
+            86,
+            85,
+            76,
+            95,
+            88,
+            77,
+            87,
+            79,
+            81
+          ]
+        ],
+        "paired_spatial_deletion": {
+          "doubly_constrained_change": {
+            "paired_delete_block_estimates": [
+              -0.08146304007322336,
+              -0.11456534948606989,
+              -0.19562826502709674,
+              -0.07847526934339655,
+              -0.08746034328542929,
+              -0.10547784096301371,
+              -0.08630347137249761,
+              -0.10683326854451025
+            ],
+            "jackknife_se": 0.09442814099768936
+          },
+          "directed_pair_change": {
+            "paired_delete_block_estimates": [
+              -0.12261383096632687,
+              -0.14824464598235357,
+              -0.22447731629875237,
+              -0.13250378745376068,
+              -0.13722269867314404,
+              -0.1525825771341966,
+              -0.135968003452654,
+              -0.1552895996032751
+            ],
+            "jackknife_se": 0.07821188827601111
+          },
+          "opportunity_change": {
+            "paired_delete_block_estimates": [
+              0.06936149347225204,
+              0.06246582608794471,
+              -0.09446945721625866,
+              0.07636828598836257,
+              0.06123215430888071,
+              0.05760203404402106,
+              0.08059021143193959,
+              0.0548778835079268
+            ],
+            "jackknife_se": 0.14220977647283412
+          }
+        },
+        "difference_from_annual_full_fit": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "elapsed_seconds": 43.2861098870635,
+  "peak_rss_kib": 278724,
+  "completed_utc": "2026-12-30T07:32:01.134431+00:00"
+}

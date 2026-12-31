@@ -1,0 +1,418 @@
+{
+  "complete": true,
+  "pilot": false,
+  "records": [
+    {
+      "year": 2023,
+      "month": 4,
+      "raw": 3288250,
+      "sha256": "95c01c53c865e06489179bdecce3a59603697a1557c4d5d183c20ae13a144dc6",
+      "outside_month": 95,
+      "invalid_zones": 411101,
+      "outside_band": 1059723,
+      "counts": [
+        1645742,
+        1713643,
+        1817331
+      ],
+      "payment_zero": 67901,
+      "zero_not_joint": 0,
+      "vendor_exclusive": {
+        "1": [
+          434135,
+          12511,
+          48054
+        ],
+        "2": [
+          1211607,
+          55390,
+          55634
+        ]
+      },
+      "days": 30,
+      "aligned_daily_cells": 6084000,
+      "archive_sha256": "e4090f1d110367c80622fa33ab29ce0f32003a82472a7cb23accbb2c2ae0d0c4"
+    },
+    {
+      "year": 2023,
+      "month": 5,
+      "raw": 3513649,
+      "sha256": "9bd7d1c557bb9d0413619ba296b4828b884852a70bd07f2230b83f080d9a8591",
+      "outside_month": 50,
+      "invalid_zones": 453766,
+      "outside_band": 1119541,
+      "counts": [
+        1758444,
+        1831970,
+        1940292
+      ],
+      "payment_zero": 73526,
+      "zero_not_joint": 0,
+      "vendor_exclusive": {
+        "1": [
+          456077,
+          13992,
+          49704
+        ],
+        "2": [
+          1302367,
+          59534,
+          58618
+        ]
+      },
+      "days": 31,
+      "aligned_daily_cells": 6286800,
+      "archive_sha256": "2451cd191b4f99738d73e76d7144500d4769d62d4eff67b1f76345c088ecc5fd"
+    },
+    {
+      "year": 2023,
+      "month": 6,
+      "raw": 3307234,
+      "sha256": "3e60e29b5df45683948b68acbfb503aa459d14162c610622585c6580fdbfc73a",
+      "outside_month": 41,
+      "invalid_zones": 432743,
+      "outside_band": 1060626,
+      "counts": [
+        1640891,
+        1712204,
+        1813824
+      ],
+      "payment_zero": 71313,
+      "zero_not_joint": 0,
+      "vendor_exclusive": {
+        "1": [
+          423505,
+          15466,
+          45171
+        ],
+        "2": [
+          1217386,
+          55847,
+          56449
+        ]
+      },
+      "days": 30,
+      "aligned_daily_cells": 6084000,
+      "archive_sha256": "ef50efb7604fddba3d35be2cffbe874e57d0076c7e62c32db9c8ab68274283ff"
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "raw": 3514289,
+      "sha256": "ce37f736c7cf9e92164c850ef2b502a8f7bb590fc1804b6edbcb80293da01b89",
+      "outside_month": 9,
+      "invalid_zones": 371120,
+      "outside_band": 1154055,
+      "counts": [
+        1558604,
+        1880345,
+        1989105
+      ],
+      "payment_zero": 321741,
+      "zero_not_joint": 0,
+      "vendor_exclusive": {
+        "1": [
+          361857,
+          68006,
+          55042
+        ],
+        "2": [
+          1196747,
+          253735,
+          53718
+        ]
+      },
+      "days": 30,
+      "aligned_daily_cells": 6084000,
+      "archive_sha256": "316774b463aa20abe261a8a5f00e12c5b94808ac84fdcea1a7899cd78576a527"
+    },
+    {
+      "year": 2024,
+      "month": 5,
+      "raw": 3723833,
+      "sha256": "1974230be2b5a3ea92e47b5eb77f32dbf1de896d81ad8df4ab6faba52749ad23",
+      "outside_month": 33,
+      "invalid_zones": 411001,
+      "outside_band": 1217961,
+      "counts": [
+        1669418,
+        1982893,
+        2094838
+      ],
+      "payment_zero": 313475,
+      "zero_not_joint": 0,
+      "vendor_exclusive": {
+        "1": [
+          389049,
+          62004,
+          56023
+        ],
+        "2": [
+          1280369,
+          251471,
+          55922
+        ]
+      },
+      "days": 31,
+      "aligned_daily_cells": 6286800,
+      "archive_sha256": "e72450a2c4c2661d486edd4092ecd6d589226f4415c904aefe1b9f280a06ceae"
+    },
+    {
+      "year": 2024,
+      "month": 6,
+      "raw": 3539193,
+      "sha256": "677cf14c8347f745b583f012fbdba072334c6c4efa17bfd6a64369f2ba30329c",
+      "outside_month": 51,
+      "invalid_zones": 386366,
+      "outside_band": 1154746,
+      "counts": [
+        1576560,
+        1893410,
+        1998030
+      ],
+      "payment_zero": 316850,
+      "zero_not_joint": 0,
+      "vendor_exclusive": {
+        "1": [
+          363643,
+          58742,
+          51224
+        ],
+        "2": [
+          1212917,
+          258108,
+          53396
+        ]
+      },
+      "days": 30,
+      "aligned_daily_cells": 6084000,
+      "archive_sha256": "190b4553179f8315687fabdd1cbe8b8b04d8de98227e4bf94e56121d947462c6"
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "raw": 3970553,
+      "sha256": "6f98938de9380a3f85600533816f0dc0e6d9b5b210e485d623952bac599bbe28",
+      "outside_month": 7,
+      "invalid_zones": 363673,
+      "outside_band": 1265076,
+      "counts": [
+        1627421,
+        2230985,
+        2341797
+      ],
+      "payment_zero": 603564,
+      "zero_not_joint": 0,
+      "vendor_exclusive": {
+        "1": [
+          326314,
+          90048,
+          51566
+        ],
+        "2": [
+          1282294,
+          513129,
+          59007
+        ],
+        "7": [
+          18813,
+          0,
+          239
+        ],
+        "6": [
+          0,
+          387,
+          0
+        ]
+      },
+      "days": 30,
+      "aligned_daily_cells": 6084000,
+      "archive_sha256": "ef9e2d54ea3993b57400a45930344cf4f2eb79d7eaa273ee0a59d04b1035d02b"
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "raw": 4591845,
+      "sha256": "7ef46bcd0fceee7f8c0bb38a532be05bceefabb512d4bb0b32a7727dd862b15c",
+      "outside_month": 24,
+      "invalid_zones": 430241,
+      "outside_band": 1381681,
+      "counts": [
+        1690054,
+        2666400,
+        2779899
+      ],
+      "payment_zero": 976346,
+      "zero_not_joint": 0,
+      "vendor_exclusive": {
+        "1": [
+          345973,
+          128322,
+          52287
+        ],
+        "2": [
+          1308790,
+          847714,
+          60901
+        ],
+        "7": [
+          35291,
+          0,
+          311
+        ],
+        "6": [
+          0,
+          310,
+          0
+        ]
+      },
+      "days": 31,
+      "aligned_daily_cells": 6286800,
+      "archive_sha256": "1cbc665fdfc837c4d78a321d9b70f9d5ada7c201d6d2939f61585d6199af6658"
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "raw": 4322960,
+      "sha256": "1bea7f5b09c744414451fa7fef09fbc5a393ffb1621c859be6ba0df23a14e1b6",
+      "outside_month": 20,
+      "invalid_zones": 402078,
+      "outside_band": 1271157,
+      "counts": [
+        1540016,
+        2539894,
+        2649705
+      ],
+      "payment_zero": 999878,
+      "zero_not_joint": 0,
+      "vendor_exclusive": {
+        "1": [
+          311565,
+          134999,
+          52265
+        ],
+        "2": [
+          1191023,
+          863748,
+          57202
+        ],
+        "7": [
+          37428,
+          0,
+          344
+        ],
+        "6": [
+          0,
+          1131,
+          0
+        ]
+      },
+      "days": 30,
+      "aligned_daily_cells": 6084000,
+      "archive_sha256": "f0d109bd6dd9ae9346e013d62b459de3bffdb703cfa7b8a4c12e086675070564"
+    }
+  ],
+  "script_hash": "1665d0bbf6c1b8cf359460b8c6b9228d001896f8573ee4df2c36e473efe287ca",
+  "factorial": {
+    "fits": [
+      {
+        "permitted": 0,
+        "difference": 1.6556200854722647e-14,
+        "coef": [
+          0.08524476872031052
+        ],
+        "components": 1,
+        "score": 1.3719673053221908e-18,
+        "margin_error": 4.810966440042345e-16,
+        "iterations": 6,
+        "loss": 0.6907933586793534
+      },
+      {
+        "permitted": 1,
+        "difference": 2.7755575615628914e-17,
+        "coef": [
+          0.07285113541864675
+        ],
+        "components": 1,
+        "score": 4.607667527271661e-18,
+        "margin_error": 5.462574836911926e-13,
+        "iterations": 5,
+        "loss": 0.6906446473690449
+      },
+      {
+        "permitted": 2,
+        "difference": 1.3877787807814457e-17,
+        "coef": [
+          0.0888103072346307
+        ],
+        "components": 1,
+        "score": 1.0610332801305412e-17,
+        "margin_error": 5.0810466944994914e-12,
+        "iterations": 5,
+        "loss": 0.6908346145255775
+      },
+      {
+        "permitted": 3,
+        "difference": 0.0,
+        "coef": [
+          0.07635288617850527
+        ],
+        "components": 1,
+        "score": 1.1886147630761398e-18,
+        "margin_error": 5.83033621381901e-13,
+        "iterations": 5,
+        "loss": 0.6906440389814191
+      },
+      {
+        "permitted": 4,
+        "difference": 2.2037927038809357e-14,
+        "coef": [
+          0.08371131084420824
+        ],
+        "components": 1,
+        "score": 9.764205847605804e-19,
+        "margin_error": 6.291263806209221e-16,
+        "iterations": 6,
+        "loss": 0.6906658200685623
+      },
+      {
+        "permitted": 5,
+        "difference": 0.0,
+        "coef": [
+          0.07149677862842742
+        ],
+        "components": 1,
+        "score": 4.544116208889132e-18,
+        "margin_error": 5.328515406688439e-13,
+        "iterations": 5,
+        "loss": 0.6905631240772765
+      },
+      {
+        "permitted": 6,
+        "difference": 0.0,
+        "coef": [
+          0.08727037348100795
+        ],
+        "components": 1,
+        "score": 1.3389517856851935e-17,
+        "margin_error": 6.2732041783419845e-12,
+        "iterations": 5,
+        "loss": 0.6907989755556753
+      },
+      {
+        "permitted": 7,
+        "difference": -5.724587470723463e-17,
+        "coef": [
+          -0.012422073486974423
+        ],
+        "components": 1,
+        "score": 3.525006361609636e-15,
+        "margin_error": 8.168920460706528e-10,
+        "iterations": 5,
+        "loss": 0.6753649114315542
+      }
+    ],
+    "third": -0.0874141269977399,
+    "third_error": 5.467848396278896e-15
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "time_utc": "2026-12-30T07:37:33.979946+00:00",
+  "matrix_sha256": "d9248a5874f8cc680940421ebfe090ca2c55073d9d9191e2727348e8a80a51db",
+  "records": [
+    {
+      "year": 2002,
+      "band": "2_50_km",
+      "baseline_gamma": 1.154181528864261,
+      "offset_gamma": 1.1541815288642607,
+      "difference": -2.220446049250313e-16,
+      "gradients": [
+        2.4865911693312225e-15,
+        2.4820848675281523e-15
+      ],
+      "solver_success": [
+        true,
+        true
+      ]
+    },
+    {
+      "year": 2002,
+      "band": "1_10_mile",
+      "baseline_gamma": 1.0246751076649252,
+      "offset_gamma": 1.0246751076649243,
+      "difference": -8.881784197001252e-16,
+      "gradients": [
+        1.0181610159533658e-15,
+        1.2188450796976382e-14
+      ],
+      "solver_success": [
+        true,
+        true
+      ]
+    },
+    {
+      "year": 2022,
+      "band": "2_50_km",
+      "baseline_gamma": 1.0582561849896315,
+      "offset_gamma": 1.0582561849896315,
+      "difference": 0.0,
+      "gradients": [
+        8.09241538125384e-14,
+        8.087617179639946e-14
+      ],
+      "solver_success": [
+        true,
+        true
+      ]
+    },
+    {
+      "year": 2022,
+      "band": "1_10_mile",
+      "baseline_gamma": 0.9516586211146929,
+      "offset_gamma": 0.9516586211146387,
+      "difference": -5.417888360170764e-14,
+      "gradients": [
+        7.921434329523009e-14,
+        1.1487601987095992e-15
+      ],
+      "solver_success": [
+        true,
+        true
+      ]
+    }
+  ],
+  "elapsed_seconds": 3.6137477550655603,
+  "peak_rss_kib": 214080
+}

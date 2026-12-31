@@ -1,0 +1,48 @@
+{
+  "count_matrices_equal": true,
+  "max_centroid_absolute_difference_km": 1.4210854715202004e-13,
+  "max_distance_absolute_difference_km": 1.9184653865522705e-13,
+  "bands": [
+    {
+      "band_km": [
+        2,
+        50
+      ],
+      "sample_count": 41,
+      "max_absolute_coefficient_difference": 8.29336599394992e-12
+    },
+    {
+      "band_km": [
+        5,
+        35
+      ],
+      "sample_count": 41,
+      "max_absolute_coefficient_difference": 9.340084261566517e-12
+    },
+    {
+      "band_km": [
+        8,
+        30
+      ],
+      "sample_count": 41,
+      "max_absolute_coefficient_difference": 1.376188052404359e-11
+    },
+    {
+      "band_km": [
+        5,
+        20
+      ],
+      "sample_count": 41,
+      "max_absolute_coefficient_difference": 1.66697766701418e-11
+    },
+    {
+      "band_km": [
+        15,
+        45
+      ],
+      "sample_count": 41,
+      "max_absolute_coefficient_difference": 2.6268942576734844e-10
+    }
+  ],
+  "max_absolute_coefficient_difference": 2.6268942576734844e-10
+}

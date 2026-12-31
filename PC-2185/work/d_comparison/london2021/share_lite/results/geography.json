@@ -1,0 +1,267 @@
+{
+  "description": "Comparison of London MSOA codes and same-code polygon representations",
+  "boundary_caution": "2011 polygons are generalised MHW, 2021 polygons are from another representation. Differences do not alone identify administrative changes.",
+  "counts": {
+    "2011": 983,
+    "2021": 1002,
+    "common_codes": 963,
+    "2011_only": 20,
+    "2021_only": 39,
+    "common_stable_lad_code_and_name": 963,
+    "changed_lad_code": 0,
+    "changed_lad_name": 0
+  },
+  "shared_admin_changes": [],
+  "iou_stable_lad": {
+    "min": 0.5887099274719632,
+    "p01": 0.7767802080649244,
+    "p05": 0.9159702375890462,
+    "p10": 0.9688120318326814,
+    "median": 0.981147352147218,
+    "p90": 0.98887940536058,
+    "p95": 0.9909408094272683,
+    "p99": 0.9939896764178858,
+    "max": 0.9958318685731388,
+    "counts_at_or_above": {
+      "0.9": 920,
+      "0.95": 900,
+      "0.98": 554,
+      "0.99": 66,
+      "0.995": 1
+    }
+  },
+  "geometry_repairs": {
+    "method": "shapely.make_valid",
+    "2011": [
+      {
+        "code": "E02000151",
+        "reason": "Ring Self-intersection",
+        "area_before_m2": 2112531.2569987634,
+        "area_after_m2": 2112531.256998762,
+        "repaired_type": "Polygon"
+      },
+      {
+        "code": "E02000248",
+        "reason": "Ring Self-intersection",
+        "area_before_m2": 1724947.0903402134,
+        "area_after_m2": 1724947.0903402132,
+        "repaired_type": "Polygon"
+      },
+      {
+        "code": "E02000514",
+        "reason": "Ring Self-intersection",
+        "area_before_m2": 1197252.5925317458,
+        "area_after_m2": 1197252.5925317456,
+        "repaired_type": "Polygon"
+      },
+      {
+        "code": "E02000947",
+        "reason": "Ring Self-intersection",
+        "area_before_m2": 834875.1853336238,
+        "area_after_m2": 834875.1853336238,
+        "repaired_type": "Polygon"
+      }
+    ],
+    "2021": []
+  },
+  "by_lad": {
+    "City of London": {
+      "2011": 1,
+      "common_stable_2011": 1,
+      "2021": 1,
+      "common_stable_2021": 1
+    },
+    "Barking and Dagenham": {
+      "2011": 22,
+      "common_stable_2011": 22,
+      "2021": 22,
+      "common_stable_2021": 22
+    },
+    "Barnet": {
+      "2011": 41,
+      "common_stable_2011": 40,
+      "2021": 42,
+      "common_stable_2021": 40
+    },
+    "Bexley": {
+      "2011": 28,
+      "common_stable_2011": 28,
+      "2021": 28,
+      "common_stable_2021": 28
+    },
+    "Brent": {
+      "2011": 34,
+      "common_stable_2011": 33,
+      "2021": 35,
+      "common_stable_2021": 33
+    },
+    "Bromley": {
+      "2011": 39,
+      "common_stable_2011": 39,
+      "2021": 39,
+      "common_stable_2021": 39
+    },
+    "Camden": {
+      "2011": 28,
+      "common_stable_2011": 26,
+      "2021": 27,
+      "common_stable_2021": 26
+    },
+    "Croydon": {
+      "2011": 44,
+      "common_stable_2011": 43,
+      "2021": 45,
+      "common_stable_2021": 43
+    },
+    "Ealing": {
+      "2011": 39,
+      "common_stable_2011": 37,
+      "2021": 41,
+      "common_stable_2021": 37
+    },
+    "Enfield": {
+      "2011": 36,
+      "common_stable_2011": 36,
+      "2021": 36,
+      "common_stable_2021": 36
+    },
+    "Greenwich": {
+      "2011": 33,
+      "common_stable_2011": 31,
+      "2021": 35,
+      "common_stable_2021": 31
+    },
+    "Hackney": {
+      "2011": 28,
+      "common_stable_2011": 26,
+      "2021": 30,
+      "common_stable_2021": 26
+    },
+    "Hammersmith and Fulham": {
+      "2011": 25,
+      "common_stable_2011": 25,
+      "2021": 25,
+      "common_stable_2021": 25
+    },
+    "Haringey": {
+      "2011": 36,
+      "common_stable_2011": 36,
+      "2021": 36,
+      "common_stable_2021": 36
+    },
+    "Harrow": {
+      "2011": 30,
+      "common_stable_2011": 30,
+      "2021": 30,
+      "common_stable_2021": 30
+    },
+    "Havering": {
+      "2011": 30,
+      "common_stable_2011": 30,
+      "2021": 30,
+      "common_stable_2021": 30
+    },
+    "Hillingdon": {
+      "2011": 32,
+      "common_stable_2011": 32,
+      "2021": 32,
+      "common_stable_2021": 32
+    },
+    "Hounslow": {
+      "2011": 28,
+      "common_stable_2011": 27,
+      "2021": 29,
+      "common_stable_2021": 27
+    },
+    "Islington": {
+      "2011": 23,
+      "common_stable_2011": 23,
+      "2021": 23,
+      "common_stable_2021": 23
+    },
+    "Kensington and Chelsea": {
+      "2011": 21,
+      "common_stable_2011": 21,
+      "2021": 21,
+      "common_stable_2021": 21
+    },
+    "Kingston upon Thames": {
+      "2011": 20,
+      "common_stable_2011": 20,
+      "2021": 20,
+      "common_stable_2021": 20
+    },
+    "Lambeth": {
+      "2011": 35,
+      "common_stable_2011": 35,
+      "2021": 35,
+      "common_stable_2021": 35
+    },
+    "Lewisham": {
+      "2011": 36,
+      "common_stable_2011": 35,
+      "2021": 37,
+      "common_stable_2021": 35
+    },
+    "Merton": {
+      "2011": 25,
+      "common_stable_2011": 25,
+      "2021": 25,
+      "common_stable_2021": 25
+    },
+    "Newham": {
+      "2011": 37,
+      "common_stable_2011": 35,
+      "2021": 40,
+      "common_stable_2021": 35
+    },
+    "Redbridge": {
+      "2011": 31,
+      "common_stable_2011": 29,
+      "2021": 33,
+      "common_stable_2021": 29
+    },
+    "Richmond upon Thames": {
+      "2011": 23,
+      "common_stable_2011": 23,
+      "2021": 23,
+      "common_stable_2021": 23
+    },
+    "Southwark": {
+      "2011": 33,
+      "common_stable_2011": 32,
+      "2021": 34,
+      "common_stable_2021": 32
+    },
+    "Sutton": {
+      "2011": 24,
+      "common_stable_2011": 24,
+      "2021": 24,
+      "common_stable_2021": 24
+    },
+    "Tower Hamlets": {
+      "2011": 32,
+      "common_stable_2011": 31,
+      "2021": 34,
+      "common_stable_2021": 31
+    },
+    "Waltham Forest": {
+      "2011": 28,
+      "common_stable_2011": 28,
+      "2021": 28,
+      "common_stable_2021": 28
+    },
+    "Wandsworth": {
+      "2011": 37,
+      "common_stable_2011": 36,
+      "2021": 38,
+      "common_stable_2021": 36
+    },
+    "Westminster": {
+      "2011": 24,
+      "common_stable_2011": 24,
+      "2021": 24,
+      "common_stable_2021": 24
+    }
+  }
+}

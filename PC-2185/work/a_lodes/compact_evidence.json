@@ -1,0 +1,32 @@
+[
+  {
+    "file": "lodesmap_ny_2022_home_head.txt",
+    "before": "c89502db0ab040bd2caaba1f0b7360ef4ac3faf185e3c2248c08067193440358",
+    "after": "53f8b6f6a6c60ff3788f8e1fb0b3309f5bb98c18742a4eebdc40e41d9c271573"
+  },
+  {
+    "file": "lodesmap_ny_2022_work_head.txt",
+    "before": "461ce21c1c69f2d04b4b193d93d8d07b077b40679e55f056c63ea41e2d564bd4",
+    "after": "f47289ab81b93d95c2b26eaeded75ba8eb24f3b19e47cb9d7227b36fd1743113"
+  },
+  {
+    "file": "lodesmap_il_2022_home_head.txt",
+    "before": "5f51bd5a511d406c8c69d2b268bd21ecc5208cf00aa2e54299a408436fa74000",
+    "after": "9aa079057543a946c5a862e74abd4f16e653d94399a8785f1e45e82aea2cdd3c"
+  },
+  {
+    "file": "validate_lodesmap_2019.json",
+    "before": "34c18a885fafbe07fc8887e9cf28ef6b3b4d0d58c15353df671383f0bb0187b6",
+    "after": "ef434ed4663cc4b62255c815656115b6389bd0b89584ace77decfd7b879f0002"
+  },
+  {
+    "file": "validate_lodesmap_2022.json",
+    "before": "b1e441c41da9203ac9b8770cf478b45a776a646dc0891acfd57072df4efd6505",
+    "after": "9e043ea553dafaa47b6c95d6e744853140518e5a8c983ad9304978a405306d73"
+  },
+  {
+    "file": "reproduction.md",
+    "before": "073797e4c2b11cb28db8a25f11b2fe3270c93f645840d536012df631fcd40551",
+    "after": "cb6254a46f6bc68552556789329c1d108254246760fa4e2b12167af9b12d8ff3"
+  }
+]

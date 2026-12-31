@@ -1,0 +1,42 @@
+Primary exact matches 99 states incl. DF 27 in census top 100 95
+N range 228332 11253503 urbanized km2 range 18.61 914.56
+FWL -0.041350958, residual area SD 0.405496, partial R2 0.048729
+Per doubling of A at fixed N, relative degree change -2.825543%
+Coefficients and two-sided 95% t intervals. State denotes CR1, reference G-1.
+marginal log N estimate=0.204786378 HC3_se=0.00970295054 HC3_lo=0.185528707 HC3_hi=0.224044049 HC3_p=4.91390214e-38 state_se=0.00743448144 state_lo=0.189504582 state_hi=0.220068173 state_p=9.12399772e-21
+area exponent estimate=0.704944042 HC3_se=0.0487970946 HC3_lo=0.608095317 HC3_hi=0.801792767 HC3_p=6.45567912e-26 state_se=0.0637327294 state_lo=0.573939541 state_hi=0.835948544 state_p=2.4946428e-11
+conditional log N estimate=0.233936489 HC3_se=0.0161407539 HC3_lo=0.201897346 HC3_hi=0.265975632 HC3_p=6.59997661e-26 state_se=0.0180876665 state_lo=0.196756758 state_hi=0.27111622 state_p=7.82783823e-13
+conditional log A estimate=-0.0413509576 HC3_se=0.0162531135 HC3_lo=-0.073613133 HC3_hi=-0.00908878217 HC3_p=0.0125487271 state_se=0.0208487099 state_lo=-0.0842060945 state_hi=0.00150417934 state_p=0.057979459
+sum N + A slopes estimate=0.192585531 HC3_se=0.00986135029 HC3_lo=0.173010906 HC3_hi=0.212160157 HC3_p=3.3129544e-35 state_se=0.0067313553 state_lo=0.178749032 state_hi=0.20642203 state_p=3.50863276e-21
+Pure power in density matching both marginal slopes requires theta = -0.6940595
+d=2 prediction 3.3891876, equal-city mean 5.1066667, user-weighted mean 7.0805316, population-weighted mean 6.4287979
+Spec                      n  G   theta      HC3 95% interval      State 95% interval
+primary                   99 27  -0.041351 [-0.073613,-0.009089]  [-0.084206,+0.001504]
+naive-CE                 100 27  -0.043511 [-0.074665,-0.012357]  [-0.086160,-0.000862]
+census-CE                100 27  -0.038734 [-0.071798,-0.005669]  [-0.086022,+0.008555]
+census-PR                100 27  -0.039378 [-0.071666,-0.007091]  [-0.081348,+0.002591]
+top100 intersection       95 26  -0.037324 [-0.073365,-0.001283]  [-0.088186,+0.013538]
+population 2013           99 27  -0.044454 [-0.077788,-0.011120]  [-0.089761,+0.000854]
+population 2019           99 27  -0.049871 [-0.084885,-0.014856]  [-0.099005,-0.000736]
+population 2022           99 27  -0.057358 [-0.096346,-0.018369]  [-0.111631,-0.003084]
+dense only                99 27  -0.044629 [-0.081828,-0.007431]  [-0.092910,+0.003651]
+revised 2019              99 27  -0.040696 [-0.073480,-0.007912]  [-0.082895,+0.001503]
+updated 2022              99 27  -0.037919 [-0.068051,-0.007786]  [-0.076618,+0.000781]
+2022 both                 99 27  -0.053840 [-0.090006,-0.017673]  [-0.103549,-0.004130]
+administrative            99 27  -0.014821 [-0.023664,-0.005978]  [-0.024905,-0.004736]
+quadratic log N           99 27  -0.042997 [-0.074829,-0.011165]  [-0.087688,+0.001694]
+region fixed effects      99 27  -0.018517 [-0.058429,+0.021394]  [-0.040350,+0.003315]
+state fixed effects       87 15  -0.032476 [-0.076627,+0.011675]  [-0.070735,+0.005783]
+user weighted             99 27  -0.041770 [-0.085574,+0.002035]  [-0.085499,+0.001960]
+population weighted       99 27  -0.043684 [-0.080006,-0.007362]  [-0.083907,-0.003461]
+income                    99 27  -0.047844 [-0.082354,-0.013334]  [-0.096334,+0.000646]
+share                     99 27  -0.046577 [-0.077897,-0.015256]  [-0.086517,-0.006637]
+state + share             87 15  -0.035824 [-0.080207,+0.008559]  [-0.075616,+0.003969]
+region + income + share   99 27  -0.027372 [-0.068295,+0.013551]  [-0.054078,-0.000666]
+response log U/N          99 27  +0.064085 [-0.042009,+0.170179]  [-0.044479,+0.172650]
+response log k/(U/N)      99 27  -0.105436 [-0.207746,-0.003125]  [-0.198369,-0.012503]
+response log trips/U      99 27  -0.003580 [-0.163541,+0.156382]  [-0.115215,+0.108055]
+Delete one city range: -0.0465799 (São Bernardo do Campo - SP) to -0.0367381 (Várzea Grande - MT)
+Delete one state range: -0.0815350 (35) to -0.0358424 (51)
+Delete one region range: -0.0504480 (3) to -0.0290741 (5)
+Largest leverage 0.1968539 (São Paulo - SP)

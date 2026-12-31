@@ -1,0 +1,27 @@
+{
+  "description": "Isolated relative-path rebuild using symlinked existing inputs, original model source and copied analysis scripts",
+  "annual_comparisons": 248,
+  "annual_max_abs_difference": 0.0,
+  "matrix_original_sha256": "d9248a5874f8cc680940421ebfe090ca2c55073d9d9191e2727348e8a80a51db",
+  "matrix_rebuilt_sha256": "d9248a5874f8cc680940421ebfe090ca2c55073d9d9191e2727348e8a80a51db",
+  "matrix_array_max_abs_differences": {
+    "years": 0.0,
+    "flows_64": 0.0,
+    "resident_jobs_64": 0.0,
+    "centers_64": 0.0,
+    "tract_group_64": 0.0,
+    "flows_96": 0.0,
+    "resident_jobs_96": 0.0,
+    "centers_96": 0.0,
+    "tract_group_96": 0.0
+  },
+  "jackknife_values_compared": 108,
+  "jackknife_max_abs_difference": 0.0,
+  "bootstrap_trial_draws": 10,
+  "bootstrap_trial_max_abs_difference": 0.0,
+  "workgroup_omissions_compared": 64,
+  "omission_max_abs_difference": 0.0,
+  "target_tract_counts_identical": true,
+  "offset_max_abs_difference": 0.0,
+  "input_manifest_sha256": "3fb71433bf37b5a489022d0877654d1e9c4f6d2c8d2c1655a3d504f992a82976"
+}

@@ -1,0 +1,906 @@
+{
+  "description": "2001 versus 2011, fixed London geography, 2\u201350 km, 2011 ages 16\u201374",
+  "source_sha256": {
+    "age_matrices_2011.json": "facf74d9b2c4437a1925730dddaa345de25e329d7b3226c5620d63061f22bcad",
+    "2001.csv": "2e91abd3680ff84beac88d74c4a1d4a61ab65628de9652bb5212f9af6dd257f6",
+    "2011.xlsx": "09c3ccf3ecfcb151261a6f232320589a61f5b5c0f9928912263b4da3d2c9f70e",
+    "london.json": "860354d4f305dec3269913e6ff62c9d11fc76d23673d6fcf1bf8fca5b4aa873c",
+    "population_workbook": "e9b8cbdf6f46f89370563cbe20a72dbaaa45a3aa51506386cc264fd1630309f2"
+  },
+  "population_denominator": "all usual residents, all ages",
+  "worker_denominator": "workers aged 16\u201374 in the selected cross-residence-area London flows",
+  "commuting_16_74": {
+    "full": {
+      "gamma_2001": 2.023451572424077,
+      "gamma_2011": 1.889738862393149,
+      "delta_gamma_ppml": -0.1337127100309281,
+      "delta_gamma_pair": -0.09495828823961176,
+      "max_gradient": 5.911266313403156e-14,
+      "observed_counts": [
+        1790290,
+        2079396
+      ]
+    },
+    "residence_block_deletions": [
+      {
+        "gamma_2001": 2.0482627724946547,
+        "gamma_2011": 1.9156804349677556,
+        "delta_gamma_ppml": -0.13258233752689907,
+        "delta_gamma_pair": -0.0877404451579904,
+        "max_gradient": 1.643573347935366e-14,
+        "observed_counts": [
+          1508423,
+          1752527
+        ]
+      },
+      {
+        "gamma_2001": 2.0134013111756937,
+        "gamma_2011": 1.8715143936357819,
+        "delta_gamma_ppml": -0.14188691753991178,
+        "delta_gamma_pair": -0.10082083465516342,
+        "max_gradient": 3.2179312160187874e-14,
+        "observed_counts": [
+          1408226,
+          1636227
+        ]
+      },
+      {
+        "gamma_2001": 1.91369469015417,
+        "gamma_2011": 1.782979915831606,
+        "delta_gamma_ppml": -0.13071477432256406,
+        "delta_gamma_pair": -0.0936765545911778,
+        "max_gradient": 2.2098189212691412e-14,
+        "observed_counts": [
+          1480728,
+          1736202
+        ]
+      },
+      {
+        "gamma_2001": 2.2558648326219206,
+        "gamma_2011": 2.0977151831157994,
+        "delta_gamma_ppml": -0.1581496495061212,
+        "delta_gamma_pair": -0.12319421818349906,
+        "max_gradient": 8.059611213967238e-14,
+        "observed_counts": [
+          901992,
+          1062259
+        ]
+      },
+      {
+        "gamma_2001": 2.1124809567003706,
+        "gamma_2011": 2.007444431612644,
+        "delta_gamma_ppml": -0.10503652508772676,
+        "delta_gamma_pair": -0.07758306324212835,
+        "max_gradient": 4.202740046547365e-14,
+        "observed_counts": [
+          1349713,
+          1523109
+        ]
+      },
+      {
+        "gamma_2001": 1.959085205118645,
+        "gamma_2011": 1.8380359813902922,
+        "delta_gamma_ppml": -0.1210492237283527,
+        "delta_gamma_pair": -0.08601670764197325,
+        "max_gradient": 2.2726012194975565e-14,
+        "observed_counts": [
+          1511690,
+          1752055
+        ]
+      },
+      {
+        "gamma_2001": 2.0656431997259035,
+        "gamma_2011": 1.9287423346021453,
+        "delta_gamma_ppml": -0.1369008651237582,
+        "delta_gamma_pair": -0.09975060092205958,
+        "max_gradient": 7.320007550769749e-14,
+        "observed_counts": [
+          1447482,
+          1657152
+        ]
+      },
+      {
+        "gamma_2001": 1.9294086339146512,
+        "gamma_2011": 1.8026710813579068,
+        "delta_gamma_ppml": -0.12673755255674446,
+        "delta_gamma_pair": -0.08703078056399975,
+        "max_gradient": 4.124226599692265e-15,
+        "observed_counts": [
+          1563053,
+          1828436
+        ]
+      }
+    ],
+    "jackknife_se": {
+      "delta_gamma_ppml": 0.0383534085110661,
+      "delta_gamma_pair": 0.0343843788390493
+    }
+  },
+  "commuting_2011_all_16_plus": {
+    "full": {
+      "gamma_2001": 2.023451572424077,
+      "gamma_2011": 1.8903271101163976,
+      "delta_gamma_ppml": -0.1331244623076795,
+      "delta_gamma_pair": -0.0944162530763362,
+      "max_gradient": 5.6821797848441546e-14,
+      "observed_counts": [
+        1790290,
+        2086834
+      ]
+    },
+    "residence_block_deletions": [
+      {
+        "gamma_2001": 2.0482627724946547,
+        "gamma_2011": 1.9162069200499123,
+        "delta_gamma_ppml": -0.13205585244474238,
+        "delta_gamma_pair": -0.08725217020585277,
+        "max_gradient": 1.6032020377617484e-14,
+        "observed_counts": [
+          1508423,
+          1758802
+        ]
+      },
+      {
+        "gamma_2001": 2.0134013111756937,
+        "gamma_2011": 1.8719720602049141,
+        "delta_gamma_ppml": -0.14142925097077952,
+        "delta_gamma_pair": -0.10037533592317723,
+        "max_gradient": 3.2179312160187874e-14,
+        "observed_counts": [
+          1408226,
+          1642253
+        ]
+      },
+      {
+        "gamma_2001": 1.91369469015417,
+        "gamma_2011": 1.7836441473231093,
+        "delta_gamma_ppml": -0.13005054283106077,
+        "delta_gamma_pair": -0.09312732937422435,
+        "max_gradient": 7.360792551212905e-14,
+        "observed_counts": [
+          1480728,
+          1742269
+        ]
+      },
+      {
+        "gamma_2001": 2.2558648326219206,
+        "gamma_2011": 2.098579528457475,
+        "delta_gamma_ppml": -0.15728530416444553,
+        "delta_gamma_pair": -0.12253616890466475,
+        "max_gradient": 8.059611213967238e-14,
+        "observed_counts": [
+          901992,
+          1065997
+        ]
+      },
+      {
+        "gamma_2001": 2.1124809567003706,
+        "gamma_2011": 2.0077034666334277,
+        "delta_gamma_ppml": -0.10477749006694292,
+        "delta_gamma_pair": -0.07730162961632259,
+        "max_gradient": 3.770735065729348e-14,
+        "observed_counts": [
+          1349713,
+          1528896
+        ]
+      },
+      {
+        "gamma_2001": 1.959085205118645,
+        "gamma_2011": 1.8384537954388092,
+        "delta_gamma_ppml": -0.12063140967983577,
+        "delta_gamma_pair": -0.08558226499881258,
+        "max_gradient": 9.589997923999178e-15,
+        "observed_counts": [
+          1511690,
+          1758452
+        ]
+      },
+      {
+        "gamma_2001": 2.0656431997259035,
+        "gamma_2011": 1.9294054335042286,
+        "delta_gamma_ppml": -0.13623776622167494,
+        "delta_gamma_pair": -0.09905076560284204,
+        "max_gradient": 7.320007550769749e-14,
+        "observed_counts": [
+          1447482,
+          1663093
+        ]
+      },
+      {
+        "gamma_2001": 1.9294086339146512,
+        "gamma_2011": 1.8032556827177715,
+        "delta_gamma_ppml": -0.12615295119687975,
+        "delta_gamma_pair": -0.08646859686673061,
+        "max_gradient": 4.124226599692265e-15,
+        "observed_counts": [
+          1563053,
+          1834999
+        ]
+      }
+    ],
+    "jackknife_se": {
+      "delta_gamma_ppml": 0.03797033860359173,
+      "delta_gamma_pair": 0.0341543722655213
+    }
+  },
+  "opportunity_split_33_workplaces_16_74": {
+    "full": {
+      "years": [
+        {
+          "gamma_resident": 0.50216591970091,
+          "gamma_worker": 0.35146881794876306,
+          "selected_workers": 1790290,
+          "same_work_area_pairs": 114277462687
+        },
+        {
+          "gamma_resident": 0.5451869157640216,
+          "gamma_worker": 0.33969440023539177,
+          "selected_workers": 2079396,
+          "same_work_area_pairs": 151722702906
+        }
+      ],
+      "delta_resident": 0.043020996063111605,
+      "delta_worker": -0.011774417713371288
+    },
+    "residence_block_deletions": [
+      {
+        "years": [
+          {
+            "gamma_resident": 0.47202466523001946,
+            "gamma_worker": 0.3318096528932558,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 93272879926
+          },
+          {
+            "gamma_resident": 0.5258003895442661,
+            "gamma_worker": 0.3238283329930072,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 124132037373
+          }
+        ],
+        "delta_resident": 0.05377572431424665,
+        "delta_worker": -0.00798131990024864
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.4572319207012911,
+            "gamma_worker": 0.34343991828591414,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 79114626925
+          },
+          {
+            "gamma_resident": 0.494779789959956,
+            "gamma_worker": 0.328712548396841,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 104491131204
+          }
+        ],
+        "delta_resident": 0.03754786925866488,
+        "delta_worker": -0.014727369889073139
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.44460721425001726,
+            "gamma_worker": 0.3098252497353006,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 89323767152
+          },
+          {
+            "gamma_resident": 0.49884119457180476,
+            "gamma_worker": 0.2994069032427795,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 120243739825
+          }
+        ],
+        "delta_resident": 0.0542339803217875,
+        "delta_worker": -0.010418346492521102
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.524392245113335,
+            "gamma_worker": 0.3575766116731601,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 84805366607
+          },
+          {
+            "gamma_resident": 0.5741762271530261,
+            "gamma_worker": 0.3469968642341042,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 114905829721
+          }
+        ],
+        "delta_resident": 0.04978398203969103,
+        "delta_worker": -0.010579747439055931
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.49318325547868835,
+            "gamma_worker": 0.35436959484975206,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 83375201512
+          },
+          {
+            "gamma_resident": 0.517334763433382,
+            "gamma_worker": 0.3382807311911305,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 107176977392
+          }
+        ],
+        "delta_resident": 0.024151507954693674,
+        "delta_worker": -0.016088863658621555
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.5375089741251855,
+            "gamma_worker": 0.3755867918727041,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 89064905280
+          },
+          {
+            "gamma_resident": 0.5754447532073085,
+            "gamma_worker": 0.361696444766816,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 118591189306
+          }
+        ],
+        "delta_resident": 0.03793577908212298,
+        "delta_worker": -0.013890347105888101
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.49888992483937167,
+            "gamma_worker": 0.34034204383390726,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 85363848531
+          },
+          {
+            "gamma_resident": 0.5344461983504781,
+            "gamma_worker": 0.3291150245051804,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 110865798626
+          }
+        ],
+        "delta_resident": 0.03555627351110646,
+        "delta_worker": -0.011227019328726884
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.49375400770599676,
+            "gamma_worker": 0.3264955686215348,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 93796720838
+          },
+          {
+            "gamma_resident": 0.5341622108422629,
+            "gamma_worker": 0.32022026402089504,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 126339070704
+          }
+        ],
+        "delta_resident": 0.04040820313626614,
+        "delta_worker": -0.006275304600639742
+      }
+    ],
+    "jackknife_se": {
+      "delta_resident": 0.02556681711313513,
+      "delta_worker": 0.008307559120223178
+    }
+  },
+  "opportunity_merged_32_workplaces_16_74": {
+    "full": {
+      "years": [
+        {
+          "gamma_resident": 0.46179630454821863,
+          "gamma_worker": 0.30952596040773156,
+          "selected_workers": 1790290,
+          "same_work_area_pairs": 182397168439
+        },
+        {
+          "gamma_resident": 0.5263997234403822,
+          "gamma_worker": 0.32005291479313247,
+          "selected_workers": 2079396,
+          "same_work_area_pairs": 238924941807
+        }
+      ],
+      "delta_resident": 0.06460341889216359,
+      "delta_worker": 0.01052695438540091
+    },
+    "residence_block_deletions": [
+      {
+        "years": [
+          {
+            "gamma_resident": 0.4311001693999998,
+            "gamma_worker": 0.2891049162854224,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 148846002968
+          },
+          {
+            "gamma_resident": 0.5077529585215416,
+            "gamma_worker": 0.3049556142459434,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 195292527892
+          }
+        ],
+        "delta_resident": 0.07665278912154178,
+        "delta_worker": 0.01585069796052102
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.40546026617832326,
+            "gamma_worker": 0.2901177858267994,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 125811747115
+          },
+          {
+            "gamma_resident": 0.46498344078240356,
+            "gamma_worker": 0.2979338823617097,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 163453694286
+          }
+        ],
+        "delta_resident": 0.0595231746040803,
+        "delta_worker": 0.007816096534910277
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.4060950851091761,
+            "gamma_worker": 0.2703625086426994,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 144649942303
+          },
+          {
+            "gamma_resident": 0.48199129652536643,
+            "gamma_worker": 0.28191782541714333,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 191701412142
+          }
+        ],
+        "delta_resident": 0.07589621141619035,
+        "delta_worker": 0.011555316774443936
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.4767243653100423,
+            "gamma_worker": 0.3078202781402904,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 135108163956
+          },
+          {
+            "gamma_resident": 0.5512900344247766,
+            "gamma_worker": 0.322966054734747,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 180747002592
+          }
+        ],
+        "delta_resident": 0.07456566911473433,
+        "delta_worker": 0.015145776594456595
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.4376299874344376,
+            "gamma_worker": 0.29686410089889115,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 132072268803
+          },
+          {
+            "gamma_resident": 0.4813291845845487,
+            "gamma_worker": 0.30083265005289406,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 166912399512
+          }
+        ],
+        "delta_resident": 0.04369919715011111,
+        "delta_worker": 0.003968549154002909
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.5042493816083977,
+            "gamma_worker": 0.3407868808785022,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 141335595579
+          },
+          {
+            "gamma_resident": 0.5641181764580869,
+            "gamma_worker": 0.3498033042305234,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 186220501204
+          }
+        ],
+        "delta_resident": 0.05986879484968921,
+        "delta_worker": 0.009016423352021241
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.4544195780889723,
+            "gamma_worker": 0.2947204219862378,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 137337085034
+          },
+          {
+            "gamma_resident": 0.5121829361697191,
+            "gamma_worker": 0.3061116776015414,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 175702576073
+          }
+        ],
+        "delta_resident": 0.057763358080746785,
+        "delta_worker": 0.011391255615303575
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.4761507823525825,
+            "gamma_worker": 0.30810146944569916,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 148145574522
+          },
+          {
+            "gamma_resident": 0.5309881176878198,
+            "gamma_worker": 0.316889730757302,
+            "selected_workers": 2079396,
+            "same_work_area_pairs": 198411588037
+          }
+        ],
+        "delta_resident": 0.054837335335237325,
+        "delta_worker": 0.008788261311602819
+      }
+    ],
+    "jackknife_se": {
+      "delta_resident": 0.029204751061908247,
+      "delta_worker": 0.009679985756429752
+    }
+  },
+  "opportunity_split_33_workplaces_2011_all_16_plus": {
+    "full": {
+      "years": [
+        {
+          "gamma_resident": 0.50216591970091,
+          "gamma_worker": 0.35146881794876306,
+          "selected_workers": 1790290,
+          "same_work_area_pairs": 114277462687
+        },
+        {
+          "gamma_resident": 0.5455107267829578,
+          "gamma_worker": 0.3400528929347295,
+          "selected_workers": 2086834,
+          "same_work_area_pairs": 152750033821
+        }
+      ],
+      "delta_resident": 0.0433448070820478,
+      "delta_worker": -0.011415925014033546
+    },
+    "residence_block_deletions": [
+      {
+        "years": [
+          {
+            "gamma_resident": 0.47202466523001946,
+            "gamma_worker": 0.3318096528932558,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 93272879926
+          },
+          {
+            "gamma_resident": 0.52600552231089,
+            "gamma_worker": 0.3241796136790494,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 124975807851
+          }
+        ],
+        "delta_resident": 0.05398085708087058,
+        "delta_worker": -0.007630039214206408
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.4572319207012911,
+            "gamma_worker": 0.34343991828591414,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 79114626925
+          },
+          {
+            "gamma_resident": 0.4952513514267044,
+            "gamma_worker": 0.32912721622536767,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 105221328770
+          }
+        ],
+        "delta_resident": 0.038019430725413306,
+        "delta_worker": -0.014312702060546467
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.44460721425001726,
+            "gamma_worker": 0.3098252497353006,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 89323767152
+          },
+          {
+            "gamma_resident": 0.49904780868758003,
+            "gamma_worker": 0.2998007810596545,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 121038754455
+          }
+        ],
+        "delta_resident": 0.05444059443756277,
+        "delta_worker": -0.010024468675646103
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.524392245113335,
+            "gamma_worker": 0.3575766116731601,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 84805366607
+          },
+          {
+            "gamma_resident": 0.5740716055481921,
+            "gamma_worker": 0.34735185695481685,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 115581283455
+          }
+        ],
+        "delta_resident": 0.0496793604348571,
+        "delta_worker": -0.010224754718343276
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.49318325547868835,
+            "gamma_worker": 0.35436959484975206,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 83375201512
+          },
+          {
+            "gamma_resident": 0.518067774344546,
+            "gamma_worker": 0.33875434176807095,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 107935849847
+          }
+        ],
+        "delta_resident": 0.02488451886585763,
+        "delta_worker": -0.015615253081681102
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.5375089741251855,
+            "gamma_worker": 0.3755867918727041,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 89064905280
+          },
+          {
+            "gamma_resident": 0.5757425275650716,
+            "gamma_worker": 0.36196905558467085,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 119433398211
+          }
+        ],
+        "delta_resident": 0.0382335534398861,
+        "delta_worker": -0.013617736288033255
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.49888992483937167,
+            "gamma_worker": 0.34034204383390726,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 85363848531
+          },
+          {
+            "gamma_resident": 0.534643535817939,
+            "gamma_worker": 0.32941807865064276,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 111632319616
+          }
+        ],
+        "delta_resident": 0.03575361097856733,
+        "delta_worker": -0.010923965183264495
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.49375400770599676,
+            "gamma_worker": 0.3264955686215348,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 93796720838
+          },
+          {
+            "gamma_resident": 0.5345563376785212,
+            "gamma_worker": 0.3204424020862826,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 127201501993
+          }
+        ],
+        "delta_resident": 0.04080232997252442,
+        "delta_worker": -0.006053166535252175
+      }
+    ],
+    "jackknife_se": {
+      "delta_resident": 0.025111984261394948,
+      "delta_worker": 0.008181166980045349
+    }
+  },
+  "opportunity_merged_32_workplaces_2011_all_16_plus": {
+    "full": {
+      "years": [
+        {
+          "gamma_resident": 0.46179630454821863,
+          "gamma_worker": 0.30952596040773156,
+          "selected_workers": 1790290,
+          "same_work_area_pairs": 182397168439
+        },
+        {
+          "gamma_resident": 0.5266016535872488,
+          "gamma_worker": 0.32028670533394826,
+          "selected_workers": 2086834,
+          "same_work_area_pairs": 240466396058
+        }
+      ],
+      "delta_resident": 0.06480534903903012,
+      "delta_worker": 0.010760744926216703
+    },
+    "residence_block_deletions": [
+      {
+        "years": [
+          {
+            "gamma_resident": 0.4311001693999998,
+            "gamma_worker": 0.2891049162854224,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 148846002968
+          },
+          {
+            "gamma_resident": 0.5078426575465671,
+            "gamma_worker": 0.30518828593918756,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 196559527413
+          }
+        ],
+        "delta_resident": 0.07674248814656731,
+        "delta_worker": 0.016083369653765167
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.40546026617832326,
+            "gamma_worker": 0.2901177858267994,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 125811747115
+          },
+          {
+            "gamma_resident": 0.46536167736536943,
+            "gamma_worker": 0.29825574178540987,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 164549683177
+          }
+        ],
+        "delta_resident": 0.05990141118704617,
+        "delta_worker": 0.008137955958610443
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.4060950851091761,
+            "gamma_worker": 0.2703625086426994,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 144649942303
+          },
+          {
+            "gamma_resident": 0.48210534422204776,
+            "gamma_worker": 0.2822203644450336,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 192907380016
+          }
+        ],
+        "delta_resident": 0.07601025911287168,
+        "delta_worker": 0.011857855802334227
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.4767243653100423,
+            "gamma_worker": 0.3078202781402904,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 135108163956
+          },
+          {
+            "gamma_resident": 0.5510892416457867,
+            "gamma_worker": 0.3232232141985557,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 181759286130
+          }
+        ],
+        "delta_resident": 0.07436487633574435,
+        "delta_worker": 0.015402936058265315
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.4376299874344376,
+            "gamma_worker": 0.29686410089889115,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 132072268803
+          },
+          {
+            "gamma_resident": 0.48194278339838004,
+            "gamma_worker": 0.3011870428507991,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 168040284060
+          }
+        ],
+        "delta_resident": 0.04431279596394244,
+        "delta_worker": 0.004322941951907966
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.5042493816083977,
+            "gamma_worker": 0.3407868808785022,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 141335595579
+          },
+          {
+            "gamma_resident": 0.5642953055886403,
+            "gamma_worker": 0.349950376342445,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 187477510747
+          }
+        ],
+        "delta_resident": 0.060045923980242555,
+        "delta_worker": 0.00916349546394285
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.4544195780889723,
+            "gamma_worker": 0.2947204219862378,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 137337085034
+          },
+          {
+            "gamma_resident": 0.5122107938688295,
+            "gamma_worker": 0.30624230588021517,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 176858004183
+          }
+        ],
+        "delta_resident": 0.057791215779857186,
+        "delta_worker": 0.011521883893977347
+      },
+      {
+        "years": [
+          {
+            "gamma_resident": 0.4761507823525825,
+            "gamma_worker": 0.30810146944569916,
+            "selected_workers": 1790290,
+            "same_work_area_pairs": 148145574522
+          },
+          {
+            "gamma_resident": 0.5312561254820595,
+            "gamma_worker": 0.3169796158130017,
+            "selected_workers": 2086834,
+            "same_work_area_pairs": 199697284312
+          }
+        ],
+        "delta_resident": 0.05510534312947696,
+        "delta_worker": 0.008878146367302553
+      }
+    ],
+    "jackknife_se": {
+      "delta_resident": 0.028744329840054726,
+      "delta_worker": 0.009631526939434623
+    }
+  }
+}

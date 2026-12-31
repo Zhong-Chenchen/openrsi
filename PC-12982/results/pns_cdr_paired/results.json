@@ -1,0 +1,84 @@
+{
+  "inputs_sha256": {
+    "pns": "3d9e9e405007764d1e2021fc40d2416ee0b85b40b04ac2eaf24605a5f1f8e565",
+    "design": "04ff9152924ec698a4b19835bce0a4e5baf7a49d5eebd58f47bedec58908dfe8",
+    "covariance": "5e4acafa6d3309e65fc7a83f9fdf6c8966cd647f633c209f86c6dfde526c44e1",
+    "phone": "bfd75d0ea3a0284552194d4f27d6392430e4387f2a17bd284afd50839117b4f3",
+    "linkage": "274225b68c63f75a6fac78dba567d95f947cce85fbf8f053d2d185312d0ad93b"
+  },
+  "matching": {
+    "state_capitals": 26,
+    "unique_exact_code_matches": 26,
+    "mismatched_population_or_area": 0,
+    "excluded_federal_district": true,
+    "phone_table_variants_checked_per_city": 7
+  },
+  "reproduced_from_derived_aggregates": {
+    "equal_city_mean": 5.045312296606445,
+    "design_se": 0.057130871626034335,
+    "design_df": 2526,
+    "design_t95": [
+      4.933284166565094,
+      5.157340426647797
+    ],
+    "max_abs_design_mean_difference": 9.769962616701378e-15
+  },
+  "regression": {
+    "model": "log(outcome) ~ intercept + log(population_2013) + log(area_2019)",
+    "pns": {
+      "area_slope": -0.07877715987278383,
+      "hc3_se": 0.15255769994811444,
+      "hc3_t95": [
+        -0.39436680689847525,
+        0.2368124871529076
+      ],
+      "population_slope": 0.055783387135517656
+    },
+    "phone": {
+      "area_slope": -0.08736042110791026,
+      "hc3_se": 0.044492631732175,
+      "hc3_t95": [
+        -0.17940044234824576,
+        0.004679600132425257
+      ],
+      "population_slope": 0.2801248591070704
+    },
+    "pns_minus_phone": {
+      "area_slope": 0.008583261235126309,
+      "hc3_se": 0.13186458936326148,
+      "hc3_t95": [
+        -0.2641994250959662,
+        0.28136594756621885
+      ],
+      "population_slope": -0.2243414719715528
+    },
+    "fwl_pns_check": -0.07877715987279066
+  },
+  "fixed_city_survey_design_only": {
+    "delta_method_se_for_pns_and_difference": 0.037073869570212414,
+    "difference_normal_95": [
+      -0.06408018789002548,
+      0.08124671036027808
+    ],
+    "phone_and_controls": "fixed",
+    "cross_city_covariance_max_abs": 0.0
+  },
+  "paired_city_bootstrap": {
+    "seed": 20261230,
+    "requested_draws": 10000,
+    "valid_draws": 10000,
+    "pns_slope_percentile_95": [
+      -0.322979205783403,
+      0.16786920471280378
+    ],
+    "phone_slope_percentile_95": [
+      -0.16233406383534918,
+      0.0018147060445830648
+    ],
+    "difference_percentile_95": [
+      -0.2054929621969928,
+      0.22685467510665666
+    ],
+    "covariance_between_slopes": 0.0027518594811949807
+  }
+}

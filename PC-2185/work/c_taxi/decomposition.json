@@ -1,0 +1,737 @@
+{
+  "status": "complete",
+  "years": [
+    2023,
+    2025
+  ],
+  "month": 4,
+  "model": "conditional pair likelihood with origin and destination period effects and -delta_gamma log centroid distance",
+  "support": "primary sample positive in at least one year after common-margin pruning",
+  "support_cells": 15165,
+  "margin_pruning_rounds": 2,
+  "warning": "Field relaxation changes the selected-trip estimand. All field attributions are descriptive, not causal.",
+  "bits": {
+    "1": "rate",
+    "2": "payment",
+    "4": "passenger"
+  },
+  "factorial_fits": {
+    "0": {
+      "delta_gamma_later_minus_earlier": 0.08524476872029396,
+      "converged": true,
+      "reason": "normalized gradient and destination margins converged",
+      "iterations": 5,
+      "max_absolute_normalized_gradient": 4.069827558008383e-14,
+      "max_absolute_destination_residual_over_total_margin": 4.748841297974593e-09,
+      "objective_per_trip": 0.6907933586793534,
+      "max_absolute_parameter": 3.004103403368569,
+      "active_origins": 233,
+      "active_destinations": 242,
+      "informative_graph_components": 1,
+      "geometrically_eligible_cells_after_zero_margin_pruning": 15165,
+      "zero_both_periods_cells": 0,
+      "positive_both_periods_cells": 9938,
+      "early_only_cells": 2832,
+      "late_only_cells": 2395,
+      "informative_cells_used": 15165,
+      "early_trips_used": 1645723,
+      "late_trips_used": 1627409,
+      "margin_pruning_rounds": 0,
+      "separation_checks": [
+        {
+          "method": "linear program for complete or quasi-complete separation",
+          "detected": false,
+          "max_margin": 0.0,
+          "sum_margin": 0.0,
+          "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certificate": {
+            "both_positive_graph_components_including_isolates": 44,
+            "both_positive_edges": 9938,
+            "nonadditive_rectangle": null,
+            "certified": false
+          }
+        }
+      ],
+      "separated_cells_excluded": [],
+      "trips_before_common_pair_restriction": [
+        1645742,
+        1627421
+      ]
+    },
+    "1": {
+      "delta_gamma_later_minus_earlier": 0.07285113541864673,
+      "converged": true,
+      "reason": "normalized gradient and destination margins converged",
+      "iterations": 5,
+      "max_absolute_normalized_gradient": 1.349633958547856e-18,
+      "max_absolute_destination_residual_over_total_margin": 1.241834917726175e-13,
+      "objective_per_trip": 0.690644647369045,
+      "max_absolute_parameter": 2.7283846850012567,
+      "active_origins": 233,
+      "active_destinations": 242,
+      "informative_graph_components": 1,
+      "geometrically_eligible_cells_after_zero_margin_pruning": 15165,
+      "zero_both_periods_cells": 0,
+      "positive_both_periods_cells": 11784,
+      "early_only_cells": 1590,
+      "late_only_cells": 1791,
+      "informative_cells_used": 15165,
+      "early_trips_used": 1654483,
+      "late_trips_used": 1651753,
+      "margin_pruning_rounds": 0,
+      "separation_checks": [
+        {
+          "method": "linear program for complete or quasi-complete separation",
+          "detected": false,
+          "max_margin": 0.0,
+          "sum_margin": 0.0,
+          "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certificate": {
+            "both_positive_graph_components_including_isolates": 14,
+            "both_positive_edges": 11784,
+            "nonadditive_rectangle": null,
+            "certified": false
+          }
+        }
+      ],
+      "separated_cells_excluded": [],
+      "trips_before_common_pair_restriction": [
+        1659678,
+        1665166
+      ]
+    },
+    "2": {
+      "delta_gamma_later_minus_earlier": 0.08881030723463068,
+      "converged": true,
+      "reason": "normalized gradient and destination margins converged",
+      "iterations": 5,
+      "max_absolute_normalized_gradient": 1.0704269585987917e-17,
+      "max_absolute_destination_residual_over_total_margin": 1.1547934325955629e-12,
+      "objective_per_trip": 0.6908346145255775,
+      "max_absolute_parameter": 3.0101868335118334,
+      "active_origins": 233,
+      "active_destinations": 242,
+      "informative_graph_components": 1,
+      "geometrically_eligible_cells_after_zero_margin_pruning": 15165,
+      "zero_both_periods_cells": 0,
+      "positive_both_periods_cells": 10066,
+      "early_only_cells": 2743,
+      "late_only_cells": 2356,
+      "informative_cells_used": 15165,
+      "early_trips_used": 1665516,
+      "late_trips_used": 1672122,
+      "margin_pruning_rounds": 0,
+      "separation_checks": [
+        {
+          "method": "linear program for complete or quasi-complete separation",
+          "detected": false,
+          "max_margin": 0.0,
+          "sum_margin": 0.0,
+          "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certificate": {
+            "both_positive_graph_components_including_isolates": 42,
+            "both_positive_edges": 10066,
+            "nonadditive_rectangle": null,
+            "certified": false
+          }
+        }
+      ],
+      "separated_cells_excluded": [],
+      "trips_before_common_pair_restriction": [
+        1665642,
+        1672356
+      ]
+    },
+    "3": {
+      "delta_gamma_later_minus_earlier": 0.07635288617850527,
+      "converged": true,
+      "reason": "normalized gradient and destination margins converged",
+      "iterations": 5,
+      "max_absolute_normalized_gradient": 1.0621663840254865e-18,
+      "max_absolute_destination_residual_over_total_margin": 1.3241932802801867e-13,
+      "objective_per_trip": 0.6906440389814191,
+      "max_absolute_parameter": 2.708666726646213,
+      "active_origins": 233,
+      "active_destinations": 242,
+      "informative_graph_components": 1,
+      "geometrically_eligible_cells_after_zero_margin_pruning": 15165,
+      "zero_both_periods_cells": 0,
+      "positive_both_periods_cells": 11861,
+      "early_only_cells": 1541,
+      "late_only_cells": 1763,
+      "informative_cells_used": 15165,
+      "early_trips_used": 1674441,
+      "late_trips_used": 1697098,
+      "margin_pruning_rounds": 0,
+      "separation_checks": [
+        {
+          "method": "linear program for complete or quasi-complete separation",
+          "detected": false,
+          "max_margin": 0.0,
+          "sum_margin": 0.0,
+          "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certificate": {
+            "both_positive_graph_components_including_isolates": 13,
+            "both_positive_edges": 11861,
+            "nonadditive_rectangle": null,
+            "certified": false
+          }
+        }
+      ],
+      "separated_cells_excluded": [],
+      "trips_before_common_pair_restriction": [
+        1679757,
+        1710776
+      ]
+    },
+    "4": {
+      "delta_gamma_later_minus_earlier": 0.0837113108441862,
+      "converged": true,
+      "reason": "normalized gradient and destination margins converged",
+      "iterations": 5,
+      "max_absolute_normalized_gradient": 4.540127747073605e-14,
+      "max_absolute_destination_residual_over_total_margin": 5.474239128666625e-09,
+      "objective_per_trip": 0.6906658200685621,
+      "max_absolute_parameter": 3.048658911492034,
+      "active_origins": 233,
+      "active_destinations": 242,
+      "informative_graph_components": 1,
+      "geometrically_eligible_cells_after_zero_margin_pruning": 15165,
+      "zero_both_periods_cells": 0,
+      "positive_both_periods_cells": 10008,
+      "early_only_cells": 2809,
+      "late_only_cells": 2348,
+      "informative_cells_used": 15165,
+      "early_trips_used": 1714728,
+      "late_trips_used": 1654530,
+      "margin_pruning_rounds": 0,
+      "separation_checks": [
+        {
+          "method": "linear program for complete or quasi-complete separation",
+          "detected": false,
+          "max_margin": 0.0,
+          "sum_margin": 0.0,
+          "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certificate": {
+            "both_positive_graph_components_including_isolates": 41,
+            "both_positive_edges": 10008,
+            "nonadditive_rectangle": null,
+            "certified": false
+          }
+        }
+      ],
+      "separated_cells_excluded": [],
+      "trips_before_common_pair_restriction": [
+        1714820,
+        1654564
+      ]
+    },
+    "5": {
+      "delta_gamma_later_minus_earlier": 0.07149677862842742,
+      "converged": true,
+      "reason": "normalized gradient and destination margins converged",
+      "iterations": 5,
+      "max_absolute_normalized_gradient": 4.8967759629222904e-18,
+      "max_absolute_destination_residual_over_total_margin": 1.211959825427171e-13,
+      "objective_per_trip": 0.6905631240772765,
+      "max_absolute_parameter": 2.7242170268649026,
+      "active_origins": 233,
+      "active_destinations": 242,
+      "informative_graph_components": 1,
+      "geometrically_eligible_cells_after_zero_margin_pruning": 15165,
+      "zero_both_periods_cells": 0,
+      "positive_both_periods_cells": 11834,
+      "early_only_cells": 1577,
+      "late_only_cells": 1754,
+      "informative_cells_used": 15165,
+      "early_trips_used": 1723545,
+      "late_trips_used": 1678967,
+      "margin_pruning_rounds": 0,
+      "separation_checks": [
+        {
+          "method": "linear program for complete or quasi-complete separation",
+          "detected": false,
+          "max_margin": 0.0,
+          "sum_margin": 0.0,
+          "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certificate": {
+            "both_positive_graph_components_including_isolates": 13,
+            "both_positive_edges": 11834,
+            "nonadditive_rectangle": null,
+            "certified": false
+          }
+        }
+      ],
+      "separated_cells_excluded": [],
+      "trips_before_common_pair_restriction": [
+        1728821,
+        1692406
+      ]
+    },
+    "6": {
+      "delta_gamma_later_minus_earlier": 0.08727037348100795,
+      "converged": true,
+      "reason": "normalized gradient and destination margins converged",
+      "iterations": 5,
+      "max_absolute_normalized_gradient": 1.167574439352225e-17,
+      "max_absolute_destination_residual_over_total_margin": 1.425728222350451e-12,
+      "objective_per_trip": 0.6907989755556752,
+      "max_absolute_parameter": 3.0577147709706245,
+      "active_origins": 233,
+      "active_destinations": 242,
+      "informative_graph_components": 1,
+      "geometrically_eligible_cells_after_zero_margin_pruning": 15165,
+      "zero_both_periods_cells": 0,
+      "positive_both_periods_cells": 10138,
+      "early_only_cells": 2722,
+      "late_only_cells": 2305,
+      "informative_cells_used": 15165,
+      "early_trips_used": 1735046,
+      "late_trips_used": 1699456,
+      "margin_pruning_rounds": 0,
+      "separation_checks": [
+        {
+          "method": "linear program for complete or quasi-complete separation",
+          "detected": false,
+          "max_margin": 0.0,
+          "sum_margin": 0.0,
+          "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certificate": {
+            "both_positive_graph_components_including_isolates": 38,
+            "both_positive_edges": 10138,
+            "nonadditive_rectangle": null,
+            "certified": false
+          }
+        }
+      ],
+      "separated_cells_excluded": [],
+      "trips_before_common_pair_restriction": [
+        1735245,
+        1699712
+      ]
+    },
+    "7": {
+      "delta_gamma_later_minus_earlier": -0.012422073486974366,
+      "converged": true,
+      "reason": "normalized gradient and destination margins converged",
+      "iterations": 5,
+      "max_absolute_normalized_gradient": 3.525976474114656e-15,
+      "max_absolute_destination_residual_over_total_margin": 2.3303413519847205e-10,
+      "objective_per_trip": 0.6753649114315542,
+      "max_absolute_parameter": 2.871763591955225,
+      "active_origins": 233,
+      "active_destinations": 242,
+      "informative_graph_components": 1,
+      "geometrically_eligible_cells_after_zero_margin_pruning": 15165,
+      "zero_both_periods_cells": 0,
+      "positive_both_periods_cells": 13279,
+      "early_only_cells": 467,
+      "late_only_cells": 1419,
+      "informative_cells_used": 15165,
+      "early_trips_used": 1810374,
+      "late_trips_used": 2276604,
+      "margin_pruning_rounds": 0,
+      "separation_checks": [
+        {
+          "method": "linear program for complete or quasi-complete separation",
+          "detected": false,
+          "max_margin": 0.0,
+          "sum_margin": 0.0,
+          "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "certificate": {
+            "both_positive_graph_components_including_isolates": 6,
+            "both_positive_edges": 13279,
+            "nonadditive_rectangle": null,
+            "certified": false
+          }
+        }
+      ],
+      "separated_cells_excluded": [],
+      "trips_before_common_pair_restriction": [
+        1817331,
+        2341797
+      ]
+    }
+  },
+  "additional_groups": {
+    "all_flex_payment_0": {
+      "added_eligible": [
+        67901,
+        603564
+      ],
+      "added_on_support": [
+        66341,
+        552075
+      ],
+      "model": {
+        "delta_gamma_later_minus_earlier": -0.012566836221371423,
+        "converged": true,
+        "reason": "normalized gradient and destination margins converged",
+        "iterations": 5,
+        "max_absolute_normalized_gradient": 1.3765903739843544e-12,
+        "max_absolute_destination_residual_over_total_margin": 4.1464940525592906e-08,
+        "objective_per_trip": 0.6739099435441634,
+        "max_absolute_parameter": 3.727101787128555,
+        "active_origins": 233,
+        "active_destinations": 242,
+        "informative_graph_components": 1,
+        "geometrically_eligible_cells_after_zero_margin_pruning": 15165,
+        "zero_both_periods_cells": 0,
+        "positive_both_periods_cells": 12558,
+        "early_only_cells": 652,
+        "late_only_cells": 1955,
+        "informative_cells_used": 15165,
+        "early_trips_used": 1712064,
+        "late_trips_used": 2179484,
+        "margin_pruning_rounds": 0,
+        "separation_checks": [
+          {
+            "method": "linear program for complete or quasi-complete separation",
+            "detected": false,
+            "max_margin": 0.0,
+            "sum_margin": 0.0,
+            "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "certificate": {
+              "both_positive_graph_components_including_isolates": 9,
+              "both_positive_edges": 12558,
+              "nonadditive_rectangle": null,
+              "certified": false
+            }
+          }
+        ],
+        "separated_cells_excluded": [],
+        "trips_before_common_pair_restriction": [
+          1713643,
+          2230985
+        ]
+      }
+    },
+    "flex_payment_0_and_rate_null_and_passenger_null": {
+      "added_eligible": [
+        67901,
+        603564
+      ],
+      "added_on_support": [
+        66341,
+        552075
+      ],
+      "model": {
+        "delta_gamma_later_minus_earlier": -0.012566836221371423,
+        "converged": true,
+        "reason": "normalized gradient and destination margins converged",
+        "iterations": 5,
+        "max_absolute_normalized_gradient": 1.3765903739843544e-12,
+        "max_absolute_destination_residual_over_total_margin": 4.1464940525592906e-08,
+        "objective_per_trip": 0.6739099435441634,
+        "max_absolute_parameter": 3.727101787128555,
+        "active_origins": 233,
+        "active_destinations": 242,
+        "informative_graph_components": 1,
+        "geometrically_eligible_cells_after_zero_margin_pruning": 15165,
+        "zero_both_periods_cells": 0,
+        "positive_both_periods_cells": 12558,
+        "early_only_cells": 652,
+        "late_only_cells": 1955,
+        "informative_cells_used": 15165,
+        "early_trips_used": 1712064,
+        "late_trips_used": 2179484,
+        "margin_pruning_rounds": 0,
+        "separation_checks": [
+          {
+            "method": "linear program for complete or quasi-complete separation",
+            "detected": false,
+            "max_margin": 0.0,
+            "sum_margin": 0.0,
+            "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "certificate": {
+              "both_positive_graph_components_including_isolates": 9,
+              "both_positive_edges": 12558,
+              "nonadditive_rectangle": null,
+              "certified": false
+            }
+          }
+        ],
+        "separated_cells_excluded": [],
+        "trips_before_common_pair_restriction": [
+          1713643,
+          2230985
+        ]
+      }
+    },
+    "rate_null_with_primary_payment_and_passenger": {
+      "added_eligible": [
+        0,
+        0
+      ],
+      "added_on_support": [
+        0,
+        0
+      ],
+      "model": {
+        "delta_gamma_later_minus_earlier": 0.08524476872029396,
+        "converged": true,
+        "reason": "normalized gradient and destination margins converged",
+        "iterations": 5,
+        "max_absolute_normalized_gradient": 4.069827558008383e-14,
+        "max_absolute_destination_residual_over_total_margin": 4.748841297974593e-09,
+        "objective_per_trip": 0.6907933586793534,
+        "max_absolute_parameter": 3.004103403368569,
+        "active_origins": 233,
+        "active_destinations": 242,
+        "informative_graph_components": 1,
+        "geometrically_eligible_cells_after_zero_margin_pruning": 15165,
+        "zero_both_periods_cells": 0,
+        "positive_both_periods_cells": 9938,
+        "early_only_cells": 2832,
+        "late_only_cells": 2395,
+        "informative_cells_used": 15165,
+        "early_trips_used": 1645723,
+        "late_trips_used": 1627409,
+        "margin_pruning_rounds": 0,
+        "separation_checks": [
+          {
+            "method": "linear program for complete or quasi-complete separation",
+            "detected": false,
+            "max_margin": 0.0,
+            "sum_margin": 0.0,
+            "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "certificate": {
+              "both_positive_graph_components_including_isolates": 44,
+              "both_positive_edges": 9938,
+              "nonadditive_rectangle": null,
+              "certified": false
+            }
+          }
+        ],
+        "separated_cells_excluded": [],
+        "trips_before_common_pair_restriction": [
+          1645742,
+          1627421
+        ]
+      }
+    },
+    "rate_unknown_99_with_primary_payment_and_passenger": {
+      "added_eligible": [
+        11392,
+        33240
+      ],
+      "added_on_support": [
+        6546,
+        20312
+      ],
+      "model": {
+        "delta_gamma_later_minus_earlier": 0.07211660871798883,
+        "converged": true,
+        "reason": "normalized gradient and destination margins converged",
+        "iterations": 5,
+        "max_absolute_normalized_gradient": 7.216725332640216e-15,
+        "max_absolute_destination_residual_over_total_margin": 9.18089271273459e-10,
+        "objective_per_trip": 0.6906252475857058,
+        "max_absolute_parameter": 2.663341829300597,
+        "active_origins": 233,
+        "active_destinations": 242,
+        "informative_graph_components": 1,
+        "geometrically_eligible_cells_after_zero_margin_pruning": 15165,
+        "zero_both_periods_cells": 0,
+        "positive_both_periods_cells": 11616,
+        "early_only_cells": 1660,
+        "late_only_cells": 1889,
+        "informative_cells_used": 15165,
+        "early_trips_used": 1652269,
+        "late_trips_used": 1647721,
+        "margin_pruning_rounds": 0,
+        "separation_checks": [
+          {
+            "method": "linear program for complete or quasi-complete separation",
+            "detected": false,
+            "max_margin": 0.0,
+            "sum_margin": 0.0,
+            "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "certificate": {
+              "both_positive_graph_components_including_isolates": 16,
+              "both_positive_edges": 11616,
+              "nonadditive_rectangle": null,
+              "certified": false
+            }
+          }
+        ],
+        "separated_cells_excluded": [],
+        "trips_before_common_pair_restriction": [
+          1657134,
+          1660661
+        ]
+      }
+    },
+    "passenger_null_with_primary_rate_and_payment": {
+      "added_eligible": [
+        0,
+        0
+      ],
+      "added_on_support": [
+        0,
+        0
+      ],
+      "model": {
+        "delta_gamma_later_minus_earlier": 0.08524476872029396,
+        "converged": true,
+        "reason": "normalized gradient and destination margins converged",
+        "iterations": 5,
+        "max_absolute_normalized_gradient": 4.069827558008383e-14,
+        "max_absolute_destination_residual_over_total_margin": 4.748841297974593e-09,
+        "objective_per_trip": 0.6907933586793534,
+        "max_absolute_parameter": 3.004103403368569,
+        "active_origins": 233,
+        "active_destinations": 242,
+        "informative_graph_components": 1,
+        "geometrically_eligible_cells_after_zero_margin_pruning": 15165,
+        "zero_both_periods_cells": 0,
+        "positive_both_periods_cells": 9938,
+        "early_only_cells": 2832,
+        "late_only_cells": 2395,
+        "informative_cells_used": 15165,
+        "early_trips_used": 1645723,
+        "late_trips_used": 1627409,
+        "margin_pruning_rounds": 0,
+        "separation_checks": [
+          {
+            "method": "linear program for complete or quasi-complete separation",
+            "detected": false,
+            "max_margin": 0.0,
+            "sum_margin": 0.0,
+            "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "certificate": {
+              "both_positive_graph_components_including_isolates": 44,
+              "both_positive_edges": 9938,
+              "nonadditive_rectangle": null,
+              "certified": false
+            }
+          }
+        ],
+        "separated_cells_excluded": [],
+        "trips_before_common_pair_restriction": [
+          1645742,
+          1627421
+        ]
+      }
+    },
+    "payment_flex_0_with_primary_rate_and_passenger": {
+      "added_eligible": [
+        0,
+        0
+      ],
+      "added_on_support": [
+        0,
+        0
+      ],
+      "model": {
+        "delta_gamma_later_minus_earlier": 0.08524476872029396,
+        "converged": true,
+        "reason": "normalized gradient and destination margins converged",
+        "iterations": 5,
+        "max_absolute_normalized_gradient": 4.069827558008383e-14,
+        "max_absolute_destination_residual_over_total_margin": 4.748841297974593e-09,
+        "objective_per_trip": 0.6907933586793534,
+        "max_absolute_parameter": 3.004103403368569,
+        "active_origins": 233,
+        "active_destinations": 242,
+        "informative_graph_components": 1,
+        "geometrically_eligible_cells_after_zero_margin_pruning": 15165,
+        "zero_both_periods_cells": 0,
+        "positive_both_periods_cells": 9938,
+        "early_only_cells": 2832,
+        "late_only_cells": 2395,
+        "informative_cells_used": 15165,
+        "early_trips_used": 1645723,
+        "late_trips_used": 1627409,
+        "margin_pruning_rounds": 0,
+        "separation_checks": [
+          {
+            "method": "linear program for complete or quasi-complete separation",
+            "detected": false,
+            "max_margin": 0.0,
+            "sum_margin": 0.0,
+            "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "certificate": {
+              "both_positive_graph_components_including_isolates": 44,
+              "both_positive_edges": 9938,
+              "nonadditive_rectangle": null,
+              "certified": false
+            }
+          }
+        ],
+        "separated_cells_excluded": [],
+        "trips_before_common_pair_restriction": [
+          1645742,
+          1627421
+        ]
+      }
+    },
+    "payment_unknown_5_with_primary_rate_and_passenger": {
+      "added_eligible": [
+        0,
+        0
+      ],
+      "added_on_support": [
+        0,
+        0
+      ],
+      "model": {
+        "delta_gamma_later_minus_earlier": 0.08524476872029396,
+        "converged": true,
+        "reason": "normalized gradient and destination margins converged",
+        "iterations": 5,
+        "max_absolute_normalized_gradient": 4.069827558008383e-14,
+        "max_absolute_destination_residual_over_total_margin": 4.748841297974593e-09,
+        "objective_per_trip": 0.6907933586793534,
+        "max_absolute_parameter": 3.004103403368569,
+        "active_origins": 233,
+        "active_destinations": 242,
+        "informative_graph_components": 1,
+        "geometrically_eligible_cells_after_zero_margin_pruning": 15165,
+        "zero_both_periods_cells": 0,
+        "positive_both_periods_cells": 9938,
+        "early_only_cells": 2832,
+        "late_only_cells": 2395,
+        "informative_cells_used": 15165,
+        "early_trips_used": 1645723,
+        "late_trips_used": 1627409,
+        "margin_pruning_rounds": 0,
+        "separation_checks": [
+          {
+            "method": "linear program for complete or quasi-complete separation",
+            "detected": false,
+            "max_margin": 0.0,
+            "sum_margin": 0.0,
+            "status": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "certificate": {
+              "both_positive_graph_components_including_isolates": 44,
+              "both_positive_edges": 9938,
+              "nonadditive_rectangle": null,
+              "certified": false
+            }
+          }
+        ],
+        "separated_cells_excluded": [],
+        "trips_before_common_pair_restriction": [
+          1645742,
+          1627421
+        ]
+      }
+    }
+  },
+  "factorial_shapley": {
+    "rate": -0.04147401896852388,
+    "payment": -0.02560763563424164,
+    "passenger": -0.030585187604502805
+  },
+  "factorial_interactions_at_strict_baseline": {
+    "rate_payment": -6.378775447817009e-05,
+    "rate_passenger": 0.00017910108588845008,
+    "payment_passenger": -6.475877514969253e-06,
+    "rate_payment_passenger": -0.08741412699774537
+  },
+  "prior_result_reconciliation": {
+    "strict_error": 0.0,
+    "all_error": 0.0
+  }
+}

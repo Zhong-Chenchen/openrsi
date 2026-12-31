@@ -1,0 +1,96 @@
+{
+  "manifest_sha256": "8ed8be8778a94a15eff2020f89f7c8e167748ef2cdc697c3ddfdc8929bf28d86",
+  "samples": [
+    "filtered",
+    "filtered_plus_flex",
+    "all_zone_trips"
+  ],
+  "records": [
+    {
+      "year": 2023,
+      "month": 5,
+      "raw_rows": 3513649,
+      "raw_sha256": "9bd7d1c557bb9d0413619ba296b4828b884852a70bd07f2230b83f080d9a8591",
+      "panel_sha256": "226c56e247d54c6d826224a386f6f7fc6336af7c0b8e61337b3b54ea998a3c98",
+      "checked": [],
+      "april_exact_match": null,
+      "counts_1_10": [
+        1758444,
+        1831970,
+        1940292
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 5,
+      "raw_rows": 3723833,
+      "raw_sha256": "1974230be2b5a3ea92e47b5eb77f32dbf1de896d81ad8df4ab6faba52749ad23",
+      "panel_sha256": "3612667f8566169c77d58051cb2db453e0ed78d0d5ef7546ade6ed25c7414c3b",
+      "checked": [],
+      "april_exact_match": null,
+      "counts_1_10": [
+        1669418,
+        1982893,
+        2094838
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "raw_rows": 4591845,
+      "raw_sha256": "7ef46bcd0fceee7f8c0bb38a532be05bceefabb512d4bb0b32a7727dd862b15c",
+      "panel_sha256": "14c794ee3a8953669a9a0bb4d90097763829b629510a9484b8a94b9d8d72bab6",
+      "checked": [],
+      "april_exact_match": null,
+      "counts_1_10": [
+        1690054,
+        2666400,
+        2779899
+      ]
+    },
+    {
+      "year": 2023,
+      "month": 6,
+      "raw_rows": 3307234,
+      "raw_sha256": "3e60e29b5df45683948b68acbfb503aa459d14162c610622585c6580fdbfc73a",
+      "panel_sha256": "ff97377759494806b1cdecb22b8956664395c5c7bc33bab1110b4fe561aeb05f",
+      "checked": [],
+      "april_exact_match": null,
+      "counts_1_10": [
+        1640891,
+        1712204,
+        1813824
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 6,
+      "raw_rows": 3539193,
+      "raw_sha256": "677cf14c8347f745b583f012fbdba072334c6c4efa17bfd6a64369f2ba30329c",
+      "panel_sha256": "8e3ee63ca8f145fdafcd28b5b6ac70f7bcd386f660d1a4914f166a9d489ed48d",
+      "checked": [],
+      "april_exact_match": null,
+      "counts_1_10": [
+        1576560,
+        1893410,
+        1998030
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "raw_rows": 4322960,
+      "raw_sha256": "1bea7f5b09c744414451fa7fef09fbc5a393ffb1621c859be6ba0df23a14e1b6",
+      "panel_sha256": "033eb8c70b276d758c07a10fe721e9a85feed8e0000c832f3ef8cbdbbf8e9edc",
+      "checked": [],
+      "april_exact_match": null,
+      "counts_1_10": [
+        1540016,
+        2539894,
+        2649705
+      ]
+    }
+  ],
+  "implementation_sha256": "f3744e510f07144245c87d12e27f8e13f68fb45f6b4b55ebe84d432faeb434d4",
+  "complete": true
+}

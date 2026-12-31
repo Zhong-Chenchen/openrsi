@@ -1,0 +1,51 @@
+{
+  "complete": true,
+  "patterns_checked": 6435,
+  "weight_sum": 16777216,
+  "reused_seed_patterns_checked": 449,
+  "refits": [
+    {
+      "index": 0,
+      "maximum_absolute_difference": 2.7191582319119334e-12,
+      "max_normalized_score": 2.3356876939870897e-14
+    },
+    {
+      "index": 1104,
+      "maximum_absolute_difference": 1.1799450305716164e-12,
+      "max_normalized_score": 1.0788158836417347e-13
+    },
+    {
+      "index": 2880,
+      "maximum_absolute_difference": 2.4291679778798425e-13,
+      "max_normalized_score": 6.07687126411343e-14
+    },
+    {
+      "index": 3071,
+      "maximum_absolute_difference": 3.863576125695545e-14,
+      "max_normalized_score": 1.2930977508473597e-14
+    },
+    {
+      "index": 3217,
+      "maximum_absolute_difference": 1.049160758270773e-14,
+      "max_normalized_score": 1.5275306304579292e-14
+    },
+    {
+      "index": 5650,
+      "maximum_absolute_difference": 3.639311074721263e-13,
+      "max_normalized_score": 1.4383542578229532e-14
+    },
+    {
+      "index": 6434,
+      "maximum_absolute_difference": 4.107825191113079e-15,
+      "max_normalized_score": 3.98443735395116e-16
+    }
+  ],
+  "maximum_refit_error": 2.7191582319119334e-12,
+  "input_sha256": {
+    "results/london_2021_exact_bootstrap.jsonl": "be0fde5e2111479d4b518d3f9f311e09eea4d2ec58f7fe5d132605a4b1d17a8d",
+    "results/london_2021_exact_bootstrap_full.json": "0825a8a56bcd38131b1181daec371540148a674a4a43cea44abb1eb269896e12",
+    "results/london_2021_spatial_500.jsonl": "b9acb744011f4ba9184143715da1d3edb30e7f35a13ddb6003e830d712e90f28",
+    "src/verify_london_exact_bootstrap.py": "a16ff2a3ee7c0b154aa6e761f6bf2fda045f89d86c161f6771fb533e853cf55e"
+  },
+  "scope": "Checks saved combinatorial weights and independently refits selected patterns from the same aggregated inputs."
+}

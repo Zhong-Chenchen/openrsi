@@ -1,0 +1,446 @@
+{
+  "complete": true,
+  "support_cells": 32707,
+  "summary_count": 170,
+  "max_summary_error": 1.249000902703301e-16,
+  "prior_april_errors": [
+    3.1530333899354446e-14,
+    -4.440892098500626e-16,
+    4.6407322429331543e-14,
+    1.341149413747189e-12,
+    3.934630399271555e-13,
+    1.9468870959826745e-12,
+    -6.994405055138486e-13,
+    1.1435297153639112e-13,
+    1.2989609388114332e-13
+  ],
+  "point_fits": 42,
+  "bootstrap_indices": [
+    0,
+    499
+  ],
+  "max_abs_point_difference": 3.991651453816303e-11,
+  "max_abs_replicate_difference": 4.4932946252629336e-11,
+  "checks": [
+    {
+      "year": 2019,
+      "month": 1,
+      "sample": "filtered",
+      "point_diff": 2.5979218776228663e-14,
+      "replicate_diffs": [
+        -1.8526291611919987e-11,
+        -1.6808998637429795e-11
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 1,
+      "sample": "filtered_plus_flex",
+      "point_diff": -3.6637359812630166e-14,
+      "replicate_diffs": [
+        -1.4516166046973922e-11,
+        -1.307998154231882e-11
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 1,
+      "sample": "all_zone_trips",
+      "point_diff": 2.2954527167939887e-11,
+      "replicate_diffs": [
+        -1.0247358517290195e-11,
+        -9.21973608569715e-12
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "sample": "filtered",
+      "point_diff": -4.60964599824365e-13,
+      "replicate_diffs": [
+        -1.1264766897056688e-11,
+        -9.522382882209968e-12
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "sample": "filtered_plus_flex",
+      "point_diff": -6.150635556423367e-14,
+      "replicate_diffs": [
+        -5.413669512677188e-12,
+        -4.610756221268275e-12
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 1,
+      "sample": "all_zone_trips",
+      "point_diff": 2.731148640577885e-14,
+      "replicate_diffs": [
+        -2.417621658423741e-12,
+        -1.963984530561902e-12
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 1,
+      "sample": "filtered",
+      "point_diff": -4.843903056439558e-12,
+      "replicate_diffs": [
+        5.3230753138677755e-12,
+        -5.1809667667157555e-12
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 1,
+      "sample": "filtered_plus_flex",
+      "point_diff": -4.509725926027386e-13,
+      "replicate_diffs": [
+        5.871081398822753e-12,
+        5.2446935683292395e-12
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 1,
+      "sample": "all_zone_trips",
+      "point_diff": -4.596323321948148e-13,
+      "replicate_diffs": [
+        5.224487509281062e-12,
+        4.602762615490974e-12
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 1,
+      "sample": "filtered",
+      "point_diff": 1.7075230118734908e-13,
+      "replicate_diffs": [
+        -2.567279722143212e-12,
+        -2.2608581673466688e-12
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 1,
+      "sample": "filtered_plus_flex",
+      "point_diff": 2.6645352591003757e-14,
+      "replicate_diffs": [
+        -1.354250045437766e-12,
+        5.706546346573305e-13
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 1,
+      "sample": "all_zone_trips",
+      "point_diff": 2.7755575615628914e-14,
+      "replicate_diffs": [
+        -5.522249324485529e-13,
+        1.8496315590255108e-13
+      ]
+    },
+    {
+      "year": 2023,
+      "month": 1,
+      "sample": "filtered",
+      "point_diff": 8.881784197001252e-16,
+      "replicate_diffs": [
+        -6.246114736541131e-13,
+        1.8696155734687636e-13
+      ]
+    },
+    {
+      "year": 2023,
+      "month": 1,
+      "sample": "filtered_plus_flex",
+      "point_diff": -7.482903185973555e-14,
+      "replicate_diffs": [
+        -2.604583215770617e-13,
+        3.441691376337985e-14
+      ]
+    },
+    {
+      "year": 2023,
+      "month": 1,
+      "sample": "all_zone_trips",
+      "point_diff": -3.122790914744655e-11,
+      "replicate_diffs": [
+        2.1382895454280515e-13,
+        3.2862601528904634e-14
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "sample": "filtered",
+      "point_diff": 8.22897305852166e-13,
+      "replicate_diffs": [
+        -1.4577228313328305e-12,
+        -2.5355273436389325e-12
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "sample": "filtered_plus_flex",
+      "point_diff": 1.1235457009206584e-13,
+      "replicate_diffs": [
+        -2.828848266744899e-13,
+        -9.199307982044047e-13
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 1,
+      "sample": "all_zone_trips",
+      "point_diff": -3.4350300381902343e-13,
+      "replicate_diffs": [
+        -1.6076029396572267e-13,
+        -1.2616574451840279e-12
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "sample": "filtered",
+      "point_diff": 5.0814907837093415e-12,
+      "replicate_diffs": [
+        -6.837863608666339e-12,
+        -5.891953591685706e-12
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "sample": "filtered_plus_flex",
+      "point_diff": 3.623767952376511e-13,
+      "replicate_diffs": [
+        3.952393967665557e-14,
+        4.463096558993129e-14
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "sample": "all_zone_trips",
+      "point_diff": -3.794742298168785e-13,
+      "replicate_diffs": [
+        3.312905505481467e-13,
+        1.7119639039719914e-13
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "sample": "filtered",
+      "point_diff": -1.0520473381347983e-12,
+      "replicate_diffs": [
+        -7.515099653687685e-12,
+        2.6849633627534786e-12
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "sample": "filtered_plus_flex",
+      "point_diff": -8.775202786637237e-13,
+      "replicate_diffs": [
+        -4.447109347438527e-12,
+        9.514611321037592e-13
+      ]
+    },
+    {
+      "year": 2019,
+      "month": 4,
+      "sample": "all_zone_trips",
+      "point_diff": -5.166977956605479e-13,
+      "replicate_diffs": [
+        -2.8537172624965024e-12,
+        5.488942633746774e-13
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "sample": "filtered",
+      "point_diff": -3.440447926550405e-11,
+      "replicate_diffs": [
+        2.6903368421926643e-11,
+        2.5492052913023144e-11
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "sample": "filtered_plus_flex",
+      "point_diff": 3.912181689713634e-11,
+      "replicate_diffs": [
+        4.317612933846249e-11,
+        4.13196143966843e-11
+      ]
+    },
+    {
+      "year": 2020,
+      "month": 4,
+      "sample": "all_zone_trips",
+      "point_diff": 3.925992864139971e-11,
+      "replicate_diffs": [
+        4.4932946252629336e-11,
+        4.228883909718206e-11
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 4,
+      "sample": "filtered",
+      "point_diff": 5.551115123125783e-14,
+      "replicate_diffs": [
+        1.9984014443252818e-13,
+        -6.81010803305071e-13
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 4,
+      "sample": "filtered_plus_flex",
+      "point_diff": 5.5067062021407764e-14,
+      "replicate_diffs": [
+        -2.9976021664879227e-14,
+        -1.3522516439934407e-13
+      ]
+    },
+    {
+      "year": 2021,
+      "month": 4,
+      "sample": "all_zone_trips",
+      "point_diff": 4.884981308350689e-14,
+      "replicate_diffs": [
+        -4.849454171562684e-13,
+        -6.128431095930864e-14
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 4,
+      "sample": "filtered",
+      "point_diff": 3.451816610322567e-11,
+      "replicate_diffs": [
+        6.639133687258436e-14,
+        4.04121180963557e-14
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 4,
+      "sample": "filtered_plus_flex",
+      "point_diff": 3.479638799319673e-11,
+      "replicate_diffs": [
+        4.576339307504895e-13,
+        3.739231146937527e-13
+      ]
+    },
+    {
+      "year": 2022,
+      "month": 4,
+      "sample": "all_zone_trips",
+      "point_diff": 1.4210854715202004e-14,
+      "replicate_diffs": [
+        9.536815781530095e-13,
+        8.268941087408166e-13
+      ]
+    },
+    {
+      "year": 2023,
+      "month": 4,
+      "sample": "filtered",
+      "point_diff": -7.815970093361102e-14,
+      "replicate_diffs": [
+        -1.312283615106935e-13,
+        -1.2589929099249275e-13
+      ]
+    },
+    {
+      "year": 2023,
+      "month": 4,
+      "sample": "filtered_plus_flex",
+      "point_diff": 1.8421708603000297e-11,
+      "replicate_diffs": [
+        4.6629367034256575e-14,
+        7.815970093361102e-14
+      ]
+    },
+    {
+      "year": 2023,
+      "month": 4,
+      "sample": "all_zone_trips",
+      "point_diff": -2.6963098420651477e-11,
+      "replicate_diffs": [
+        -3.219646771412954e-14,
+        -3.352873534367973e-14
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "sample": "filtered",
+      "point_diff": 1.4455103780619538e-13,
+      "replicate_diffs": [
+        -1.0957901253050295e-12,
+        -1.5938361741518747e-12
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "sample": "filtered_plus_flex",
+      "point_diff": -3.991651453816303e-11,
+      "replicate_diffs": [
+        -1.935118731921648e-12,
+        -2.1453949727856525e-12
+      ]
+    },
+    {
+      "year": 2024,
+      "month": 4,
+      "sample": "all_zone_trips",
+      "point_diff": -1.9130252937316072e-11,
+      "replicate_diffs": [
+        -6.337153024560394e-13,
+        2.6290081223123707e-13
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "sample": "filtered",
+      "point_diff": 9.325873406851315e-15,
+      "replicate_diffs": [
+        -7.416289804496046e-13,
+        7.625011733125575e-13
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "sample": "filtered_plus_flex",
+      "point_diff": -8.915090887740007e-13,
+      "replicate_diffs": [
+        -5.773159728050814e-14,
+        -6.055156376305604e-13
+      ]
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "sample": "all_zone_trips",
+      "point_diff": -1.0234035840994693e-12,
+      "replicate_diffs": [
+        -6.394884621840902e-14,
+        -6.636913241209186e-13
+      ]
+    }
+  ]
+}

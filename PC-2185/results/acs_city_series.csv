@@ -1,0 +1,73 @@
+year,product,period,city,place_geoid,metric,table,numerator_variable,numerator,numerator_moe90,denominator_variable,denominator,denominator_moe90,percent,percent_moe90_approx,status,source_url,source_line
+2013,ACS 1-year,2013,"New York city, NY",1600000US3651000,broadband_any,B28002,not comparable to B28002_004,,,B28002_001,,,,,released_not_retrieved,,
+2013,ACS 1-year,2013,"New York city, NY",1600000US3651000,computing_device_any,B28001,pre-2016 definition not verified,,,B28001_001,,,,,released_not_retrieved,,
+2013,ACS 1-year,2013,"New York city, NY",1600000US3651000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2013,ACS 1-year,2013,"Chicago city, IL",1600000US1714000,broadband_any,B28002,not comparable to B28002_004,,,B28002_001,,,,,released_not_retrieved,,
+2013,ACS 1-year,2013,"Chicago city, IL",1600000US1714000,computing_device_any,B28001,pre-2016 definition not verified,,,B28001_001,,,,,released_not_retrieved,,
+2013,ACS 1-year,2013,"Chicago city, IL",1600000US1714000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2014,ACS 1-year,2014,"New York city, NY",1600000US3651000,broadband_any,B28002,not comparable to B28002_004,,,B28002_001,,,,,released_not_retrieved,,
+2014,ACS 1-year,2014,"New York city, NY",1600000US3651000,computing_device_any,B28001,pre-2016 definition not verified,,,B28001_001,,,,,released_not_retrieved,,
+2014,ACS 1-year,2014,"New York city, NY",1600000US3651000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2014,ACS 1-year,2014,"Chicago city, IL",1600000US1714000,broadband_any,B28002,not comparable to B28002_004,,,B28002_001,,,,,released_not_retrieved,,
+2014,ACS 1-year,2014,"Chicago city, IL",1600000US1714000,computing_device_any,B28001,pre-2016 definition not verified,,,B28001_001,,,,,released_not_retrieved,,
+2014,ACS 1-year,2014,"Chicago city, IL",1600000US1714000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2015,ACS 1-year,2015,"New York city, NY",1600000US3651000,broadband_any,B28002,not comparable to B28002_004,,,B28002_001,,,,,released_not_retrieved,,
+2015,ACS 1-year,2015,"New York city, NY",1600000US3651000,computing_device_any,B28001,pre-2016 definition not verified,,,B28001_001,,,,,released_not_retrieved,,
+2015,ACS 1-year,2015,"New York city, NY",1600000US3651000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2015,ACS 1-year,2015,"Chicago city, IL",1600000US1714000,broadband_any,B28002,not comparable to B28002_004,,,B28002_001,,,,,released_not_retrieved,,
+2015,ACS 1-year,2015,"Chicago city, IL",1600000US1714000,computing_device_any,B28001,pre-2016 definition not verified,,,B28001_001,,,,,released_not_retrieved,,
+2015,ACS 1-year,2015,"Chicago city, IL",1600000US1714000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2016,ACS 1-year,2016,"New York city, NY",1600000US3651000,broadband_any,B28002,B28002_004,,,B28002_001,,,,,released_not_retrieved,,
+2016,ACS 1-year,2016,"New York city, NY",1600000US3651000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,released_not_retrieved,,
+2016,ACS 1-year,2016,"New York city, NY",1600000US3651000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2016,ACS 1-year,2016,"Chicago city, IL",1600000US1714000,broadband_any,B28002,B28002_004,,,B28002_001,,,,,released_not_retrieved,,
+2016,ACS 1-year,2016,"Chicago city, IL",1600000US1714000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,released_not_retrieved,,
+2016,ACS 1-year,2016,"Chicago city, IL",1600000US1714000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2017,ACS 1-year,2017,"New York city, NY",1600000US3651000,broadband_any,B28002,B28002_004,,,B28002_001,,,,,released_not_retrieved,,
+2017,ACS 1-year,2017,"New York city, NY",1600000US3651000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,released_not_retrieved,,
+2017,ACS 1-year,2017,"New York city, NY",1600000US3651000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2017,ACS 1-year,2017,"Chicago city, IL",1600000US1714000,broadband_any,B28002,B28002_004,,,B28002_001,,,,,released_not_retrieved,,
+2017,ACS 1-year,2017,"Chicago city, IL",1600000US1714000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,released_not_retrieved,,
+2017,ACS 1-year,2017,"Chicago city, IL",1600000US1714000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2018,ACS 1-year,2018,"New York city, NY",1600000US3651000,broadband_any,B28002,B28002_004,,,B28002_001,,,,,released_not_retrieved,,
+2018,ACS 1-year,2018,"New York city, NY",1600000US3651000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,released_not_retrieved,,
+2018,ACS 1-year,2018,"New York city, NY",1600000US3651000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2018,ACS 1-year,2018,"Chicago city, IL",1600000US1714000,broadband_any,B28002,B28002_004,,,B28002_001,,,,,released_not_retrieved,,
+2018,ACS 1-year,2018,"Chicago city, IL",1600000US1714000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,released_not_retrieved,,
+2018,ACS 1-year,2018,"Chicago city, IL",1600000US1714000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2019,ACS 1-year,2019,"New York city, NY",1600000US3651000,broadband_any,B28002,B28002_004,2734150,15054,B28002_001,3211033,12221,85.148611,0.338779,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2019/prototype/1YRData/acsdt1y2019-b28002.dat,2252
+2019,ACS 1-year,2019,"New York city, NY",1600000US3651000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,released_not_retrieved,,
+2019,ACS 1-year,2019,"New York city, NY",1600000US3651000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2019,ACS 1-year,2019,"Chicago city, IL",1600000US1714000,broadband_any,B28002,B28002_004,902834,9293,B28002_001,1080345,9304,83.569045,0.471119,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2019/prototype/1YRData/acsdt1y2019-b28002.dat,2097
+2019,ACS 1-year,2019,"Chicago city, IL",1600000US1714000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,released_not_retrieved,,
+2019,ACS 1-year,2019,"Chicago city, IL",1600000US1714000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2020,ACS 1-year,2020,"New York city, NY",1600000US3651000,broadband_any,B28002,B28002_004,,,B28002_001,,,,,standard_1yr_not_released,,
+2020,ACS 1-year,2020,"New York city, NY",1600000US3651000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,standard_1yr_not_released,,
+2020,ACS 1-year,2020,"New York city, NY",1600000US3651000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,standard_1yr_not_released,,
+2020,ACS 1-year,2020,"Chicago city, IL",1600000US1714000,broadband_any,B28002,B28002_004,,,B28002_001,,,,,standard_1yr_not_released,,
+2020,ACS 1-year,2020,"Chicago city, IL",1600000US1714000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,standard_1yr_not_released,,
+2020,ACS 1-year,2020,"Chicago city, IL",1600000US1714000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,standard_1yr_not_released,,
+2021,ACS 1-year,2021,"New York city, NY",1600000US3651000,broadband_any,B28002,B28002_004,2936311,14837,B28002_001,3263895,13490,89.963403,0.261509,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/1YRData/acsdt1y2021-b28002.dat,2254
+2021,ACS 1-year,2021,"New York city, NY",1600000US3651000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,released_not_retrieved,,
+2021,ACS 1-year,2021,"New York city, NY",1600000US3651000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2021,ACS 1-year,2021,"Chicago city, IL",1600000US1714000,broadband_any,B28002,B28002_004,999538,11122,B28002_001,1139537,10546,87.714396,0.541880,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2021/table-based-SF/data/1YRData/acsdt1y2021-b28002.dat,2098
+2021,ACS 1-year,2021,"Chicago city, IL",1600000US1714000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,released_not_retrieved,,
+2021,ACS 1-year,2021,"Chicago city, IL",1600000US1714000,worked_from_home,B08301,B08301_021,,,B08301_001,,,,,released_not_retrieved,,
+2022,ACS 1-year,2022,"New York city, NY",1600000US3651000,broadband_any,B28002,B28002_004,3018896,15864,B28002_001,3373039,12815,89.500774,0.324923,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/1YRData/acsdt1y2022-b28002.dat,2266
+2022,ACS 1-year,2022,"New York city, NY",1600000US3651000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,released_not_retrieved,,
+2022,ACS 1-year,2022,"New York city, NY",1600000US3651000,worked_from_home,B08301,B08301_021,634778,17731,B08301_001,3944672,24300,16.092035,0.438425,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/1YRData/acsdt1y2022-b08301.dat,1281
+2022,ACS 1-year,2022,"Chicago city, IL",1600000US1714000,broadband_any,B28002,B28002_004,1025897,10860,B28002_001,1159424,9725,88.483333,0.571423,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/1YRData/acsdt1y2022-b28002.dat,2108
+2022,ACS 1-year,2022,"Chicago city, IL",1600000US1714000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,released_not_retrieved,,
+2022,ACS 1-year,2022,"Chicago city, IL",1600000US1714000,worked_from_home,B08301,B08301_021,288422,11197,B08301_001,1361215,14137,21.188571,0.792593,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2022/table-based-SF/data/1YRData/acsdt1y2022-b08301.dat,1230
+2023,ACS 1-year,2023,"New York city, NY",1600000US3651000,broadband_any,B28002,B28002_004,3114795,17165,B28002_001,3394750,14400,91.753296,0.322779,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b28002.dat,2292
+2023,ACS 1-year,2023,"New York city, NY",1600000US3651000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,released_not_retrieved,,
+2023,ACS 1-year,2023,"New York city, NY",1600000US3651000,worked_from_home,B08301,B08301_021,531538,16114,B08301_001,3975792,22190,13.369361,0.398375,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b08301.dat,1328
+2023,ACS 1-year,2023,"Chicago city, IL",1600000US1714000,broadband_any,B28002,B28002_004,1062063,10500,B28002_001,1179081,9181,90.075491,0.548726,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b28002.dat,2134
+2023,ACS 1-year,2023,"Chicago city, IL",1600000US1714000,computing_device_any,B28001,B28001_002,,,B28001_001,,,,,released_not_retrieved,,
+2023,ACS 1-year,2023,"Chicago city, IL",1600000US1714000,worked_from_home,B08301,B08301_021,241617,11399,B08301_001,1390978,16407,17.370296,0.793469,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2023/table-based-SF/data/1YRData/acsdt1y2023-b08301.dat,1262
+2024,ACS 1-year,2024,"New York city, NY",1600000US3651000,broadband_any,B28002,B28002_004,3143608,18723,B28002_001,3379651,15364,93.015758,0.357915,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b28002.dat,2297
+2024,ACS 1-year,2024,"New York city, NY",1600000US3651000,computing_device_any,B28001,B28001_002,3242917,17676,B28001_001,3379651,15364,95.954198,0.288552,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b28001.dat,2313
+2024,ACS 1-year,2024,"New York city, NY",1600000US3651000,worked_from_home,B08301,B08301_021,509852,12449,B08301_001,4070607,20036,12.525208,0.299548,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b08301.dat,1350
+2024,ACS 1-year,2024,"Chicago city, IL",1600000US1714000,broadband_any,B28002,B28002_004,1076120,10710,B28002_001,1172455,9440,91.783480,0.536948,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b28002.dat,2138
+2024,ACS 1-year,2024,"Chicago city, IL",1600000US1714000,computing_device_any,B28001,B28001_002,1122105,9629,B28001_001,1172455,9440,95.705592,0.284078,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b28001.dat,2153
+2024,ACS 1-year,2024,"Chicago city, IL",1600000US1714000,worked_from_home,B08301,B08301_021,251656,12845,B08301_001,1430663,21052,17.590166,0.859716,official_row_retrieved,https://www2.census.gov/programs-surveys/acs/summary_file/2024/table-based-SF/data/1YRData/acsdt1y2024-b08301.dat,1284

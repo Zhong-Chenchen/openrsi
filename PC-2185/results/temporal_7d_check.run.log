@@ -1,0 +1,32 @@
+2019 1 checked 3 point fits and 6 replicate fits
+2020 1 checked 3 point fits and 6 replicate fits
+2021 1 checked 3 point fits and 6 replicate fits
+2022 1 checked 3 point fits and 6 replicate fits
+2023 1 checked 3 point fits and 6 replicate fits
+2024 1 checked 3 point fits and 6 replicate fits
+2025 1 checked 3 point fits and 6 replicate fits
+2019 4 checked 3 point fits and 6 replicate fits
+2020 4 checked 3 point fits and 6 replicate fits
+2021 4 checked 3 point fits and 6 replicate fits
+2022 4 checked 3 point fits and 6 replicate fits
+2023 4 checked 3 point fits and 6 replicate fits
+2024 4 checked 3 point fits and 6 replicate fits
+2025 4 checked 3 point fits and 6 replicate fits
+Traceback (most recent call last):
+  File "src/check_temporal.py", line 121, in <module>
+    main()
+  File "src/check_temporal.py", line 107, in main
+    g = fit(z.sum(1), z.sum(0), np.sum(z*x), x, support)[0]
+  File "src/temporal_bootstrap.py", line 94, in fit
+    gamma = brentq(score, lo, hi, xtol=2e-10)
+  File "~/.conda/envs/swift/lib/python3.10/site-packages/scipy/optimize/_zeros_py.py", line 806, in brentq
+    r = _zeros._brentq(f, a, b, xtol, rtol, maxiter, args, full_output, disp)
+  File "~/.conda/envs/swift/lib/python3.10/site-packages/scipy/optimize/_zeros_py.py", line 94, in f_raise
+    fx = f(x, *args)
+  File "src/temporal_bootstrap.py", line 85, in score
+    u, start, resid, n = balance(base, row, col, start)
+  File "src/temporal_bootstrap.py", line 69, in balance
+    raise RuntimeError(f"No convergence after {step} scaling steps: {resid}")
+RuntimeError: No convergence after 1000 scaling steps: 5.15769629474663e-09
+Command exited with non-zero status 1
+elapsed=15.66 peak_kib=309900

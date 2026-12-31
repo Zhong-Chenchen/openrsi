@@ -1,0 +1,2361 @@
+{
+  "description": "2011\u20132021 London 16+ common-MSOA support sensitivity with fixed distances",
+  "notes": [
+    "Both residence and workplace MSOAs are restricted to each support.",
+    "The IoU thresholds were selected after inspecting geometry and use different polygon representations.",
+    "Resident opportunity exposure uses whole-borough all-age population, not common-MSOA population.",
+    "Worker opportunity exposure uses the selected cross-residence-area workers.",
+    "For opportunity-model block deletions, workplaces and worker totals remain fixed, as in the reference.",
+    "2021 is a pandemic-period cross-section and the table includes ages 75+ in both years."
+  ],
+  "source_sha256": {
+    "analysis_json": "b0cc5b52ba215c12998f625417f4649bd3d75398f114f58fdbb08c8472b86860",
+    "reference_fits": "7fe8075e82431da0254b1ededd619abfa0ebf7946195413cd31235be8472fd9e",
+    "flow_matrices": "908c11b78596d27f5d6f6968015b069c98197c623671744f8347cbe2f286f94e",
+    "reference_fit_source": "7e4b667c9177d18e18ce1ebccf3821d33f9603f9ff68973b7dee69ec111a5f6a"
+  },
+  "checks": {
+    "full_results_match_reference_including_all_block_deletions": true,
+    "reference_comparison_tolerance": 1e-09,
+    "distance_mask_directed_cells": 992,
+    "distance_mask_unordered_residence_pairs": 496
+  },
+  "scenarios": {
+    "full": {
+      "commuting_16_plus": {
+        "full": {
+          "gamma_2011": 1.8903271101163976,
+          "gamma_2021": 2.2098941201068407,
+          "delta_gamma_ppml": 0.3195670099904431,
+          "delta_gamma_pair": 0.21214784872463519,
+          "max_gradient": 2.586286297723595e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ],
+          "observed_counts": [
+            2086834,
+            1143513
+          ],
+          "directed_cells": 992,
+          "positive_cells": [
+            992,
+            992
+          ],
+          "zero_in_both_years": 0
+        },
+        "residence_block_deletions": [
+          {
+            "gamma_2011": 1.9162069200499123,
+            "gamma_2021": 2.217805296627649,
+            "delta_gamma_ppml": 0.3015983765777366,
+            "delta_gamma_pair": 0.1853685972187659,
+            "max_gradient": 2.3525819158078364e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1758802,
+              976397
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 1.8719720602049141,
+            "gamma_2021": 2.1834198036627894,
+            "delta_gamma_ppml": 0.3114477434578753,
+            "delta_gamma_pair": 0.19435739151010523,
+            "max_gradient": 2.539119665622172e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1642253,
+              903359
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 1.7836441473231093,
+            "gamma_2021": 2.1183892789904424,
+            "delta_gamma_ppml": 0.3347451316673331,
+            "delta_gamma_pair": 0.21798845709378323,
+            "max_gradient": 7.360792551212905e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1742269,
+              920243
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.098579528457475,
+            "gamma_2021": 2.382509347380478,
+            "delta_gamma_ppml": 0.28392981892300284,
+            "delta_gamma_pair": 0.23027329954121953,
+            "max_gradient": 1.0467174371828693e-13,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1065997,
+              713915
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.0077034666334277,
+            "gamma_2021": 2.265443156862153,
+            "delta_gamma_ppml": 0.2577396902287252,
+            "delta_gamma_pair": 0.16977478503209462,
+            "max_gradient": 9.305079399667097e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1528896,
+              843317
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 1.8384537954388092,
+            "gamma_2021": 2.1626300815725417,
+            "delta_gamma_ppml": 0.3241762861337325,
+            "delta_gamma_pair": 0.22115400519849554,
+            "max_gradient": 7.714517547212058e-15,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1758452,
+              925182
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 1.9294054335042286,
+            "gamma_2021": 2.2354120059719444,
+            "delta_gamma_ppml": 0.3060065724677159,
+            "delta_gamma_pair": 0.19960518576657874,
+            "max_gradient": 7.352163507961107e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1663093,
+              922833
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 1.8032556827177715,
+            "gamma_2021": 2.1651015296616554,
+            "delta_gamma_ppml": 0.3618458469438839,
+            "delta_gamma_pair": 0.2597072841816482,
+            "max_gradient": 3.106017708231868e-13,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1834999,
+              964978
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          }
+        ],
+        "jackknife_se": {
+          "delta_gamma_ppml": 0.07826477277944148,
+          "delta_gamma_pair": 0.07029421473864642
+        }
+      },
+      "opportunity_split_33_workplaces_16_plus": {
+        "full": {
+          "years": [
+            {
+              "gamma_resident": 0.5455107267829578,
+              "gamma_worker": 0.3400528929347295,
+              "selected_workers": 2086834,
+              "same_work_area_pairs": 152750033821,
+              "positive_outcome_residence_pairs": 496
+            },
+            {
+              "gamma_resident": 0.6386139853033769,
+              "gamma_worker": 0.5414881057341773,
+              "selected_workers": 1143513,
+              "same_work_area_pairs": 29144378418,
+              "positive_outcome_residence_pairs": 496
+            }
+          ],
+          "delta_resident": 0.09310325852041912,
+          "delta_worker": 0.20143521279944776
+        },
+        "residence_block_deletions": [
+          {
+            "years": [
+              {
+                "gamma_resident": 0.52600552231089,
+                "gamma_worker": 0.3241796136790494,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 124975807851,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6042578677660327,
+                "gamma_worker": 0.5055176146978135,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 24675349498,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.0782523454551427,
+            "delta_worker": 0.18133800101876413
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.4952513514267044,
+                "gamma_worker": 0.32912721622536767,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 105221328770,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6359256394667983,
+                "gamma_worker": 0.5387726212171285,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 21527086522,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.14067428804009385,
+            "delta_worker": 0.20964540499176088
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.49904780868758003,
+                "gamma_worker": 0.2998007810596545,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 121038754455,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6109039620064918,
+                "gamma_worker": 0.49588561319962376,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 21750333056,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.11185615331891174,
+            "delta_worker": 0.19608483213996925
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5740716055481921,
+                "gamma_worker": 0.34735185695481685,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 115581283455,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6872534523463285,
+                "gamma_worker": 0.5507057963899262,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 23101419487,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.11318184679813637,
+            "delta_worker": 0.20335393943510938
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.518067774344546,
+                "gamma_worker": 0.33875434176807095,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 107935849847,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6363778879846167,
+                "gamma_worker": 0.5635937984415939,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 20429289022,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.11831011364007071,
+            "delta_worker": 0.2248394566735229
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5757425275650716,
+                "gamma_worker": 0.36196905558467085,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 119433398211,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6239908061917561,
+                "gamma_worker": 0.560259363630619,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 22183915478,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.04824827862668446,
+            "delta_worker": 0.19829030804594816
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.534643535817939,
+                "gamma_worker": 0.32941807865064276,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 111632319616,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6358062233849381,
+                "gamma_worker": 0.5383803441423253,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 21806772716,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.10116268756699909,
+            "delta_worker": 0.2089622654916825
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5345563376785212,
+                "gamma_worker": 0.3204424020862826,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 127201501993,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6060312154180486,
+                "gamma_worker": 0.5090676942835043,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 23217316716,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.07147487773952743,
+            "delta_worker": 0.18862529219722168
+          }
+        ],
+        "jackknife_se": {
+          "delta_resident": 0.07386088367737,
+          "delta_worker": 0.03349251388080791
+        }
+      },
+      "opportunity_merged_32_workplaces_16_plus": {
+        "full": {
+          "years": [
+            {
+              "gamma_resident": 0.5266016535872488,
+              "gamma_worker": 0.32028670533394826,
+              "selected_workers": 2086834,
+              "same_work_area_pairs": 240466396058,
+              "positive_outcome_residence_pairs": 496
+            },
+            {
+              "gamma_resident": 0.6031559804039943,
+              "gamma_worker": 0.5048135517338468,
+              "selected_workers": 1143513,
+              "same_work_area_pairs": 38103946449,
+              "positive_outcome_residence_pairs": 496
+            }
+          ],
+          "delta_resident": 0.07655432681674557,
+          "delta_worker": 0.18452684639989853
+        },
+        "residence_block_deletions": [
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5078426575465671,
+                "gamma_worker": 0.30518828593918756,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 196559527413,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.574077644785192,
+                "gamma_worker": 0.4743363891460404,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 32394626644,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.06623498723862487,
+            "delta_worker": 0.16914810320685286
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.46536167736536943,
+                "gamma_worker": 0.29825574178540987,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 164549683177,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5949838844074804,
+                "gamma_worker": 0.4962406435600553,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 28042153256,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.12962220704211097,
+            "delta_worker": 0.19798490177464545
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.48210534422204776,
+                "gamma_worker": 0.2822203644450336,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 192907380016,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5839441375486496,
+                "gamma_worker": 0.46771985725883447,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 28836215342,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.10183879332660184,
+            "delta_worker": 0.18549949281380085
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5510892416457867,
+                "gamma_worker": 0.3232232141985557,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 181759286130,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6507359485641685,
+                "gamma_worker": 0.5130952328751995,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 30235354569,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.09964670691838184,
+            "delta_worker": 0.18987201867664383
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.48194278339838004,
+                "gamma_worker": 0.3011870428507991,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 168040284060,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5751240192791822,
+                "gamma_worker": 0.49969635415004104,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 26262032107,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.09318123588080218,
+            "delta_worker": 0.19850931129924193
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5642953055886403,
+                "gamma_worker": 0.349950376342445,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 187477510747,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5929075504895481,
+                "gamma_worker": 0.5283677089349932,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 28788165338,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.028612244900907857,
+            "delta_worker": 0.17841733259254816
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5122107938688295,
+                "gamma_worker": 0.30624230588021517,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 176858004183,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5901489974388927,
+                "gamma_worker": 0.49209869806275397,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 28488384645,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.0779382035700632,
+            "delta_worker": 0.1858563921825388
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5312561254820595,
+                "gamma_worker": 0.3169796158130017,
+                "selected_workers": 2086834,
+                "same_work_area_pairs": 199697284312,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5848600407326351,
+                "gamma_worker": 0.4871834933612143,
+                "selected_workers": 1143513,
+                "same_work_area_pairs": 30264313102,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.05360391525057562,
+            "delta_worker": 0.1702038775482126
+          }
+        ],
+        "jackknife_se": {
+          "delta_resident": 0.07835156091302276,
+          "delta_worker": 0.02785630493595833
+        }
+      }
+    },
+    "common_stable": {
+      "commuting_16_plus": {
+        "full": {
+          "gamma_2011": 1.9175190844205106,
+          "gamma_2021": 2.241191519407641,
+          "delta_gamma_ppml": 0.3236724349871305,
+          "delta_gamma_pair": 0.215799263866845,
+          "max_gradient": 2.4181114398994383e-13,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ],
+          "observed_counts": [
+            1912345,
+            1038517
+          ],
+          "directed_cells": 992,
+          "positive_cells": [
+            992,
+            992
+          ],
+          "zero_in_both_years": 0
+        },
+        "residence_block_deletions": [
+          {
+            "gamma_2011": 1.9502898253651828,
+            "gamma_2021": 2.2570827269878193,
+            "delta_gamma_ppml": 0.3067929016226365,
+            "delta_gamma_pair": 0.19057543649296732,
+            "max_gradient": 9.858638740739492e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1600023,
+              880294
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 1.893293035052021,
+            "gamma_2021": 2.2094743578196674,
+            "delta_gamma_ppml": 0.31618132276764643,
+            "delta_gamma_pair": 0.19750107316440155,
+            "max_gradient": 1.4716517447490668e-13,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1495888,
+              814856
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 1.81320615647514,
+            "gamma_2021": 2.1535251315464845,
+            "delta_gamma_ppml": 0.34031897507134445,
+            "delta_gamma_pair": 0.2240127794118761,
+            "max_gradient": 5.506688899122375e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1594695,
+              833725
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.1423073706717393,
+            "gamma_2021": 2.4290245095845586,
+            "delta_gamma_ppml": 0.28671713891281936,
+            "delta_gamma_pair": 0.23605621863300402,
+            "max_gradient": 2.3288384221863475e-13,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              943772,
+              635892
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.0346688458605695,
+            "gamma_2021": 2.2983404749862504,
+            "delta_gamma_ppml": 0.2636716291256809,
+            "delta_gamma_pair": 0.16822288664423102,
+            "max_gradient": 3.6927888384879116e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1428544,
+              776521
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 1.8663858206007684,
+            "gamma_2021": 2.184189937589868,
+            "delta_gamma_ppml": 0.3178041169890995,
+            "delta_gamma_pair": 0.21730847992758043,
+            "max_gradient": 5.2569760989695213e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1628008,
+              857219
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 1.9451286694839796,
+            "gamma_2021": 2.2613500866849114,
+            "delta_gamma_ppml": 0.3162214172009319,
+            "delta_gamma_pair": 0.20971973146112746,
+            "max_gradient": 2.7630656861565283e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1535368,
+              838744
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 1.8313966211746773,
+            "gamma_2021": 2.1997616710099623,
+            "delta_gamma_ppml": 0.36836504983528506,
+            "delta_gamma_pair": 0.26177843226238234,
+            "max_gradient": 3.295992790796703e-13,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1684221,
+              878741
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          }
+        ],
+        "jackknife_se": {
+          "delta_gamma_ppml": 0.07826002987118484,
+          "delta_gamma_pair": 0.07129688765113625
+        }
+      },
+      "opportunity_split_33_workplaces_16_plus": {
+        "full": {
+          "years": [
+            {
+              "gamma_resident": 0.5365383662439948,
+              "gamma_worker": 0.33664017457777146,
+              "selected_workers": 1912345,
+              "same_work_area_pairs": 136329619883,
+              "positive_outcome_residence_pairs": 496
+            },
+            {
+              "gamma_resident": 0.6313736413637158,
+              "gamma_worker": 0.5447526685384682,
+              "selected_workers": 1038517,
+              "same_work_area_pairs": 24908443952,
+              "positive_outcome_residence_pairs": 496
+            }
+          ],
+          "delta_resident": 0.09483527511972101,
+          "delta_worker": 0.2081124939606967
+        },
+        "residence_block_deletions": [
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5108698854736482,
+                "gamma_worker": 0.32062513295796635,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 110668768070,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5914878694637528,
+                "gamma_worker": 0.5091167601235044,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 20903211556,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.08061798399010456,
+            "delta_worker": 0.18849162716553802
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.47739126019191974,
+                "gamma_worker": 0.3249568422117886,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 92956668784,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6193534026412786,
+                "gamma_worker": 0.5415533912343931,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 18219252389,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.14196214244935884,
+            "delta_worker": 0.21659654902260445
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.4875648262624373,
+                "gamma_worker": 0.2983791759284849,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 107838364811,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6038959104339786,
+                "gamma_worker": 0.5040220353333097,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 18448336199,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.11633108417154131,
+            "delta_worker": 0.2056428594048248
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5557674369366068,
+                "gamma_worker": 0.3433604496164945,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 102488651782,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6679213212716403,
+                "gamma_worker": 0.5524079696854736,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 19620210754,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.11215388433503348,
+            "delta_worker": 0.2090475200689791
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5153506157718953,
+                "gamma_worker": 0.33013187988344295,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 97199968840,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6339336595264133,
+                "gamma_worker": 0.5605284560918229,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 17563510488,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.118583043754518,
+            "delta_worker": 0.23039657620837994
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5729618797785756,
+                "gamma_worker": 0.3613096068974205,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 107713824196,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6252370523016303,
+                "gamma_worker": 0.5627692203885992,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 19370602961,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.05227517252305469,
+            "delta_worker": 0.20145961349117875
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.53197159775815,
+                "gamma_worker": 0.32446547674191223,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 99938920023,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6309707326008449,
+                "gamma_worker": 0.538235538583226,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 18574159135,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.09899913484269496,
+            "delta_worker": 0.2137700618413138
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5301147151224372,
+                "gamma_worker": 0.31904093822374635,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 113806185177,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6076753299142014,
+                "gamma_worker": 0.515710671301509,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 19987742151,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.07756061479176413,
+            "delta_worker": 0.1966697330777627
+          }
+        ],
+        "jackknife_se": {
+          "delta_resident": 0.07048664548015954,
+          "delta_worker": 0.03195120041977581
+        }
+      },
+      "opportunity_merged_32_workplaces_16_plus": {
+        "full": {
+          "years": [
+            {
+              "gamma_resident": 0.514811578892245,
+              "gamma_worker": 0.3140252515563314,
+              "selected_workers": 1912345,
+              "same_work_area_pairs": 217823940997,
+              "positive_outcome_residence_pairs": 496
+            },
+            {
+              "gamma_resident": 0.5915759885448513,
+              "gamma_worker": 0.5038070031659749,
+              "selected_workers": 1038517,
+              "same_work_area_pairs": 33007118345,
+              "positive_outcome_residence_pairs": 496
+            }
+          ],
+          "delta_resident": 0.07676440965260622,
+          "delta_worker": 0.18978175160964356
+        },
+        "residence_block_deletions": [
+          {
+            "years": [
+              {
+                "gamma_resident": 0.4898621295530805,
+                "gamma_worker": 0.29876324393353476,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 176779922739,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5572515697069386,
+                "gamma_worker": 0.473989637247519,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 27841538286,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.06738944015385806,
+            "delta_worker": 0.17522639331398426
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.444649971767465,
+                "gamma_worker": 0.29130672821701353,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 147586214880,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5741474113165962,
+                "gamma_worker": 0.4948235548675085,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 24066739708,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.12949743954913118,
+            "delta_worker": 0.20351682665049498
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.4670694061098159,
+                "gamma_worker": 0.27731724374259753,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 174663437145,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5718671250718739,
+                "gamma_worker": 0.4709780691745169,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 24841018859,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.10479771896205797,
+            "delta_worker": 0.19366082543191937
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5301999923082019,
+                "gamma_worker": 0.31652454482085135,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 163686629842,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6273133000175631,
+                "gamma_worker": 0.5106570348346171,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 26056490868,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.09711330770936122,
+            "delta_worker": 0.19413249001376576
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.47736317026164377,
+                "gamma_worker": 0.2907803727973222,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 153770884812,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5676026992776984,
+                "gamma_worker": 0.4917257404785611,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 22879739312,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.09023952901605459,
+            "delta_worker": 0.20094536768123888
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5588736013375545,
+                "gamma_worker": 0.3465422233701149,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 171293443115,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5903467655661839,
+                "gamma_worker": 0.5270475999588612,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 25444673001,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.03147316422862945,
+            "delta_worker": 0.18050537658874627
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5065214436243637,
+                "gamma_worker": 0.29828554130625556,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 160702168633,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5807553394475933,
+                "gamma_worker": 0.48758366006856113,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 24604698995,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.07423389582322959,
+            "delta_worker": 0.18929811876230557
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5246951257169297,
+                "gamma_worker": 0.31336743674012846,
+                "selected_workers": 1912345,
+                "same_work_area_pairs": 181011340305,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5833764907974449,
+                "gamma_worker": 0.4906465225699509,
+                "selected_workers": 1038517,
+                "same_work_area_pairs": 26320538363,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.058681365080515246,
+            "delta_worker": 0.17727908582982244
+          }
+        ],
+        "jackknife_se": {
+          "delta_resident": 0.07507664385345994,
+          "delta_worker": 0.02645773323395864
+        }
+      }
+    },
+    "iou_ge_0_90": {
+      "commuting_16_plus": {
+        "full": {
+          "gamma_2011": 2.064923253254816,
+          "gamma_2021": 2.318628379242648,
+          "delta_gamma_ppml": 0.2537051259878318,
+          "delta_gamma_pair": 0.17813008200775443,
+          "max_gradient": 1.4053291973968104e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ],
+          "observed_counts": [
+            1586578,
+            900880
+          ],
+          "directed_cells": 992,
+          "positive_cells": [
+            992,
+            992
+          ],
+          "zero_in_both_years": 0
+        },
+        "residence_block_deletions": [
+          {
+            "gamma_2011": 2.111761047529869,
+            "gamma_2021": 2.3313966899931566,
+            "delta_gamma_ppml": 0.2196356424632877,
+            "delta_gamma_pair": 0.14684127110748213,
+            "max_gradient": 1.0491831112884079e-13,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1333632,
+              767366
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.023804186841925,
+            "gamma_2021": 2.267180400300768,
+            "delta_gamma_ppml": 0.24337621345884264,
+            "delta_gamma_pair": 0.16509768520269433,
+            "max_gradient": 1.2705681721580536e-13,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1264827,
+              720603
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 1.9707119619396662,
+            "gamma_2021": 2.2339381318812137,
+            "delta_gamma_ppml": 0.26322616994154746,
+            "delta_gamma_pair": 0.1818802835118215,
+            "max_gradient": 3.177501438317317e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1291036,
+              705434
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.288702463561287,
+            "gamma_2021": 2.506687015058821,
+            "delta_gamma_ppml": 0.21798455149753426,
+            "delta_gamma_pair": 0.19791280342688175,
+            "max_gradient": 7.017386728896261e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              759124,
+              543960
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.0809102023792545,
+            "gamma_2021": 2.3342914013812566,
+            "delta_gamma_ppml": 0.25338119900200207,
+            "delta_gamma_pair": 0.15867546104767613,
+            "max_gradient": 8.426206915775037e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1262585,
+              694952
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.012369363420078,
+            "gamma_2021": 2.2676771195546785,
+            "delta_gamma_ppml": 0.25530775613460044,
+            "delta_gamma_pair": 0.17724420516611086,
+            "max_gradient": 5.254978192209665e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1360915,
+              754313
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.129157686143769,
+            "gamma_2021": 2.3561214263998855,
+            "delta_gamma_ppml": 0.22696374025611643,
+            "delta_gamma_pair": 0.1678160241030727,
+            "max_gradient": 8.968709310112235e-15,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1239780,
+              711813
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 1.9909188587983717,
+            "gamma_2021": 2.286301881384253,
+            "delta_gamma_ppml": 0.29538302258588134,
+            "delta_gamma_pair": 0.22185990456278393,
+            "max_gradient": 5.675481904419826e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1391713,
+              762675
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          }
+        ],
+        "jackknife_se": {
+          "delta_gamma_ppml": 0.06425937813631676,
+          "delta_gamma_pair": 0.058750879981964294
+        }
+      },
+      "opportunity_split_33_workplaces_16_plus": {
+        "full": {
+          "years": [
+            {
+              "gamma_resident": 0.5344762086073765,
+              "gamma_worker": 0.3792057501560157,
+              "selected_workers": 1586578,
+              "same_work_area_pairs": 92159061105,
+              "positive_outcome_residence_pairs": 496
+            },
+            {
+              "gamma_resident": 0.6407324761878388,
+              "gamma_worker": 0.589822177534204,
+              "selected_workers": 900880,
+              "same_work_area_pairs": 18249666132,
+              "positive_outcome_residence_pairs": 496
+            }
+          ],
+          "delta_resident": 0.10625626758046225,
+          "delta_worker": 0.21061642737818825
+        },
+        "residence_block_deletions": [
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5044794510872692,
+                "gamma_worker": 0.36127468270004154,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 76185222109,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.597455342165805,
+                "gamma_worker": 0.5530415549307267,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 15470740702,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.09297589107853577,
+            "delta_worker": 0.19176687223068517
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5071519337176148,
+                "gamma_worker": 0.37385090207790056,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 64054697268,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6496698806616161,
+                "gamma_worker": 0.5892519098851144,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 13657181863,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.14251794694400133,
+            "delta_worker": 0.21540100780721388
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.4881293524994638,
+                "gamma_worker": 0.3356446863997191,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 70926450627,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6176346598989211,
+                "gamma_worker": 0.5497799512694261,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 12970130526,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.12950530739945726,
+            "delta_worker": 0.21413526486970702
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5398264344149659,
+                "gamma_worker": 0.37511153271037256,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 67935563770,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6704540083518572,
+                "gamma_worker": 0.5956291233653099,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 14148533738,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.13062757393689128,
+            "delta_worker": 0.22051759065493737
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5416597806819439,
+                "gamma_worker": 0.37049477993344215,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 68190155678,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6725508882676485,
+                "gamma_worker": 0.6002895646945944,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 13376838562,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.13089110758570466,
+            "delta_worker": 0.22979478476115223
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5671667647176378,
+                "gamma_worker": 0.41001765526361106,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 74044003414,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6319724207623965,
+                "gamma_worker": 0.6085608440386702,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 14548589372,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.06480565604475863,
+            "delta_worker": 0.1985431887750591
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5011113241819322,
+                "gamma_worker": 0.36087063981766604,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 65087245040,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6167520069375075,
+                "gamma_worker": 0.580402282693661,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 13137027547,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.11564068275557537,
+            "delta_worker": 0.21953164287599497
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5232278658639423,
+                "gamma_worker": 0.36626403349109904,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 76628613909,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6091433031811753,
+                "gamma_worker": 0.5644934603536841,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 14646724589,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.08591543731723295,
+            "delta_worker": 0.19822942686258505
+          }
+        ],
+        "jackknife_se": {
+          "delta_resident": 0.06760468008834931,
+          "delta_worker": 0.032859392962753586
+        }
+      },
+      "opportunity_merged_32_workplaces_16_plus": {
+        "full": {
+          "years": [
+            {
+              "gamma_resident": 0.5002173559269854,
+              "gamma_worker": 0.3436318562087172,
+              "selected_workers": 1586578,
+              "same_work_area_pairs": 151361980472,
+              "positive_outcome_residence_pairs": 496
+            },
+            {
+              "gamma_resident": 0.5875482061389499,
+              "gamma_worker": 0.5351656984477233,
+              "selected_workers": 900880,
+              "same_work_area_pairs": 24519828266,
+              "positive_outcome_residence_pairs": 496
+            }
+          ],
+          "delta_resident": 0.08733085021196452,
+          "delta_worker": 0.1915338422390061
+        },
+        "residence_block_deletions": [
+          {
+            "years": [
+              {
+                "gamma_resident": 0.47018987980794996,
+                "gamma_worker": 0.3258653562603433,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 125188911338,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5490049253212054,
+                "gamma_worker": 0.5036539248223283,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 20914719704,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.07881504551325541,
+            "delta_worker": 0.177788568561985
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.4583005106210398,
+                "gamma_worker": 0.3238532534054826,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 104220173433,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5906239811603826,
+                "gamma_worker": 0.5283931815991386,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 18246583180,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.1323234705393428,
+            "delta_worker": 0.20453992819365602
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.456347441237212,
+                "gamma_worker": 0.3032183008191318,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 118474408865,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5730641177624611,
+                "gamma_worker": 0.5041716623500756,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 17795328960,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.11671667652524914,
+            "delta_worker": 0.20095336153094379
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.49811355498204585,
+                "gamma_worker": 0.3316790738760653,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 111305613347,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6144270840128204,
+                "gamma_worker": 0.5384257382488764,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 19049230286,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.11631352903077458,
+            "delta_worker": 0.20674666437281108
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.4934419890109655,
+                "gamma_worker": 0.32007565038882335,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 111247090191,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5959070342951592,
+                "gamma_worker": 0.5200401801357224,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 17662670664,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.10246504528419376,
+            "delta_worker": 0.19996452974689904
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5438244205154132,
+                "gamma_worker": 0.3855401752393008,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 120397739898,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5858671019175594,
+                "gamma_worker": 0.5611497350133412,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 19286653209,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.042042681402146176,
+            "delta_worker": 0.1756095597740404
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.46296256793021456,
+                "gamma_worker": 0.32153803757252664,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 108049471809,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5504857233421991,
+                "gamma_worker": 0.5133559042081722,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 17693963799,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.08752315541198458,
+            "delta_worker": 0.1918178666356456
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5073903568355225,
+                "gamma_worker": 0.34975831072882513,
+                "selected_workers": 1586578,
+                "same_work_area_pairs": 125074283353,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.5722678201821129,
+                "gamma_worker": 0.5264982276822118,
+                "selected_workers": 900880,
+                "same_work_area_pairs": 19519168568,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.06487746334659039,
+            "delta_worker": 0.17673991695338664
+          }
+        ],
+        "jackknife_se": {
+          "delta_resident": 0.07459652306325913,
+          "delta_worker": 0.032691385537070176
+        }
+      }
+    },
+    "iou_ge_0_95": {
+      "commuting_16_plus": {
+        "full": {
+          "gamma_2011": 2.1001690942856777,
+          "gamma_2021": 2.351353647099954,
+          "delta_gamma_ppml": 0.25118455281427643,
+          "delta_gamma_pair": 0.18082192380644713,
+          "max_gradient": 7.870386156943662e-14,
+          "optimizer_success": [
+            true,
+            true,
+            true
+          ],
+          "observed_counts": [
+            1311313,
+            805411
+          ],
+          "directed_cells": 992,
+          "positive_cells": [
+            992,
+            992
+          ],
+          "zero_in_both_years": 0
+        },
+        "residence_block_deletions": [
+          {
+            "gamma_2011": 2.13443707045114,
+            "gamma_2021": 2.36117868539489,
+            "delta_gamma_ppml": 0.22674161494374978,
+            "delta_gamma_pair": 0.158485642656518,
+            "max_gradient": 8.298010980551284e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1112443,
+              691183
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.0521409934948847,
+            "gamma_2021": 2.295284611259976,
+            "delta_gamma_ppml": 0.2431436177650914,
+            "delta_gamma_pair": 0.167831746861405,
+            "max_gradient": 4.5124582575805866e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1042909,
+              642678
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.013878831255803,
+            "gamma_2021": 2.2708220106023544,
+            "delta_gamma_ppml": 0.25694317934655153,
+            "delta_gamma_pair": 0.1825613169769929,
+            "max_gradient": 8.577577184756463e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1038854,
+              618689
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.317895886796852,
+            "gamma_2021": 2.533892999637527,
+            "delta_gamma_ppml": 0.2159971128406748,
+            "delta_gamma_pair": 0.19653053116184294,
+            "max_gradient": 1.5295840304969847e-13,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              710395,
+              514774
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.1213416610741445,
+            "gamma_2021": 2.3716611885898713,
+            "delta_gamma_ppml": 0.25031952751572684,
+            "delta_gamma_pair": 0.16011579185907068,
+            "max_gradient": 1.813983135264689e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1033001,
+              620620
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.0460106385510186,
+            "gamma_2021": 2.297825590571792,
+            "delta_gamma_ppml": 0.2518149520207733,
+            "delta_gamma_pair": 0.17850219796269662,
+            "max_gradient": 1.1683155470271404e-13,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1121206,
+              674159
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.171731444227156,
+            "gamma_2021": 2.3915686870214707,
+            "delta_gamma_ppml": 0.21983724279431494,
+            "delta_gamma_pair": 0.1679291208534391,
+            "max_gradient": 6.005538426295579e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              999832,
+              627729
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          },
+          {
+            "gamma_2011": 2.0238768291654825,
+            "gamma_2021": 2.314673175028624,
+            "delta_gamma_ppml": 0.2907963458631415,
+            "delta_gamma_pair": 0.22237425164119445,
+            "max_gradient": 2.352626814054258e-14,
+            "optimizer_success": [
+              true,
+              true,
+              true
+            ],
+            "observed_counts": [
+              1149794,
+              683469
+            ],
+            "directed_cells": 756,
+            "positive_cells": [
+              756,
+              756
+            ],
+            "zero_in_both_years": 0
+          }
+        ],
+        "jackknife_se": {
+          "delta_gamma_ppml": 0.06006646026049274,
+          "delta_gamma_pair": 0.053126622663333546
+        }
+      },
+      "opportunity_split_33_workplaces_16_plus": {
+        "full": {
+          "years": [
+            {
+              "gamma_resident": 0.57376622266818,
+              "gamma_worker": 0.4544161666023524,
+              "selected_workers": 1311313,
+              "same_work_area_pairs": 67215622815,
+              "positive_outcome_residence_pairs": 496
+            },
+            {
+              "gamma_resident": 0.6527455972827252,
+              "gamma_worker": 0.6303360573367988,
+              "selected_workers": 805411,
+              "same_work_area_pairs": 15541250775,
+              "positive_outcome_residence_pairs": 496
+            }
+          ],
+          "delta_resident": 0.07897937461454518,
+          "delta_worker": 0.17591989073444636
+        },
+        "residence_block_deletions": [
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5337297985192316,
+                "gamma_worker": 0.4312654563752459,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 56464896399,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6027353602521849,
+                "gamma_worker": 0.5938645635998715,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 13315678205,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.06900556173295325,
+            "delta_worker": 0.16259910722462562
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5652828412118194,
+                "gamma_worker": 0.44961743264044246,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 47157721707,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6681512568144085,
+                "gamma_worker": 0.627042026680357,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 11723941945,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.10286841560258908,
+            "delta_worker": 0.17742459403991456
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5476008439537153,
+                "gamma_worker": 0.4182240999845024,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 49850447678,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.636098714244885,
+                "gamma_worker": 0.5941863214136255,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 10762120529,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.08849787029116962,
+            "delta_worker": 0.1759622214291231
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5759265906942979,
+                "gamma_worker": 0.44391962401410423,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 49149564523,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6765095245367501,
+                "gamma_worker": 0.6350360342169693,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 11909310662,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.1005829338424522,
+            "delta_worker": 0.19111641020286507
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.601214633620408,
+                "gamma_worker": 0.4512099069522551,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 50322446353,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.7016762964912994,
+                "gamma_worker": 0.6378019018784172,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 11577046240,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.10046166287089142,
+            "delta_worker": 0.18659199492616213
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.6006707173970296,
+                "gamma_worker": 0.48426735784663777,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 54788376747,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.648431085834846,
+                "gamma_worker": 0.6482107035526844,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 12490343989,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.04776036843781639,
+            "delta_worker": 0.16394334570604663
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5333323889485401,
+                "gamma_worker": 0.43454405024767034,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 46385045336,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6223385238600405,
+                "gamma_worker": 0.6187028534962961,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 11030421786,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.08900613491150045,
+            "delta_worker": 0.1841588032486257
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5334817689999436,
+                "gamma_worker": 0.4293321077558121,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 56789126025,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6108294539621424,
+                "gamma_worker": 0.604135565733809,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 12592165071,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.07734768496219879,
+            "delta_worker": 0.1748034579779969
+          }
+        ],
+        "jackknife_se": {
+          "delta_resident": 0.04703310003117239,
+          "delta_worker": 0.025211574994655678
+        }
+      },
+      "opportunity_merged_32_workplaces_16_plus": {
+        "full": {
+          "years": [
+            {
+              "gamma_resident": 0.57376622266818,
+              "gamma_worker": 0.4544161666023524,
+              "selected_workers": 1311313,
+              "same_work_area_pairs": 67215622815,
+              "positive_outcome_residence_pairs": 496
+            },
+            {
+              "gamma_resident": 0.6527455972827252,
+              "gamma_worker": 0.6303360573367988,
+              "selected_workers": 805411,
+              "same_work_area_pairs": 15541250775,
+              "positive_outcome_residence_pairs": 496
+            }
+          ],
+          "delta_resident": 0.07897937461454518,
+          "delta_worker": 0.17591989073444636
+        },
+        "residence_block_deletions": [
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5337297985192316,
+                "gamma_worker": 0.4312654563752459,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 56464896399,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6027353602521849,
+                "gamma_worker": 0.5938645635998715,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 13315678205,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.06900556173295325,
+            "delta_worker": 0.16259910722462562
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5652828412118194,
+                "gamma_worker": 0.44961743264044246,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 47157721707,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6681512568144085,
+                "gamma_worker": 0.627042026680357,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 11723941945,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.10286841560258908,
+            "delta_worker": 0.17742459403991456
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5476008439537153,
+                "gamma_worker": 0.4182240999845024,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 49850447678,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.636098714244885,
+                "gamma_worker": 0.5941863214136255,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 10762120529,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.08849787029116962,
+            "delta_worker": 0.1759622214291231
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5759265906942979,
+                "gamma_worker": 0.44391962401410423,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 49149564523,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6765095245367501,
+                "gamma_worker": 0.6350360342169693,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 11909310662,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.1005829338424522,
+            "delta_worker": 0.19111641020286507
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.601214633620408,
+                "gamma_worker": 0.4512099069522551,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 50322446353,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.7016762964912994,
+                "gamma_worker": 0.6378019018784172,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 11577046240,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.10046166287089142,
+            "delta_worker": 0.18659199492616213
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.6006707173970296,
+                "gamma_worker": 0.48426735784663777,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 54788376747,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.648431085834846,
+                "gamma_worker": 0.6482107035526844,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 12490343989,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.04776036843781639,
+            "delta_worker": 0.16394334570604663
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5333323889485401,
+                "gamma_worker": 0.43454405024767034,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 46385045336,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6223385238600405,
+                "gamma_worker": 0.6187028534962961,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 11030421786,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.08900613491150045,
+            "delta_worker": 0.1841588032486257
+          },
+          {
+            "years": [
+              {
+                "gamma_resident": 0.5334817689999436,
+                "gamma_worker": 0.4293321077558121,
+                "selected_workers": 1311313,
+                "same_work_area_pairs": 56789126025,
+                "positive_outcome_residence_pairs": 378
+              },
+              {
+                "gamma_resident": 0.6108294539621424,
+                "gamma_worker": 0.604135565733809,
+                "selected_workers": 805411,
+                "same_work_area_pairs": 12592165071,
+                "positive_outcome_residence_pairs": 378
+              }
+            ],
+            "delta_resident": 0.07734768496219879,
+            "delta_worker": 0.1748034579779969
+          }
+        ],
+        "jackknife_se": {
+          "delta_resident": 0.04703310003117239,
+          "delta_worker": 0.025211574994655678
+        }
+      }
+    }
+  }
+}

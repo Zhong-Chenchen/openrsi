@@ -1,0 +1,2830 @@
+{
+  "time_started_utc": "2026-12-30T07:19:14.671991+00:00",
+  "source": "LODESMap 2020-tract NY resident-state JT00 all covered jobs",
+  "years_requested": [
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "baseline_for_pair_model": 2002,
+  "fixed_tract_geometry": ".cache/opportunity_nyc_tracts_2020_simplified.geojson",
+  "geometry_sha256": "a7c747bedc37fefc67ddeb14a68edf3c6812b71c81d31c28d0d5594c95a7ea33",
+  "groups": {
+    "64": {
+      "annual": [
+        {
+          "year": 2002,
+          "city_internal_jobs": 2382582,
+          "resident_jobs_all_represented_work_states": 2828538,
+          "within_group_jobs": 241807,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 57,
+            "city_internal_jobs_without_either_geometry": 47,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 57
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2105784,
+              "gamma": 1.154181528864261,
+              "normalized_gradient": 2.4865911693312225e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2768118178894284,
+                "pairs": 2012,
+                "observed_combinations": 203207183325,
+                "exposure_combinations": 3922441357849.0,
+                "outcome_zero_pairs": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 1727588,
+              "gamma": 1.0246751076649252,
+              "normalized_gradient": 1.0181610159533658e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.19576896947152037,
+                "pairs": 1207,
+                "observed_combinations": 138112039578,
+                "exposure_combinations": 2361902796632.0,
+                "outcome_zero_pairs": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2003,
+          "city_internal_jobs": 2361698,
+          "resident_jobs_all_represented_work_states": 2810611,
+          "within_group_jobs": 242666,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 61,
+            "city_internal_jobs_without_either_geometry": 53,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 61
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2084836,
+              "gamma": 1.1604861412325203,
+              "normalized_gradient": 3.108465819712083e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2739128452069591,
+                "pairs": 2012,
+                "observed_combinations": 195194757711,
+                "exposure_combinations": 3873087889083.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": 0.0015377670438482941,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 2.1402696041447297e-15,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 1707280,
+              "gamma": 1.024263262588576,
+              "normalized_gradient": 5.2381359640604584e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.19196517409811933,
+                "pairs": 1207,
+                "observed_combinations": 132349515293,
+                "exposure_combinations": 2329046384195.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.00306142116772806,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 2.7714858762795536e-15,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2004,
+          "city_internal_jobs": 2329066,
+          "resident_jobs_all_represented_work_states": 2784952,
+          "within_group_jobs": 241856,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 69,
+            "city_internal_jobs_without_either_geometry": 65,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 69
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2052828,
+              "gamma": 1.1620616838286524,
+              "normalized_gradient": 9.11302241349053e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2850512342683862,
+                "pairs": 2012,
+                "observed_combinations": 190384985869,
+                "exposure_combinations": 3802175505403.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.0036866174565992164,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.555394849638514e-16,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 1688855,
+              "gamma": 1.0242198184508136,
+              "normalized_gradient": 7.331318568070198e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2005735560275843,
+                "pairs": 1207,
+                "observed_combinations": 130086562980,
+                "exposure_combinations": 2294444261996.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.008079456827275469,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 5.68302247782032e-16,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2005,
+          "city_internal_jobs": 2375999,
+          "resident_jobs_all_represented_work_states": 2836046,
+          "within_group_jobs": 244736,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 60,
+            "city_internal_jobs_without_either_geometry": 58,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 60
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4023,
+              "jobs_in_band": 2095902,
+              "gamma": 1.1652261829954342,
+              "normalized_gradient": 5.098138416671794e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2940218302041886,
+                "pairs": 2012,
+                "observed_combinations": 196074775323,
+                "exposure_combinations": 3942821553360.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.0003102958785745833,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 3.1863780192116995e-15,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 1723939,
+              "gamma": 1.019887551045908,
+              "normalized_gradient": 6.004743701581441e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2064263448004905,
+                "pairs": 1207,
+                "observed_combinations": 133818128076,
+                "exposure_combinations": 2364272934101.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.01189988290107808,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 7.602840437210585e-16,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2006,
+          "city_internal_jobs": 2426528,
+          "resident_jobs_all_represented_work_states": 2901472,
+          "within_group_jobs": 246042,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 83,
+            "city_internal_jobs_without_either_geometry": 78,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 83
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2145028,
+              "gamma": 1.1471004153075859,
+              "normalized_gradient": 2.7460001563176696e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.28822372519554795,
+                "pairs": 2012,
+                "observed_combinations": 209672917457,
+                "exposure_combinations": 4126676170080.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.013004867261662032,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 3.5432393566561946e-15,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 1760528,
+              "gamma": 1.01259375969158,
+              "normalized_gradient": 1.909608221734729e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.20399706198796397,
+                "pairs": 1207,
+                "observed_combinations": 142888774437,
+                "exposure_combinations": 2477664811334.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.014361881430655667,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.8056076969237594e-15,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2007,
+          "city_internal_jobs": 2467170,
+          "resident_jobs_all_represented_work_states": 2938491,
+          "within_group_jobs": 235244,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 23,
+            "city_internal_jobs_without_either_geometry": 22,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 23
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4023,
+              "jobs_in_band": 2196604,
+              "gamma": 1.1529974910875826,
+              "normalized_gradient": 4.0286658169841224e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.27527350252906346,
+                "pairs": 2012,
+                "observed_combinations": 216718774707,
+                "exposure_combinations": 4234818639996.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.005494216825770806,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 3.339811284338075e-14,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 1808334,
+              "gamma": 1.0058568229450824,
+              "normalized_gradient": 1.821335553235855e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.17680866426330513,
+                "pairs": 1207,
+                "observed_combinations": 147306063241,
+                "exposure_combinations": 2540104543996.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.02034508544971352,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.512618195208702e-14,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2008,
+          "city_internal_jobs": 2461910,
+          "resident_jobs_all_represented_work_states": 2965315,
+          "within_group_jobs": 241588,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 48,
+            "city_internal_jobs_without_either_geometry": 42,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 48
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2184463,
+              "gamma": 1.1802663787537855,
+              "normalized_gradient": 1.92892542283684e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2999949615357881,
+                "pairs": 2012,
+                "observed_combinations": 218498995636,
+                "exposure_combinations": 4311736002051.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": 0.012367913737834423,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.6726603231663563e-13,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 1815177,
+              "gamma": 1.0222127426418848,
+              "normalized_gradient": 8.807133792576912e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.19437222207361152,
+                "pairs": 1207,
+                "observed_combinations": 150929662428,
+                "exposure_combinations": 2606778216650.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.011319315691968956,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 4.7933895485671566e-14,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2009,
+          "city_internal_jobs": 2591624,
+          "resident_jobs_all_represented_work_states": 3080796,
+          "within_group_jobs": 237582,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 131,
+            "city_internal_jobs_without_either_geometry": 111,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 131
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2315879,
+              "gamma": 1.1412960886493366,
+              "normalized_gradient": 1.468617618799668e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2675911561702273,
+                "pairs": 2012,
+                "observed_combinations": 243943689764,
+                "exposure_combinations": 4653517785820.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": 0.006543156226247761,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 2.432332017195525e-17,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 1907395,
+              "gamma": 0.9793930680484888,
+              "normalized_gradient": 3.034339096815159e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.1868031047025775,
+                "pairs": 1207,
+                "observed_combinations": 165202389236,
+                "exposure_combinations": 2796925686580.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.023274986688607877,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 3.5822467878225556e-17,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2010,
+          "city_internal_jobs": 2678192,
+          "resident_jobs_all_represented_work_states": 3170237,
+          "within_group_jobs": 241514,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 131,
+            "city_internal_jobs_without_either_geometry": 113,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 131
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2398937,
+              "gamma": 1.1298312524883831,
+              "normalized_gradient": 8.021288571003781e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2721456567569717,
+                "pairs": 2012,
+                "observed_combinations": 247429725845,
+                "exposure_combinations": 4928180562944.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.005061687310199694,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 5.495493324725276e-16,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 1972936,
+              "gamma": 0.9762329388950348,
+              "normalized_gradient": 1.3589849750962993e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.19304961858403455,
+                "pairs": 1207,
+                "observed_combinations": 168152437248,
+                "exposure_combinations": 2971430603172.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.027988511584575868,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 3.970853030095089e-16,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2011,
+          "city_internal_jobs": 2725749,
+          "resident_jobs_all_represented_work_states": 3235433,
+          "within_group_jobs": 247173,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 233,
+            "city_internal_jobs_without_either_geometry": 207,
+            "resident_jobs_by_missing_tract": {
+              "36047990100": 70,
+              "36081990100": 163
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4023,
+              "jobs_in_band": 2439058,
+              "gamma": 1.128272484524638,
+              "normalized_gradient": 1.7009155421592195e-13,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2758106758482502,
+                "pairs": 2012,
+                "observed_combinations": 257335444462,
+                "exposure_combinations": 5132100880149.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.004397002575891454,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 5.26242023060097e-18,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 2014694,
+              "gamma": 0.9765831599900178,
+              "normalized_gradient": 7.593769559691037e-16,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.19447412551373655,
+                "pairs": 1207,
+                "observed_combinations": 176110372578,
+                "exposure_combinations": 3113044885991.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.030451506181934426,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.170921125514469e-17,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2012,
+          "city_internal_jobs": 2747289,
+          "resident_jobs_all_represented_work_states": 3248662,
+          "within_group_jobs": 250041,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 179,
+            "city_internal_jobs_without_either_geometry": 157,
+            "resident_jobs_by_missing_tract": {
+              "36047990100": 48,
+              "36081990100": 131
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4023,
+              "jobs_in_band": 2456287,
+              "gamma": 1.12319472590456,
+              "normalized_gradient": 7.436691927265142e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2735246485977736,
+                "pairs": 2012,
+                "observed_combinations": 266973081307,
+                "exposure_combinations": 5172685942051.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.01014074103666287,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 2.4716246237193125e-16,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 2033933,
+              "gamma": 0.9677488873867762,
+              "normalized_gradient": 5.3254032772598544e-17,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.19074108535060402,
+                "pairs": 1207,
+                "observed_combinations": 182550236909,
+                "exposure_combinations": 3134625187844.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.04030037631223912,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.9107476491284652e-16,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2013,
+          "city_internal_jobs": 2780007,
+          "resident_jobs_all_represented_work_states": 3290913,
+          "within_group_jobs": 254377,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 221,
+            "city_internal_jobs_without_either_geometry": 200,
+            "resident_jobs_by_missing_tract": {
+              "36047990100": 72,
+              "36081990100": 149
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4023,
+              "jobs_in_band": 2483710,
+              "gamma": 1.1309824655994292,
+              "normalized_gradient": 4.6150619087099286e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2762326943792081,
+                "pairs": 2012,
+                "observed_combinations": 274576906174,
+                "exposure_combinations": 5307100774404.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.004412285989619775,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 3.577396536728245e-16,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 2062008,
+              "gamma": 0.9740486113693525,
+              "normalized_gradient": 2.219269282020205e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.1890945923666252,
+                "pairs": 1207,
+                "observed_combinations": 188081742965,
+                "exposure_combinations": 3215830593803.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.03478272982156873,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 2.0989495068778945e-16,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2014,
+          "city_internal_jobs": 2881338,
+          "resident_jobs_all_represented_work_states": 3404620,
+          "within_group_jobs": 261453,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 202,
+            "city_internal_jobs_without_either_geometry": 180,
+            "resident_jobs_by_missing_tract": {
+              "36047990100": 60,
+              "36081990100": 142
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2577088,
+              "gamma": 1.1086141424023448,
+              "normalized_gradient": 6.339107956721667e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.27441333032320314,
+                "pairs": 2012,
+                "observed_combinations": 286282363447,
+                "exposure_combinations": 5680527913070.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.02888814827638181,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.2128171692315073e-15,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 2135904,
+              "gamma": 0.962741186436131,
+              "normalized_gradient": 2.0274079274358833e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.1888057192987283,
+                "pairs": 1207,
+                "observed_combinations": 196090939643,
+                "exposure_combinations": 3444253880342.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.05039800346928212,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 5.913673592204266e-16,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2015,
+          "city_internal_jobs": 3031274,
+          "resident_jobs_all_represented_work_states": 3569495,
+          "within_group_jobs": 274975,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 228,
+            "city_internal_jobs_without_either_geometry": 204,
+            "resident_jobs_by_missing_tract": {
+              "36047990100": 62,
+              "36081990100": 166
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2711006,
+              "gamma": 1.1207730731047156,
+              "normalized_gradient": 1.0114562631305987e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.34300603926029216,
+                "pairs": 2012,
+                "observed_combinations": 287593329647,
+                "exposure_combinations": 6246759818031.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.06161545463493263,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 2.3807713270235148e-14,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 2272353,
+              "gamma": 0.9801103857024696,
+              "normalized_gradient": 7.540714140142958e-16,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2282032829986438,
+                "pairs": 1207,
+                "observed_combinations": 205251197740,
+                "exposure_combinations": 3848388022327.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.07609378779172896,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.2527399600178351e-14,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2016,
+          "city_internal_jobs": 3120922,
+          "resident_jobs_all_represented_work_states": 3676010,
+          "within_group_jobs": 281189,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 0,
+            "city_internal_jobs_without_either_geometry": 0,
+            "resident_jobs_by_missing_tract": {},
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2793692,
+              "gamma": 1.1070485067826477,
+              "normalized_gradient": 4.917121397222749e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.3391114728977498,
+                "pairs": 2012,
+                "observed_combinations": 304110904300,
+                "exposure_combinations": 6626333491045.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.07853812546904929,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.3544374111236211e-14,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 2331505,
+              "gamma": 0.9742121287018296,
+              "normalized_gradient": 1.5718055404508026e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.22800489572781463,
+                "pairs": 1207,
+                "observed_combinations": 216261599268,
+                "exposure_combinations": 4074178500016.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.08498617412601334,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 6.500984479419864e-15,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2017,
+          "city_internal_jobs": 3160588,
+          "resident_jobs_all_represented_work_states": 3738871,
+          "within_group_jobs": 282891,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 0,
+            "city_internal_jobs_without_either_geometry": 0,
+            "resident_jobs_by_missing_tract": {},
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2831269,
+              "gamma": 1.102416512083618,
+              "normalized_gradient": 6.613092368797089e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.34306358350509897,
+                "pairs": 2012,
+                "observed_combinations": 307324693204,
+                "exposure_combinations": 6854942045420.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.08365254935292467,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 2.2136818435334212e-14,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 2361757,
+              "gamma": 0.9726620264203792,
+              "normalized_gradient": 1.810303307217423e-13,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.23134760756588774,
+                "pairs": 1207,
+                "observed_combinations": 218721276266,
+                "exposure_combinations": 4211507973446.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.08999771270115475,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 6.46850012593096e-15,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2018,
+          "city_internal_jobs": 3238326,
+          "resident_jobs_all_represented_work_states": 3823659,
+          "within_group_jobs": 286920,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 0,
+            "city_internal_jobs_without_either_geometry": 0,
+            "resident_jobs_by_missing_tract": {},
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2904614,
+              "gamma": 1.0899956783577127,
+              "normalized_gradient": 2.5492817758895763e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.3620585381180781,
+                "pairs": 2012,
+                "observed_combinations": 306217188798,
+                "exposure_combinations": 7169552262962.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.09477802857719556,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 3.298853987914925e-14,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 2424933,
+              "gamma": 0.9629757130812605,
+              "normalized_gradient": 2.777411021378313e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.24589741318427627,
+                "pairs": 1207,
+                "observed_combinations": 219743463203,
+                "exposure_combinations": 4411875896992.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.09831405669876403,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 3.8348032794565136e-15,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2019,
+          "city_internal_jobs": 3317975,
+          "resident_jobs_all_represented_work_states": 3902621,
+          "within_group_jobs": 291264,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 0,
+            "city_internal_jobs_without_either_geometry": 0,
+            "resident_jobs_by_missing_tract": {},
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2978491,
+              "gamma": 1.080770605773903,
+              "normalized_gradient": 9.89790095225778e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.3651742317037837,
+                "pairs": 2012,
+                "observed_combinations": 320468487668,
+                "exposure_combinations": 7468307764512.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.10418745358221289,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 4.535659907409316e-14,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 2482369,
+              "gamma": 0.96085532565084,
+              "normalized_gradient": 3.712576055175359e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.24856013811785804,
+                "pairs": 1207,
+                "observed_combinations": 230531709549,
+                "exposure_combinations": 4602833424126.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.102859451649164,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 2.92194190975458e-15,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2020,
+          "city_internal_jobs": 2916645,
+          "resident_jobs_all_represented_work_states": 3431129,
+          "within_group_jobs": 246393,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 0,
+            "city_internal_jobs_without_either_geometry": 11,
+            "resident_jobs_by_missing_tract": {},
+            "internal_work_jobs_by_missing_tract": {
+              "36081990100": 11
+            }
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2627028,
+              "gamma": 1.0563953251505789,
+              "normalized_gradient": 8.718382206599848e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.3771767370793694,
+                "pairs": 2012,
+                "observed_combinations": 231521160403,
+                "exposure_combinations": 5771868461768.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.12959734140543627,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 9.360578325736817e-14,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 2177289,
+              "gamma": 0.9453656885923457,
+              "normalized_gradient": 7.367318161501152e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2679389191002328,
+                "pairs": 1207,
+                "observed_combinations": 166245317107,
+                "exposure_combinations": 3534009540838.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.12214182912483003,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 8.519393712694775e-16,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2021,
+          "city_internal_jobs": 2826634,
+          "resident_jobs_all_represented_work_states": 3367607,
+          "within_group_jobs": 247725,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 0,
+            "city_internal_jobs_without_either_geometry": 7,
+            "resident_jobs_by_missing_tract": {},
+            "internal_work_jobs_by_missing_tract": {
+              "36081990100": 7
+            }
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2539125,
+              "gamma": 1.0632117009494793,
+              "normalized_gradient": 7.251850161576618e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.37679867319561156,
+                "pairs": 2012,
+                "observed_combinations": 197949641380,
+                "exposure_combinations": 5561413065019.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.13235179055144325,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 2.0794354670167168e-13,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 2098374,
+              "gamma": 0.9569529184299759,
+              "normalized_gradient": 1.854125052982931e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2715012188915329,
+                "pairs": 1207,
+                "observed_combinations": 141536729613,
+                "exposure_combinations": 3392706499507.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.12007583033886828,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 2.3242016870313558e-15,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "city_internal_jobs": 3088833,
+          "resident_jobs_all_represented_work_states": 3668036,
+          "within_group_jobs": 268536,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 0,
+            "city_internal_jobs_without_either_geometry": 0,
+            "resident_jobs_by_missing_tract": {},
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 4024,
+              "positive_directed_cells": 4024,
+              "jobs_in_band": 2775117,
+              "gamma": 1.0582561849896315,
+              "normalized_gradient": 8.09241538125384e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.3710798774656312,
+                "pairs": 2012,
+                "observed_combinations": 252872517044,
+                "exposure_combinations": 6596028578636.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.13212727246025732,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 2.4643739818878427e-13,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 2414,
+              "positive_directed_cells": 2414,
+              "jobs_in_band": 2308713,
+              "gamma": 0.9516586211146929,
+              "normalized_gradient": 7.921434329523009e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.26219664328846976,
+                "pairs": 1207,
+                "observed_combinations": 182409877763,
+                "exposure_combinations": 4072654333700.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.12065887553200692,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 3.125653183923906e-15,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        }
+      ],
+      "summary": {
+        "2_50_km": {
+          "od_gamma_2002_to_2022": -0.09592534387462948,
+          "od_gamma_ols_slope_per_year": -0.0055336901319530535,
+          "opportunity_gamma_2002_to_2022": 0.09426805957620282,
+          "opportunity_gamma_ols_slope_per_year": 0.005549806783690749,
+          "directed_pair_change_2002_to_2022": -0.13212727246025732
+        },
+        "1_10_mile": {
+          "od_gamma_2002_to_2022": -0.0730164865502323,
+          "od_gamma_ols_slope_per_year": -0.003978009608032708,
+          "opportunity_gamma_2002_to_2022": 0.06642767381694939,
+          "opportunity_gamma_ols_slope_per_year": 0.0038739237929755186,
+          "directed_pair_change_2002_to_2022": -0.12065887553200692
+        }
+      }
+    },
+    "96": {
+      "annual": [
+        {
+          "year": 2002,
+          "city_internal_jobs": 2382582,
+          "resident_jobs_all_represented_work_states": 2828538,
+          "within_group_jobs": 216514,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 57,
+            "city_internal_jobs_without_either_geometry": 47,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 57
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9064,
+              "jobs_in_band": 2109080,
+              "gamma": 1.201361226135677,
+              "normalized_gradient": 1.5220115603061637e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2728694273429497,
+                "pairs": 4537,
+                "observed_combinations": 196511822939,
+                "exposure_combinations": 3926114672754.0,
+                "outcome_zero_pairs": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5103,
+              "jobs_in_band": 1767525,
+              "gamma": 1.0610079015407838,
+              "normalized_gradient": 5.3230294828764224e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.1747710683102785,
+                "pairs": 2553,
+                "observed_combinations": 134679915610,
+                "exposure_combinations": 2382207802552.0,
+                "outcome_zero_pairs": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2003,
+          "city_internal_jobs": 2361698,
+          "resident_jobs_all_represented_work_states": 2810611,
+          "within_group_jobs": 217924,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 61,
+            "city_internal_jobs_without_either_geometry": 53,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 61
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9058,
+              "jobs_in_band": 2088399,
+              "gamma": 1.2062788431048934,
+              "normalized_gradient": 6.126241567513094e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.26930505781447434,
+                "pairs": 4537,
+                "observed_combinations": 188908627905,
+                "exposure_combinations": 3876952787216.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": 0.0015939441732085512,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 9.485994485290962e-12,
+                "zero_both": 3,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5104,
+              "jobs_in_band": 1747434,
+              "gamma": 1.0598681144427895,
+              "normalized_gradient": 6.3868392258089205e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.17081426914708017,
+                "pairs": 2553,
+                "observed_combinations": 129167992449,
+                "exposure_combinations": 2349564885159.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.0035216390731061327,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.2803505266358193e-13,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2004,
+          "city_internal_jobs": 2329066,
+          "resident_jobs_all_represented_work_states": 2784952,
+          "within_group_jobs": 217616,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 69,
+            "city_internal_jobs_without_either_geometry": 65,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 69
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9063,
+              "jobs_in_band": 2056595,
+              "gamma": 1.2002089844148003,
+              "normalized_gradient": 4.3351184548170746e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.28042335631006104,
+                "pairs": 4537,
+                "observed_combinations": 184636855308,
+                "exposure_combinations": 3805787510826.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.0053860935716535255,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.5695503414885948e-16,
+                "zero_both": 2,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5104,
+              "jobs_in_band": 1727288,
+              "gamma": 1.0553656126159958,
+              "normalized_gradient": 3.217327608477455e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.17936230394383892,
+                "pairs": 2553,
+                "observed_combinations": 127210317726,
+                "exposure_combinations": 2314464402763.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.00912511065652825,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 5.454952592921976e-16,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2005,
+          "city_internal_jobs": 2375999,
+          "resident_jobs_all_represented_work_states": 2836046,
+          "within_group_jobs": 220139,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 60,
+            "city_internal_jobs_without_either_geometry": 58,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 60
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9007,
+              "jobs_in_band": 2099890,
+              "gamma": 1.2029855295480048,
+              "normalized_gradient": 7.278061912132089e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2890509624555231,
+                "pairs": 4537,
+                "observed_combinations": 190093723168,
+                "exposure_combinations": 3946519540429.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.0035519277976568727,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 3.0057961403298748e-15,
+                "zero_both": 3,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5103,
+              "jobs_in_band": 1761161,
+              "gamma": 1.051908621798365,
+              "normalized_gradient": 6.612785857324131e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.18482011692449854,
+                "pairs": 2553,
+                "observed_combinations": 130725464842,
+                "exposure_combinations": 2383458776077.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.012377488239524812,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 9.790414436249592e-16,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2006,
+          "city_internal_jobs": 2426528,
+          "resident_jobs_all_represented_work_states": 2901472,
+          "within_group_jobs": 221589,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 83,
+            "city_internal_jobs_without_either_geometry": 78,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 83
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9068,
+              "jobs_in_band": 2148772,
+              "gamma": 1.1847868896689058,
+              "normalized_gradient": 1.3546511912731872e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2844060916516383,
+                "pairs": 4537,
+                "observed_combinations": 203138310006,
+                "exposure_combinations": 4130462244373.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.016961074484857848,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 3.612035546189973e-15,
+                "zero_both": 2,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5105,
+              "jobs_in_band": 1799395,
+              "gamma": 1.042823394283946,
+              "normalized_gradient": 6.667392378426712e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.1837168656222073,
+                "pairs": 2553,
+                "observed_combinations": 139590659504,
+                "exposure_combinations": 2498538004160.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.016855145890217357,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.7992622469987877e-15,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2007,
+          "city_internal_jobs": 2467170,
+          "resident_jobs_all_represented_work_states": 2938491,
+          "within_group_jobs": 210977,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 23,
+            "city_internal_jobs_without_either_geometry": 22,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 23
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9064,
+              "jobs_in_band": 2200892,
+              "gamma": 1.1907094479147124,
+              "normalized_gradient": 1.6875371410825706e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.270965431830319,
+                "pairs": 4537,
+                "observed_combinations": 210659891524,
+                "exposure_combinations": 4239380050404.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.009190829983183291,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.341171694599765e-13,
+                "zero_both": 2,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5103,
+              "jobs_in_band": 1848395,
+              "gamma": 1.0357576672738895,
+              "normalized_gradient": 3.394643247951021e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.15638309113780072,
+                "pairs": 2553,
+                "observed_combinations": 144507822839,
+                "exposure_combinations": 2564127074072.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.022483901196742314,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 4.3239723180558453e-14,
+                "zero_both": 1,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2008,
+          "city_internal_jobs": 2461910,
+          "resident_jobs_all_represented_work_states": 2965315,
+          "within_group_jobs": 216224,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 48,
+            "city_internal_jobs_without_either_geometry": 42,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 48
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9065,
+              "jobs_in_band": 2189763,
+              "gamma": 1.217730758040909,
+              "normalized_gradient": 5.3163434502699523e-17,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.29560833266993186,
+                "pairs": 4537,
+                "observed_combinations": 212424268719,
+                "exposure_combinations": 4315798322897.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": 0.00949677528923185,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.268564274978153e-13,
+                "zero_both": 1,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5105,
+              "jobs_in_band": 1856802,
+              "gamma": 1.0531871855166424,
+              "normalized_gradient": 2.7306922346502973e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.17421927806863213,
+                "pairs": 2553,
+                "observed_combinations": 147958736535,
+                "exposure_combinations": 2628707460628.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.012499266661944397,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 5.2658959505716895e-14,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2009,
+          "city_internal_jobs": 2591624,
+          "resident_jobs_all_represented_work_states": 3080796,
+          "within_group_jobs": 212175,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 131,
+            "city_internal_jobs_without_either_geometry": 111,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 131
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9071,
+              "jobs_in_band": 2320316,
+              "gamma": 1.1884095721188228,
+              "normalized_gradient": 3.0081886918146976e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.26525268318248035,
+                "pairs": 4537,
+                "observed_combinations": 236304664921,
+                "exposure_combinations": 4658539644396.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": 0.0027803763181923824,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 5.3094110258449856e-14,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5104,
+              "jobs_in_band": 1950186,
+              "gamma": 1.0123301589085492,
+              "normalized_gradient": 1.5266022989061725e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.1682440945864151,
+                "pairs": 2553,
+                "observed_combinations": 161665618666,
+                "exposure_combinations": 2824448285398.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.02741541262077451,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 3.289405672956332e-14,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2010,
+          "city_internal_jobs": 2678192,
+          "resident_jobs_all_represented_work_states": 3170237,
+          "within_group_jobs": 215055,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 131,
+            "city_internal_jobs_without_either_geometry": 113,
+            "resident_jobs_by_missing_tract": {
+              "36081990100": 131
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9070,
+              "jobs_in_band": 2403260,
+              "gamma": 1.169100820357798,
+              "normalized_gradient": 1.0785599144715284e-16,
+              "solver_success": true,
+              "solver_method": "conditional Newton fallback",
+              "opportunity": {
+                "gamma": 0.2700918757740851,
+                "pairs": 4537,
+                "observed_combinations": 239335141843,
+                "exposure_combinations": 4933488905916.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.010472644131669382,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 7.161561651318913e-13,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5105,
+              "jobs_in_band": 2015956,
+              "gamma": 1.0022274065253622,
+              "normalized_gradient": 3.479871096485263e-13,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.17498819627375875,
+                "pairs": 2553,
+                "observed_combinations": 164156363475,
+                "exposure_combinations": 2996952850333.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.034978328542266054,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 5.26984186854608e-13,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2011,
+          "city_internal_jobs": 2725749,
+          "resident_jobs_all_represented_work_states": 3235433,
+          "within_group_jobs": 220538,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 233,
+            "city_internal_jobs_without_either_geometry": 207,
+            "resident_jobs_by_missing_tract": {
+              "36047990100": 70,
+              "36081990100": 163
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9069,
+              "jobs_in_band": 2443304,
+              "gamma": 1.1698248241023674,
+              "normalized_gradient": 6.689984608521293e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.27344854560025766,
+                "pairs": 4537,
+                "observed_combinations": 249079884464,
+                "exposure_combinations": 5137181270828.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.010107870827025509,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.212693723071478e-12,
+                "zero_both": 1,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5106,
+              "jobs_in_band": 2056931,
+              "gamma": 1.0022254820386731,
+              "normalized_gradient": 4.17156880078241e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.17768248476939372,
+                "pairs": 2553,
+                "observed_combinations": 172020320974,
+                "exposure_combinations": 3140133314535.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.038306804752028766,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 5.543900834426702e-13,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2012,
+          "city_internal_jobs": 2747289,
+          "resident_jobs_all_represented_work_states": 3248662,
+          "within_group_jobs": 223682,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 179,
+            "city_internal_jobs_without_either_geometry": 157,
+            "resident_jobs_by_missing_tract": {
+              "36047990100": 48,
+              "36081990100": 131
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9070,
+              "jobs_in_band": 2460146,
+              "gamma": 1.163668901483834,
+              "normalized_gradient": 6.254655493101504e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2710023534165532,
+                "pairs": 4537,
+                "observed_combinations": 258671309298,
+                "exposure_combinations": 5177366605401.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.01581247214159763,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 4.2112020532349763e-13,
+                "zero_both": 1,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5105,
+              "jobs_in_band": 2077553,
+              "gamma": 0.9915404838720293,
+              "normalized_gradient": 9.16069545947344e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.17457450822122492,
+                "pairs": 2553,
+                "observed_combinations": 178481772967,
+                "exposure_combinations": 3162005894547.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.04977934763498519,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.9540101710528225e-13,
+                "zero_both": 1,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2013,
+          "city_internal_jobs": 2780007,
+          "resident_jobs_all_represented_work_states": 3290913,
+          "within_group_jobs": 227275,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 221,
+            "city_internal_jobs_without_either_geometry": 200,
+            "resident_jobs_by_missing_tract": {
+              "36047990100": 72,
+              "36081990100": 149
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9070,
+              "jobs_in_band": 2488912,
+              "gamma": 1.1725192095138859,
+              "normalized_gradient": 2.6763771051276074e-16,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.27318900911213756,
+                "pairs": 4537,
+                "observed_combinations": 266357490649,
+                "exposure_combinations": 5311527748343.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.00920342500206007,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 6.250590132055324e-13,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5106,
+              "jobs_in_band": 2107060,
+              "gamma": 0.9974941206867063,
+              "normalized_gradient": 1.9631556670294514e-13,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.17253120990791038,
+                "pairs": 2553,
+                "observed_combinations": 184074671814,
+                "exposure_combinations": 3243868349048.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.0451966183632305,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 4.899339958030853e-13,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2014,
+          "city_internal_jobs": 2881338,
+          "resident_jobs_all_represented_work_states": 3404620,
+          "within_group_jobs": 233109,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 202,
+            "city_internal_jobs_without_either_geometry": 180,
+            "resident_jobs_by_missing_tract": {
+              "36047990100": 60,
+              "36081990100": 142
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9070,
+              "jobs_in_band": 2582642,
+              "gamma": 1.148327801295142,
+              "normalized_gradient": 4.620487479489959e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.2713611707016361,
+                "pairs": 4537,
+                "observed_combinations": 278152957506,
+                "exposure_combinations": 5685037258093.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.03145760613579071,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 7.978610362413585e-13,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5105,
+              "jobs_in_band": 2182332,
+              "gamma": 0.9860352691431358,
+              "normalized_gradient": 4.959367754813587e-17,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.171032608055348,
+                "pairs": 2553,
+                "observed_combinations": 192216806772,
+                "exposure_combinations": 3472752800057.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.0586682855261043,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 6.379493960841378e-13,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2015,
+          "city_internal_jobs": 3031274,
+          "resident_jobs_all_represented_work_states": 3569495,
+          "within_group_jobs": 244642,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 228,
+            "city_internal_jobs_without_either_geometry": 204,
+            "resident_jobs_by_missing_tract": {
+              "36047990100": 62,
+              "36081990100": 166
+            },
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9074,
+              "jobs_in_band": 2718973,
+              "gamma": 1.1414730532131154,
+              "normalized_gradient": 6.589250434512502e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.3386579610758523,
+                "pairs": 4537,
+                "observed_combinations": 279860825759,
+                "exposure_combinations": 6252075560127.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.07293819673052988,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 6.782181660971832e-12,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5106,
+              "jobs_in_band": 2318369,
+              "gamma": 0.9930946571341761,
+              "normalized_gradient": 5.0948029720305556e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.20847980525670712,
+                "pairs": 2553,
+                "observed_combinations": 201321969335,
+                "exposure_combinations": 3878242214644.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.09204810087581165,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 3.582037554597485e-12,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2016,
+          "city_internal_jobs": 3120922,
+          "resident_jobs_all_represented_work_states": 3676010,
+          "within_group_jobs": 250235,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 0,
+            "city_internal_jobs_without_either_geometry": 0,
+            "resident_jobs_by_missing_tract": {},
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9074,
+              "jobs_in_band": 2802314,
+              "gamma": 1.1282738064783409,
+              "normalized_gradient": 1.769666759127245e-13,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.33485797102576215,
+                "pairs": 4537,
+                "observed_combinations": 296104718193,
+                "exposure_combinations": 6632012896959.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.08884240826186064,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 3.920022556492666e-12,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5106,
+              "jobs_in_band": 2379642,
+              "gamma": 0.9869548896573448,
+              "normalized_gradient": 1.3652179597310648e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.20824989272324018,
+                "pairs": 2553,
+                "observed_combinations": 212246060242,
+                "exposure_combinations": 4106188899535.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.10105262882103933,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 2.237231856749002e-12,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2017,
+          "city_internal_jobs": 3160588,
+          "resident_jobs_all_represented_work_states": 3738871,
+          "within_group_jobs": 251218,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 0,
+            "city_internal_jobs_without_either_geometry": 0,
+            "resident_jobs_by_missing_tract": {},
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9074,
+              "jobs_in_band": 2840562,
+              "gamma": 1.1238334866719768,
+              "normalized_gradient": 1.1037176794719948e-13,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.3389878608367358,
+                "pairs": 4537,
+                "observed_combinations": 299038970237,
+                "exposure_combinations": 6860868334957.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.09591973552078588,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 2.1331497701873343e-12,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5106,
+              "jobs_in_band": 2409662,
+              "gamma": 0.9868708746556323,
+              "normalized_gradient": 3.844852578197845e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.21143318963271115,
+                "pairs": 2553,
+                "observed_combinations": 214538847474,
+                "exposure_combinations": 4244252985345.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.10552559483525481,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.2881174964785144e-12,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2018,
+          "city_internal_jobs": 3238326,
+          "resident_jobs_all_represented_work_states": 3823659,
+          "within_group_jobs": 254162,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 0,
+            "city_internal_jobs_without_either_geometry": 0,
+            "resident_jobs_by_missing_tract": {},
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9074,
+              "jobs_in_band": 2913606,
+              "gamma": 1.1113736096221918,
+              "normalized_gradient": 3.3674826461739175e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.35859737505537087,
+                "pairs": 4537,
+                "observed_combinations": 296745911201,
+                "exposure_combinations": 7175524384805.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.10854336555613954,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.2842905941157719e-12,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5106,
+              "jobs_in_band": 2472365,
+              "gamma": 0.976746747104544,
+              "normalized_gradient": 8.869718680621571e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.22558455114314185,
+                "pairs": 2553,
+                "observed_combinations": 214736311102,
+                "exposure_combinations": 4445357352860.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.11582200750038614,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 6.090147293930155e-13,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2019,
+          "city_internal_jobs": 3317975,
+          "resident_jobs_all_represented_work_states": 3902621,
+          "within_group_jobs": 257000,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 0,
+            "city_internal_jobs_without_either_geometry": 0,
+            "resident_jobs_by_missing_tract": {},
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9074,
+              "jobs_in_band": 2988740,
+              "gamma": 1.1029503977482038,
+              "normalized_gradient": 1.9672985756735733e-13,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.3624283612612273,
+                "pairs": 4537,
+                "observed_combinations": 310444850273,
+                "exposure_combinations": 7474406102409.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.11765576573502932,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.698131072942293e-12,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5106,
+              "jobs_in_band": 2531129,
+              "gamma": 0.9748767575183545,
+              "normalized_gradient": 1.242073198737614e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.22856476197219772,
+                "pairs": 2553,
+                "observed_combinations": 225236498469,
+                "exposure_combinations": 4636973592174.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.1206133698628286,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 4.453056628323114e-13,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2020,
+          "city_internal_jobs": 2916645,
+          "resident_jobs_all_represented_work_states": 3431129,
+          "within_group_jobs": 216823,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 0,
+            "city_internal_jobs_without_either_geometry": 11,
+            "resident_jobs_by_missing_tract": {},
+            "internal_work_jobs_by_missing_tract": {
+              "36081990100": 11
+            }
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9074,
+              "jobs_in_band": 2636036,
+              "gamma": 1.0758566687491788,
+              "normalized_gradient": 3.0916036178236176e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.37520156421496653,
+                "pairs": 4537,
+                "observed_combinations": 223771756543,
+                "exposure_combinations": 5776848959148.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.14406709969331236,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.2959357437966715e-12,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5106,
+              "jobs_in_band": 2219514,
+              "gamma": 0.9545780801320058,
+              "normalized_gradient": 6.153488573999365e-15,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.24782804077504464,
+                "pairs": 2553,
+                "observed_combinations": 162127948238,
+                "exposure_combinations": 3560013760792.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.1439753425171045,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 6.53387987678771e-14,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2021,
+          "city_internal_jobs": 2826634,
+          "resident_jobs_all_represented_work_states": 3367607,
+          "within_group_jobs": 217671,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 0,
+            "city_internal_jobs_without_either_geometry": 7,
+            "resident_jobs_by_missing_tract": {},
+            "internal_work_jobs_by_missing_tract": {
+              "36081990100": 7
+            }
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9074,
+              "jobs_in_band": 2548654,
+              "gamma": 1.080657698409372,
+              "normalized_gradient": 2.052192182735531e-13,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.37563587331732035,
+                "pairs": 4537,
+                "observed_combinations": 190301172384,
+                "exposure_combinations": 5566905382521.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.14776974686934952,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.926204920275516e-12,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5106,
+              "jobs_in_band": 2139142,
+              "gamma": 0.9656695492012639,
+              "normalized_gradient": 4.536632788071699e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.25173566338033837,
+                "pairs": 2553,
+                "observed_combinations": 137364206934,
+                "exposure_combinations": 3418318506501.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.14208368163039517,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 9.804400367890326e-14,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        },
+        {
+          "year": 2022,
+          "city_internal_jobs": 3088833,
+          "resident_jobs_all_represented_work_states": 3668036,
+          "within_group_jobs": 236596,
+          "unmapped_geometry_exclusions": {
+            "resident_jobs_without_geometry": 0,
+            "city_internal_jobs_without_either_geometry": 0,
+            "resident_jobs_by_missing_tract": {},
+            "internal_work_jobs_by_missing_tract": {}
+          },
+          "bands": {
+            "2_50_km": {
+              "eligible_directed_cells": 9074,
+              "positive_directed_cells": 9074,
+              "jobs_in_band": 2785131,
+              "gamma": 1.0762712150311864,
+              "normalized_gradient": 7.907915866487541e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.36941191520881966,
+                "pairs": 4537,
+                "observed_combinations": 244001033862,
+                "exposure_combinations": 6601855278920.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.1467480466626635,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 2.4415334964488955e-12,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            },
+            "1_10_mile": {
+              "eligible_directed_cells": 5106,
+              "positive_directed_cells": 5106,
+              "jobs_in_band": 2352192,
+              "gamma": 0.9610608668846572,
+              "normalized_gradient": 1.7254431466957204e-14,
+              "solver_success": true,
+              "solver_method": "conditional root",
+              "opportunity": {
+                "gamma": 0.24296280499025624,
+                "pairs": 2553,
+                "observed_combinations": 177515075487,
+                "exposure_combinations": 4100712326522.0,
+                "outcome_zero_pairs": 0
+              },
+              "directed_pair_change_vs_2002": -0.14272478603413122,
+              "directed_pair_diagnostics": {
+                "converged": true,
+                "gradient": 1.1709679687898148e-13,
+                "zero_both": 0,
+                "separated_cells_excluded": 0,
+                "margin_pruning_rounds": 0
+              }
+            }
+          }
+        }
+      ],
+      "summary": {
+        "2_50_km": {
+          "od_gamma_2002_to_2022": -0.12509001110449058,
+          "od_gamma_ols_slope_per_year": -0.006998575796627877,
+          "opportunity_gamma_2002_to_2022": 0.09654248786586994,
+          "opportunity_gamma_ols_slope_per_year": 0.005661068777907162,
+          "directed_pair_change_2002_to_2022": -0.1467480466626635
+        },
+        "1_10_mile": {
+          "od_gamma_2002_to_2022": -0.09994703465612664,
+          "od_gamma_ols_slope_per_year": -0.005446007681313638,
+          "opportunity_gamma_2002_to_2022": 0.06819173667997774,
+          "opportunity_gamma_ols_slope_per_year": 0.003940742947810258,
+          "directed_pair_change_2002_to_2022": -0.14272478603413122
+        }
+      }
+    }
+  },
+  "file_manifest": [
+    {
+      "year": 2002,
+      "bytes": 14699840,
+      "sha256": "55d7249e29f7784384a83782e626ccb33aaebf0669da8d1eb3287610a88da2d2"
+    },
+    {
+      "year": 2003,
+      "bytes": 14787749,
+      "sha256": "0b765a389de62cf489c4e9c18d6813b309ae31d70c2cd2f131ca7f58f1fdc96b"
+    },
+    {
+      "year": 2004,
+      "bytes": 14893826,
+      "sha256": "8ea045e17bf88375321836c3cb370d22ec74b88487df4b3be1d703bf23d3ea5a"
+    },
+    {
+      "year": 2005,
+      "bytes": 14917322,
+      "sha256": "0fa7a3f7f5138c4bde8dfa11cf73b6785c23cf54760165df8bc8726d8f1c1006"
+    },
+    {
+      "year": 2006,
+      "bytes": 15262144,
+      "sha256": "bca5c9ef17507cb84d89dce688e88f233fd2c964df706311efe8d430c53a95a3"
+    },
+    {
+      "year": 2007,
+      "bytes": 16033191,
+      "sha256": "93da401a5b2b823d74ac2cf645b7dc4af9e36038bfd8cab33f59e6a215b036e8"
+    },
+    {
+      "year": 2008,
+      "bytes": 16314102,
+      "sha256": "567f91f913d3d36b03043df557daae14e57c8987a71ef0301f23486398473f9f"
+    },
+    {
+      "year": 2009,
+      "bytes": 16528477,
+      "sha256": "5a9e8c5b6a103d7168e2d6660551c334d64427986a5ee743e874b7a5339606cc"
+    },
+    {
+      "year": 2010,
+      "bytes": 16951527,
+      "sha256": "a01e0eebcbc1b335e9e6a76fb2abe45621212edad262f1bff0ba2f4c59d4f285"
+    },
+    {
+      "year": 2011,
+      "bytes": 17026285,
+      "sha256": "36c0575eee75a4205d66475b1a78b2af2f3c3b1a21f2a8f42e486b4e435d107c"
+    },
+    {
+      "year": 2012,
+      "bytes": 17263330,
+      "sha256": "87d7653a63915473c640a89ac69696ae874e2748dc0b5d30937ea8030000b8ad"
+    },
+    {
+      "year": 2013,
+      "bytes": 17535826,
+      "sha256": "f142784eef215e93c1b192678bffd7d346fe81c3e339d06e30cc1e882ba001a7"
+    },
+    {
+      "year": 2014,
+      "bytes": 18181747,
+      "sha256": "c61f273c5d7fe036cfb031a807683fa24734505cf1fb842812374ef19f85824b"
+    },
+    {
+      "year": 2015,
+      "bytes": 19063659,
+      "sha256": "3ea8a0d83a77c0efd2f3918119d2c92d66d93b8a93a2fc332c09875ded0c6045"
+    },
+    {
+      "year": 2016,
+      "bytes": 19493199,
+      "sha256": "1531fc5ecb33afdbe605a0b28b359d2d36dfbfadb538c0e97cbc0a0786f31286"
+    },
+    {
+      "year": 2017,
+      "bytes": 19824808,
+      "sha256": "ec2d2cfca7d945688e1227e6f75aaf7c16167d6b63e5465bd1fa408f470fa815"
+    },
+    {
+      "year": 2018,
+      "bytes": 20327859,
+      "sha256": "1acaf6c8a4352b0a54b1421b5126bf15fbf9a0effa4d99559d4e6ef4bbe03b98"
+    },
+    {
+      "year": 2019,
+      "bytes": 20428352,
+      "sha256": "58945bc7fb696be305dc48c70c846e11675c09ab8bd5a0abf753b8c42312d7f8"
+    },
+    {
+      "year": 2020,
+      "bytes": 18920636,
+      "sha256": "389e108b4574149e756680910665b41e20ae25b8a26d190f7cc45e6e11678419"
+    },
+    {
+      "year": 2021,
+      "bytes": 19300474,
+      "sha256": "faaa5dbcb055554de9b9545a5ee595525741b1f092fe3cda7b40f32854fb4cd3"
+    },
+    {
+      "year": 2022,
+      "bytes": 20881915,
+      "sha256": "6a05a4134ffbcff1258d2b08cd352b6d5b6f83b3b07150ead24853d643e7fc30"
+    }
+  ],
+  "elapsed_seconds_so_far": 110.29208397120237,
+  "grouped_matrices_sha256": "d9248a5874f8cc680940421ebfe090ca2c55073d9d9191e2727348e8a80a51db",
+  "elapsed_seconds": 110.48227635584772,
+  "peak_rss_kib": 347068,
+  "completed_utc": "2026-12-30T07:21:04.311299+00:00"
+}
