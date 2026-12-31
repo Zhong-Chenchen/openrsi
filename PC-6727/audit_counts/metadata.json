@@ -1,0 +1,10 @@
+{
+  "model": "GPT-6.1 Terra",
+  "numpy": "2.0.1",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+  "purpose": "Brazil AIDS and externalCauses count-law audit",
+  "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+  "reasoning_effort": "ultra",
+  "simulation_policy": "synthetic draws are software normalization checks only",
+  "utc": "2026-12-30T04:39:30Z"
+}

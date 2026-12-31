@@ -1,0 +1,82 @@
+{
+  "sha256_matching_8638": {
+    "population-1996-2012.dat": "57cdc0765131d737215c16e3c4be9f4a6ab40cac38b01d28fbf78e3e5f7950c4",
+    "aids-1996-2012.dat": "4bd27b179f7d30d66f2b2c69e527623ad8026aa6fe6c107dd999a8bdc8f79bcd",
+    "externalCauses-1996-2012.dat": "144d6073af8b37580eec1ed7afef15baadada9cc949f14cd3443ccc30736337a",
+    "gdp-2000-2012.dat": "bf33122b93e7858e4331a0f8b5a7ba4c41a0a6dcacb1f06f5043f65975cc7727",
+    "USmetro_gdp_pop_2013": "f3c8445d3ba6497747e871b2409ee8feb2369dd164ff1c7d8fc61a6d25c8bd1e",
+    "USA-locations.csv": "c262f0da84b474e25f900685630cf8622e088c502acdb665e9238621b687cda1",
+    "miles-location.csv": "b1a88d5d0be6a9158c4fc468732a4327cc4a0ddfde09c785024b538365d865ba",
+    "municipios_ibge.csv": "22bd03d004361329f69ddfa3f6c99cd53012aa53972a172e10b141288ad0b1fe"
+  },
+  "brazil": {
+    "pop": {
+      "unknown": 0.0,
+      "total": 190755799.0,
+      "raw_non_uf_rows": 5566,
+      "n_observed_rows": 5565,
+      "zero_observed": 0,
+      "n_absent": 0,
+      "municipal_sum": 190755799.0,
+      "zeros_after_join": 0
+    },
+    "aids": {
+      "unknown": 46.0,
+      "total": 12151.0,
+      "raw_non_uf_rows": 4372,
+      "n_observed_rows": 4372,
+      "zero_observed": 2560,
+      "n_absent": 1193,
+      "municipal_sum": 12105.0,
+      "zeros_after_join": 3753
+    },
+    "ext": {
+      "unknown": 2041.0,
+      "total": 143256.0,
+      "raw_non_uf_rows": 5570,
+      "n_observed_rows": 5565,
+      "zero_observed": 279,
+      "n_absent": 0,
+      "municipal_sum": 141215.0,
+      "zeros_after_join": 279
+    },
+    "gdp": {
+      "unknown": 0.0,
+      "total": 3770084875.8,
+      "raw_non_uf_rows": 5570,
+      "n_observed_rows": 5565,
+      "zero_observed": 0,
+      "n_absent": 0,
+      "municipal_sum": 3770084875.8,
+      "zeros_after_join": 0,
+      "loss_by_truncation": 2505.8
+    }
+  },
+  "usa_gdp": {
+    "n": 381,
+    "renamed": 4,
+    "unique_coordinates": 381,
+    "zero": 0,
+    "gdp_total": 15079920,
+    "pop_total": 270277514,
+    "unmatched_pr": 7
+  },
+  "usa_miles": {
+    "raw": 484,
+    "absent_x": 15,
+    "absent_y": 9,
+    "usable": 460,
+    "paper": 459,
+    "omitted_valid": "Conway",
+    "pcr8638": 338,
+    "common_xy_multiplicity": 333,
+    "duplicate_50058_388": [
+      "Lake Havasu City",
+      "Sierra Vista",
+      "Carbondale",
+      "Hammond",
+      "Lexington Park--California--Chesapeake Ranch Estates",
+      "Fond du Lac"
+    ]
+  }
+}

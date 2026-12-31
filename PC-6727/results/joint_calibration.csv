@@ -1,0 +1,6 @@
+model,diagnostic,observed,refits,add_one_p,exceedances,interpretation
+matern_hierarchy,max_whitened,6.967159578408945,200,0.004975124378109453,0,refitted calibration diagnostic
+matern_hierarchy,squared_I16,0.031360457685566515,200,0.03980099502487562,7,refitted calibration diagnostic
+matern_hierarchy,size_variance,0.09951592920545996,200,0.04975124378109453,9,refitted calibration diagnostic
+matern_hierarchy,k3_ascending,6.967159578408945,200,0.004975124378109453,0,refitted calibration diagnostic
+matern_hierarchy,pearson,943349.311523172,200,0.900497512437811,180,refitted calibration diagnostic

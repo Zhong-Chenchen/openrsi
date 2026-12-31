@@ -1,0 +1,221 @@
+{
+  "cases": [
+    {
+      "edge_count": 5,
+      "max_mass_formula_abs_error": 1.3877787807814457e-16,
+      "max_one_marginal_abs_error": 6.661338147750939e-16,
+      "n": 4,
+      "name": "binary_sparse_4",
+      "normalization_abs_error": 6.661338147750939e-16,
+      "permutation": {
+        "max_abs": 8.326672684688674e-17,
+        "max_rel": 9.569341379891557e-16
+      },
+      "state_sizes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tau_abs_error": 7.105427357601002e-15,
+      "tau_det": 15.837145999999992,
+      "tau_enum": 15.837145999999999,
+      "total_mass": 1.0000000000000007,
+      "tree_count": 8
+    },
+    {
+      "edge_count": 7,
+      "max_mass_formula_abs_error": 7.632783294297951e-17,
+      "max_one_marginal_abs_error": 6.661338147750939e-16,
+      "n": 6,
+      "name": "binary_sparse_6",
+      "normalization_abs_error": 8.881784197001252e-16,
+      "permutation": {
+        "max_abs": 6.938893903907228e-17,
+        "max_rel": 1.9779832283511167e-15
+      },
+      "state_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "tau_abs_error": 2.842170943040401e-14,
+      "tau_det": 67.75764544639998,
+      "tau_enum": 67.7576454464,
+      "total_mass": 1.0000000000000009,
+      "tree_count": 8
+    },
+    {
+      "edge_count": 9,
+      "max_mass_formula_abs_error": 5.204170427930421e-17,
+      "max_one_marginal_abs_error": 1.4432899320127035e-15,
+      "n": 8,
+      "name": "binary_sparse_8",
+      "normalization_abs_error": 1.9984014443252818e-15,
+      "permutation": {
+        "max_abs": 4.163336342344337e-17,
+        "max_rel": 4.3108736789353335e-15
+      },
+      "state_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "tau_abs_error": 2.2737367544323206e-13,
+      "tau_det": 504.99773151201913,
+      "tau_enum": 504.99773151201936,
+      "total_mass": 1.000000000000002,
+      "tree_count": 8
+    },
+    {
+      "edge_count": 6,
+      "max_mass_formula_abs_error": 1.3877787807814457e-16,
+      "max_one_marginal_abs_error": 3.3306690738754696e-16,
+      "n": 4,
+      "name": "binary_complete_4",
+      "normalization_abs_error": 4.440892098500626e-16,
+      "permutation": {
+        "max_abs": 2.220446049250313e-16,
+        "max_rel": 1.410375862297443e-15
+      },
+      "state_sizes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tau_abs_error": 1.4210854715202004e-14,
+      "tau_det": 33.36523399999999,
+      "tau_enum": 33.365234,
+      "total_mass": 1.0000000000000004,
+      "tree_count": 16
+    },
+    {
+      "edge_count": 15,
+      "max_mass_formula_abs_error": 1.1102230246251565e-16,
+      "max_one_marginal_abs_error": 8.881784197001252e-16,
+      "n": 6,
+      "name": "binary_complete_6",
+      "normalization_abs_error": 8.881784197001252e-16,
+      "permutation": {
+        "max_abs": 1.0408340855860843e-16,
+        "max_rel": 1.9620078348111665e-15
+      },
+      "state_sizes": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "tau_abs_error": 1.2732925824820995e-11,
+      "tau_det": 15083.153660609982,
+      "tau_enum": 15083.153660609994,
+      "total_mass": 1.0000000000000009,
+      "tree_count": 1296
+    },
+    {
+      "edge_count": 6,
+      "max_mass_formula_abs_error": 8.673617379884035e-18,
+      "max_one_marginal_abs_error": 1.942890293094024e-16,
+      "n": 4,
+      "name": "finite_count_complete_4",
+      "normalization_abs_error": 1.1102230246251565e-15,
+      "permutation": {
+        "max_abs": 2.0816681711721685e-17,
+        "max_rel": 1.259975976736141e-15
+      },
+      "state_sizes": [
+        5,
+        5,
+        5,
+        5
+      ],
+      "tau_abs_error": 0.0,
+      "tau_det": 26.17287200000001,
+      "tau_enum": 26.17287200000001,
+      "total_mass": 1.000000000000001,
+      "tree_count": 16
+    }
+  ],
+  "formula": "prod_i p_i(x_i) * tau(W*R(x))/tau(W)",
+  "literature_scope": "Kirshner 2007 tree-averaged copulas and precipitation hurdle; exact prior art",
+  "mask_mark": {
+    "active_prob": [
+      0.8,
+      0.7,
+      0.6,
+      0.5
+    ],
+    "alpha": 0.8,
+    "beta": 0.5,
+    "conditional_mark_mean": [
+      1.0,
+      1.6162440712835375,
+      2.666666666666667,
+      4.525483399593905
+    ],
+    "conditional_mark_mean_abs_error": 2.6645352591003757e-15,
+    "conditional_mark_normalization_abs_error": 5.551115123125783e-16,
+    "full_joint_mass": 0.9999999999999992,
+    "full_joint_normalization_abs_error": 7.771561172376096e-16,
+    "mask": {
+      "edge_count": 6,
+      "max_mass_formula_abs_error": 8.326672684688674e-17,
+      "max_one_marginal_abs_error": 4.440892098500626e-16,
+      "n": 4,
+      "name": "binary_activity_mask",
+      "normalization_abs_error": 6.661338147750939e-16,
+      "permutation": {
+        "max_abs": 4.163336342344337e-17,
+        "max_rel": 1.077225730379234e-15
+      },
+      "state_sizes": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "tau_abs_error": 2.842170943040401e-14,
+      "tau_det": 76.36934800000004,
+      "tau_enum": 76.36934800000002,
+      "total_mass": 0.9999999999999993,
+      "tree_count": 16
+    },
+    "n": 4,
+    "target_unconditional_mean": [
+      0.8,
+      1.1313708498984762,
+      1.6,
+      2.2627416997969525
+    ],
+    "unconditional_mean_abs_error": 2.220446049250313e-15,
+    "unconditional_means": [
+      0.7999999999999994,
+      1.1313708498984751,
+      1.5999999999999988,
+      2.2627416997969503
+    ]
+  },
+  "method": "fixed_graph_spanning_tree_mixture",
+  "sparse_mask_failure": {
+    "active_nodes": [
+      0,
+      3
+    ],
+    "graph": "chain_0-1-2-3",
+    "implication": "use a complete/connected active graph, a forest law, or an explicit cross-component mark convention",
+    "induced_edges": [],
+    "message": "active induced graph has no spanning tree",
+    "status": "expected_structural_failure"
+  }
+}

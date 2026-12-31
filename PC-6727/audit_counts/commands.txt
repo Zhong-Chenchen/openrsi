@@ -1,0 +1,2 @@
+URBAN_PYTHON=python3 sh scripts/run audit_counts/reproduce.py --stage all
+URBAN_PYTHON=python3 sh scripts/run audit_counts/order_sensitivity.py

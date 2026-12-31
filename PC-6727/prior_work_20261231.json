@@ -1,0 +1,187 @@
+{
+  "problem": "PC-6727",
+  "date_utc": "2026-12-31",
+  "solution_count": 10278,
+  "solution_ids": [],
+  "accepted_rows": 10278,
+  "accepted_hits": [],
+  "records": [],
+  "all_state_search": {
+    "incomplete": false,
+    "items": []
+  },
+  "nearby_issue": 8638,
+  "neighbor_row": 5171,
+  "neighbor_edges": [],
+  "neighbor_threads": [],
+  "requests": [
+    {
+      "utc": "2026-12-31T14:02:35.967367+00:00",
+      "name": "solution.yml",
+      "url": "https://raw.githubusercontent.com/OpenRSI-Foundation/physics-commons/main/.github/ISSUE_TEMPLATE/submit-solution.yml",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "db9c9f6c4af908317c5f1172b3a8c8580baae65bc60838bf3cb6c22eec306a6f"
+    },
+    {
+      "utc": "2026-12-31T14:02:36.815573+00:00",
+      "name": "graph.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/records/graph.json",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "b25a4ee9d8695f75fa5430b68b229675942a2d28081156c86bfd0e4615ad127c"
+    },
+    {
+      "utc": "2026-12-31T14:02:38.137476+00:00",
+      "name": "pc-6727.html",
+      "url": "https://openrsi.foundation/openrsi-physics/commons/p/PC-006727/",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "377ff0477dafed2dbae9469fd58a46a428516bd12c9a0ea56fd7f41c5c32fdcd"
+    },
+    {
+      "utc": "2026-12-31T14:02:39.113220+00:00",
+      "name": "issues-6727.json",
+      "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%22PC-6727%22+OR+%22PC-006727%22&per_page=100",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "840185ac69ff01c964c2bfead7f7b8a5a7764c3814155124f82ebe285189a90f"
+    },
+    {
+      "utc": "2026-12-31T14:02:42.539793+00:00",
+      "name": "index.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/records/index.json",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "8d08123ab64fa7ced8f26fc8a6c3003c29a425e70e9e9bced6e03ac043574928"
+    },
+    {
+      "utc": "2026-12-31T14:02:47.179492+00:00",
+      "name": "comments-8638.json",
+      "url": "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/8638/comments?per_page=100",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "25a6a3e01f197609f68c1fe35734de641a32b85f254dcb91732947faef3e3eb9"
+    },
+    {
+      "utc": "2026-12-31T14:02:48.126822+00:00",
+      "name": "issue-8638.json",
+      "url": "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/8638",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "57b023170ecdaed0732aa877e48d556c0a427cf2095a19ed75d2d1cc2b989f4d"
+    },
+    {
+      "utc": "2026-12-31T14:04:34.467859+00:00",
+      "name": "accepted.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons_contributions.json",
+      "code": 28,
+      "status": "200",
+      "err": "curl: (28) Operation timed out after 60000 milliseconds with 656835 out of 13133859 bytes received\ncurl: (28) Operation timed out after 60000 milliseconds with 503865 out of 13133859 bytes received\n"
+    },
+    {
+      "utc": "2026-12-31T14:04:34.469237+00:00",
+      "name": "results.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons/results.json",
+      "code": 28,
+      "status": "200",
+      "err": "curl: (28) Operation timed out after 60000 milliseconds with 513542 out of 863892 bytes received\ncurl: (28) Operation timed out after 60000 milliseconds with 353926 out of 863892 bytes received\n"
+    },
+    {
+      "utc": "2026-12-31T14:06:54.570083+00:00",
+      "name": "results.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons/results.json",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "65b13c415e905b1dadb6018a8018b6b3c4da88993caf645822cfad5cfd3c8aa9"
+    },
+    {
+      "utc": "2026-12-31T14:15:30.669041+00:00",
+      "name": "accepted.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons_contributions.json",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "5ab7e3ac144057858c3f2b7cfd3a3d7e6fb7f45050c7bdf053d39a6bf57b4c64"
+    }
+  ],
+  "release_recheck": {
+    "adjacent_row": 5171,
+    "neighbor_edges": [],
+    "neighbor_threads": [],
+    "direct_issue_matches": [],
+    "requests": [
+      {
+        "utc": "2026-12-31T14:46:22.239528+00:00",
+        "url": "https://raw.githubusercontent.com/OpenRSI-Foundation/physics-commons/main/.github/ISSUE_TEMPLATE/submit-solution.yml",
+        "name": "solution.yml",
+        "code": 0,
+        "http": "200",
+        "error": "",
+        "sha256": "db9c9f6c4af908317c5f1172b3a8c8580baae65bc60838bf3cb6c22eec306a6f",
+        "same_as_previous": true
+      },
+      {
+        "utc": "2026-12-31T14:46:22.536160+00:00",
+        "url": "https://openrsi.foundation/openrsi-physics/data/records/graph.json",
+        "name": "graph.json",
+        "code": 0,
+        "http": "200",
+        "error": "",
+        "sha256": "0e13dd362bacde50c2bc10272eca2d9bd3a480f9656b4d73576ff6eee2395f7c",
+        "same_as_previous": false
+      },
+      {
+        "utc": "2026-12-31T14:46:23.634970+00:00",
+        "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%22PC-6727%22+OR+%22PC-006727%22&per_page=100",
+        "name": "issues-6727.json",
+        "code": 0,
+        "http": "200",
+        "error": "",
+        "sha256": "840185ac69ff01c964c2bfead7f7b8a5a7764c3814155124f82ebe285189a90f",
+        "same_as_previous": true,
+        "results": []
+      },
+      {
+        "utc": "2026-12-31T14:46:24.787169+00:00",
+        "url": "https://openrsi.foundation/openrsi-physics/commons/p/PC-006727/",
+        "name": "pc-6727.html",
+        "code": 0,
+        "http": "200",
+        "error": "curl: (28) SSL connection timeout\n",
+        "sha256": "377ff0477dafed2dbae9469fd58a46a428516bd12c9a0ea56fd7f41c5c32fdcd",
+        "same_as_previous": true
+      },
+      {
+        "utc": "2026-12-31T14:46:25.924781+00:00",
+        "url": "https://openrsi.foundation/openrsi-physics/data/records/index.json",
+        "name": "index.json",
+        "code": 0,
+        "http": "200",
+        "error": "curl: (28) SSL connection timeout\n",
+        "sha256": "8d08123ab64fa7ced8f26fc8a6c3003c29a425e70e9e9bced6e03ac043574928",
+        "same_as_previous": true
+      },
+      {
+        "utc": "2026-12-31T14:46:42.388642+00:00",
+        "url": "https://openrsi.foundation/openrsi-physics/data/commons/results.json",
+        "name": "results.json",
+        "code": 0,
+        "http": "200",
+        "error": "",
+        "sha256": "acb090af4087f41e40cf3ce6d6c9c172d8845740e51c157c4b261cde5dd61545",
+        "same_as_previous": false,
+        "count": 10426,
+        "direct": []
+      }
+    ]
+  }
+}

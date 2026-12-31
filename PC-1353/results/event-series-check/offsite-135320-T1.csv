@@ -1,0 +1,12 @@
+start,seed,stage,event,maximum_absolute_error,origins,event_rows
+offsite,135320,1,birth,4.742628512e-10,192,9792
+offsite,135320,1,death,3.672511184e-10,192,9792
+offsite,135320,1,split,3.270728133e-11,192,9792
+offsite,135320,1,join,4.975120316e-11,192,9792
+offsite,135320,1,glide,3.081046529e-11,192,9792
+offsite,135320,1,split_short,1.46991308e-11,192,9792
+offsite,135320,1,split_tau,3.724676817e-12,192,9792
+offsite,135320,1,split_wide,3.724676817e-12,192,9792
+offsite,135320,1,split_halo,1.036597475e-10,192,9792
+offsite,135320,1,wide_halo,3.724676817e-12,192,9792
+offsite,135320,1,unbinding_or_birth,4.911751006e-10,192,9792

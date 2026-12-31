@@ -1,0 +1,132 @@
+python3 -B branch_study/run.py pilot --modes charge --workers 2
+offsite-135310 charge near 1.4972 far 1.498302 vetoes 3623 checks 12 seconds 6.6
+completed {'name': 'offsite-135310', 'elapsed_s': 8.149751357734203}
+lattice-135310 charge near 1.435349 far 1.501438 vetoes 3537 checks 12 seconds 6.8
+completed {'name': 'lattice-135310', 'elapsed_s': 8.503529645502567}
+python3 -B branch_study/run.py pilot --modes charge --workers 2 --remaining
+lattice-135310 charge near 1.366415 far 1.558827 vetoes 9324 checks 36 seconds 19.9
+completed {'name': 'lattice-135310', 'elapsed_s': 20.120832631364465}
+offsite-135310 charge near 1.512228 far 1.552621 vetoes 13701 checks 36 seconds 19.8
+completed {'name': 'offsite-135310', 'elapsed_s': 20.24957735463977}
+python3 -B branch_study/run.py series --modes charge --workers 8
+lattice-135320 charge near 1.414604 far 1.476826 vetoes 3053 checks 12 seconds 6.4
+completed {'name': 'lattice-135320', 'elapsed_s': 6.580012161284685}
+offsite-135320 charge near 1.474366 far 1.620627 vetoes 3346 checks 12 seconds 6.6
+completed {'name': 'offsite-135320', 'elapsed_s': 6.826454320922494}
+lattice-135322 charge near 1.255243 far 1.59221 vetoes 3119 checks 12 seconds 6.3
+completed {'name': 'lattice-135322', 'elapsed_s': 7.680425699800253}
+offsite-135323 charge near 1.350978 far 1.647352 vetoes 5868 checks 12 seconds 6.6
+completed {'name': 'offsite-135323', 'elapsed_s': 9.185043338686228}
+offsite-135322 charge near 1.419436 far 1.650856 vetoes 4243 checks 12 seconds 6.9
+completed {'name': 'offsite-135322', 'elapsed_s': 9.596465630456805}
+lattice-135323 charge near 1.328435 far 1.59491 vetoes 3489 checks 12 seconds 6.8
+completed {'name': 'lattice-135323', 'elapsed_s': 10.32498349249363}
+lattice-135321 charge near 1.354369 far 1.722859 vetoes 3179 checks 12 seconds 6.4
+completed {'name': 'lattice-135321', 'elapsed_s': 10.631691982969642}
+offsite-135321 charge near 1.345496 far 1.671811 vetoes 4754 checks 12 seconds 7.0
+completed {'name': 'offsite-135321', 'elapsed_s': 11.391631331294775}
+offsite-135324 charge near 1.468807 far 1.524076 vetoes 5199 checks 12 seconds 6.5
+completed {'name': 'offsite-135324', 'elapsed_s': 6.899953501299024}
+lattice-135324 charge near 1.378373 far 1.502957 vetoes 2961 checks 12 seconds 6.5
+completed {'name': 'lattice-135324', 'elapsed_s': 6.975985981523991}
+offsite-135325 charge near 1.744154 far 1.551452 vetoes 6015 checks 12 seconds 6.7
+completed {'name': 'offsite-135325', 'elapsed_s': 7.053562957793474}
+lattice-135325 charge near 1.430013 far 1.580691 vetoes 3493 checks 12 seconds 6.4
+completed {'name': 'lattice-135325', 'elapsed_s': 7.000580906867981}
+offsite-135326 charge near 1.338407 far 1.634493 vetoes 4340 checks 12 seconds 6.5
+completed {'name': 'offsite-135326', 'elapsed_s': 6.7979475148022175}
+lattice-135326 charge near 1.248387 far 1.509006 vetoes 2981 checks 12 seconds 6.5
+completed {'name': 'lattice-135326', 'elapsed_s': 6.697296727448702}
+offsite-135327 charge near 1.40437 far 1.53723 vetoes 5087 checks 12 seconds 6.2
+completed {'name': 'offsite-135327', 'elapsed_s': 6.462276739999652}
+lattice-135327 charge near 1.277221 far 1.569149 vetoes 3086 checks 12 seconds 6.6
+completed {'name': 'lattice-135327', 'elapsed_s': 6.788272764533758}
+lattice-135328 charge near 1.307745 far 1.591961 vetoes 4379 checks 12 seconds 6.5
+completed {'name': 'lattice-135328', 'elapsed_s': 6.662108141928911}
+offsite-135328 charge near 1.378777 far 1.669083 vetoes 4490 checks 12 seconds 6.8
+completed {'name': 'offsite-135328', 'elapsed_s': 7.002616593614221}
+offsite-135329 charge near 1.507047 far 1.604949 vetoes 5273 checks 12 seconds 6.4
+completed {'name': 'offsite-135329', 'elapsed_s': 6.639547117054462}
+lattice-135329 charge near 1.475236 far 1.501755 vetoes 2954 checks 12 seconds 6.2
+completed {'name': 'lattice-135329', 'elapsed_s': 6.340715678408742}
+offsite-135330 charge near 1.549696 far 1.679437 vetoes 7160 checks 12 seconds 6.7
+completed {'name': 'offsite-135330', 'elapsed_s': 6.812495846301317}
+offsite-135331 charge near 1.380349 far 1.570962 vetoes 5983 checks 12 seconds 6.5
+completed {'name': 'offsite-135331', 'elapsed_s': 6.676106603816152}
+lattice-135330 charge near 1.340486 far 1.665523 vetoes 2898 checks 12 seconds 6.6
+completed {'name': 'lattice-135330', 'elapsed_s': 6.769260684028268}
+lattice-135331 charge near 1.322741 far 1.491435 vetoes 2649 checks 12 seconds 6.5
+completed {'name': 'lattice-135331', 'elapsed_s': 6.707120463252068}
+lattice-135332 charge near 1.33585 far 1.485531 vetoes 3391 checks 12 seconds 6.3
+completed {'name': 'lattice-135332', 'elapsed_s': 6.469649940729141}
+offsite-135332 charge near 1.458522 far 1.60085 vetoes 4372 checks 12 seconds 6.6
+completed {'name': 'offsite-135332', 'elapsed_s': 6.796676557511091}
+offsite-135333 charge near 1.463641 far 1.572692 vetoes 7224 checks 12 seconds 6.4
+completed {'name': 'offsite-135333', 'elapsed_s': 6.546347729861736}
+lattice-135333 charge near 1.444158 far 1.61024 vetoes 3602 checks 12 seconds 6.2
+completed {'name': 'lattice-135333', 'elapsed_s': 6.331845678389072}
+lattice-135334 charge near 1.334139 far 1.549683 vetoes 3072 checks 12 seconds 6.2
+completed {'name': 'lattice-135334', 'elapsed_s': 6.362629761919379}
+offsite-135334 charge near 1.328102 far 1.595221 vetoes 6080 checks 12 seconds 6.9
+completed {'name': 'offsite-135334', 'elapsed_s': 7.0244977455586195}
+python3 -B branch_study/run.py series --modes charge --workers 8 --remaining
+lattice-135323 charge near 1.554089 far 1.639892 vetoes 10310 checks 36 seconds 19.2
+completed {'name': 'lattice-135323', 'elapsed_s': 19.879809077829123}
+lattice-135320 charge near 1.439919 far 1.666978 vetoes 11254 checks 36 seconds 19.2
+completed {'name': 'lattice-135320', 'elapsed_s': 19.928015118464828}
+lattice-135322 charge near 1.489205 far 1.51854 vetoes 8882 checks 36 seconds 19.4
+completed {'name': 'lattice-135322', 'elapsed_s': 20.093801179900765}
+lattice-135321 charge near 1.363514 far 1.620196 vetoes 10734 checks 36 seconds 19.7
+completed {'name': 'lattice-135321', 'elapsed_s': 20.365339240059257}
+offsite-135323 charge near 1.614458 far 1.58702 vetoes 16344 checks 36 seconds 19.9
+completed {'name': 'offsite-135323', 'elapsed_s': 20.563700392842293}
+offsite-135321 charge near 1.451103 far 1.593822 vetoes 13236 checks 36 seconds 20.0
+completed {'name': 'offsite-135321', 'elapsed_s': 20.63943188637495}
+offsite-135322 charge near 1.428193 far 1.582303 vetoes 12876 checks 36 seconds 20.2
+completed {'name': 'offsite-135322', 'elapsed_s': 20.884494638070464}
+offsite-135320 charge near 1.498161 far 1.651968 vetoes 13735 checks 36 seconds 20.4
+completed {'name': 'offsite-135320', 'elapsed_s': 21.08324008435011}
+offsite-135325 charge near 1.647306 far 1.645771 vetoes 19552 checks 36 seconds 18.8
+completed {'name': 'offsite-135325', 'elapsed_s': 19.137209406122565}
+lattice-135324 charge near 1.381244 far 1.650645 vetoes 12948 checks 36 seconds 19.0
+completed {'name': 'lattice-135324', 'elapsed_s': 19.370692368596792}
+offsite-135324 charge near 1.53154 far 1.645213 vetoes 22105 checks 36 seconds 19.2
+completed {'name': 'offsite-135324', 'elapsed_s': 19.43757289275527}
+offsite-135326 charge near 1.49484 far 1.612371 vetoes 12229 checks 36 seconds 18.9
+completed {'name': 'offsite-135326', 'elapsed_s': 19.10999565385282}
+lattice-135326 charge near 1.406498 far 1.607076 vetoes 9711 checks 36 seconds 19.5
+completed {'name': 'lattice-135326', 'elapsed_s': 19.762186095118523}
+offsite-135327 charge near 1.440407 far 1.546333 vetoes 15595 checks 36 seconds 19.3
+completed {'name': 'offsite-135327', 'elapsed_s': 19.638895124197006}
+lattice-135327 charge near 1.370886 far 1.546146 vetoes 9088 checks 36 seconds 19.3
+lattice-135325 charge near 1.407298 far 1.644594 vetoes 12076 checks 36 seconds 20.0
+completed {'name': 'lattice-135327', 'elapsed_s': 19.607020769268274}
+completed {'name': 'lattice-135325', 'elapsed_s': 20.331262532621622}
+offsite-135328 charge near 1.446685 far 1.700269 vetoes 12915 checks 36 seconds 18.1
+completed {'name': 'offsite-135328', 'elapsed_s': 18.44671187736094}
+lattice-135328 charge near 1.364068 far 1.620829 vetoes 9862 checks 36 seconds 18.7
+completed {'name': 'lattice-135328', 'elapsed_s': 18.911428712308407}
+offsite-135329 charge near 1.530848 far 1.607103 vetoes 13614 checks 36 seconds 19.1
+completed {'name': 'offsite-135329', 'elapsed_s': 19.45773928798735}
+lattice-135329 charge near 1.454995 far 1.583804 vetoes 9213 checks 36 seconds 19.0
+completed {'name': 'lattice-135329', 'elapsed_s': 19.26284420490265}
+lattice-135331 charge near 1.391911 far 1.513024 vetoes 9652 checks 36 seconds 18.2
+completed {'name': 'lattice-135331', 'elapsed_s': 19.001226449385285}
+offsite-135331 charge near 1.455065 far 1.55409 vetoes 14651 checks 36 seconds 18.6
+completed {'name': 'offsite-135331', 'elapsed_s': 19.05104329623282}
+lattice-135330 charge near 1.380262 far 1.622886 vetoes 14565 checks 36 seconds 19.0
+completed {'name': 'lattice-135330', 'elapsed_s': 19.271193895488977}
+offsite-135330 charge near 1.450536 far 1.649979 vetoes 21107 checks 36 seconds 19.2
+completed {'name': 'offsite-135330', 'elapsed_s': 19.437219314277172}
+offsite-135332 charge near 1.465648 far 1.661117 vetoes 14985 checks 36 seconds 18.1
+completed {'name': 'offsite-135332', 'elapsed_s': 18.32987678796053}
+lattice-135332 charge near 1.300453 far 1.639424 vetoes 11035 checks 36 seconds 18.1
+completed {'name': 'lattice-135332', 'elapsed_s': 18.28957412391901}
+offsite-135333 charge near 1.53233 far 1.62211 vetoes 15383 checks 36 seconds 18.2
+completed {'name': 'offsite-135333', 'elapsed_s': 18.550292091444135}
+lattice-135333 charge near 1.422652 far 1.65065 vetoes 9990 checks 36 seconds 18.4
+completed {'name': 'lattice-135333', 'elapsed_s': 18.750093979761004}
+offsite-135334 charge near 1.472011 far 1.720413 vetoes 15507 checks 36 seconds 18.3
+completed {'name': 'offsite-135334', 'elapsed_s': 18.48677845671773}
+lattice-135334 charge near 1.381128 far 1.701575 vetoes 13025 checks 36 seconds 18.2
+completed {'name': 'lattice-135334', 'elapsed_s': 18.626495968550444}

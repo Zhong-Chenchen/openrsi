@@ -1,0 +1,5 @@
+start,seed,stage,gamma,tau,two,unit,four,neutral,bad_ring,gained,simple,birth,death,glide,split,join,split_raw,join_raw,birth_undo_next,split_short,split_tau,split_wide,split_edge,join_short,join_tau,join_wide,join_edge
+offsite,135310,1,85.47008547,16,1527,1527,4939,4871,0,5409,4934,1941,1941,99,110,104,117,112,1021,29,9,1,0,28,8,0,0
+offsite,135310,2,70,64,5685,5685,14483,13503,0,19522,16462,4618,4602,295,262,250,320,329,2281,22,10,3,2,22,6,1,0
+lattice,135310,1,85.47008547,16,160,160,3259,3252,0,3574,3324,1540,1540,2,25,29,27,32,849,1,1,0,0,2,1,0,0
+lattice,135310,2,70,64,1225,1225,10847,10706,0,12522,11075,4239,4220,29,122,126,137,140,2182,11,1,0,0,13,0,0,0

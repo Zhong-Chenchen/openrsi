@@ -1,0 +1,194 @@
+{
+  "model": "GPT-6.1 Terra ultra",
+  "expected_rows": [
+    [
+      "matern",
+      "expanded",
+      "free"
+    ],
+    [
+      "matern",
+      "expanded",
+      "linear"
+    ],
+    [
+      "exp",
+      "expanded",
+      "free"
+    ],
+    [
+      "exp",
+      "expanded",
+      "linear"
+    ],
+    [
+      "matern",
+      "hetero",
+      "free"
+    ],
+    [
+      "matern",
+      "hetero",
+      "linear"
+    ],
+    [
+      "matern",
+      "quadratic",
+      "free"
+    ],
+    [
+      "matern",
+      "hinge",
+      "free"
+    ]
+  ],
+  "fit_rows": 8,
+  "start_rows": 27,
+  "issues": [],
+  "fit_keys": [
+    [
+      "matern",
+      "expanded",
+      "free"
+    ],
+    [
+      "matern",
+      "expanded",
+      "linear"
+    ],
+    [
+      "exp",
+      "expanded",
+      "free"
+    ],
+    [
+      "exp",
+      "expanded",
+      "linear"
+    ],
+    [
+      "matern",
+      "hetero",
+      "free"
+    ],
+    [
+      "matern",
+      "hetero",
+      "linear"
+    ],
+    [
+      "matern",
+      "quadratic",
+      "free"
+    ],
+    [
+      "matern",
+      "hinge",
+      "free"
+    ]
+  ],
+  "hashes": {
+    "scripts/hierarchy_bootstrap.py": "74dd61e0ab9308e735f0a0b44d99e2a632a96eef3a5e665137f5633c244f4633",
+    "scripts/gdp_sensitivity.py": "8dfe4357040c0b03a3567d9583fb4447a3b24302c7e073625a8bc45946d8454e",
+    "results/us_gdp/sensitivity.csv": "59b593ebca1988232f927cbdec50509edb152ab3c3de41e47f88e247519d13e0",
+    "results/us_gdp/sensitivity_starts.csv": "a7b1ba77274521dbbb4477867f5cbaa7261214f8a0a9c0c806f74b9261919595"
+  },
+  "observed": [
+    {
+      "kernel": "matern",
+      "kind": "expanded",
+      "constraint": "free",
+      "n": "381",
+      "k": "11",
+      "ll": "-3585.2394788797606",
+      "bic": "7235.849750885915",
+      "beta": "1.144043884870801",
+      "grad": "1.633207404339032e-05",
+      "stat_p": "0.07295191342987371"
+    },
+    {
+      "kernel": "matern",
+      "kind": "expanded",
+      "constraint": "linear",
+      "n": "381",
+      "k": "10",
+      "ll": "-3662.4003514692527",
+      "bic": "7384.228696689773",
+      "beta": "1.0",
+      "grad": "3.57933930672516e-05",
+      "stat_p": "3.221365726980264e-15"
+    },
+    {
+      "kernel": "exp",
+      "kind": "expanded",
+      "constraint": "free",
+      "n": "381",
+      "k": "11",
+      "ll": "-3585.438511575814",
+      "bic": "7236.247816278022",
+      "beta": "1.1449935974648906",
+      "grad": "1.3110061281906837e-05",
+      "stat_p": "0.06631144573515896"
+    },
+    {
+      "kernel": "exp",
+      "kind": "expanded",
+      "constraint": "linear",
+      "n": "381",
+      "k": "10",
+      "ll": "-3663.0094525089794",
+      "bic": "7385.446898769226",
+      "beta": "1.0",
+      "grad": "1.8370227552022556e-05",
+      "stat_p": "3.969485097646368e-15"
+    },
+    {
+      "kernel": "matern",
+      "kind": "hetero",
+      "constraint": "free",
+      "n": "381",
+      "k": "12",
+      "ll": "-3582.131929837707",
+      "bic": "7235.5774521769345",
+      "beta": "1.127567407426585",
+      "grad": "3.6493645957591525e-05",
+      "stat_p": "0.08527802892996117"
+    },
+    {
+      "kernel": "matern",
+      "kind": "hetero",
+      "constraint": "linear",
+      "n": "381",
+      "k": "11",
+      "ll": "-3590.197591812891",
+      "bic": "7245.765976752175",
+      "beta": "1.0",
+      "grad": "1.0734999392525424e-05",
+      "stat_p": "0.1436490739534431"
+    },
+    {
+      "kernel": "matern",
+      "kind": "quadratic",
+      "constraint": "free",
+      "n": "381",
+      "k": "12",
+      "ll": "-3585.033471243896",
+      "bic": "7241.380534989313",
+      "beta": "1.1380168749805404",
+      "grad": "3.6669675924638767e-06",
+      "stat_p": "0.12626131968684887"
+    },
+    {
+      "kernel": "matern",
+      "kind": "hinge",
+      "constraint": "free",
+      "n": "381",
+      "k": "12",
+      "ll": "-3584.1425488420928",
+      "bic": "7239.598690185706",
+      "beta": "1.1058344269598215",
+      "grad": "2.5884609442528017e-06",
+      "stat_p": "0.1537397433762775"
+    }
+  ]
+}

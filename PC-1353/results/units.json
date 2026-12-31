@@ -1,0 +1,46 @@
+{
+  "d_um": 4.5,
+  "D_um2_s": 0.0295,
+  "tau_B_s": 171.61016949152543,
+  "record_2p7h_tau": 56.64,
+  "record_10000s_tau": 58.2716049382716,
+  "rho_inv_sqrt_um": 13.46,
+  "a_um": 7.5939917945528,
+  "triangular_spacing_um": 14.463711282344876,
+  "field_of_view_number_estimate": 5528.846684579702,
+  "d_over_a": 0.5925737242997638,
+  "d_over_ell": 0.3343239227340267,
+  "d_over_b": 0.31112346701036014,
+  "prl_cutoffs_over_ell": [
+    2.674591381872214,
+    8.023774145616642
+  ],
+  "prl_cutoffs_over_b": [
+    2.488987736082881,
+    7.466963208248644
+  ],
+  "thesis_cutoffs_over_d": [
+    5.982222222222223,
+    41.87555555555556
+  ],
+  "gamma_exp": [
+    85.47008547008546,
+    69.93006993006993,
+    64.93506493506493
+  ],
+  "gamma_mc": [
+    69.97900629811056,
+    67.98096532970767,
+    63.97952655150351
+  ],
+  "thermal_pair_energy_at_b_over_gamma": 0.14473419118381975,
+  "pre_mc_cutoff_over_ell": 5.6418958354775635,
+  "pre_mc_box_size_over_ell": 126.49110640673517,
+  "pre_mc_pins": 80,
+  "pre_mc_sweeps_per_tau": 36,
+  "pre_mc_equilibration_tau": 13888.888888888889,
+  "pre_mc_record_tau": 2777.777777777778,
+  "pre_initial_area_fraction_if_minimum_a": 0.25000000000000006,
+  "nearest_particle_distance_if_literal_0p25_percent_over_a": 0.1,
+  "jump_rms_over_ell_one_dilute_sweep": 0.055720653789004454
+}

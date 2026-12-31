@@ -1,0 +1,40 @@
+{
+  "strong": {
+    "accepted": 19620,
+    "attempts": 31878,
+    "rebuilds": 7,
+    "abs_energy_error": 1.7280399333685637e-11,
+    "max_coordinate_difference": 0.0
+  },
+  "mild": {
+    "accepted": 22750,
+    "attempts": 31878,
+    "rebuilds": 51,
+    "abs_energy_error": 1.5347723092418164e-12,
+    "max_coordinate_difference": 0.0
+  },
+  "free": {
+    "accepted": 31878,
+    "attempts": 31878,
+    "rebuilds": 12,
+    "abs_energy_error": 0.0,
+    "max_coordinate_difference": 0.0
+  },
+  "calibration": {
+    "free_msd_per_tau_d2": 0.9898263347401393,
+    "expected": 1.0,
+    "block_se": 0.004450762368298787
+  },
+  "pilot": {
+    "gamma": 85.47,
+    "seed": 135303,
+    "frames": 4,
+    "stride": 25,
+    "attempts": 139300,
+    "accepted": 88610,
+    "acceptance": 0.6361091170136396,
+    "jump2_per_attempt": 0.0017321916755990696,
+    "delta_energy": 1261.651949436967,
+    "rebuilds": 2
+  }
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "filename": "scaling16.zip",
+    "b64_json": false,
+    "sha256": "b80bf55f705491ca0cd1de3be1309166e8169154cc82fc133b95b7543280c13b",
+    "url": "https://codeload.github.com/edugalt/scaling/zip/6118c7f68e4794697304f7276b80e3e40dc2623c"
+  },
+  {
+    "filename": "scaling.zip",
+    "b64_json": false,
+    "sha256": "2bda743805d41a692e4698665c9c442253391781f35041df00f49a31be94bcaf",
+    "url": "https://codeload.github.com/edugalt/scaling/zip/ccdaac18b0d1ce8a09a239353a32264f79d28ead"
+  },
+  {
+    "filename": "br-coords-via-cdn.csv",
+    "b64_json": false,
+    "sha256": "22bd03d004361329f69ddfa3f6c99cd53012aa53972a172e10b141288ad0b1fe",
+    "url": "https://cdn.jsdelivr.net/gh/kelvins/Municipios-Brasileiros@main/csv/municipios.csv"
+  },
+  {
+    "filename": "api8638-brazil_2010.csv.json",
+    "b64_json": true,
+    "sha256": "aa4312bf25fed99a3109de72fec3c7ab9ee0dd6c2bc02692cae1ec9587e55518",
+    "url": "https://api.github.com/repos/Schuture/physics-commons-solutions/contents/swarm/PC-006728/data/brazil_2010.csv?ref=23dae078713656537c663ef0c25ef108db0b8428"
+  },
+  {
+    "filename": "api8638-usa_gdp_2013.csv.json",
+    "b64_json": true,
+    "sha256": "a1ee70522610140edd0eb8cdd40bb3aa1501071f89baaa1965e14687996e5189",
+    "url": "https://api.github.com/repos/Schuture/physics-commons-solutions/contents/swarm/PC-006728/data/usa_gdp_2013.csv?ref=23dae078713656537c663ef0c25ef108db0b8428"
+  },
+  {
+    "filename": "api8638-usa_roads_2013.csv.json",
+    "b64_json": true,
+    "sha256": "cae7e2bf1fce7b50e69ccd662be5e72d3ee5ca5feabf6fa96bc6c4a0b9eaa7c5",
+    "url": "https://api.github.com/repos/Schuture/physics-commons-solutions/contents/swarm/PC-006728/data/usa_roads_2013.csv?ref=23dae078713656537c663ef0c25ef108db0b8428"
+  },
+  {
+    "filename": "api8638-data_manifest.json.json",
+    "b64_json": true,
+    "sha256": "915a47baba9b50b78b0269b2e9bfa05b2d08c3ec1904bb86fcc67e77900f0d56",
+    "url": "https://api.github.com/repos/Schuture/physics-commons-solutions/contents/swarm/PC-006728/data/data_manifest.json?ref=23dae078713656537c663ef0c25ef108db0b8428"
+  }
+]

@@ -1,0 +1,10 @@
+check,theta,trials,max_abs_error,max_relative_error,min_ratio,max_ratio,status,max_zero_pmf_error,max_positive_pmf_error,max_positive_cdf_lower_error,max_conditional_mass_tail_at_2000,status_trials,mark_rows,mark_cells_per_row,max_status_sum_error,max_mark_sum_error_at_2000
+frank_rectangle_vs_80digit_cdf,0.0,400,1.38222766565832e-13,1.382227665658511e-13,1.0,1.0,pass,,,,,,,,,
+frank_rectangle_vs_80digit_cdf,1e-08,400,1.2299050666797484e-12,1.2299050687127716e-12,0.9999999960530613,1.000000004260004,pass,,,,,,,,,
+frank_rectangle_vs_80digit_cdf,0.1,400,2.1538326677728037e-13,2.146585119690502e-13,0.9621650198536509,1.043121454058916,pass,,,,,,,,,
+frank_rectangle_vs_80digit_cdf,1.0,400,1.8030021919912542e-13,2.0135273224766823e-13,0.6146249300289254,1.444629109877327,pass,,,,,,,,,
+frank_rectangle_vs_80digit_cdf,5.0,400,2.4702462297909733e-13,3.7645216107994643e-13,0.050948739628008465,3.775713400286845,pass,,,,,,,,,
+frank_rectangle_vs_80digit_cdf,20.0,400,3.8902214782865485e-13,8.015221679540163e-14,1.9998548142198752e-07,8.656685016902752,pass,,,,,,,,,
+frank_rectangle_vs_80digit_cdf,24.0,400,8.704148513061227e-14,7.493062226521312e-13,4.588062051181357e-09,9.975094953308055,pass,,,,,,,,,
+negative_binomial_margins,,500,,,,,pass,6.661338147750939e-16,8.881784197001252e-16,2.6645352591003757e-15,2.4424906541753444e-14,,,,,
+sequential_layer_normalization,,,,,,,pass,,,,,120,56,2000,3.3306690738754696e-16,3.774758283725532e-15

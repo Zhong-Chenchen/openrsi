@@ -1,0 +1,2 @@
+start,seed,stage,gamma,mode,blocks,frames,tau,near,far,excess,open_near,open_far,open_excess,removed,attempts,accepted,graph_proposals,vetoes,accepted_swaps,graph_checks,energy_error
+offsite,135310,1,85.47008547,open,1,16,1.777777778,1.242592054,0.824773355,0.417818699,1.242592054,0.824773355,0.417818699,0,89152,56669,151,0,151,16,2.658850917e-11

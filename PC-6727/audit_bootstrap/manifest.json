@@ -1,0 +1,55 @@
+{
+  "stage": "bootstrap_and_sensitivity_audit",
+  "model": "GPT-6.1 Terra ultra",
+  "utc": "2026-12-30T03:51:07Z",
+  "workdir": "PC-6727",
+  "git_operations": false,
+  "resource_policy": "one thread via scripts/run, no GPU",
+  "commands": [
+    "URBAN_PYTHON=python3 sh scripts/run scripts/hierarchy_bootstrap.py --seed 6727312 --count 2 > audit_bootstrap/hierarchy_replay_6727312_a.log 2>&1",
+    "mv results/us_gdp/hierarchy_mc_6727312 audit_bootstrap/hierarchy_mc_6727312_first",
+    "URBAN_PYTHON=python3 sh scripts/run scripts/hierarchy_bootstrap.py --seed 6727312 --count 2 > audit_bootstrap/hierarchy_replay_6727312_b.log 2>&1",
+    "URBAN_PYTHON=python3 sh scripts/run scripts/hierarchy_bootstrap.py --seed 6727313 --count 2 > audit_bootstrap/hierarchy_resume_6727313_full.log 2>&1",
+    "mv results/us_gdp/hierarchy_mc_6727313 audit_bootstrap/hierarchy_mc_6727313_full",
+    "head -n 3 audit_bootstrap/hierarchy_mc_6727313_full/draws.csv > results/us_gdp/hierarchy_mc_6727313/draws.csv",
+    "URBAN_PYTHON=python3 sh scripts/run scripts/hierarchy_bootstrap.py --seed 6727313 --count 2 > audit_bootstrap/hierarchy_resume_6727313_resume.log 2>&1",
+    "URBAN_PYTHON=python3 sh scripts/run audit_bootstrap/audit_hierarchy_bootstrap.py",
+    "URBAN_PYTHON=python3 sh scripts/run scripts/gdp_sensitivity.py > audit_bootstrap/gdp_sensitivity_replay.log 2>&1",
+    "URBAN_PYTHON=python3 sh scripts/run audit_bootstrap/audit_gdp_sensitivity.py"
+  ],
+  "row_counts": {
+    "results/us_gdp/hierarchy_mc_6727311/draws.csv": 201,
+    "results/us_gdp/hierarchy_mc_6727311/tests.csv": 19,
+    "results/us_gdp/hierarchy_mc_6727312/draws.csv": 3,
+    "results/us_gdp/hierarchy_mc_6727312/tests.csv": 19,
+    "results/us_gdp/hierarchy_mc_6727313/draws.csv": 3,
+    "results/us_gdp/hierarchy_mc_6727313/tests.csv": 19,
+    "results/us_gdp/sensitivity.csv": 8,
+    "results/us_gdp/sensitivity_starts.csv": 27
+  },
+  "checks": {
+    "hierarchy_6727311": "replicates 0..200 contiguous, all finite, 19 measures re-summarized exactly, parameters within hierarchy bounds",
+    "hierarchy_6727312": "fresh two-run same-seed byte equality",
+    "hierarchy_6727313": "full 0..2 and truncated 0..1 resume byte equality after parser fix",
+    "gdp_sensitivity": "8 expected model/constraint rows, 27 start attempts, bounds, degrees of freedom, BIC, transforms, finite projected gradients, and best-start likelihoods all pass",
+    "gdp_sensitivity_replay": "sensitivity.csv and sensitivity_starts.csv byte-identical to pre-replay copies"
+  },
+  "failure_and_fix": {
+    "failure": "Before the fix, hierarchy_bootstrap resumed rows parsed starts as float, changing textual values 1 to 1.0. Numeric tests stayed identical, but draws.csv hash changed.",
+    "fix": "scripts/hierarchy_bootstrap.py now parses both replicate and starts as integers. The old output is retained under audit_bootstrap/hierarchy_mc_6727313_postfix_bug.",
+    "result": "The corrected resumed draws/tests match the full-run files byte-for-byte. No primary 6727311 result was overwritten."
+  },
+  "sha256": {
+    "scripts/hierarchy_bootstrap.py": "74dd61e0ab9308e735f0a0b44d99e2a632a96eef3a5e665137f5633c244f4633",
+    "scripts/gdp_sensitivity.py": "8dfe4357040c0b03a3567d9583fb4447a3b24302c7e073625a8bc45946d8454e",
+    "results/us_gdp/hierarchy_mc_6727311/draws.csv": "edb19152722e80c17e3d0cc73310c34bf097b48f06b4e87c0e986440e172c28c",
+    "results/us_gdp/hierarchy_mc_6727311/tests.csv": "85bd682f87ebaf7833f2ed82aeaa5072273874707cab6ee6325d7961b3394390",
+    "results/us_gdp/hierarchy_mc_6727312/draws.csv": "e78a829a3dceb197be32ed5b64e7171cc498fa2e1f680ccc7f321a804831beca",
+    "results/us_gdp/hierarchy_mc_6727312/tests.csv": "9b69283abb9cb54414c96868dbc91447e6e6c9350ebd5a08bcf4cd17c0c4384d",
+    "results/us_gdp/hierarchy_mc_6727313/draws.csv": "6a017f80a7f01c004aa50cfc57681c045299cdd9f4e109d1a4154468aeb7f9fd",
+    "results/us_gdp/hierarchy_mc_6727313/tests.csv": "1b0151b1fad6c6b8edb2732ef68479b80aae34bdb98c7bb018cc531cb1d762ba",
+    "results/us_gdp/sensitivity.csv": "59b593ebca1988232f927cbdec50509edb152ab3c3de41e47f88e247519d13e0",
+    "results/us_gdp/sensitivity_starts.csv": "a7b1ba77274521dbbb4477867f5cbaa7261214f8a0a9c0c806f74b9261919595"
+  }
+}
+

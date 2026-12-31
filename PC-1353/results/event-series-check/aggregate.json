@@ -1,0 +1,13 @@
+{
+  "census_rows": 60,
+  "event_rows": 399367,
+  "budget_rows": 720,
+  "maximum_absolute_errors": {
+    "excess_vs_primary": 0,
+    "centered_closure": 9.000000744663339e-10,
+    "synchronous_closure": 8.42999866744118e-10,
+    "fraction": 4.996647540167487e-11,
+    "incidence_rate": 4.857803048707865e-11,
+    "centered_definition": 8.612145614705913e-10
+  }
+}

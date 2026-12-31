@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+export OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
+export XDG_CACHE_HOME="$PWD/.cache" TMPDIR="$PWD/.cache/tmp" PYTHONDONTWRITEBYTECODE=1
+mkdir -p "$TMPDIR" .cache/sources results
+exec "${URBAN_PYTHON:-python3}" "$@"

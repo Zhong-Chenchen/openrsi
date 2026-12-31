@@ -1,0 +1,213 @@
+{
+  "problem": "PC-1353",
+  "date_utc": "2026-12-31",
+  "solution_count": 10278,
+  "solution_ids": [],
+  "accepted_rows": 10278,
+  "accepted_hits": [],
+  "records": [],
+  "all_state_search": {
+    "incomplete": false,
+    "items": [
+      [
+        12346,
+        "[Partial progress] PC-91284: Euler-midpoint deficit bound (-3/2), expanded plateau (delta < 13/32), and sharpened bulk reversal bound ((9/4)^(1/3) r^(1/3))"
+      ],
+      [
+        11619,
+        "[PC-839] Solution: Four-channel Milky Way globular cluster birth budget: in-situ formation dominates initial mass (57.8-77.4%) in all four origin catalogs"
+      ],
+      [
+        9724,
+        "[PC-141] Solution (YM-C11): Certified [0.45533, 0.6597680091] (L>=8), [0.45533, 0.6765] (L>=5), >0.45522 (L>=3) for 4D SU(3) at b=2"
+      ]
+    ]
+  },
+  "nearby_issue": 12066,
+  "neighbor_row": 7694,
+  "neighbor_edges": [],
+  "neighbor_threads": [],
+  "requests": [
+    {
+      "utc": "2026-12-31T14:02:35.967367+00:00",
+      "name": "solution.yml",
+      "url": "https://raw.githubusercontent.com/OpenRSI-Foundation/physics-commons/main/.github/ISSUE_TEMPLATE/submit-solution.yml",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "db9c9f6c4af908317c5f1172b3a8c8580baae65bc60838bf3cb6c22eec306a6f"
+    },
+    {
+      "utc": "2026-12-31T14:02:36.815573+00:00",
+      "name": "graph.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/records/graph.json",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "b25a4ee9d8695f75fa5430b68b229675942a2d28081156c86bfd0e4615ad127c"
+    },
+    {
+      "utc": "2026-12-31T14:02:38.956491+00:00",
+      "name": "pc-1353.html",
+      "url": "https://openrsi.foundation/openrsi-physics/commons/p/PC-001353/",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "4dcc2e3a0aaec7417ee4f7acc30156def20e8a235423e8c363e5949db0685356"
+    },
+    {
+      "utc": "2026-12-31T14:02:40.968061+00:00",
+      "name": "issues-1353.json",
+      "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%22PC-1353%22+OR+%22PC-001353%22&per_page=100",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "15a3bdd2e20e9b417cfe8deff066e434cf9d3a4c5d399ea45fe3f1fc0b4bf16d"
+    },
+    {
+      "utc": "2026-12-31T14:02:42.539793+00:00",
+      "name": "index.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/records/index.json",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "8d08123ab64fa7ced8f26fc8a6c3003c29a425e70e9e9bced6e03ac043574928"
+    },
+    {
+      "utc": "2026-12-31T14:02:45.670760+00:00",
+      "name": "issue-12066.json",
+      "url": "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/12066",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "c713db518826792d1b49461c270bbe0c52a8bce188cc6c400e1550e02b38b3ff"
+    },
+    {
+      "utc": "2026-12-31T14:02:47.131803+00:00",
+      "name": "comments-12066.json",
+      "url": "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/12066/comments?per_page=100",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "59573b91b5354f0ef67c05b988c7e4564b381df1282045d200026d2aa15b4588"
+    },
+    {
+      "utc": "2026-12-31T14:04:34.467859+00:00",
+      "name": "accepted.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons_contributions.json",
+      "code": 28,
+      "status": "200",
+      "err": "curl: (28) Operation timed out after 60000 milliseconds with 656835 out of 13133859 bytes received\ncurl: (28) Operation timed out after 60000 milliseconds with 503865 out of 13133859 bytes received\n"
+    },
+    {
+      "utc": "2026-12-31T14:04:34.469237+00:00",
+      "name": "results.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons/results.json",
+      "code": 28,
+      "status": "200",
+      "err": "curl: (28) Operation timed out after 60000 milliseconds with 513542 out of 863892 bytes received\ncurl: (28) Operation timed out after 60000 milliseconds with 353926 out of 863892 bytes received\n"
+    },
+    {
+      "utc": "2026-12-31T14:06:54.570083+00:00",
+      "name": "results.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons/results.json",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "65b13c415e905b1dadb6018a8018b6b3c4da88993caf645822cfad5cfd3c8aa9"
+    },
+    {
+      "utc": "2026-12-31T14:15:30.669041+00:00",
+      "name": "accepted.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons_contributions.json",
+      "code": 0,
+      "status": "200",
+      "err": "",
+      "sha256": "5ab7e3ac144057858c3f2b7cfd3a3d7e6fb7f45050c7bdf053d39a6bf57b4c64"
+    }
+  ],
+  "release_recheck": {
+    "adjacent_row": 7696,
+    "neighbor_edges": [],
+    "neighbor_threads": [],
+    "direct_issue_matches": [],
+    "requests": [
+      {
+        "utc": "2026-12-31T14:46:22.239528+00:00",
+        "url": "https://raw.githubusercontent.com/OpenRSI-Foundation/physics-commons/main/.github/ISSUE_TEMPLATE/submit-solution.yml",
+        "name": "solution.yml",
+        "code": 0,
+        "http": "200",
+        "error": "",
+        "sha256": "db9c9f6c4af908317c5f1172b3a8c8580baae65bc60838bf3cb6c22eec306a6f",
+        "same_as_previous": true
+      },
+      {
+        "utc": "2026-12-31T14:46:22.536160+00:00",
+        "url": "https://openrsi.foundation/openrsi-physics/data/records/graph.json",
+        "name": "graph.json",
+        "code": 0,
+        "http": "200",
+        "error": "",
+        "sha256": "0e13dd362bacde50c2bc10272eca2d9bd3a480f9656b4d73576ff6eee2395f7c",
+        "same_as_previous": false
+      },
+      {
+        "utc": "2026-12-31T14:46:23.299887+00:00",
+        "url": "https://openrsi.foundation/openrsi-physics/commons/p/PC-001353/",
+        "name": "pc-1353.html",
+        "code": 0,
+        "http": "200",
+        "error": "",
+        "sha256": "4dcc2e3a0aaec7417ee4f7acc30156def20e8a235423e8c363e5949db0685356",
+        "same_as_previous": true
+      },
+      {
+        "utc": "2026-12-31T14:46:24.947356+00:00",
+        "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%22PC-1353%22+OR+%22PC-001353%22&per_page=100",
+        "name": "issues-1353.json",
+        "code": 0,
+        "http": "200",
+        "error": "",
+        "sha256": "15a3bdd2e20e9b417cfe8deff066e434cf9d3a4c5d399ea45fe3f1fc0b4bf16d",
+        "same_as_previous": true,
+        "results": [
+          [
+            12346,
+            "[Partial progress] PC-91284: Euler-midpoint deficit bound (-3/2), expanded plateau (delta < 13/32), and sharpened bulk reversal bound ((9/4)^(1/3) r^(1/3))"
+          ],
+          [
+            11619,
+            "[PC-839] Solution: Four-channel Milky Way globular cluster birth budget: in-situ formation dominates initial mass (57.8-77.4%) in all four origin catalogs"
+          ],
+          [
+            9724,
+            "[PC-141] Solution (YM-C11): Certified [0.45533, 0.6597680091] (L>=8), [0.45533, 0.6765] (L>=5), >0.45522 (L>=3) for 4D SU(3) at b=2"
+          ]
+        ]
+      },
+      {
+        "utc": "2026-12-31T14:46:25.924781+00:00",
+        "url": "https://openrsi.foundation/openrsi-physics/data/records/index.json",
+        "name": "index.json",
+        "code": 0,
+        "http": "200",
+        "error": "curl: (28) SSL connection timeout\n",
+        "sha256": "8d08123ab64fa7ced8f26fc8a6c3003c29a425e70e9e9bced6e03ac043574928",
+        "same_as_previous": true
+      },
+      {
+        "utc": "2026-12-31T14:46:42.388642+00:00",
+        "url": "https://openrsi.foundation/openrsi-physics/data/commons/results.json",
+        "name": "results.json",
+        "code": 0,
+        "http": "200",
+        "error": "",
+        "sha256": "acb090af4087f41e40cf3ce6d6c9c172d8845740e51c157c4b261cde5dd61545",
+        "same_as_previous": false,
+        "count": 10426,
+        "direct": []
+      }
+    ]
+  }
+}

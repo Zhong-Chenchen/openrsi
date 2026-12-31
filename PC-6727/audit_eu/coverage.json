@@ -1,0 +1,182 @@
+{
+  "archives": {
+    "scaling.zip": {
+      "revision": "ccdaac18b0d1ce8a09a239353a32264f79d28ead",
+      "sha256": "2bda743805d41a692e4698665c9c442253391781f35041df00f49a31be94bcaf"
+    },
+    "scaling16.zip": {
+      "revision": "6118c7f68e4794697304f7276b80e3e40dc2623c",
+      "sha256": "b80bf55f705491ca0cd1de3be1309166e8169154cc82fc133b95b7543280c13b"
+    }
+  },
+  "byte_identical_members": [
+    "eurostat/EUROSTAT_culture1_pop_2011",
+    "eurostat/EUROSTAT_culture2_pop_2011",
+    "eurostat/EUROSTAT_culture3_pop_2011",
+    "eurostat/EUROSTAT_culture4_pop_2011",
+    "eurostat/EUROSTAT_culture5_pop_2011",
+    "eurostat/raw_data/urb_cpop1/urb_cpop1_1_Data.csv",
+    "eurostat/raw_data/urb_cpop1/urb_cpop1_Label.csv",
+    "eurostat/raw_data/urb_ctour/urb_ctour_1_Data.csv",
+    "eurostat/raw_data/urb_ctour/urb_ctour_Label.csv",
+    "oecd/OECD_gdp_pop_2010",
+    "oecd/OECD_patents_pop_2008",
+    "oecd/raw_data/CITIES_gdp_raw.csv",
+    "oecd/raw_data/CITIES_patents_raw.csv",
+    "oecd/raw_data/CITIES_population_raw.csv",
+    "uk/raw_data/SumsP0D14F30.txt",
+    "uk/raw_data/SumsP50D14F30.txt"
+  ],
+  "eurostat": {
+    "by_series": {
+      "eurostat_cinema_attendance": {
+        "all_y_rows": 938,
+        "eligible_numeric_y": 237,
+        "eligible_y_labels": 910,
+        "estimated_x_matched": 118,
+        "estimated_y_matched": 18,
+        "estimated_y_zero": 0,
+        "numeric_x_but_no_y_row": 25,
+        "numeric_x_but_y_colon": 618,
+        "numeric_y_missing_population": [
+          "Bratislava"
+        ]
+      },
+      "eurostat_cinema_seats": {
+        "all_y_rows": 938,
+        "eligible_numeric_y": 438,
+        "eligible_y_labels": 910,
+        "estimated_x_matched": 121,
+        "estimated_y_matched": 7,
+        "estimated_y_zero": 0,
+        "numeric_x_but_no_y_row": 25,
+        "numeric_x_but_y_colon": 417,
+        "numeric_y_missing_population": [
+          "Bratislava"
+        ]
+      },
+      "eurostat_libraries": {
+        "all_y_rows": 938,
+        "eligible_numeric_y": 599,
+        "eligible_y_labels": 910,
+        "estimated_x_matched": 90,
+        "estimated_y_matched": 0,
+        "estimated_y_zero": 0,
+        "numeric_x_but_no_y_row": 25,
+        "numeric_x_but_y_colon": 257,
+        "numeric_y_missing_population": [
+          "Bratislava",
+          "Szombathely"
+        ]
+      },
+      "eurostat_museum_visitors": {
+        "all_y_rows": 938,
+        "eligible_numeric_y": 474,
+        "eligible_y_labels": 910,
+        "estimated_x_matched": 117,
+        "estimated_y_matched": 4,
+        "estimated_y_zero": 0,
+        "numeric_x_but_no_y_row": 25,
+        "numeric_x_but_y_colon": 382,
+        "numeric_y_missing_population": [
+          "Bratislava",
+          "Szombathely"
+        ]
+      },
+      "eurostat_theaters": {
+        "all_y_rows": 938,
+        "eligible_numeric_y": 462,
+        "eligible_y_labels": 910,
+        "estimated_x_matched": 114,
+        "estimated_y_matched": 6,
+        "estimated_y_zero": 0,
+        "numeric_x_but_no_y_row": 25,
+        "numeric_x_but_y_colon": 394,
+        "numeric_y_missing_population": [
+          "Bratislava",
+          "Szombathely"
+        ]
+      }
+    },
+    "cinema_overlap": {
+      "both_positive": 221,
+      "both_zero": 15,
+      "mismatched_zero_status_on_complete_pairs": 0,
+      "positive_seats_missing_admissions": 197,
+      "zero_seats_missing_admissions": 4
+    },
+    "eligible_population_labels": 947,
+    "intersection": 162,
+    "numeric_population": 879,
+    "population_rows": 1003,
+    "positive_intersection": 128,
+    "positive_union": 700,
+    "union": 703
+  },
+  "oecd": {
+    "gdp": {
+      "PowerCode": "millions",
+      "Reference Period": "2005",
+      "Unit": "US Dollar",
+      "Variables": "GDP",
+      "blank_rows_by_prefix": {},
+      "metro_prefixes": 28,
+      "prefixes_with_both_blank_and_numeric_rows": [],
+      "total_metro_ids": 275,
+      "year": "2010"
+    },
+    "patents": {
+      "PowerCode": "units",
+      "Reference Period": "",
+      "Unit": "Number",
+      "Variables": "PCT patent applications",
+      "blank_rows_by_prefix": {
+        "CA": 9,
+        "CH": 3,
+        "CL": 3,
+        "CZ": 3,
+        "GR": 2,
+        "HU": 1,
+        "IE": 1,
+        "KR": 10,
+        "PL": 8,
+        "SI": 1,
+        "SK": 1,
+        "UK": 15
+      },
+      "metro_prefixes": 28,
+      "prefixes_with_both_blank_and_numeric_rows": [],
+      "total_metro_ids": 275,
+      "year": "2008"
+    }
+  },
+  "uk": {
+    "P0_above_50000": 107,
+    "P0_all_rows": 535,
+    "P50_cluster_ids_in_P0_above_50000": 100,
+    "P50_different_from_P0_on_shared_ids": {
+      "AllPeople": 24,
+      "Income": 24,
+      "Patents": 22,
+      "Train": 10
+    },
+    "P50_fractional_populations_truncated_by_loader": 7,
+    "zero_cluster_ids": {
+      "Income": [],
+      "Patents": [
+        226,
+        229,
+        470,
+        475,
+        483,
+        484,
+        525
+      ],
+      "Train": [
+        301,
+        364,
+        468
+      ]
+    }
+  }
+}

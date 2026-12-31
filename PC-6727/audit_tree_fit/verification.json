@@ -1,0 +1,86 @@
+{
+  "row_permutations": 10,
+  "max_abs_loglik_difference": 0.0,
+  "all_tree_parents_identical": true,
+  "max_status_conditional_sum_error": 4.440892098500626e-16,
+  "max_edge_reversal_difference_status_and_mark": [
+    6.661338147750939e-16,
+    1.3322676295501878e-15
+  ],
+  "arithmetic_mean_checks": [
+    {
+      "population": 805.0,
+      "cap": 6,
+      "mu": 0.010174920565758569,
+      "tail_probability": 1.445117073208545e-14,
+      "mass_error": 4.440892098500626e-16,
+      "mean_relative_error": 6.772360450213455e-15
+    },
+    {
+      "population": 4063.0,
+      "cap": 10,
+      "mu": 0.08446634115576043,
+      "tail_probability": 1.0900054056575942e-13,
+      "mass_error": 8.881784197001252e-16,
+      "mean_relative_error": 6.661338147750939e-16
+    },
+    {
+      "population": 6724.0,
+      "cap": 12,
+      "mu": 0.16319723005316833,
+      "tail_probability": 4.850381045622232e-13,
+      "mass_error": 0.0,
+      "mean_relative_error": 2.220446049250313e-16
+    },
+    {
+      "population": 10934.0,
+      "cap": 16,
+      "mu": 0.3081535874651717,
+      "tail_probability": 2.4911955871887144e-13,
+      "mass_error": 0.0,
+      "mean_relative_error": 4.440892098500626e-16
+    },
+    {
+      "population": 17840.0,
+      "cap": 21,
+      "mu": 0.5844349997270977,
+      "tail_probability": 6.527427904075898e-13,
+      "mass_error": 3.3306690738754696e-16,
+      "mean_relative_error": 2.220446049250313e-16
+    },
+    {
+      "population": 33172.0,
+      "cap": 33,
+      "mu": 1.3149621938938867,
+      "tail_probability": 6.991805945824041e-13,
+      "mass_error": 0.0,
+      "mean_relative_error": 2.220446049250313e-16
+    },
+    {
+      "population": 11253503.0,
+      "cap": 18141,
+      "mu": 2674.5570411310496,
+      "tail_probability": 9.984726440747728e-13,
+      "mass_error": 8.881784197001252e-16,
+      "mean_relative_error": 3.3306690738754696e-16
+    }
+  ],
+  "rounded_reference_interval_checks": {
+    "L2": {
+      "count": 30,
+      "max_abs_log_probability_error": 4.2721381987576024e-13
+    },
+    "L": {
+      "count": 30,
+      "max_abs_log_probability_error": 2.318145675417327e-13
+    },
+    "G1": {
+      "count": 30,
+      "max_abs_log_probability_error": 9.059419880941277e-14
+    },
+    "G": {
+      "count": 30,
+      "max_abs_log_probability_error": 1.0658141036401503e-14
+    }
+  }
+}

@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "PC-6727/audit_tree_fit/calibrate.py", line 181, in <module>
+    main()
+  File "PC-6727/audit_tree_fit/calibrate.py", line 150, in main
+    fit, runs = generated.fit([p])
+  File "PC-6727/audit_tree_fit/fit.py", line 151, in fit
+    raise RuntimeError(results)
+RuntimeError: [{'params': [-1.0084631431396789, 1.3087176770966242, 0.19133245115069616, 0.3237401781517621, 0.8113536956116902, 1.677188153681515], 'loglik': -5416.420915260064, 'success': False, 'message': 'ABNORMAL_TERMINATION_IN_LNSRCH', 'evaluations': 539, 'seconds': 2.3195503018796444}]
+draw 144 first-start failure: [{'params': [-1.0084631431396789, 1.3087176770966242, 0.19133245115069616, 0.3237401781517621, 0.8113536956116902, 1.677188153681515], 'loglik': -5416.420915260064, 'success': False, 'message': 'ABNORMAL_TERMINATION_IN_LNSRCH', 'evaluations': 539, 'seconds': 2.1530170422047377}]

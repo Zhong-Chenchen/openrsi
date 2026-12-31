@@ -1,0 +1,46 @@
+open                 near   offsite +1.561842 [+1.487413, +1.636271] bootstrap [+1.498268, +1.629142] positive 15/15
+open                 near   lattice +1.396876 [+1.347910, +1.445842] bootstrap [+1.354575, +1.441092] positive 15/15
+open                 near   paired  +0.164966 [+0.099721, +0.230210] bootstrap [+0.108047, +0.223025] positive 13/15
+open                 far    offsite +1.629136 [+1.596637, +1.661635] bootstrap [+1.600879, +1.658304] positive 15/15
+open                 far    lattice +1.602203 [+1.558323, +1.646083] bootstrap [+1.565200, +1.641529] positive 15/15
+open                 far    paired  +0.026933 [-0.006256, +0.060123] bootstrap [-0.001812, +0.056528] positive 10/15
+open                 excess offsite -0.067294 [-0.147307, +0.012719] bootstrap [-0.137711, +0.003676] positive 6/15
+open                 excess lattice -0.205326 [-0.264935, -0.145718] bootstrap [-0.256625, -0.151471] positive 1/15
+open                 excess paired  +0.138032 [+0.073907, +0.202158] bootstrap [+0.082269, +0.195274] positive 14/15
+isolated_reduction   near   offsite -0.014056 [-0.066419, +0.038307] bootstrap [-0.063347, +0.028071] positive 11/15
+isolated_reduction   near   lattice +0.016783 [-0.012439, +0.046004] bootstrap [-0.008776, +0.042839] positive 9/15
+isolated_reduction   near   paired  -0.030839 [-0.080526, +0.018848] bootstrap [-0.078254, +0.009153] positive 7/15
+isolated_reduction   far    offsite +0.014065 [-0.004083, +0.032213] bootstrap [-0.002226, +0.029506] positive 11/15
+isolated_reduction   far    lattice +0.000276 [-0.016439, +0.016992] bootstrap [-0.013214, +0.015967] positive 5/15
+isolated_reduction   far    paired  +0.013789 [-0.004866, +0.032444] bootstrap [-0.002609, +0.030014] positive 9/15
+isolated_reduction   excess offsite -0.028121 [-0.083375, +0.027133] bootstrap [-0.079250, +0.016701] positive 8/15
+isolated_reduction   excess lattice +0.016506 [-0.019395, +0.052407] bootstrap [-0.015426, +0.047812] positive 9/15
+isolated_reduction   excess paired  -0.044627 [-0.099726, +0.010471] bootstrap [-0.096059, +0.000417] positive 6/15
+frozen_reduction     near   offsite +0.169901 [+0.108964, +0.230837] bootstrap [+0.115301, +0.223256] positive 14/15
+frozen_reduction     near   lattice +0.042156 [+0.018694, +0.065619] bootstrap [+0.021886, +0.063129] positive 12/15
+frozen_reduction     near   paired  +0.127744 [+0.071106, +0.184382] bootstrap [+0.076274, +0.175606] positive 14/15
+frozen_reduction     far    offsite +0.029265 [+0.009448, +0.049081] bootstrap [+0.011675, +0.046170] positive 11/15
+frozen_reduction     far    lattice +0.046259 [+0.017842, +0.074676] bootstrap [+0.022269, +0.072077] positive 10/15
+frozen_reduction     far    paired  -0.016994 [-0.045897, +0.011909] bootstrap [-0.042945, +0.007926] positive 4/15
+frozen_reduction     excess offsite +0.140636 [+0.076021, +0.205250] bootstrap [+0.082487, +0.197419] positive 13/15
+frozen_reduction     excess lattice -0.004102 [-0.042652, +0.034448] bootstrap [-0.037609, +0.030046] positive 8/15
+frozen_reduction     excess paired  +0.144738 [+0.081285, +0.208191] bootstrap [+0.085015, +0.196602] positive 14/15
+frozen_vs_isolated   near   offsite +0.183957 [+0.114383, +0.253530] bootstrap [+0.128351, +0.248839] positive 15/15
+frozen_vs_isolated   near   lattice +0.025374 [+0.006681, +0.044067] bootstrap [+0.008739, +0.041650] positive 11/15
+frozen_vs_isolated   near   paired  +0.158583 [+0.095544, +0.221622] bootstrap [+0.107680, +0.216975] positive 15/15
+frozen_vs_isolated   far    offsite +0.015200 [-0.005585, +0.035984] bootstrap [-0.001555, +0.034804] positive 12/15
+frozen_vs_isolated   far    lattice +0.045983 [+0.027327, +0.064638] bootstrap [+0.029579, +0.062624] positive 14/15
+frozen_vs_isolated   far    paired  -0.030783 [-0.055714, -0.005851] bootstrap [-0.051339, -0.007505] positive 2/15
+frozen_vs_isolated   excess offsite +0.168757 [+0.094866, +0.242648] bootstrap [+0.107391, +0.236019] positive 14/15
+frozen_vs_isolated   excess lattice -0.020609 [-0.044928, +0.003711] bootstrap [-0.042702, +0.000227] positive 6/15
+frozen_vs_isolated   excess paired  +0.189366 [+0.120305, +0.258426] bootstrap [+0.131580, +0.251815] positive 15/15
+offsite isolated vetoed 8212/84403 topology proposals and 8212/48142080 total attempts
+offsite frozen   vetoed 85768/85768 topology proposals and 85768/48142080 total attempts
+offsite open     acceptance 0.634985879 and squared jump per attempt 0.001729618
+offsite isolated acceptance 0.634809132 and squared jump per attempt 0.001728975
+offsite frozen   acceptance 0.633164562 and squared jump per attempt 0.001723275
+lattice isolated vetoed 1965/51481 topology proposals and 1965/48142080 total attempts
+lattice frozen   vetoed 50432/50432 topology proposals and 50432/48142080 total attempts
+lattice open     acceptance 0.635138573 and squared jump per attempt 0.001730033
+lattice isolated acceptance 0.635176627 and squared jump per attempt 0.001730271
+lattice frozen   acceptance 0.634171561 and squared jump per attempt 0.001726753

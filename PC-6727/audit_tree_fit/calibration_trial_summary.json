@@ -1,0 +1,26 @@
+{
+  "seed_observed": 6727702,
+  "simulation_seed_first": 6727800,
+  "inverse_check_max_abs_error_300_cases": 7.771561172376096e-16,
+  "refit_count": 3,
+  "calibration": {
+    "k3": {
+      "observed": 7.779381024268641,
+      "exceedances": 0,
+      "draws": 3,
+      "add_one_p": 0.25
+    },
+    "signed_I16": {
+      "observed": 0.04924646208509569,
+      "exceedances": 0,
+      "draws": 3,
+      "add_one_p": 0.25
+    },
+    "squared_I16": {
+      "observed": 0.01066947431401859,
+      "exceedances": 0,
+      "draws": 3,
+      "add_one_p": 0.25
+    }
+  }
+}

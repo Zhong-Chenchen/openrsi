@@ -1,0 +1,20 @@
+{
+  "conditional_person_beta": 1.1021100055106552,
+  "conditional_person_loglik": -3839.4634374900975,
+  "conditional_person_bic": 7686.429061466798,
+  "n_positive": 1812,
+  "total": 12105,
+  "tilt_scale": 11389.243090199629,
+  "tilted_total_probability_grid_2048": 0.003812555183001871,
+  "tilted_total_probability_grid_4096": 0.0038125551830021673,
+  "grid_2048_alias_absolute_probability_bound": 5.513166578999383e-79,
+  "loglik_grid_difference": 0.0,
+  "finite_enumeration": {
+    "positive_compositions": 21,
+    "enumerated_loglik": -1.7187602307751586,
+    "fft_loglik": -1.7187602307751597,
+    "abs_difference": 1.1102230246251565e-15
+  },
+  "optimizer_evaluations": 9,
+  "optimizer_success": true
+}

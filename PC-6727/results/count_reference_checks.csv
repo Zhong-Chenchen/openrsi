@@ -1,0 +1,3 @@
+variant,reference_subset,fit_loglik,reference_power_loglik,absolute_difference,status
+aids_full_join_zero,census,-5317.655729049114,-5317.655728972481,7.663311407668516e-08,pass
+aids_recorded_rows,in_file,-5146.124444062089,-5146.1244439752545,8.68349161464721e-08,pass

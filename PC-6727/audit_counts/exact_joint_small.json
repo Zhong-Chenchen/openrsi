@@ -1,0 +1,9 @@
+{
+  "n": 4,
+  "kmax": 20,
+  "status_mask_total": 0.9999999999999998,
+  "joint_truncated_total": 0.9999997556321801,
+  "status_abs_error": 2.220446049250313e-16,
+  "joint_deficit": 2.4436781986825196e-07,
+  "note": "joint deficit is only the omitted positive-count tail, not a data discrepancy"
+}

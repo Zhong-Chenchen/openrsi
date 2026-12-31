@@ -1,0 +1,187 @@
+{
+  "maps": 30,
+  "branches": 60,
+  "max_energy_error": 8.01847477305273e-11,
+  "per_map": [
+    {
+      "placement": "offsite",
+      "seed": 135320,
+      "branches": 2,
+      "max_energy_error": 4.6135539832903305e-11
+    },
+    {
+      "placement": "lattice",
+      "seed": 135320,
+      "branches": 2,
+      "max_energy_error": 6.798472895752639e-11
+    },
+    {
+      "placement": "offsite",
+      "seed": 135321,
+      "branches": 2,
+      "max_energy_error": 3.461764208623208e-11
+    },
+    {
+      "placement": "lattice",
+      "seed": 135321,
+      "branches": 2,
+      "max_energy_error": 5.645706124823846e-11
+    },
+    {
+      "placement": "offsite",
+      "seed": 135322,
+      "branches": 2,
+      "max_energy_error": 3.147704319417244e-11
+    },
+    {
+      "placement": "lattice",
+      "seed": 135322,
+      "branches": 2,
+      "max_energy_error": 3.7760905513550824e-11
+    },
+    {
+      "placement": "offsite",
+      "seed": 135323,
+      "branches": 2,
+      "max_energy_error": 4.221334393150755e-11
+    },
+    {
+      "placement": "lattice",
+      "seed": 135323,
+      "branches": 2,
+      "max_energy_error": 5.168843131286849e-11
+    },
+    {
+      "placement": "offsite",
+      "seed": 135324,
+      "branches": 2,
+      "max_energy_error": 4.177280743533629e-11
+    },
+    {
+      "placement": "lattice",
+      "seed": 135324,
+      "branches": 2,
+      "max_energy_error": 7.484857178496895e-11
+    },
+    {
+      "placement": "offsite",
+      "seed": 135325,
+      "branches": 2,
+      "max_energy_error": 4.0401459955319297e-11
+    },
+    {
+      "placement": "lattice",
+      "seed": 135325,
+      "branches": 2,
+      "max_energy_error": 4.064837355599593e-11
+    },
+    {
+      "placement": "offsite",
+      "seed": 135326,
+      "branches": 2,
+      "max_energy_error": 6.752998160663992e-11
+    },
+    {
+      "placement": "lattice",
+      "seed": 135326,
+      "branches": 2,
+      "max_energy_error": 4.930456043439335e-11
+    },
+    {
+      "placement": "offsite",
+      "seed": 135327,
+      "branches": 2,
+      "max_energy_error": 4.657607632907457e-11
+    },
+    {
+      "placement": "lattice",
+      "seed": 135327,
+      "branches": 2,
+      "max_energy_error": 3.5846881019097054e-11
+    },
+    {
+      "placement": "offsite",
+      "seed": 135328,
+      "branches": 2,
+      "max_energy_error": 5.2224891078367364e-11
+    },
+    {
+      "placement": "lattice",
+      "seed": 135328,
+      "branches": 2,
+      "max_energy_error": 6.143352493381826e-11
+    },
+    {
+      "placement": "offsite",
+      "seed": 135329,
+      "branches": 2,
+      "max_energy_error": 5.030642569181509e-11
+    },
+    {
+      "placement": "lattice",
+      "seed": 135329,
+      "branches": 2,
+      "max_energy_error": 5.384492851590039e-11
+    },
+    {
+      "placement": "offsite",
+      "seed": 135330,
+      "branches": 2,
+      "max_energy_error": 4.108358098164899e-11
+    },
+    {
+      "placement": "lattice",
+      "seed": 135330,
+      "branches": 2,
+      "max_energy_error": 5.978506578685483e-11
+    },
+    {
+      "placement": "offsite",
+      "seed": 135331,
+      "branches": 2,
+      "max_energy_error": 3.9463543544115964e-11
+    },
+    {
+      "placement": "lattice",
+      "seed": 135331,
+      "branches": 2,
+      "max_energy_error": 5.974243322270922e-11
+    },
+    {
+      "placement": "offsite",
+      "seed": 135332,
+      "branches": 2,
+      "max_energy_error": 6.129641239027706e-11
+    },
+    {
+      "placement": "lattice",
+      "seed": 135332,
+      "branches": 2,
+      "max_energy_error": 8.01847477305273e-11
+    },
+    {
+      "placement": "offsite",
+      "seed": 135333,
+      "branches": 2,
+      "max_energy_error": 4.5147885430196766e-11
+    },
+    {
+      "placement": "lattice",
+      "seed": 135333,
+      "branches": 2,
+      "max_energy_error": 4.572342504616245e-11
+    },
+    {
+      "placement": "offsite",
+      "seed": 135334,
+      "branches": 2,
+      "max_energy_error": 4.3648640257742954e-11
+    },
+    {
+      "placement": "lattice",
+      "seed": 135334,
+      "branches": 2,
+      "max_energy_error": 4.5211834276415175e-11
+    }
+  ]
+}

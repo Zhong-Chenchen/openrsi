@@ -1,0 +1,16 @@
+matern expanded free beta, BIC, jump prob, extra, grad, K3 p [1.14404390e+00 7.23584975e+03 1.63145000e-01 0.00000000e+00
+ 1.63000000e-05 7.29519000e-02]
+matern expanded linear beta, BIC, jump prob, extra, grad, K3 p [1.0000000e+00 7.3842287e+03 6.2971110e-01 0.0000000e+00 3.5800000e-05
+ 0.0000000e+00]
+exp expanded free beta, BIC, jump prob, extra, grad, K3 p [1.14499360e+00 7.23624782e+03 1.64536600e-01 0.00000000e+00
+ 1.31000000e-05 6.63114000e-02]
+exp expanded linear beta, BIC, jump prob, extra, grad, K3 p [1.0000000e+00 7.3854469e+03 6.2945770e-01 0.0000000e+00 1.8400000e-05
+ 0.0000000e+00]
+matern hetero free beta, BIC, jump prob, extra, grad, K3 p [ 1.12756740e+00  7.23557745e+03  2.27789500e-01 -9.63354000e-02
+  3.65000000e-05  8.52780000e-02]
+matern hetero linear beta, BIC, jump prob, extra, grad, K3 p [ 1.00000000e+00  7.24576598e+03  1.88896600e-01 -8.95815000e-02
+  1.07000000e-05  1.43649100e-01]
+matern quadratic free beta, BIC, jump prob, extra, grad, K3 p [1.13801690e+00 7.24138054e+03 1.45707300e-01 4.47240000e-03
+ 3.70000000e-06 1.26261300e-01]
+matern hinge free beta, BIC, jump prob, extra, grad, K3 p [1.10583440e+00 7.23959869e+03 1.46962800e-01 5.54805000e-02
+ 2.60000000e-06 1.53739700e-01]

@@ -1,0 +1,105 @@
+{
+  "FHWA_2013_name_population_miles_exact": 484,
+  "missing_population": 15,
+  "missing_miles": 9,
+  "usable_but_unquoted": [
+    [
+      "Conway",
+      65277,
+      640
+    ]
+  ],
+  "paper_rows": 459,
+  "mileage_check": {
+    "row_sum_miles": 950447,
+    "printed_total_miles": 950448,
+    "paper_miles": 944745,
+    "paper_no_local_miles_value": [
+      "Murfreesboro, TN"
+    ],
+    "PR_equals_2012": 11,
+    "PR_equals_2014": 0,
+    "positive_in_all_three": 444,
+    "2013_over_twice_or_below_half_of_both_neighbors": {
+      "Gastonia, NC": [
+        1062,
+        420,
+        1222
+      ],
+      "Las Cruces, NM": [
+        891,
+        2073,
+        966
+      ],
+      "Santa Fe, NM": [
+        671,
+        1558,
+        667
+      ],
+      "Farmington, NM": [
+        561,
+        3636,
+        503
+      ]
+    },
+    "adjacent_sha256": "b7eb5e74fac6ef1b6a22961717741a919624b23ca929d0e54786d11ad55ddba4"
+  },
+  "Hanford_numeric_coincidence": {
+    "place_GEOID10": "0631960",
+    "place_DP0010001": 53967,
+    "urbanized_area_2000_corrected": 69639,
+    "urbanized_area_2010": 87941
+  },
+  "2018_internal_point_agreement": {
+    "same_2017_2018": 356,
+    "same_2018_2019": 422
+  },
+  "population_match": {
+    "2000_initial": 449,
+    "2010": 5,
+    "unresolved": 1,
+    "2000_initial_revised": 4
+  },
+  "location_match": {
+    "normalized_label": 409,
+    "reviewed_urbanized": 48,
+    "reviewed_cluster": 2
+  },
+  "non_initial_population": {
+    "Villas, NJ": 51291,
+    "Cumberland, MD--WV--PA": 51899,
+    "Hanford, CA": 53967,
+    "Twin River-Hightstown, NJ": 64037,
+    "West Bend, WI": 68444,
+    "Minneapolis--St. Paul, MN--WI": 2650890
+  },
+  "PR_rows": 11,
+  "distinct_locations_each_version": 459,
+  "internal_point_displacement_km_2017_2019": {
+    "identical": 336,
+    "over_10": 20,
+    "largest_five": [
+      [
+        69.288303,
+        "Bridgeport--Stamford, CT--NY"
+      ],
+      [
+        68.842744,
+        "Worcester, MA--CT"
+      ],
+      [
+        46.788978,
+        "Scranton, PA"
+      ],
+      [
+        45.121885,
+        "Barnstable Town, MA"
+      ],
+      [
+        30.726828,
+        "Hagerstown, MD--WV--PA"
+      ]
+    ]
+  },
+  "csv_sha256": "e3d067ae2fcd2b72e80b74b167538957037125ddc4771e6ba340769b275c2080"
+}

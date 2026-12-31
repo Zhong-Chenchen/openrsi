@@ -1,0 +1,5 @@
+3-node normalization=1 and all three node marginals preserved
+edge (0, 1) input_P11=0.300000000000 mixture_P11=0.283333333333 delta=-0.016666666667
+edge (1, 2) input_P11=0.250000000000 mixture_P11=0.260000000000 delta=0.010000000000
+edge (0, 2) input_P11=0.400000000000 mixture_P11=0.350000000000 delta=-0.050000000000
+4-node sparse graph determinant matches explicit spanning-tree polynomial

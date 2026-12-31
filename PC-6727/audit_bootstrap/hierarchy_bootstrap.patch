@@ -1,0 +1,7 @@
+--- scripts/hierarchy_bootstrap.py (before audit fix)
++++ scripts/hierarchy_bootstrap.py (GPT-6.1 Terra ultra audit fix)
+@@
+-                rows.append({k: int(v) if k == 'replicate' else float(v) for k, v in row.items()})
++                rows.append({k: int(v) if k in ('replicate', 'starts') else float(v)
++                             for k, v in row.items()})
+

@@ -1,0 +1,2 @@
+completed 2 elapsed 6.87
+[('k3_ascending', 0.3333), ('k3_descending', 0.6667), ('k3_lat', 0.3333), ('k3_lon', 0.3333), ('max_whitened', 0.3333), ('ks', 0.6667), ('ad', 0.3333), ('max_abs', 0.3333), ('size_variance', 0.6667), ('pearson', 1.0), ('neyman', 0.6667), ('signed_I1', 1.0), ('signed_I4', 0.6667), ('signed_I8', 1.0), ('signed_I16', 0.6667), ('squared_I1', 0.6667), ('squared_I4', 1.0), ('squared_I8', 0.3333), ('squared_I16', 0.3333)]

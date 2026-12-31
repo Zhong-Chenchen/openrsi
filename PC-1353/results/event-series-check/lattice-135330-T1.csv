@@ -1,0 +1,12 @@
+start,seed,stage,event,maximum_absolute_error,origins,event_rows
+lattice,135330,1,birth,2.661690868e-10,192,8769
+lattice,135330,1,death,4.401849996e-10,192,8769
+lattice,135330,1,split,4.448170998e-11,192,8769
+lattice,135330,1,join,4.696537603e-11,192,8769
+lattice,135330,1,glide,4.814443288e-11,192,8769
+lattice,135330,1,split_short,3.932749959e-12,192,8769
+lattice,135330,1,split_tau,3.612599109e-11,192,8769
+lattice,135330,1,split_wide,3.612599109e-11,192,8769
+lattice,135330,1,split_halo,3.274913674e-10,192,8769
+lattice,135330,1,wide_halo,3.612599109e-11,192,8769
+lattice,135330,1,unbinding_or_birth,4.137370446e-10,192,8769

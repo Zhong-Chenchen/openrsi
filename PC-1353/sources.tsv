@@ -1,0 +1,11 @@
+local_filename	sha256	url
+prl.pdf	63cfae2d28059c99722ecddb00af905a5580be3f0ed38f212af64ae2a25aea2f	https://arxiv.org/pdf/1305.3787
+final-prl.pdf	55c2fe347a7fd9479f407b31c4827f711a2ed450c9c29c45be17625daf415632	https://kops.uni-konstanz.de/server/api/core/bitstreams/8aff4fc3-47ef-4422-8095-905e2c52a1d2/content
+supp.pdf	37a47f4063e46f34cfd1630db62b00f5d2ca2449d8ea02b086da261d35a1eae5	https://journals.aps.org/prl/supplemental/10.1103/PhysRevLett.111.098301/supplemental_material.pdf
+erratum.pdf	38651b5d6b8e5e9b69a5842084e6a81d6a4f476cf6adf5790f39c99cea03515b	https://journals.aps.org/prl/pdf/10.1103/PhysRevLett.111.259901
+pre.pdf	11afbd092a88a1dadca7b1b37e29b142cdec6ca2954c8d142c4da25ec23581f8	https://d-nb.info/1095485873/34
+cpl.html	5f8b7dca69563f955778bbd939c8584ae79898bc6addc4db9a2045b6dbc15d45	https://cpl.iphy.ac.cn/fileCPL/journal/article/cpl/html/2021/0256-307X/0256-307X-2021-38-10-106101.html
+thesis.pdf	432ade5e68a95abd78306397216a71623c719a98f56c8bd5555170aa55a932bc	https://kops.uni-konstanz.de/server/api/core/bitstreams/4e77995a-4c37-4e14-976e-da0e06c966b3/content
+movie1.avi	5dc5f569b0840645117089cedd0e5edc638ee528407f607f7a0dd73776949d68	https://journals.aps.org/prl/supplemental/10.1103/PhysRevLett.111.098301/movie1.avi
+movie2.avi	029dc5826a257d360011185e8789ef8db753d34ae00f461da361a65fa3cba286	https://journals.aps.org/prl/supplemental/10.1103/PhysRevLett.111.098301/movie2.avi
+epj-full.pdf	3f711ee7fe9a465482ebc8180d2e3cbc8aed3c026a85316567415da251b9ba81	https://kops.uni-konstanz.de/server/api/core/bitstreams/b23ca6ed-1761-4d48-9a9b-458d44c51330/content

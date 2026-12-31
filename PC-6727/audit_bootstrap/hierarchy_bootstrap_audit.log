@@ -1,0 +1,53 @@
+{
+  "model": "GPT-6.1 Terra ultra",
+  "draw_rows": 201,
+  "test_rows": 19,
+  "measures": [
+    "k3_ascending",
+    "k3_descending",
+    "k3_lat",
+    "k3_lon",
+    "max_whitened",
+    "ks",
+    "ad",
+    "max_abs",
+    "size_variance",
+    "pearson",
+    "neyman",
+    "signed_I1",
+    "signed_I4",
+    "signed_I8",
+    "signed_I16",
+    "squared_I1",
+    "squared_I4",
+    "squared_I8",
+    "squared_I16"
+  ],
+  "issues": [],
+  "hashes": {
+    "scripts/hierarchy_bootstrap.py": "74dd61e0ab9308e735f0a0b44d99e2a632a96eef3a5e665137f5633c244f4633",
+    "results/us_gdp/hierarchy_mc_6727311/draws.csv": "edb19152722e80c17e3d0cc73310c34bf097b48f06b4e87c0e986440e172c28c",
+    "results/us_gdp/hierarchy_mc_6727311/tests.csv": "85bd682f87ebaf7833f2ed82aeaa5072273874707cab6ee6325d7961b3394390"
+  },
+  "observed_p": {
+    "k3_ascending": "0.004975124378109453",
+    "k3_descending": "0.009950248756218905",
+    "k3_lat": "0.004975124378109453",
+    "k3_lon": "0.009950248756218905",
+    "max_whitened": "0.004975124378109453",
+    "ks": "0.208955223880597",
+    "ad": "0.06965174129353234",
+    "max_abs": "0.004975124378109453",
+    "size_variance": "0.04975124378109453",
+    "pearson": "0.900497512437811",
+    "neyman": "0.5074626865671642",
+    "signed_I1": "0.8905472636815921",
+    "signed_I4": "0.3880597014925373",
+    "signed_I8": "0.572139303482587",
+    "signed_I16": "0.5174129353233831",
+    "squared_I1": "0.5373134328358209",
+    "squared_I4": "0.9651741293532339",
+    "squared_I8": "0.24875621890547264",
+    "squared_I16": "0.03980099502487562"
+  }
+}

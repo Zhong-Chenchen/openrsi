@@ -1,0 +1,29 @@
+{"draw": 0, "seed": 6727800, "n_positive": 1920, "sum_y": 15718, "k3": 3.0955120595370076, "signed_I16": 0.005591973162589838, "squared_I16": 0.006783818751189465, "beta_fit": 1.301215299187919, "fit_loglik": -5395.217405042791, "fit_success": true, "fit_evaluations": 245, "seconds": 1.268973520025611}
+{"draw": 1, "seed": 6727801, "n_positive": 1888, "sum_y": 19268, "k3": 4.376401213068724, "signed_I16": -0.003159585668076108, "squared_I16": -0.008478569320891189, "beta_fit": 1.3234939050042924, "fit_loglik": -5470.150885667835, "fit_success": true, "fit_evaluations": 189, "seconds": 0.9866932667791843}
+{"draw": 2, "seed": 6727802, "n_positive": 1861, "sum_y": 17432, "k3": 4.213915907962999, "signed_I16": 0.0027943679638164844, "squared_I16": 0.0063436094861236475, "beta_fit": 1.31505983720204, "fit_loglik": -5330.684952378536, "fit_success": true, "fit_evaluations": 217, "seconds": 1.1192038971930742}
+{
+  "seed_observed": 6727702,
+  "simulation_seed_first": 6727800,
+  "inverse_check_max_abs_error_300_cases": 7.771561172376096e-16,
+  "refit_count": 3,
+  "calibration": {
+    "k3": {
+      "observed": 7.779381024268641,
+      "exceedances": 0,
+      "draws": 3,
+      "add_one_p": 0.25
+    },
+    "signed_I16": {
+      "observed": 0.04924646208509569,
+      "exceedances": 0,
+      "draws": 3,
+      "add_one_p": 0.25
+    },
+    "squared_I16": {
+      "observed": 0.01066947431401859,
+      "exceedances": 0,
+      "draws": 3,
+      "add_one_p": 0.25
+    }
+  }
+}

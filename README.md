@@ -2,12 +2,14 @@
 
 Chen Zhong · Wuhan University
 
-AI models used for the two studies — 6.3-astra (6.1-terra as subagent). See the research logs for session details.
+AI models used — 6.3-astra (6.1-terra as subagent). See the research logs for session details.
 
 | Problem | Finding | Reproduction |
 | --- | --- | --- |
 | [PC-2185 · Distance decay in London and New York](PC-2185/README.md) | Distance decay steepened for London commuting in 2011–2021 and weakened for New York job allocations in 2002–2022. In New York taxis the estimated direction depended on the trip filter. | [Research log](PC-2185/log.md) · [Checks](PC-2185/check_output.txt) |
 | [PC-12982 · Contact counts in Brazilian cities](PC-12982/README.md) | Across 26 state capitals, the average discussion network had 5.05 partners. The area exponent fitted to those capitals gave a model value of 2.56. | [Research log](PC-12982/log.md) · [Checks](PC-12982/check_output.txt) |
+| [PC-6727 · Urban scaling and city-to-city fluctuations](PC-6727/README.md) | In 381 US metropolitan areas, the fitted mean GDP exponent was 1.11477. A spatial model gave a refitted innovation goodness-of-fit p-value of 0.2675. | [Research log](PC-6727/log.md) · [Checks](PC-6727/check_output.txt) |
+| [PC-1353 · Mobility near pinned colloids](PC-1353/README.md) | In 15 paired simulations, the change in near-minus-far mean squared displacement from displacing the pins fell from 0.17499 to 0.00718 when connectivity was frozen. | [Research log](PC-1353/log.md) · [Checks](PC-1353/check_output.txt) |
 
 Each directory contains a partial result for expert review, its source references, code, aggregate data and a file manifest. Start in the directory for the problem you want to reproduce. Its README lists the Python dependencies and full checks.
 
@@ -26,5 +28,22 @@ cd PC-12982
 sha256sum -c SHA256SUMS
 python3 -B src/review_submission.py
 ```
+
+## PC-6727
+
+~~~sh
+cd PC-6727
+sha256sum -c SHA256SUMS
+sh scripts/run audit_gdp/metro_verify.py
+~~~
+
+## PC-1353
+
+~~~sh
+cd PC-1353
+sha256sum -c SHA256SUMS
+python3 -B src/review_pairs.py
+python3 -B src/check_event_aggregates.py
+~~~
 
 The commands above each start at the repository root. See each problem's README for licensing and data attributions.

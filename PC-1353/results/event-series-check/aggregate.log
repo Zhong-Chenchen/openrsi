@@ -1,0 +1,14 @@
+60 censuses, 399367 event rows, 720 budgets
+Maximum absolute errors {'excess_vs_primary': 0, 'centered_closure': 9.000000744663339e-10, 'synchronous_closure': 8.42999866744118e-10, 'fraction': 4.996647540167487e-11, 'incidence_rate': 4.857803048707865e-11, 'centered_definition': 8.612145614705913e-10}
+0 split ratio 0.143563 bootstrap 95% 0.11898 0.177508
+0 split_tau ratio 0.015896 bootstrap 95% 0.008895 0.024406
+0 split_wide ratio 0.000239 bootstrap 95% 0.0 0.000542
+0 split_halo ratio 0.248682 bootstrap 95% 0.19911 0.299268
+0 wide_halo ratio 0.000712 bootstrap 95% -0.001062 0.002929
+0 unbinding_or_birth ratio 0.301024 bootstrap 95% 0.251389 0.342607
+1 split ratio 0.16665 bootstrap 95% 0.017541 0.25764
+1 split_tau ratio 0.016771 bootstrap 95% -0.002841 0.034796
+1 split_wide ratio 0.003211 bootstrap 95% -0.000662 0.008138
+1 split_halo ratio 0.501089 bootstrap 95% 0.251252 0.6404
+1 wide_halo ratio 0.00581 bootstrap 95% -0.002605 0.015847
+1 unbinding_or_birth ratio 0.634876 bootstrap 95% 0.518507 0.73248

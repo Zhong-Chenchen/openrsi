@@ -1,0 +1,42 @@
+# From coordination counts to resolved edge exchanges
+
+## Scope
+
+The PRE definition identifies isolated adjacent 5–7 dislocations by excluding any other defective nearest neighbours. Two such dislocations can remain close enough for a larger circuit to close. We retain the graph definition for the comparison of populations, then impose additional geometric and temporal checks on candidate separations in our trajectories. Events are observed between configurations sampled four Monte Carlo sweeps apart, $1/9$ of the dilute Brownian time. More than one microscopic transition can intervene. [Horn et al. §VI](https://d-nb.info/1095485873/34)
+
+## An integer circuit check
+
+Construct the periodic Delaunay graph and all maximal components of sites with degree different from six. Test a two-site component with degrees 5 and 7, or a connected four-site component with two of each and a perfect matching across opposite charges. Take the union of all triangles incident to each site of that component. The boundary edges are exactly the edges between two external vertices of a triangle incident to a core site, for a simple disk-shaped star with all its external vertices on the boundary. Sort the neighbours at each core counterclockwise by minimum-image bearing. Adjacent external neighbours supply an oriented boundary edge. Require one simple loop, all external neighbours of degree six, and zero total real-space winding. Failures are flagged and excluded from validated events.
+
+At a boundary vertex $j$, let $m_j$ count the edges to the core. The internal sector contains $m_j+1$ triangles since the two flanks connect to the preceding and following boundary sites. Developing these triangles as unit equilateral triangles gives a signed exterior turn of $(2-m_j)\pi/3$. Starting with arbitrary unit direction, traverse the loop and sum its developed steps in the triangular basis $1,\omega=\exp(i\pi/3)$. Require a total turn of $2\pi$. For the integer sum $(p,q)$ the squared closure is $p^2+pq+q^2$. Changing the first edge rotates the intrinsic basis by a multiple of $\pi/3$, preserving this integer. An isolated core is accepted for tracking only at squared closure one. A four-site parent requires zero closure.
+
+For two different loops one needs an aligned orientation. With dimensionless ideal steps $s_k$ and measured unit bond directions $v_k$ as complex numbers, rotate the ideal circuit by $A/|A|$ for $A=\sum_k v_k\overline{s_k}$. This rotation minimizes the sum of squared differences by maximizing the real inner product. A vanishing $A$ is indeterminate. The rotated closure vector follows a common counterclockwise convention. The algorithm accepts two unit vectors as opposed when their angle is within $30^\circ$ of $180^\circ$, and aligned within $30^\circ$ of zero. This is a matching tolerance. The integer norm check is independent of that angle. [Circuit code](src/circuits.py)
+
+## Sampled transitions
+
+Compare two consecutive edge sets. A simple diagonal swap loses $ab$ and gains $ij$. Each of the four vertices must have exactly one incident edge change. The only common neighbours of $a,b$ must be $i,j$ and conversely. Thus the four sides persist, and no detected exchange shares a participating vertex. Other exchanges elsewhere are allowed. All criteria below have explicit reverse transitions.
+
+- **Birth** takes four regular vertices to a single connected, matched, neutral four-site component on those vertices. The reverse is a death.
+- **Glide** takes one isolated unit component and two regular sites to the same pattern with the two core identities replaced by those regular sites, with aligned closure vectors.
+- **Split** takes two vertices of a neutral parent and two regular sites to two regular sites and a new isolated unit component on the former regular sites. The other two parent vertices must have no incident edge changes, and must now form a second isolated unit component opposed to the first. The reverse is a join. Record all six identities including the stationary partner.
+
+Trace the two daughter components until either ceases to be an isolated unit with the same two identities or a verified glide successor. Check orientation continuity and opposition at each step. Stop at one Brownian time for the primary persistence criterion. The short threshold is three further intervals, the longer one nine. A wide split additionally reaches a minimum-image separation of at least three triangular spacings, measured between the two core midpoints, during those nine intervals. Check joins by the time-reversed rule. A label flicker or an unresolved transition can end a track. The term “split” denotes this local event. The criterion makes no claim about asymptotically free dislocations. [Tracking code](src/events.py)
+
+## Linking events to displacement
+
+At the first sample after a transition mark the event participants. For the extended footprint also mark any mover within two triangular spacings of any of the six split participants at that sample. For each MSD segment $(t,t+h]$ use the union of marked identities in the window. For a persistent split require the entire specified follow-up to fit before or at the endpoint. The exposure and its complement partition all mobile starts in the original near and far groups. Use the [raw and centred budgets](estimators.md) for each event definition separately. Exposures under different definitions overlap. Adding their budgets would double count.
+
+The incidence counts marked mobile site–intervals per mobile particle–Brownian time. Distance for this rate is evaluated just before the interval. Each site is counted at most once in an interval for a given definition. For a temporal control, shift all marks by a circular half-record for the same particle identities and layout, leaving the displacement and origin bands fixed. This keeps spatial preferences of identities and event bunching, while shifting the time of exposure. Slow changes in mobility over time can also distinguish the two statistics. [Joint event and motion code](src/event_motion.py)
+
+## Pilot checks and counterexamples
+
+For six frames in each of two temperatures and two placements of the pilot, an independent Voronoi construction on the full $3\times3$ tiling agreed on every edge and degree. An independent search of connected sets with explicit perfect matchings agreed on the category of every site. Least-squares solves by SVD on 83 sites per frame agreed with the local formulas to below $3\times10^{-15}$, and a quarter-turn plus translation gave the expected circuit rotation to within $1.2\times10^{-15}$. On the first 384 frames of each of the four records, reversing time reversed all 4,528 classified transitions, including identities and durations. A set-based diagonal test agrees on 1,289 swaps in the first 79 intervals of each record combined. [Check implementation](src/check_history.py) · [Independent checks](results/check_history.json)
+
+| Placement | Γ | Neutral / four-site observations | Births | Reversed next sample | Raw split pattern | Verified splits | Span ≥ 1τ | Also reaches 3 spacings |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Offsite | 85.47 | 4871 / 4939 | 1941 | 1021 | 117 | 110 | 9 | 1 |
+| Lattice | 85.47 | 3252 / 3259 | 1540 | 849 | 27 | 25 | 1 | 0 |
+| Offsite | 70 | 13503 / 14483 | 4618 | 2281 | 320 | 262 | 10 | 3 |
+| Lattice | 70 | 10706 / 10847 | 4239 | 2182 | 137 | 122 | 1 | 0 |
+
+The raw split pattern tests just the four vertices of a simple swap, two regular and two in matched four-site components becoming two regular and two in isolated pairs. The extra checks distinguish a parent and two daughters. At Γ=70, two offsite splits reach the end of the record before the full persistence check. The one-layout pilot illustrates a sensitivity to the operational definition. Its offsite excess at $64\tau_B$ is +0.053106. All direct participant windows of wide sustained splits together account for 0.038220 of the near MSD and zero of the far MSD. Even reducing these near displacements to zero leaves at least 0.014885 of the excess at fixed denominators. Expanding to the two-spacing halo gives a near raw sum of 0.132793, eliminating that exclusion. Including shorter separations also eliminates it. The pilot thus cannot establish that a spatially extended event mechanism is inadequate. The incidence of brief topology changes is much greater than the number of sustained separations. [Transition census](results/pilot-events/events.csv) · [Budgets](results/pilot-events/footprints.csv)

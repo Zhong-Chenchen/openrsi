@@ -1,0 +1,186 @@
+{
+  "channel": "round to nearest integer, retain integer >= 1",
+  "n": 1812,
+  "results": [
+    {
+      "family": "L2",
+      "n": 1812,
+      "k": 3,
+      "best": {
+        "params": [
+          0.6909843217652235,
+          1.0925199918531827,
+          -0.3592038510716976,
+          2.0
+        ],
+        "loglik": -2868.5667995353942,
+        "success": true,
+        "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "evaluations": 108
+      },
+      "runs": [
+        {
+          "params": [
+            0.6909843217652235,
+            1.0925199918531827,
+            -0.3592038510716976,
+            2.0
+          ],
+          "loglik": -2868.5667995353942,
+          "success": true,
+          "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+          "evaluations": 108
+        },
+        {
+          "params": [
+            0.6909843727556492,
+            1.0925199280949194,
+            -0.3592039662230151,
+            2.0
+          ],
+          "loglik": -2868.5667995354543,
+          "success": true,
+          "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+          "evaluations": 56
+        }
+      ],
+      "bic": 5759.640158530598,
+      "continuous_paper_bic": 6475.601470670179
+    },
+    {
+      "family": "L",
+      "n": 1812,
+      "k": 4,
+      "best": {
+        "params": [
+          0.6122846505783962,
+          1.1196158062665713,
+          -0.21931779107612231,
+          1.724355644535101
+        ],
+        "loglik": -2846.0881288416094,
+        "success": true,
+        "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+        "evaluations": 90
+      },
+      "runs": [
+        {
+          "params": [
+            0.6122846505783962,
+            1.1196158062665713,
+            -0.21931779107612231,
+            1.724355644535101
+          ],
+          "loglik": -2846.0881288416094,
+          "success": true,
+          "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+          "evaluations": 90
+        },
+        {
+          "params": [
+            0.6122846389229708,
+            1.1196157920562004,
+            -0.21931790726310632,
+            1.7243556356188139
+          ],
+          "loglik": -2846.088128841685,
+          "success": true,
+          "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+          "evaluations": 90
+        }
+      ],
+      "bic": 5722.185003629631,
+      "continuous_paper_bic": 6336.670448773944
+    },
+    {
+      "family": "G1",
+      "n": 1812,
+      "k": 3,
+      "best": {
+        "params": [
+          -2.9137596264562315,
+          1.8067989502162103,
+          1.9539035562883738,
+          1.0
+        ],
+        "loglik": -3021.1450831272796,
+        "success": true,
+        "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "evaluations": 116
+      },
+      "runs": [
+        {
+          "params": [
+            -2.913759270001384,
+            1.8067989167494563,
+            1.9539035593357332,
+            1.0
+          ],
+          "loglik": -3021.145083127321,
+          "success": true,
+          "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+          "evaluations": 76
+        },
+        {
+          "params": [
+            -2.9137596264562315,
+            1.8067989502162103,
+            1.9539035562883738,
+            1.0
+          ],
+          "loglik": -3021.1450831272796,
+          "success": true,
+          "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+          "evaluations": 116
+        }
+      ],
+      "bic": 6064.796725714368,
+      "continuous_paper_bic": 8367.391857781502
+    },
+    {
+      "family": "G",
+      "n": 1812,
+      "k": 4,
+      "best": {
+        "params": [
+          -1.4631113130377917,
+          1.5463369488629406,
+          1.8873770273378077,
+          1.1458065687468908
+        ],
+        "loglik": -3017.434525564454,
+        "success": true,
+        "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+        "evaluations": 180
+      },
+      "runs": [
+        {
+          "params": [
+            -1.463111099779713,
+            1.546336901886856,
+            1.8873770040687898,
+            1.1458065808466582
+          ],
+          "loglik": -3017.4345255645226,
+          "success": true,
+          "message": "CONVERGENCE: NORM_OF_PROJECTED_GRADIENT_<=_PGTOL",
+          "evaluations": 115
+        },
+        {
+          "params": [
+            -1.4631113130377917,
+            1.5463369488629406,
+            1.8873770273378077,
+            1.1458065687468908
+          ],
+          "loglik": -3017.434525564454,
+          "success": true,
+          "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+          "evaluations": 180
+        }
+      ],
+      "bic": 6064.87779707532,
+      "continuous_paper_bic": 7670.9756929901505
+    }
+  ]
+}

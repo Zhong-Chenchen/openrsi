@@ -1,0 +1,482 @@
+[
+  {
+    "folder": "offsite-135320",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3080279595612083,
+    "mismatch_count": 0,
+    "max_min_image": 0.3080279595612083
+  },
+  {
+    "folder": "offsite-135320",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3387475136855116,
+    "mismatch_count": 0,
+    "max_min_image": 0.3387475136855116
+  },
+  {
+    "folder": "offsite-135321",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.34447804638114476,
+    "mismatch_count": 0,
+    "max_min_image": 0.34447804638114476
+  },
+  {
+    "folder": "offsite-135321",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.33456984483180197,
+    "mismatch_count": 0,
+    "max_min_image": 0.33456984483180197
+  },
+  {
+    "folder": "offsite-135322",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.32246311091953217,
+    "mismatch_count": 0,
+    "max_min_image": 0.32246311091953217
+  },
+  {
+    "folder": "offsite-135322",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.33054395169849116,
+    "mismatch_count": 0,
+    "max_min_image": 0.33054395169849116
+  },
+  {
+    "folder": "offsite-135323",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.33648797822889875,
+    "mismatch_count": 0,
+    "max_min_image": 0.33648797822889875
+  },
+  {
+    "folder": "offsite-135323",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3153187259661303,
+    "mismatch_count": 0,
+    "max_min_image": 0.3153187259661303
+  },
+  {
+    "folder": "offsite-135324",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3264448622773415,
+    "mismatch_count": 0,
+    "max_min_image": 0.3264448622773415
+  },
+  {
+    "folder": "offsite-135324",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3739099708699172,
+    "mismatch_count": 0,
+    "max_min_image": 0.3739099708699172
+  },
+  {
+    "folder": "offsite-135325",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3554773013050294,
+    "mismatch_count": 0,
+    "max_min_image": 0.3554773013050294
+  },
+  {
+    "folder": "offsite-135325",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3318656391158403,
+    "mismatch_count": 0,
+    "max_min_image": 0.3318656391158403
+  },
+  {
+    "folder": "offsite-135326",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3641750429989692,
+    "mismatch_count": 0,
+    "max_min_image": 0.3641750429989692
+  },
+  {
+    "folder": "offsite-135326",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3317449524875187,
+    "mismatch_count": 0,
+    "max_min_image": 0.3317449524875187
+  },
+  {
+    "folder": "offsite-135327",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.34129530223543014,
+    "mismatch_count": 0,
+    "max_min_image": 0.34129530223543014
+  },
+  {
+    "folder": "offsite-135327",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3476503182197419,
+    "mismatch_count": 0,
+    "max_min_image": 0.3476503182197419
+  },
+  {
+    "folder": "offsite-135328",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3204448895236425,
+    "mismatch_count": 0,
+    "max_min_image": 0.3204448895236425
+  },
+  {
+    "folder": "offsite-135328",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3519345176580533,
+    "mismatch_count": 0,
+    "max_min_image": 0.3519345176580533
+  },
+  {
+    "folder": "offsite-135329",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.33380496476942767,
+    "mismatch_count": 0,
+    "max_min_image": 0.33380496476942767
+  },
+  {
+    "folder": "offsite-135329",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.36661017861923995,
+    "mismatch_count": 0,
+    "max_min_image": 0.36661017861923995
+  },
+  {
+    "folder": "offsite-135330",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.29958548817301267,
+    "mismatch_count": 0,
+    "max_min_image": 0.29958548817301267
+  },
+  {
+    "folder": "offsite-135330",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.34744354539366995,
+    "mismatch_count": 0,
+    "max_min_image": 0.34744354539366995
+  },
+  {
+    "folder": "offsite-135331",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3202957405192137,
+    "mismatch_count": 0,
+    "max_min_image": 0.3202957405192137
+  },
+  {
+    "folder": "offsite-135331",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.34925933249801133,
+    "mismatch_count": 0,
+    "max_min_image": 0.34925933249801133
+  },
+  {
+    "folder": "offsite-135332",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3184367573744318,
+    "mismatch_count": 0,
+    "max_min_image": 0.3184367573744318
+  },
+  {
+    "folder": "offsite-135332",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.375973849329748,
+    "mismatch_count": 0,
+    "max_min_image": 0.375973849329748
+  },
+  {
+    "folder": "offsite-135333",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3338343830533752,
+    "mismatch_count": 0,
+    "max_min_image": 0.3338343830533752
+  },
+  {
+    "folder": "offsite-135333",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.34198663221204484,
+    "mismatch_count": 0,
+    "max_min_image": 0.34198663221204484
+  },
+  {
+    "folder": "offsite-135334",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3297243902578417,
+    "mismatch_count": 0,
+    "max_min_image": 0.3297243902578417
+  },
+  {
+    "folder": "offsite-135334",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3245562942859621,
+    "mismatch_count": 0,
+    "max_min_image": 0.3245562942859621
+  },
+  {
+    "folder": "lattice-135320",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.30583511567524724,
+    "mismatch_count": 0,
+    "max_min_image": 0.30583511567524724
+  },
+  {
+    "folder": "lattice-135320",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.35587088076768936,
+    "mismatch_count": 0,
+    "max_min_image": 0.35587088076768936
+  },
+  {
+    "folder": "lattice-135321",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3072584681478112,
+    "mismatch_count": 0,
+    "max_min_image": 0.3072584681478112
+  },
+  {
+    "folder": "lattice-135321",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3438195269043902,
+    "mismatch_count": 0,
+    "max_min_image": 0.3438195269043902
+  },
+  {
+    "folder": "lattice-135322",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.31470862821300827,
+    "mismatch_count": 0,
+    "max_min_image": 0.31470862821300827
+  },
+  {
+    "folder": "lattice-135322",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3323536595062748,
+    "mismatch_count": 0,
+    "max_min_image": 0.3323536595062748
+  },
+  {
+    "folder": "lattice-135323",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3201946710278847,
+    "mismatch_count": 0,
+    "max_min_image": 0.3201946710278847
+  },
+  {
+    "folder": "lattice-135323",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3202921471429443,
+    "mismatch_count": 0,
+    "max_min_image": 0.3202921471429443
+  },
+  {
+    "folder": "lattice-135324",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3264448622773415,
+    "mismatch_count": 0,
+    "max_min_image": 0.3264448622773415
+  },
+  {
+    "folder": "lattice-135324",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3739099708699172,
+    "mismatch_count": 0,
+    "max_min_image": 0.3739099708699172
+  },
+  {
+    "folder": "lattice-135325",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.33140759202949965,
+    "mismatch_count": 0,
+    "max_min_image": 0.33140759202949965
+  },
+  {
+    "folder": "lattice-135325",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3256474237296132,
+    "mismatch_count": 0,
+    "max_min_image": 0.3256474237296132
+  },
+  {
+    "folder": "lattice-135326",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3336037082987815,
+    "mismatch_count": 0,
+    "max_min_image": 0.3336037082987815
+  },
+  {
+    "folder": "lattice-135326",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.33545371980886074,
+    "mismatch_count": 0,
+    "max_min_image": 0.33545371980886074
+  },
+  {
+    "folder": "lattice-135327",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.34129530223543014,
+    "mismatch_count": 0,
+    "max_min_image": 0.34129530223543014
+  },
+  {
+    "folder": "lattice-135327",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3262725206271213,
+    "mismatch_count": 0,
+    "max_min_image": 0.3262725206271213
+  },
+  {
+    "folder": "lattice-135328",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3106880675969492,
+    "mismatch_count": 0,
+    "max_min_image": 0.3106880675969492
+  },
+  {
+    "folder": "lattice-135328",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3456867647719264,
+    "mismatch_count": 0,
+    "max_min_image": 0.3456867647719264
+  },
+  {
+    "folder": "lattice-135329",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.33380496476942945,
+    "mismatch_count": 0,
+    "max_min_image": 0.33380496476942945
+  },
+  {
+    "folder": "lattice-135329",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.36661017861923995,
+    "mismatch_count": 0,
+    "max_min_image": 0.36661017861923995
+  },
+  {
+    "folder": "lattice-135330",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3265001393957938,
+    "mismatch_count": 0,
+    "max_min_image": 0.3265001393957938
+  },
+  {
+    "folder": "lattice-135330",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.34744354539366995,
+    "mismatch_count": 0,
+    "max_min_image": 0.34744354539366995
+  },
+  {
+    "folder": "lattice-135331",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.30404314436175106,
+    "mismatch_count": 0,
+    "max_min_image": 0.30404314436175106
+  },
+  {
+    "folder": "lattice-135331",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3598114351713342,
+    "mismatch_count": 0,
+    "max_min_image": 0.3598114351713342
+  },
+  {
+    "folder": "lattice-135332",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.320002471157693,
+    "mismatch_count": 0,
+    "max_min_image": 0.320002471157693
+  },
+  {
+    "folder": "lattice-135332",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3205704889736509,
+    "mismatch_count": 0,
+    "max_min_image": 0.3205704889736509
+  },
+  {
+    "folder": "lattice-135333",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3294156573428175,
+    "mismatch_count": 0,
+    "max_min_image": 0.3294156573428175
+  },
+  {
+    "folder": "lattice-135333",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3173239309157534,
+    "mismatch_count": 0,
+    "max_min_image": 0.3173239309157534
+  },
+  {
+    "folder": "lattice-135334",
+    "stage": 0,
+    "frames": 2304,
+    "max_abs": 0.3300017829341977,
+    "mismatch_count": 0,
+    "max_min_image": 0.3300017829341977
+  },
+  {
+    "folder": "lattice-135334",
+    "stage": 1,
+    "frames": 2304,
+    "max_abs": 0.3245562942859621,
+    "mismatch_count": 0,
+    "max_min_image": 0.3245562942859621
+  }
+]
