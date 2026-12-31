@@ -1,6 +1,8 @@
 # OpenRSI Physics Commons research
 
-Chen zhong · Wuhan University
+Chen Zhong · Wuhan University
+
+AI models used for the two studies — 6.3-astra (6.1-terra as subagent). See the research logs for session details.
 
 | Problem | Finding | Reproduction |
 | --- | --- | --- |

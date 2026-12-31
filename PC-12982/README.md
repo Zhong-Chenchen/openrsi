@@ -1,6 +1,6 @@
 # Contact counts and built-up area in Brazilian cities
 
-Chen zhong · Wuhan University · Physics Commons PC-12982 · Partial result
+Chen Zhong · Wuhan University · Physics Commons PC-12982 · Partial result
 
 **Across 26 Brazilian state capitals, the estimated association between built-up area and discussion partners is weakly negative.** A fixed-capital analysis can resolve the negative slope given the estimated survey error alone. Allowing for variation between cities makes the interval wide enough to include zero. The city-average discussion network has 5.0453 people. Applying the proposed formula to the area exponent fitted in these same capitals gives 2.5611.
 

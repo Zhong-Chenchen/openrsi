@@ -1,6 +1,6 @@
 # How distance decay changed in London and New York
 
-Chen zhong · Wuhan University · Physics Commons PC-2185 · Partial result
+Chen Zhong · Wuhan University · Physics Commons PC-2185 · Partial result
 
 **Distance dependence changed in both cities. Its direction depended on the period and the flows counted.** London's 2011–2021 commute allocation became more distance-dependent on the common geography. New York job allocations moved in the other direction over 2002–2022. In the same two New York taxi quarters, including trips with different field coverage reversed the estimated change. The association between January taxi distance decay and household broadband subscriptions weakened sharply after removing a linear calendar trend.
 
