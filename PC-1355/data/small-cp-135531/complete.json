@@ -1,0 +1,109 @@
+{
+  "spec": {
+    "out": "data/small-cp-135531",
+    "seed": 135531,
+    "side": 32,
+    "protocol": "commensurate",
+    "initial": "fluid",
+    "fluid_gamma": 0.2,
+    "fluid_sweeps": 5000,
+    "cool": [
+      0.05,
+      0.02,
+      0.01
+    ],
+    "cool_sweeps": 2500,
+    "low": 0.0056,
+    "near": 0.0182,
+    "equil": 4000,
+    "blocks": 4,
+    "production": 4000,
+    "frames": 8,
+    "n": 1024,
+    "pins": 36,
+    "box": [
+      43.391517694165884,
+      37.57815663190962
+    ],
+    "density": 0.628,
+    "cutoff": 4.0,
+    "temperature_scale": 0.25182488253565133,
+    "created_utc": "2026-12-31T18:30:27+00:00",
+    "code_sha256": {
+      "mc.cpp": "4b38287cea3caccfefc186f2b667774da7efff1923e5537b367a52121d9d3abe",
+      "simulate.py": "6cbd074e7709bc8257297baeacbae0618706c839919ff1bb16dd8b5ae3103561"
+    }
+  },
+  "stages": [
+    {
+      "attempts": 3952000,
+      "accepted": 1321444,
+      "acceptance": 0.3343734817813765,
+      "energy_change": 1.4362171234187884,
+      "energy_residual": -1.709743457922741e-14,
+      "mean_accepted_jump2": 0.0024727242849179056,
+      "name": "low_warmup",
+      "gamma_inverse": 0.0056,
+      "temperature": 0.0014102193421996474,
+      "sweeps": 4000,
+      "frames": 4,
+      "width": 0.07457465595190384,
+      "seed": 4203388537883606010,
+      "elapsed_seconds": 9.701863182708621,
+      "sha256": "67ff7865f246391dc16a4c14bf3b840fe04b25954f82ccea5fd87f273d91bf8b"
+    },
+    {
+      "attempts": 3952000,
+      "accepted": 1324126,
+      "acceptance": 0.3350521255060729,
+      "energy_change": -0.02379309687446033,
+      "energy_residual": -9.555550795070644e-14,
+      "mean_accepted_jump2": 0.0024704849920295638,
+      "name": "low",
+      "gamma_inverse": 0.0056,
+      "temperature": 0.0014102193421996474,
+      "sweeps": 4000,
+      "frames": 8,
+      "width": 0.07457465595190384,
+      "seed": 5020518295332646297,
+      "elapsed_seconds": 9.990309784188867,
+      "sha256": "6ca40d1309f6a0a70dfaf26938a34e9abbf932df4696c2c4de34a60a0a445530"
+    },
+    {
+      "attempts": 3952000,
+      "accepted": 1335640,
+      "acceptance": 0.3379655870445344,
+      "energy_change": 3.3255304103748724,
+      "energy_residual": 6.572520305780927e-14,
+      "mean_accepted_jump2": 0.008077374918898959,
+      "name": "near_warmup",
+      "gamma_inverse": 0.0182,
+      "temperature": 0.004583212862148855,
+      "sweeps": 4000,
+      "frames": 4,
+      "width": 0.13444137294233754,
+      "seed": 4576769629680947565,
+      "elapsed_seconds": 9.757484009489417,
+      "sha256": "c1ebe56e3770d619bb1bf648906a89dcd16241bd473d3247eb624e06c22f4088"
+    },
+    {
+      "attempts": 3952000,
+      "accepted": 1337214,
+      "acceptance": 0.33836386639676114,
+      "energy_change": 0.13049756142118604,
+      "energy_residual": -6.189493362285248e-15,
+      "mean_accepted_jump2": 0.008091595729426198,
+      "name": "near",
+      "gamma_inverse": 0.0182,
+      "temperature": 0.004583212862148855,
+      "sweeps": 4000,
+      "frames": 8,
+      "width": 0.13444137294233754,
+      "seed": 2474412465856665959,
+      "elapsed_seconds": 9.791612815111876,
+      "sha256": "055c68aa12f63a37bb6e7bfaa45d428d1f336ab3a796cc3cccb33e3a622458fb"
+    }
+  ],
+  "ended_utc": "2026-12-31T18:31:07+00:00",
+  "wall_seconds": 39.24453490972519
+}

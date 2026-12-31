@@ -1,0 +1,20 @@
+d 3 moment system and length 5 imaginary part 1
+  length 1 real: 3
+  length 2 real: 9
+  length 3 real: 27
+  length 4 real: 81
+d 4 moment system and length 7 imaginary part 1
+  length 1 real: 3
+  length 2 real: 9
+  length 3 real: 27
+  length 4 real: 81
+  length 5 real: 243
+  length 6 real: 729
+d 5 moment system and length 9 imaginary part 1
+d 6 moment system and length 11 imaginary part 1
+d 7 moment system and length 13 imaginary part 1
+d 8 moment system and length 15 imaginary part 1
+d 9 moment system and length 17 imaginary part 1
+d 10 moment system and length 19 imaginary part 1
+d 11 moment system and length 21 imaginary part 1
+d 12 moment system and length 23 imaginary part 1

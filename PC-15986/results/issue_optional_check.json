@@ -1,0 +1,9 @@
+{
+  "optional_issue_check": "passed: 18 sections and four unchecked confirmations",
+  "road_routes": 6493,
+  "taxi_baseline_records": 2726359,
+  "gdp_metros": 381,
+  "holdout_metros": 91,
+  "text_files_scanned_for_absolute_home_paths": 66,
+  "result_consistency": "passed"
+}

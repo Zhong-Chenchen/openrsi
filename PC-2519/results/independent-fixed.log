@@ -1,0 +1,26 @@
+{
+  "fourier_convolution_max_errors": {
+    "adv": 6.114423648143877e-17,
+    "cubic": 2.7755575615628914e-17
+  },
+  "primitive_vs_rotational_rhs_max_error": 5.551115123125783e-17,
+  "instantaneous_identities": {
+    "advective_conservation": 2.9658883324101534e-18,
+    "cubic_spatial_fourth_moment": 6.938893903907228e-18,
+    "parseval": 0.0,
+    "divergence": 3.841833305134491e-17
+  },
+  "independent_DOP853_relative_errors_dt_0.04_0.02_0.01_0.005": [
+    0.006334781966361016,
+    0.0005124458229333823,
+    3.280827197254588e-05,
+    2.063262369351223e-06
+  ],
+  "observed_step_halving_ratios": [
+    12.361856966847663,
+    15.61940913444632,
+    15.901163351737079
+  ],
+  "reference_nfev": 578
+}
+PASS independent convolution, projected budgets, advection, and fourth-order time convergence

@@ -1,0 +1,2 @@
+PASS 40 raw paths and independent means/paired SE; max endpoint P error=4.89e-13; max endpoint S error=4.96e-09
+PASS independently rebuilt R/3 connected components at 10 endpoints

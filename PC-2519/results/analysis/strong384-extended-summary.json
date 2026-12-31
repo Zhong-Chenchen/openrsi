@@ -1,0 +1,136 @@
+{
+  "source": "results/strong384-extended.npz",
+  "params": {
+    "n": 384,
+    "length": 20.0,
+    "alpha": -6.0,
+    "beta": 0.5,
+    "lam": 3.5,
+    "g0": 0.045,
+    "g2": 9.112499999999999e-05,
+    "dt": 0.004,
+    "burn": 4.0,
+    "duration": 8.0,
+    "stride": 5,
+    "seed": 2519,
+    "workers": 1,
+    "restart": "results/strong384-fixed.npz",
+    "output": "results/strong384-extended.npz"
+  },
+  "samples": 401,
+  "sample_interval": 0.019999999999999574,
+  "time": {
+    "start": 16.0,
+    "end": 24.0
+  },
+  "energy": {
+    "mean": 4.9024682755159095,
+    "first_half": 4.857392182249101,
+    "second_half": 4.947320109612235,
+    "mean_mode_fraction": 0.008410001290247264,
+    "slope_k3_10": -1.7665000798262918
+  },
+  "budget": {
+    "adv_global_abs_max": 1.7763568394002505e-15,
+    "cubic_realspace_max_abs_error": 3.552713678800501e-14,
+    "parseval_max_abs_error": 2.6645352591003757e-15,
+    "total_energy_change": 0.06031787621637186,
+    "integrated_power_simpson": 0.15245060407948074,
+    "energy_balance_quadrature_error": -0.09213272786310889,
+    "mean_power": 0.018646512246232663,
+    "mean_abs_shell_power": 129.8756394042605
+  },
+  "flux": {
+    "slope_abs_k3_10": -0.1983604296868789,
+    "sign_consistent_k3_10": true,
+    "sign_k3_10": [
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0,
+      -1.0
+    ],
+    "tau_flux_slope_k3_10": -0.5681396501394131,
+    "tau_geometric_slope_k3_10": -0.808374980043427,
+    "tau_ik_slope_k3_10": -0.23349992017370755
+  },
+  "direct_correlation_times": [
+    {
+      "k": 3,
+      "velocity_eulerian_1e": 0.10135375929228155,
+      "advection_eulerian_1e": 0.05356503455665654,
+      "flux_fluctuation_1e": 0.04225812986900709,
+      "probe_modes": 64,
+      "flux_effective": 1.8106690644895422,
+      "paper_appendix_effective": 6.337341725713398,
+      "nonlinear_local": 0.09421871874622142,
+      "geometric": 0.05089541219423022,
+      "ik": 0.32288978832110476
+    },
+    {
+      "k": 5,
+      "velocity_eulerian_1e": 0.05277655780538266,
+      "advection_eulerian_1e": 0.02875363476978797,
+      "flux_fluctuation_1e": 0.029282077401934885,
+      "probe_modes": 64,
+      "flux_effective": 1.1266188740159895,
+      "paper_appendix_effective": 3.9431660590559634,
+      "nonlinear_local": 0.06770556331330979,
+      "geometric": 0.03341933794529947,
+      "ik": 0.2778928567059269
+    },
+    {
+      "k": 7,
+      "velocity_eulerian_1e": 0.03677186168661536,
+      "advection_eulerian_1e": 0.02078939703350565,
+      "flux_fluctuation_1e": 0.02803729258429122,
+      "probe_modes": 64,
+      "flux_effective": 0.9371829792599172,
+      "paper_appendix_effective": 3.28014042740971,
+      "nonlinear_local": 0.054229975952483515,
+      "geometric": 0.025277921000114435,
+      "ik": 0.24959479883988842
+    },
+    {
+      "k": 9,
+      "velocity_eulerian_1e": 0.027745421830810052,
+      "advection_eulerian_1e": 0.013404108114139258,
+      "flux_fluctuation_1e": 0.016173525761999413,
+      "probe_modes": 64,
+      "flux_effective": 0.9031940281075587,
+      "paper_appendix_effective": 3.161179098376455,
+      "nonlinear_local": 0.047148979908970844,
+      "geometric": 0.02078670066372971,
+      "ik": 0.24257485408872884
+    },
+    {
+      "k": 11,
+      "velocity_eulerian_1e": 0.020876801573256366,
+      "advection_eulerian_1e": 0.010086815367876138,
+      "flux_fluctuation_1e": 0.013985676356456941,
+      "probe_modes": 64,
+      "flux_effective": 0.9650775241126451,
+      "paper_appendix_effective": 3.377771334394258,
+      "nonlinear_local": 0.044525476686358034,
+      "geometric": 0.018271685550758095,
+      "ik": 0.26440429641371294
+    },
+    {
+      "k": 13,
+      "velocity_eulerian_1e": 0.015985793099145194,
+      "advection_eulerian_1e": 0.00849065091280913,
+      "flux_fluctuation_1e": 0.011158868727856397,
+      "probe_modes": 64,
+      "flux_effective": 1.5172199440343737,
+      "paper_appendix_effective": 5.310269804120308,
+      "nonlinear_local": 0.0420262589031457,
+      "geometric": 0.016328991237782,
+      "ik": 0.27838349504620485
+    }
+  ],
+  "definition_note": "Eulerian 1/e decorrelation of Fourier modes or instantaneous cumulative advective flux; not a proven cascade time.",
+  "re_act_2026": 10.716299999999997
+}

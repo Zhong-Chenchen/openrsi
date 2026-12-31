@@ -1,0 +1,12 @@
+PASS base_o02_s101 rows 61 final_time 7500
+PASS base_o02_s102 rows 61 final_time 7500
+PASS base_o3_s101 rows 61 final_time 7500
+PASS base_o3_s102 rows 61 final_time 7500
+PASS alt_o3_s201 rows 61 final_time 7500
+PASS alt_o3_s202 rows 61 final_time 7500
+PASS large_o3_s301 rows 41 final_time 2000
+PASS alt_o02_s301 rows 51 final_time 5000
+PASS alt_o3_dt025_s401 rows 41 final_time 2000
+PASS alt_o3_dense_s402 rows 41 final_time 4000
+PASS diagnostic_o02_s103 rows 11 final_time 500
+PASS all 11 many-particle trajectory lengths and checkpoint dimensions

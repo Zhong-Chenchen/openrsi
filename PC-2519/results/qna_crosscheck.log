@@ -1,0 +1,24 @@
+{
+  "archived_d_target_shell": 15,
+  "energy": 4.8993168232313,
+  "shell_ratio": 0.717540704631711,
+  "actual_flux": 0.14542474415783452,
+  "measured_budget_flux": 0.14643473283135222,
+  "qna_budget_flux": 9.173753112248628,
+  "direct_flux_change": 0.0642674408556654,
+  "boundary_matched_qna_flux_change": 1.705390126721099,
+  "qna_over_direct_flux_change": 26.535833759914883,
+  "independent_N384_shell3": {
+    "cubic_over_qna": 0.6713094792969421,
+    "positive_low_flux_without_lambda": 0.1447018549235378,
+    "measured_budget_flux": 0.1374268030227486,
+    "qna_budget_flux": 8.403380477281354
+  },
+  "independent_N384_increment_shells_3_to_7": {
+    "direct": 0.03571407584242761,
+    "measured_budget": 0.0408344007578308,
+    "qna_budget": 1.4569723149926332,
+    "qna_over_direct": 40.79546455075226
+  }
+}
+PASS scalar-loop archived-data check and separate DNS closure comparison

@@ -1,0 +1,86 @@
+PASS temporary source-only tree excludes issue.md and trace/
+RUN download_data.py --verify-only
+PASS existing data/c01.dat: 3c61059f55927a6c20034d0e22956abbd92c798627836d150fda01ae2de2f94e
+PASS existing data/c04.txt: 5565b484f859a7d1269e354f85c7f5625c946321e5965fdad05e62db253baf60
+RUN verify_download.py
+test_appended_download_uses_verified_prefix (__main__.DownloadCheck) ... ok
+test_different_existing_file_is_not_overwritten (__main__.DownloadCheck) ... ok
+test_exact_download (__main__.DownloadCheck) ... ok
+test_matching_existing_file_needs_no_network (__main__.DownloadCheck) ... ok
+test_revised_or_short_source_does_not_install (__main__.DownloadCheck) ... ok
+test_verify_only_missing_needs_no_network (__main__.DownloadCheck) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.007s
+
+OK
+RUN verify.py
+PASS SHA256 data/c01.dat 3c61059f55927a6c20034d0e22956abbd92c798627836d150fda01ae2de2f94e
+PASS SHA256 data/c04.txt 5565b484f859a7d1269e354f85c7f5625c946321e5965fdad05e62db253baf60
+PASS independent weighted least squares at 1926.6 error=1.9e-11
+PASS independent weighted least squares at 1988.0 error=8.64e-14
+PASS independent weighted least squares at 2017.75 error=4.43e-14
+PASS synthetic CW, annual and drift separation error=1.04e-10
+PASS annual modulation sideband identity error=3.64e-11
+PASS Lyapunov variance Q=50 error=2.78e-17
+PASS Lyapunov cross covariance Q=50 error=0
+PASS Lyapunov variance Q=127 error=2.81e-16
+PASS Lyapunov cross covariance Q=127 error=0
+PASS Lyapunov variance Q=179 error=5.33e-16
+PASS Lyapunov cross covariance Q=179 error=0
+PASS observed minima satisfy global and event-window predicates (True, True, True, 1)
+PASS Monte Carlo count consistency Q50_forcing1y
+PASS Monte Carlo count consistency Q127_forcing1y
+PASS Monte Carlo count consistency Q179_forcing1y
+PASS Monte Carlo count consistency Q127_forcing0.25y
+PASS Monte Carlo count consistency Q127_forcing3y
+PASS random seed reproduces all simulated summary values
+PASS numerical audit completed; this problem has no official checker
+RUN verify_adversarial.py
+PASS independent direct weighted least squares center=1926.6 error=1.9e-11
+PASS independent direct weighted least squares center=2006 error=2.06e-13
+PASS independent direct weighted least squares center=2017.75 error=4.43e-14
+PASS independent direct weighted least squares center=2021.5 error=5.88e-14
+PASS training raw support ends by 2010 and target raw support starts at or after 2010
+PASS direct double-sum covariance versus convolution, max error=1.04e-17
+PASS separately implemented original filtered variance=0.0200815457819
+Independent dense-Gaussian sampler seed=8359269, samples=20000, target samples=131
+Conditional covariance minimum eigenvalue=-1.0217e-10
+PASS 0.1 RMS: independent=760/20000=0.038000, path_sampler=184/5000=0.036800, combined_se=0.002986
+PASS 0.2 RMS: independent=1816/20000=0.090800, path_sampler=460/5000=0.092000, combined_se=0.004565
+PASS 0.3 RMS: independent=3231/20000=0.161550, path_sampler=817/5000=0.163400, combined_se=0.005841
+PASS observed depth (post hoc): independent=606/20000=0.030300, path_sampler=155/5000=0.031000, combined_se=0.002734
+PASS independent numerical cross-check completed; there is no official checker
+RUN verify_history.py
+Independent dense three-history sampler seed=3231269, samples=20000, target samples=131
+Conditioning covariance condition number=103.97241; minimum eigenvalue=-1.05408e-10
+PASS 0.1 RMS: independent=808/20000=0.040400, path_sampler=200/5000=0.040000, combined_se=0.003101
+PASS 0.2 RMS: independent=1958/20000=0.097900, path_sampler=472/5000=0.094400, combined_se=0.004638
+PASS 0.3 RMS: independent=3461/20000=0.173050, path_sampler=813/5000=0.162600, combined_se=0.005864
+PASS observed depth (post hoc): independent=662/20000=0.033100, path_sampler=164/5000=0.032800, combined_se=0.002819
+PASS independent three-history numerical check; there is no official checker
+RUN verify_rolling.py
+PASS Q50_1940: train through 1940, target minimum 1945.00, independent direct-fit error=1.4e-12
+PASS Q50_1950: train through 1950, target minimum 1961.50, independent direct-fit error=6.19e-13
+PASS Q50_1960: train through 1960, target minimum 1969.00, independent direct-fit error=2.96e-13
+PASS Q50_1970: train through 1970, target minimum 1975.00, independent direct-fit error=4.07e-13
+PASS Q50_1980: train through 1980, target minimum 1988.15, independent direct-fit error=8.43e-11
+PASS Q50_1990: train through 1990, target minimum 2001.50, independent direct-fit error=6.7e-14
+PASS Q50_2000: train through 2000, target minimum 2011.50, independent direct-fit error=6.28e-14
+PASS Q50_2010: train through 2010, target minimum 2017.75, independent direct-fit error=4.43e-14
+PASS Q127_1940: train through 1940, target minimum 1945.00, independent direct-fit error=1.4e-12
+PASS Q127_1950: train through 1950, target minimum 1961.50, independent direct-fit error=6.19e-13
+PASS Q127_1960: train through 1960, target minimum 1969.00, independent direct-fit error=2.96e-13
+PASS Q127_1970: train through 1970, target minimum 1975.00, independent direct-fit error=4.07e-13
+PASS Q127_1980: train through 1980, target minimum 1988.15, independent direct-fit error=8.43e-11
+PASS Q127_1990: train through 1990, target minimum 2001.50, independent direct-fit error=6.7e-14
+PASS Q127_2000: train through 2000, target minimum 2011.50, independent direct-fit error=6.28e-14
+PASS Q127_2010: train through 2010, target minimum 2017.75, independent direct-fit error=4.43e-14
+PASS Q50 2010 independent seeds: rolling=283/5000, original=299/5000, combined_se=0.004682
+PASS Q127 2010 independent seeds: rolling=198/5000, original=184/5000, combined_se=0.003833
+PASS rolling checks; retrospective, not an official checker
+RUN replay.py
+PASS isolated replay byte-identical results/summary.json c6c961841728806423b77a33e032a18d7fe81132f3ee661c764538348500ab73
+PASS isolated replay byte-identical results/envelope.csv 728fb5ff60b6c3aee54f8682dea83c6f96dbd2feae9aec0e5fd82a5e40c754de
+PASS isolated replay full analysis and numerical audit output byte-identical
+PASS source-only replay with no issue.md or trace/ completed

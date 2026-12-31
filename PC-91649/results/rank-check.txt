@@ -1,0 +1,3 @@
+PASS 32 exact core configurations, 1136 matrix-unit reconstructions
+PASS 3+1 persistent scalar collision, J squared and all nine matrix units
+PASS degenerate projector chains d=3,...,10

@@ -1,0 +1,12 @@
+tail 100 points {'0600': 0.011299940541698441, '1500': -0.02123473894912084, '1550': 0.13475594059667434, 'mean': 0.04160704739641732}
+block 5 mean percentile CI [-0.024028780544777036, 0.11168326607846357]
+block 10 mean percentile CI [-0.014698100746940975, 0.10083534115953766]
+block 20 mean percentile CI [-0.0026559087434650267, 0.0874247263317662]
+block 25 mean percentile CI [0.0005810278262763824, 0.08278069031165448]
+block 50 mean percentile CI [0.008913752717509285, 0.0739971135633147]
+tail 300 points {'0600': 0.08646651945408905, '1500': 0.12282816745832413, '1550': 0.0410755468495398, 'mean': 0.08345674458731767}
+block 20 mean percentile CI [0.03647792345824125, 0.13404333345199498]
+fixed branch 0600 final100 1001 1100 {'tangent': 0, 'variance': 0, 'lag1': 11, 'weak_level': 0}
+fixed branch 1500 final100 1901 2000 {'tangent': 0, 'variance': 0, 'lag1': 0, 'weak_level': 100}
+fixed branch 1550 final100 1951 2050 {'tangent': 0, 'variance': 0, 'lag1': 0, 'weak_level': 100}
+PASS independent scalar contrast, independent indexed bootstrap, annual-average quadrature and every last-100 alarm date

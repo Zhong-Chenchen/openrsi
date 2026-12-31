@@ -1,0 +1,18 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-7794",
+  "models": [
+    "6.3-astra (6.1-terra as subagent)"
+  ],
+  "harness": "Codex",
+  "kind": "session",
+  "complete": false,
+  "started": "2026-12-31T19:27:07Z",
+  "ended": "2026-12-31T19:56:11Z",
+  "events": 37,
+  "events_with_time": 37,
+  "unreadable_lines": 0,
+  "omitted": [
+    "Selected time-stamped development events from Codex. Research searches, original edits, experiments and tool outputs are included where available. Private dialogue and reasoning, unrelated or mixed-task calls, orchestration, account data, sensitive and third-party content, some long outputs and later packaging events are excluded. Paths and call identifiers have been redacted. Earlier drafts and failed attempts may differ from the reviewed solution. See log.md for the command history. The source sessions and broader tool-event exports are retained locally."
+  ]
+}

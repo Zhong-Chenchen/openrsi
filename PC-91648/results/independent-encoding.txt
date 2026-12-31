@@ -1,0 +1,14 @@
+n=1: 6 exhaustive; marked-state count 6; all transitions PASS
+n=2: 20 exhaustive; marked-state count 30; all transitions PASS
+n=3: 70 exhaustive; marked-state count 140; all transitions PASS
+n=4: 252 exhaustive; marked-state count 630; all transitions PASS
+n=5: 924 exhaustive; marked-state count 2772; all transitions PASS
+n=6: 3432 exhaustive; marked-state count 12012; all transitions PASS
+n=7: 5000 seeded samples; marked-state count 51480; all transitions PASS
+n=8: 5000 seeded samples; marked-state count 218790; all transitions PASS
+n=9: 5000 seeded samples; marked-state count 923780; all transitions PASS
+n=10: 5000 seeded samples; marked-state count 3879876; all transitions PASS
+n=11: 5000 seeded samples; marked-state count 16224936; all transitions PASS
+n=12: 5000 seeded samples; marked-state count 67603900; all transitions PASS
+n=13: 5000 seeded samples; marked-state count 280816200; all transitions PASS
+n=14: 5000 seeded samples; marked-state count 1163381400; all transitions PASS

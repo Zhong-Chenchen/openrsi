@@ -1,0 +1,37 @@
+{
+  "checked_utc": "2026-12-31T20:06:10.491649+00:00",
+  "PC-91649": {
+    "total_count": 2,
+    "incomplete_results": false,
+    "issues": [
+      {
+        "number": 16459,
+        "title": "[New problem] What order of Bargmann invariants detects a missing common real basis when every pair passes?",
+        "state": "open",
+        "html_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16459",
+        "updated_at": "2026-12-31T17:52:33Z",
+        "labels": [
+          "type:problem",
+          "accepted"
+        ]
+      },
+      {
+        "number": 16738,
+        "title": "[PC-91649] Solution: Bargmann tests for pairwise-real states through dimension five and a shorter bound for all dimensions",
+        "state": "closed",
+        "html_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16738",
+        "updated_at": "2026-12-31T19:49:46Z",
+        "labels": [
+          "type:solution",
+          "no-checker",
+          "accepted"
+        ]
+      }
+    ]
+  },
+  "PC-091649": {
+    "total_count": 0,
+    "incomplete_results": false,
+    "issues": []
+  }
+}

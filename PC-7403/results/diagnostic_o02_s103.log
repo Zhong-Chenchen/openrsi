@@ -1,0 +1,4 @@
+N=2000 L=10 steps=10000 dt=0.05 omega=0.2 seed=103
+real 17.33
+user 17.32
+sys 0.00

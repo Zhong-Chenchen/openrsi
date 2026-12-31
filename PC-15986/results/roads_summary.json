@@ -1,0 +1,150 @@
+{
+  "sampling_seed": 1598610,
+  "bootstrap_seed": 1598611,
+  "bootstrap_replicates": 2000,
+  "study_window": [
+    -74.03,
+    40.7,
+    -73.93,
+    40.82
+  ],
+  "origin_split_salt": "PC15986-road-origin-20261231:",
+  "graph": {
+    "source_features": 8333,
+    "window_lonlat": [
+      -74.03,
+      40.7,
+      -73.93,
+      40.82
+    ],
+    "local_nodes_before_lcc": 3802,
+    "local_edges_before_lcc": 6321,
+    "local_component_count": 13,
+    "local_largest_component_nodes": 3749,
+    "local_largest_component_edges": 6275,
+    "broader_component_nodes": 3880,
+    "broader_component_edges": 6788,
+    "clipped_feature_parts": {
+      "A41": 6334,
+      "vehicle": 6806
+    }
+  },
+  "groups": {
+    "development": {
+      "origins": 288,
+      "routes": 4668,
+      "windows": {
+        "500_to_8000_m": {
+          "routes": 4668,
+          "origin_clusters": 288,
+          "length_vs_chord_log_slope": 0.9405916930195918,
+          "origin_cluster_bootstrap_95": [
+            0.9341471532054814,
+            0.9468862653019829
+          ],
+          "broader_graph_log_slope": 0.9388830759575241,
+          "broader_minus_local_paired_95": [
+            -0.004690756521763445,
+            0.0014767658850554767
+          ]
+        },
+        "2000_to_8000_m": {
+          "routes": 3667,
+          "origin_clusters": 288,
+          "length_vs_chord_log_slope": 0.9201373633477953,
+          "origin_cluster_bootstrap_95": [
+            0.910622972431735,
+            0.9284470335290548
+          ],
+          "broader_graph_log_slope": 0.916889321760792,
+          "broader_minus_local_paired_95": [
+            -0.006634090498407144,
+            0.00037691588461044877
+          ]
+        }
+      },
+      "box_proxy": {
+        "origin_clusters": 288,
+        "routes": 2584,
+        "mean_equal_origin_h": 0.9888989215933175,
+        "origin_cluster_bootstrap_95": [
+          0.9869123743462749,
+          0.9908339463902027
+        ],
+        "mean_short_scale_h": 0.9996831299912898,
+        "mean_long_scale_h": 0.9798680567099716,
+        "short_minus_long_paired_95": [
+          0.01764357817150549,
+          0.021938691133114332
+        ],
+        "mean_phase0_h": 0.9878252479744462,
+        "mean_phasehalf_h": 0.9884330052246992,
+        "phase0_minus_half_paired_95": [
+          -0.004649270633203334,
+          0.0034365464694420277
+        ]
+      },
+      "mean_local_path_km": 4.4502404793450925,
+      "median_local_path_km": 4.20923264442542,
+      "mean_broader_over_local_length": 0.9809252287208959
+    },
+    "holdout": {
+      "origins": 112,
+      "routes": 1825,
+      "windows": {
+        "500_to_8000_m": {
+          "routes": 1825,
+          "origin_clusters": 112,
+          "length_vs_chord_log_slope": 0.938988188748075,
+          "origin_cluster_bootstrap_95": [
+            0.9286835731151164,
+            0.9487272274521245
+          ],
+          "broader_graph_log_slope": 0.9324190731616429,
+          "broader_minus_local_paired_95": [
+            -0.009763447704958845,
+            -0.0030904215716854857
+          ]
+        },
+        "2000_to_8000_m": {
+          "routes": 1411,
+          "origin_clusters": 112,
+          "length_vs_chord_log_slope": 0.9162009990604331,
+          "origin_cluster_bootstrap_95": [
+            0.9013529798233098,
+            0.931167896767365
+          ],
+          "broader_graph_log_slope": 0.9081146678277586,
+          "broader_minus_local_paired_95": [
+            -0.013927618812511405,
+            -0.0020315183565047614
+          ]
+        }
+      },
+      "box_proxy": {
+        "origin_clusters": 112,
+        "routes": 988,
+        "mean_equal_origin_h": 0.9837306048182206,
+        "origin_cluster_bootstrap_95": [
+          0.9809035600405136,
+          0.9865652352833177
+        ],
+        "mean_short_scale_h": 0.9960360701693943,
+        "mean_long_scale_h": 0.9735832659894604,
+        "short_minus_long_paired_95": [
+          0.019242902775106815,
+          0.025529771549289215
+        ],
+        "mean_phase0_h": 0.9849601120469622,
+        "mean_phasehalf_h": 0.9812093538917497,
+        "phase0_minus_half_paired_95": [
+          -0.0032980667022810576,
+          0.01071969638547797
+        ]
+      },
+      "mean_local_path_km": 4.397263812522861,
+      "median_local_path_km": 4.1076725367391465,
+      "mean_broader_over_local_length": 0.9815120486504466
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "perturbed_crystal": {
+    "n": 256,
+    "defects": 0,
+    "defect_density": 0.0,
+    "defect5": 0,
+    "defect7": 0,
+    "dislocation_pairs": 0,
+    "largest_defect_cluster": 0,
+    "cluster_ge6_defects": 0,
+    "array_pairs": 0,
+    "gb_pairs": 0,
+    "array_fraction": 0.0,
+    "gb_fraction": 0.0,
+    "cluster_ge6_fraction": 0.0,
+    "psi6": 0.9999999980705254,
+    "psiT": 0.9999999986423483,
+    "largest_array": 0
+  },
+  "synthetic_arrays": "same-sign string detected, zero-jump and alternating chains rejected, periodic translation invariant",
+  "independent_full_tiling": [
+    {
+      "run": "probe-cp",
+      "stage": "low",
+      "n": 4356,
+      "bonds": 26136,
+      "defects": 0,
+      "translation_invariant": true
+    },
+    {
+      "run": "probe-cp",
+      "stage": "near",
+      "n": 4356,
+      "bonds": 26136,
+      "defects": 8,
+      "translation_invariant": true
+    },
+    {
+      "run": "probe-rp",
+      "stage": "low",
+      "n": 4356,
+      "bonds": 26136,
+      "defects": 676,
+      "translation_invariant": true
+    },
+    {
+      "run": "probe-rp",
+      "stage": "near",
+      "n": 4356,
+      "bonds": 26136,
+      "defects": 691,
+      "translation_invariant": true
+    }
+  ],
+  "independent_energy": {
+    "n": 256,
+    "difference": 3.552713678800501e-15
+  }
+}
+All independent checks passed

@@ -1,0 +1,7 @@
+{
+  "frames": 72,
+  "independent_full_tile": true,
+  "independent_all_pairs_annuli": true,
+  "max_abs_order_difference": 1.1102230246251565e-16,
+  "result": "passed"
+}

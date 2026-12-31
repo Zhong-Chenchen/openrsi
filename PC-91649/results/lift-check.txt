@@ -1,0 +1,14 @@
+d 6 L 12 Im trace -0.000125664206466 gap 0.0888386 relative error 1.5115e-160
+  exhaustive reduced binary check 62
+d 8 L 18 Im trace 1.17512808622e-9 gap 0.0004664728 relative error 7.2011e-157
+  exhaustive reduced binary check 510
+d 10 L 24 Im trace 1.55721659435e-13 gap 4.653982e-6 relative error 2.7634e-154
+  exhaustive reduced binary check 4094
+d 12 L 30 Im trace 2.8020774049e-17 gap 4.851561e-8 relative error 7.2719e-152
+d 14 L 36 Im trace 6.42756209239e-21 gap 5.275089e-10 relative error 2.8407e-152
+d 16 L 42 Im trace 1.75932416505e-24 gap 5.92053e-12 relative error 1.6565e-148
+d 18 L 48 Im trace 5.49483336837e-28 gap 6.807619e-14 relative error 3.5354e-146
+d 20 L 54 Im trace 1.90038812308e-31 gap 7.978444e-16 relative error 2.1567e-143
+d 22 L 60 Im trace 7.12789545535e-35 gap 9.497354e-18 relative error 3.5458e-142
+d 24 L 66 Im trace 2.85623740968e-38 gap 1.145419e-19 relative error 4.2105e-141
+PASS analytic witness illustration

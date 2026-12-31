@@ -1,0 +1,50 @@
+Physics Commons PC-7403 has no official checking program. The following are local checks, not an expert verdict. The analytic derivation requires mathematical review.
+
+Command: python code/verify.py
+RUN <ROOT>/rvm_verify --n 250 --steps 1 --sample 1 --seed 327 --verify 1 --initial random --output <TMP>/random.csv
+direct_cell_max_error=4.4408920985006262e-15 sum_torque=7.9936057773011271e-15
+N=250 L=3.5355339059327378 steps=1 dt=0.050000000000000003 omega=3 seed=327
+RUN <ROOT>/rvm_verify --n 250 --steps 1 --sample 1 --seed 419 --verify 1 --initial dense --output <TMP>/dense.csv
+direct_cell_max_error=1.2789769243681803e-13 sum_torque=4.2632564145606011e-14
+N=250 L=3.5355339059327378 steps=1 dt=0.050000000000000003 omega=3 seed=419
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 11 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_11.final --output <TMP>/free_11.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=11
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 12 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_12.final --output <TMP>/free_12.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=12
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 13 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_13.final --output <TMP>/free_13.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=13
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 14 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_14.final --output <TMP>/free_14.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=14
+FREE cos measured=-0.36211559 expected=-0.36419789 standard_error=0.00432338 z=0.482
+FREE sin measured=0.06257011 expected=0.05191515 standard_error=0.00495565 z=2.150
+PASS independent direct-pair and noninteracting angular-diffusion checks
+
+Command: python code/two_particle.py
+exact I1(1.4)/I0(1.4) = 0.5704227994
+dt=0.05 replica_mean=0.54254615 se=0.00460307 bias=-0.02787665 replicas=12
+dt=0.025 replica_mean=0.55090875 se=0.00404888 bias=-0.01951405 replicas=12
+dt=0.0125 replica_mean=0.55838239 se=0.00539390 bias=-0.01204040 replicas=12
+linear h->0 intercept=0.56256370 se=0.00835256 z=-0.941
+PASS two-particle stationary-marginal check
+
+Command: python code/cluster_histograms.py
+PASS independent 1/3-link cluster sizes for 23 checkpoints; 19 match C++ sample output
+
+Command: python code/restart_experiment.py
+dt=.05 t=12.5..25 P=0.69304630 se=0.01288560 n=4 replica_means=0.71079948,0.69125045,0.71287722,0.65725806
+dt=.01 t=12.5..25 P=0.98802379 se=0.00007617 n=4 replica_means=0.98816579,0.98797954,0.98812108,0.98782877
+dt=.005 t=12.5..25 P=0.99070775 se=0.00003127 n=4 replica_means=0.99063646,0.99070824,0.99069761,0.99078868
+
+Command: python code/reproduce_runs.py --audit
+PASS base_o02_s101 rows 61 final_time 7500
+PASS base_o02_s102 rows 61 final_time 7500
+PASS base_o3_s101 rows 61 final_time 7500
+PASS base_o3_s102 rows 61 final_time 7500
+PASS alt_o3_s201 rows 61 final_time 7500
+PASS alt_o3_s202 rows 61 final_time 7500
+PASS large_o3_s301 rows 41 final_time 2000
+PASS alt_o02_s301 rows 51 final_time 5000
+PASS alt_o3_dt025_s401 rows 41 final_time 2000
+PASS alt_o3_dense_s402 rows 41 final_time 4000
+PASS diagnostic_o02_s103 rows 11 final_time 500
+PASS all 11 many-particle trajectory lengths and checkpoint dimensions

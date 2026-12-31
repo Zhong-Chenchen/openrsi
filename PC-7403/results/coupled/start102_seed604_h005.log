@@ -1,0 +1,2 @@
+./rvm_latest --n 2000 --steps 5000 --sample 250 --seed 604 --g .14 --omega .2 --dt 0.005 --noise-base-dt 0.0025 --load data/base_o02_s102.final --output data/coupled/start102_seed604_h005.csv --save data/coupled/start102_seed604_h005.final
+N=2000 L=10 steps=5000 dt=0.005 omega=0.2 seed=604

@@ -1,0 +1,298 @@
+{
+  "scope": "conditional scaling comparison, 2013 MSA GDP",
+  "observations": 381,
+  "seed": 1598605,
+  "bootstrap_replicates": 2000,
+  "split_salt": "PC15986-gdp-state-20261231:",
+  "bound": [
+    1.1666666666666667,
+    1.25
+  ],
+  "groups": {
+    "development": {
+      "metros": 290,
+      "states": 40,
+      "spatial_500km_blocks": 40,
+      "models": {
+        "log_ols": {
+          "intercept_at_1m_population": 10.820528202178822,
+          "slope": 1.113487986062156,
+          "clusters": 40,
+          "cluster_se_cr1": 0.012709389760608134,
+          "cluster_t_95": [
+            1.0877808187941658,
+            1.1391951533301463
+          ],
+          "one_sided_cluster_t_p_below_7_over_6": 7.86304237171607e-05,
+          "one_sided_cluster_t_p_above_5_over_4": 0.9999999999998375
+        },
+        "gamma_qmle": {
+          "intercept_at_1m_population": 10.849423365607787,
+          "slope": 1.1086068447361825,
+          "clusters": 40,
+          "cluster_se_cr1": 0.01417074569485474,
+          "cluster_t_95": [
+            1.0799438060890498,
+            1.1372698833833152
+          ],
+          "one_sided_cluster_t_p_below_7_over_6": 0.00010229225497593911,
+          "one_sided_cluster_t_p_above_5_over_4": 0.9999999999986375
+        },
+        "poisson_qmle": {
+          "intercept_at_1m_population": 10.863409527300636,
+          "slope": 1.1191251000192266,
+          "clusters": 40,
+          "cluster_se_cr1": 0.010324838911560054,
+          "cluster_t_95": [
+            1.0982411421019718,
+            1.1400090579364814
+          ],
+          "one_sided_cluster_t_p_below_7_over_6": 2.1616507880804457e-05,
+          "one_sided_cluster_t_p_above_5_over_4": 0.999999999999999
+        }
+      },
+      "bootstrap_by_state": {
+        "log_ols": {
+          "percentile_95": [
+            1.0893620342138126,
+            1.1403264287893724
+          ],
+          "one_sided_upper_95": 1.1364804077742197,
+          "replicates": 2000
+        },
+        "gamma_qmle": {
+          "percentile_95": [
+            1.0814509764617424,
+            1.137906105868764
+          ],
+          "one_sided_upper_95": 1.1330441287829087,
+          "replicates": 2000
+        },
+        "poisson_qmle": {
+          "percentile_95": [
+            1.0992811556338271,
+            1.1511352626895885
+          ],
+          "one_sided_upper_95": 1.1443241606859944,
+          "replicates": 2000
+        }
+      },
+      "bootstrap_by_500km_block": {
+        "log_ols": {
+          "percentile_95": [
+            1.084776165501699,
+            1.1374159171108456
+          ],
+          "one_sided_upper_95": 1.1338914896051555,
+          "replicates": 2000
+        },
+        "gamma_qmle": {
+          "percentile_95": [
+            1.0763251781660383,
+            1.1343368214497673
+          ],
+          "one_sided_upper_95": 1.1308041015006776,
+          "replicates": 2000
+        },
+        "poisson_qmle": {
+          "percentile_95": [
+            1.0921997410735662,
+            1.1748817907180957
+          ],
+          "one_sided_upper_95": 1.1588975464151798,
+          "replicates": 2000
+        }
+      }
+    },
+    "holdout": {
+      "metros": 91,
+      "states": 11,
+      "spatial_500km_blocks": 18,
+      "models": {
+        "log_ols": {
+          "intercept_at_1m_population": 10.704707732824447,
+          "slope": 1.1057271678723823,
+          "clusters": 11,
+          "cluster_se_cr1": 0.01992352417132878,
+          "cluster_t_95": [
+            1.0613347895981822,
+            1.1501195461465825
+          ],
+          "one_sided_cluster_t_p_below_7_over_6": 0.006035910745336969,
+          "one_sided_cluster_t_p_above_5_over_4": 0.9999860658549088
+        },
+        "gamma_qmle": {
+          "intercept_at_1m_population": 10.735465472364247,
+          "slope": 1.1000953055709333,
+          "clusters": 11,
+          "cluster_se_cr1": 0.02246776459595032,
+          "cluster_t_95": [
+            1.0500340063578941,
+            1.1501566047839724
+          ],
+          "one_sided_cluster_t_p_below_7_over_6": 0.007107831790731375,
+          "one_sided_cluster_t_p_above_5_over_4": 0.9999722257126962
+        },
+        "poisson_qmle": {
+          "intercept_at_1m_population": 10.736168365465739,
+          "slope": 1.0895191903738006,
+          "clusters": 11,
+          "cluster_se_cr1": 0.014513651175658173,
+          "cluster_t_95": [
+            1.05718076030545,
+            1.1218576204421513
+          ],
+          "one_sided_cluster_t_p_below_7_over_6": 0.0001699600508815649,
+          "one_sided_cluster_t_p_above_5_over_4": 0.9999996859192508
+        }
+      },
+      "bootstrap_by_state": {
+        "log_ols": {
+          "percentile_95": [
+            1.0749493777759584,
+            1.156436010874169
+          ],
+          "one_sided_upper_95": 1.1486281069684676,
+          "replicates": 2000
+        },
+        "gamma_qmle": {
+          "percentile_95": [
+            1.066406795541756,
+            1.1550340770794933
+          ],
+          "one_sided_upper_95": 1.1468763553082826,
+          "replicates": 2000
+        },
+        "poisson_qmle": {
+          "percentile_95": [
+            1.062565431817587,
+            1.1357188752418763
+          ],
+          "one_sided_upper_95": 1.1227566276794023,
+          "replicates": 2000
+        }
+      },
+      "bootstrap_by_500km_block": {
+        "log_ols": {
+          "percentile_95": [
+            1.0677644835756868,
+            1.1466278524226223
+          ],
+          "one_sided_upper_95": 1.1422026993314902,
+          "replicates": 2000
+        },
+        "gamma_qmle": {
+          "percentile_95": [
+            1.0593331307710838,
+            1.1445273377965106
+          ],
+          "one_sided_upper_95": 1.1390691136128488,
+          "replicates": 2000
+        },
+        "poisson_qmle": {
+          "percentile_95": [
+            1.065212727578273,
+            1.1454338054646198
+          ],
+          "one_sided_upper_95": 1.124501480267374,
+          "replicates": 2000
+        }
+      }
+    },
+    "all": {
+      "metros": 381,
+      "states": 51,
+      "spatial_500km_blocks": 43,
+      "models": {
+        "log_ols": {
+          "intercept_at_1m_population": 10.79423123719988,
+          "slope": 1.1127588806209103,
+          "clusters": 51,
+          "cluster_se_cr1": 0.010611463703024546,
+          "cluster_t_95": [
+            1.091445128507474,
+            1.1340726327343467
+          ],
+          "one_sided_cluster_t_p_below_7_over_6": 2.8163459847412233e-06,
+          "one_sided_cluster_t_p_above_5_over_4": 1.0
+        },
+        "gamma_qmle": {
+          "intercept_at_1m_population": 10.824700796342483,
+          "slope": 1.1078313600646383,
+          "clusters": 51,
+          "cluster_se_cr1": 0.01219225908073374,
+          "cluster_t_95": [
+            1.0833424869909374,
+            1.1323202331383393
+          ],
+          "one_sided_cluster_t_p_below_7_over_6": 6.767157862438342e-06,
+          "one_sided_cluster_t_p_above_5_over_4": 0.9999999999999997
+        },
+        "poisson_qmle": {
+          "intercept_at_1m_population": 10.836820362572393,
+          "slope": 1.1210314428721977,
+          "clusters": 51,
+          "cluster_se_cr1": 0.009249770899171792,
+          "cluster_t_95": [
+            1.1024527312478218,
+            1.1396101544965735
+          ],
+          "one_sided_cluster_t_p_below_7_over_6": 4.671620152113232e-06,
+          "one_sided_cluster_t_p_above_5_over_4": 1.0
+        }
+      },
+      "bootstrap_by_state": {
+        "log_ols": {
+          "percentile_95": [
+            1.0929811689865432,
+            1.1342298764970913
+          ],
+          "one_sided_upper_95": 1.130483164457311,
+          "replicates": 2000
+        },
+        "gamma_qmle": {
+          "percentile_95": [
+            1.0845748043077676,
+            1.1313513905544776
+          ],
+          "one_sided_upper_95": 1.1278865182934574,
+          "replicates": 2000
+        },
+        "poisson_qmle": {
+          "percentile_95": [
+            1.1010324859007201,
+            1.1420835410794714
+          ],
+          "one_sided_upper_95": 1.1384532489892887,
+          "replicates": 2000
+        }
+      },
+      "bootstrap_by_500km_block": {
+        "log_ols": {
+          "percentile_95": [
+            1.0892356927938047,
+            1.1331903116814392
+          ],
+          "one_sided_upper_95": 1.1298128786797246,
+          "replicates": 2000
+        },
+        "gamma_qmle": {
+          "percentile_95": [
+            1.081611377576493,
+            1.1307104330009912
+          ],
+          "one_sided_upper_95": 1.1269326785457006,
+          "replicates": 2000
+        },
+        "poisson_qmle": {
+          "percentile_95": [
+            1.095979046159769,
+            1.1539585523862415
+          ],
+          "one_sided_upper_95": 1.1464525069985456,
+          "replicates": 2000
+        }
+      }
+    }
+  }
+}

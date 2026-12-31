@@ -1,0 +1,3 @@
+PASS L=4 n=12 four h: max direct state error=2.22e-15; max nested increment error=0
+PASS L=1.5 n=12 four h: max direct state error=3.11e-15; max nested increment error=0
+PASS unmodified-noise default exactly reproduces all printed baseline fields at steps 0, 25, 50

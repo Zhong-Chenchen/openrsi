@@ -1,0 +1,27 @@
+{
+  "seed": 1598603,
+  "bootstrap_replicates": 10000,
+  "comparisons": {
+    "centroid_4_to_10_minus_2_to_10": {
+      "slope_difference": 0.18061274732330257,
+      "paired_day_bootstrap_95": [
+        0.17229018252937012,
+        0.18814967351052164
+      ]
+    },
+    "representative_minus_centroid_2_to_10": {
+      "slope_difference": -0.000749716163922276,
+      "paired_day_bootstrap_95": [
+        -0.0013836157018134732,
+        -0.00010329297311921237
+      ]
+    },
+    "representative_minus_centroid_4_to_10": {
+      "slope_difference": -0.00917072830026977,
+      "paired_day_bootstrap_95": [
+        -0.010751372392257657,
+        -0.007440715888572131
+      ]
+    }
+  }
+}

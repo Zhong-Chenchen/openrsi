@@ -1,0 +1,95 @@
+{
+  "screening": {
+    "title": "Independent measurements of geometry and interactions in settlement scaling theory",
+    "status": [
+      "PC-15986",
+      "free",
+      "partially_resolved",
+      0,
+      0,
+      0,
+      "",
+      []
+    ],
+    "asof": "2026-12-31T18:13:25Z",
+    "page_sha256": "5a0c0e2f46c5f1d56d0e1400adc4818224f16ba72baff523590cbf45b907f45d",
+    "checker": "expert",
+    "accepted": [],
+    "record": [],
+    "threads": [],
+    "recent": [],
+    "github_checked": "2026-12-31T18:17:06.965140+00:00",
+    "hits": [],
+    "matching": []
+  },
+  "problem": {
+    "id": "PC-015986",
+    "no": 15986,
+    "title": "Independent measurements of geometry and interactions in settlement scaling theory",
+    "summary": "Can the network dimension, encounter area and travel length in urban scaling theory be measured directly and used to predict city scaling laws?",
+    "statement": "In Bettencourt’s settlement scaling theory (SST), a city of population N in a D-dimensional space mixes through an infrastructure network whose typical travel paths have Hausdorff (fractal) dimension H, distinct from the built-up morphological fractal dimension of satellite imagery. Setting delta = H/[D(D + H)], the theory predicts network area A_n = A_0 N^(1 - delta) and total socioeconomic output Y = Y_0 N^(1 + delta). The prefactors A_0 and Y_0 depend on additional individual-level and network inputs, including the local encounter cross section a_0 per person and the characteristic travel length l (along with interaction strength, transport cost per unit length, and network parameters). Given a fixed, consistent city-boundary definition and urban output metric, construct operational empirical estimators for H, a_0, and l from mobility, encounter, and geometric observations independent of aggregate scaling fits, quantify their sensitivity to measurement scale and proxy choice, and test whether substituting them into SST yields out-of-sample exponent and prefactor predictions consistent with the observed scaling relations within reported uncertainties.",
+    "field": "interdisciplinary",
+    "sub": "other",
+    "also": [
+      "statistical"
+    ],
+    "tags": [
+      "urban scaling",
+      "fractal dimension",
+      "mobility data",
+      "spatial networks",
+      "model validation"
+    ],
+    "type": "construction",
+    "status": "partially_resolved",
+    "recently_solved": false,
+    "year": 2025,
+    "evidence": "E2",
+    "tier": "open_problem",
+    "checked": "2026-12-13",
+    "sources": [
+      {
+        "title": "Generative models of scale-invariant systems of cities: Do they agree with or contradict theoretical and empirical expectations?",
+        "venue": "Environment and Planning B Urban Analytics and City Science",
+        "year": 2025,
+        "url": "https://doi.org/10.1177/23998083251367201",
+        "role": "posed"
+      },
+      {
+        "venue": "Journal of Physics: Complexity",
+        "year": 2022,
+        "url": "https://iris.polito.it/retrieve/handle/11583/2970027/45ebcb7e-7bd5-4414-a8ae-2e7998504b81/Carbone_2022_J._Phys._Complex._3_025007.pdf",
+        "role": "progress"
+      },
+      {
+        "title": "How the geometry of cities determines urban scaling laws - PMC",
+        "venue": "Journal of the Royal Society Interface",
+        "year": 2021,
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8086856/",
+        "role": "progress"
+      }
+    ],
+    "verification": "expert",
+    "settled": [
+      {
+        "text": "Tests scaling of recorded phone contacts and trips inferred from successive calls across 100 Brazilian cities. Uses city-scale counts as empirical proxies.",
+        "url": "https://doi.org/10.1007/s43762-026-00252-x",
+        "locator": ""
+      },
+      {
+        "text": "Accurate estimates of the urban fractal dimension Df are obtained by implementing the detrended moving average algorithm on high-resolution multi-spectral satellite images from the WorldView2 (WV2) database covering the largest European cities.",
+        "url": "https://iris.polito.it/retrieve/handle/11583/2970027/45ebcb7e-7bd5-4414-a8ae-2e7998504b81/Carbone_2022_J._Phys._Complex._3_025007.pdf",
+        "locator": "Abstract and § 4, Fig. 9 for the geometric estimates"
+      },
+      {
+        "text": "Sub-linear scaling arises as the ratio of the fractal dimension of the road network and of the distribution of the population embedded in three dimensions.",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8086856/",
+        "locator": "Abstract and § 3, Fig. 2"
+      }
+    ],
+    "difficulty": 2,
+    "importance": 1,
+    "entry_point": "Estimate the travel-path fractal dimension from mobile-phone trajectories in one country's cities and compare the implied exponent with observed output scaling.",
+    "importance_why": "Would turn settlement scaling theory from a fitted framework into one with independently measured inputs and testable predictions of exponents and prefactors."
+  }
+}

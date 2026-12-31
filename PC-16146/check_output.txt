@@ -1,0 +1,107 @@
+PC-16146 reproducibility output; Python 3.10.15 NumPy 2.0.1 SciPy 1.14.1
+input archive SHA256 21d3c5ed5fde58eee54d7327af5de570f958742492604554dc882a1bac64277a ; RNG seed 16146 ; simulations 500
+
+GEOMETRY (R=1; reduced lengths; full periods are 2, 3, 4 times these)
+d/R= 4: 0 2.000000000  1 2.267949192  2 2.310588553
+d/R= 6: 0 4.000000000  1 4.267949192  2 4.296322417
+d/R= 8: 0 6.000000000  1 6.267949192  2 6.289161814
+d/R=10: 0 8.000000000  1 8.267949192  2 8.284875154
+independent Cartesian SLSQP d=4: length=2.310588553 abs_delta=3.11e-15 ball=4.88e-15 tangent=1.76e-14 success=True
+independent Cartesian SLSQP d=10: length=8.284875154 abs_delta=1.78e-15 ball=2e-15 tangent=1.65e-12 success=True
+
+EXTRACTION: 32725 paired red plus markers; grid q=0.899280575540; max SVG grid mismatch=0.028103 k
+actual visible graph region: 0<=k<=5000 and -0.46<=Im(k)<=-0.2
+
+FIG. 8(a) BASELINE: unweighted count-space fit at integer k; fig8 is independent vector line
+ C    Kmax   N(Kmax)  fit_alpha  published_alpha  difference   rms_relative_20_to_100_percent
+ 0.34  2000     7946   1.637399      1.635336      +0.002063       0.11740
+ 0.34  3000    14328   1.577755      1.575727      +0.002028       0.03753
+ 0.34  4000    19433   1.388557      1.386650      +0.001907       0.08363
+ 0.34  5000    24865   1.262418      1.261279      +0.001139       0.09063
+ 0.35  2000     8612   1.612239      1.608714      +0.003525       0.08349
+ 0.35  3000    15089   1.510547      1.508322      +0.002225       0.04151
+ 0.35  4000    20612   1.356302      1.354581      +0.001721       0.07348
+ 0.35  5000    26447   1.251527      1.250170      +0.001357       0.07447
+ 0.37  2000     9572   1.534927      1.531773      +0.003154       0.03143
+ 0.37  3000    16076   1.402916      1.400671      +0.002245       0.05257
+ 0.37  4000    22149   1.295390      1.293650      +0.001739       0.05673
+ 0.37  5000    28471   1.222902      1.221650      +0.001252       0.04855
+ 0.40  2000    10455   1.430588      1.427870      +0.002718       0.03981
+ 0.40  3000    16959   1.303095      1.301354      +0.001740       0.04992
+ 0.40  4000    23422   1.227493      1.226283      +0.001210       0.03876
+ 0.40  5000    29912   1.181847      1.180874      +0.000973       0.02729
+reference 1+d_H=1.1888 from source, conditional rather than an established strip limit
+
+FIG. 5(b) CROSS-CHECK: median and 95%% absolute relative count differences, K=200..4900 in steps of 50
+ curve_label=0.28  marker_C=0.28  median=0.001392  p95=0.003146  signed_mean=-0.001367
+ curve_label=0.34  marker_C=0.34  median=0.001367  p95=0.004406  signed_mean=-0.001386
+ curve_label=0.35  marker_C=0.35  median=0.000982  p95=0.003292  signed_mean=-0.000984
+ curve_label=0.36  marker_C=0.36  median=0.001202  p95=0.003075  signed_mean=-0.001074
+ curve_label=0.37  marker_C=0.37  median=0.001082  p95=0.003575  signed_mean=-0.001160
+ curve_label=0.45  marker_C=0.40  median=0.000971  p95=0.003436  signed_mean=-0.000920
+ curve_label=0.45  marker_C=0.45  median=0.065562  p95=0.267072  signed_mean=+0.099945
+
+FIG. 5(b) C=0.45 candidate scan against Fig. 5(a), 0.375..0.445 in increments of 0.000125
+ best marker strip C=0.400375  relative_RMS=0.001164
+
+FIT AND STRIP SENSITIVITY: C=0.35 and +/- 0.00004 (SVG y quantization)
+ C=0.34996 alpha= 1.612239 1.510547 1.356302 1.251527
+ C=0.35000 alpha= 1.612239 1.510547 1.356302 1.251527
+ C=0.35004 alpha= 1.612080 1.510460 1.356321 1.251605
+
+DETRENDING SENSITIVITY: same C=0.35, integer K=100..5000
+ unweighted count-space alpha=1.251516; unweighted log-count-space alpha=1.379960
+
+ALIASED FOURIER PEAKS: normalized Hann weighted amplitudes
+ length spacing 2pi/q=6.986902062; Nyquist length=3.493451031
+ predicted reduced lengths: 8.000000000 8.267949192 8.284875154
+ predicted aliases:         1.013097938 1.281047131 1.297973092
+ hypothetical L2-L1 beat period: 371.215864; a linear count need not contain this beat
+ C=0.34 K=[50,2450] count=10808 Fourier resolution=0.002618
+  local peaks: 1.012371/0.023341  1.281246/0.019205  1.297544/0.025733
+  top 3 in [0.8,1.5]: 1.297544/0.025733  1.012371/0.023341  1.281246/0.019205
+ C=0.34 K=[2550,4950] count=13047 Fourier resolution=0.002618
+  local peaks: 1.012864/0.021421  1.281059/0.026830  1.298184/0.030043
+  top 3 in [0.8,1.5]: 1.298184/0.030043  1.281059/0.026830  1.012864/0.021421
+ C=0.34 K=[50,4950] count=24505 Fourier resolution=0.001282
+  local peaks: 1.013171/0.015738  1.281086/0.022763  1.297890/0.022120
+  top 3 in [0.8,1.5]: 1.281086/0.022763  1.297890/0.022120  1.013171/0.015738
+ C=0.35 K=[50,2450] count=11472 Fourier resolution=0.002618
+  local peaks: 1.012091/0.018668  1.281486/0.021659  1.298024/0.022466
+  top 3 in [0.8,1.5]: 1.298024/0.022466  1.281486/0.021659  1.012091/0.018668
+ C=0.35 K=[2550,4950] count=13950 Fourier resolution=0.002618
+  local peaks: 1.012731/0.016643  1.281059/0.027489  1.297770/0.024917
+  top 3 in [0.8,1.5]: 1.281059/0.027489  1.297770/0.024917  1.012731/0.016643
+ C=0.35 K=[50,4950] count=26072 Fourier resolution=0.001282
+  local peaks: 1.013264/0.012904  1.280939/0.023497  1.297984/0.020255
+  top 3 in [0.8,1.5]: 1.280939/0.023497  1.297984/0.020255  1.013264/0.012904
+  direct DFT target=1.013098 amplitude=0.01274831 FFT_interp=0.01274806
+  direct DFT target=1.281047 amplitude=0.02340225 FFT_interp=0.02340211
+  direct DFT target=1.297973 amplitude=0.02025485 FFT_interp=0.02025462
+ C=0.37 K=[50,2450] count=12426 Fourier resolution=0.002618
+  local peaks: 1.012065/0.017628  1.281565/0.020186  1.298250/0.023959
+  top 3 in [0.8,1.5]: 1.298250/0.023959  1.281565/0.020186  1.012065/0.017628
+ C=0.37 K=[2550,4950] count=15000 Fourier resolution=0.002618
+  local peaks: 1.012598/0.011816  1.281246/0.023742  1.297637/0.016093
+  top 3 in [0.8,1.5]: 1.281246/0.023742  1.297637/0.016093  1.012598/0.011816
+ C=0.37 K=[50,4950] count=28076 Fourier resolution=0.001282
+  local peaks: 1.013344/0.011604  1.280939/0.022099  1.298117/0.018434
+  top 3 in [0.8,1.5]: 1.280939/0.022099  1.298117/0.018434  1.013344/0.011604
+
+CONDITIONAL NULL: randomize each marker position within its 50-wide K block; seed=16146 n=500
+ observed target-band maxima: 0.012900 0.023497 0.020252
+ null exceedance counts: 123 0 2 ; joint: 0
+ Monte Carlo p=(hits+1)/(n+1); null is an artificial within-block independence model, not a physical confidence level
+
+RESTRICTED THREE-HARMONIC TEST: N=A(K/Kmax)^alpha plus constant sin/cos terms at the three predicted aliases
+ C=0.35; fit uses integer K=1..Kmax, with 6 freely fitted harmonic coefficients
+ K=2000 alpha_base=1.612239357 alpha_aug=1.612239196 RMS_base=113.682881 RMS_aug=113.682691 sum_amplitudes=0.505813
+ K=3000 alpha_base=1.510547012 alpha_aug=1.510547302 RMS_base=163.693197 RMS_aug=163.692619 sum_amplitudes=1.057807
+ K=4000 alpha_base=1.356301637 alpha_aug=1.356301807 RMS_base=397.756806 RMS_aug=397.756420 sum_amplitudes=1.252540
+ K=5000 alpha_base=1.251526935 alpha_aug=1.251526992 RMS_base=544.542682 RMS_aug=544.542550 sum_amplitudes=0.802002
+ This only rejects the specified constant-amplitude additive model; it does not exclude a full cycle expansion or strip-crossing mechanism.
+
+LINEAR-RESPONSE CHECK (synthetic continuum N=K^alpha[1+eps*cos(8K+0.37)])
+ derivative d(alpha_fit)/d(eps): analytic=-0.028116330 finite_difference=-0.028116324 high_frequency_leading=-0.028043896
+
+PASS: all internal cross-checks above; no official checking program for this problem.

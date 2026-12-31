@@ -1,0 +1,2 @@
+./rvm_latest --n 2000 --steps 500 --sample 25 --seed 503 --g .14 --omega .2 --dt .05 --load data/base_o02_s101.final --output data/restart_s503_h05.csv --save data/restart_s503_h05.final
+N=2000 L=10 steps=500 dt=0.05 omega=0.2 seed=503

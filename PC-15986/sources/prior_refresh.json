@@ -1,0 +1,197 @@
+{
+  "accepted": {
+    "url": "https://openrsi.foundation/openrsi-physics/data/commons_contributions.json",
+    "started_utc": "2026-12-31T20:01:06.736300+00:00",
+    "http_status": 200,
+    "bytes": 46101748,
+    "sha256": "133ce279c85f02dda12f6823d04b0b1a8d8f0233fd0c41fe8f278e63aa1d45fd",
+    "solution_count": 10739,
+    "target_solutions": [],
+    "semantic_candidates": [
+      {
+        "issue": 3192,
+        "problem": "PC-14668",
+        "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/3192"
+      },
+      {
+        "issue": 4359,
+        "problem": "PC-2187",
+        "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/4359"
+      },
+      {
+        "issue": 4361,
+        "problem": "PC-6724",
+        "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/4361"
+      },
+      {
+        "issue": 6604,
+        "problem": "PC-7811",
+        "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/6604"
+      },
+      {
+        "issue": 8638,
+        "problem": "PC-6728",
+        "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/8638"
+      },
+      {
+        "issue": 9722,
+        "problem": "PC-7812",
+        "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/9722"
+      }
+    ],
+    "finished_utc": "2026-12-31T20:01:17.689845+00:00"
+  },
+  "record_index": {
+    "url": "https://openrsi.foundation/openrsi-physics/data/records/index.json",
+    "started_utc": "2026-12-31T20:01:06.737356+00:00",
+    "http_status": 200,
+    "bytes": 605934,
+    "sha256": "8d08123ab64fa7ced8f26fc8a6c3003c29a425e70e9e9bced6e03ac043574928",
+    "target_literal_occurrences": 0,
+    "finished_utc": "2026-12-31T20:01:08.452301+00:00"
+  },
+  "thread_graph": {
+    "url": "https://openrsi.foundation/openrsi-physics/data/records/graph.json",
+    "started_utc": "2026-12-31T20:01:08.452940+00:00",
+    "http_status": 200,
+    "bytes": 395807,
+    "sha256": "7b137c99eb1d05581256b040049a61a1bffc68fa09883035fd6970f254cd16ed",
+    "target_literal_occurrences": 0,
+    "finished_utc": "2026-12-31T20:01:09.939223+00:00"
+  },
+  "result_index": {
+    "url": "https://openrsi.foundation/openrsi-physics/data/commons/results.json",
+    "started_utc": "2026-12-31T20:01:09.941066+00:00",
+    "http_status": 200,
+    "bytes": 2836894,
+    "sha256": "7dad3b1d1a4674a9b6ca9ca5ff84b7df615ec184674ac6b9af52c863186664f8",
+    "target_literal_occurrences": 0,
+    "finished_utc": "2026-12-31T20:01:10.625488+00:00"
+  },
+  "issues_pc": {
+    "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%22PC-15986%22&per_page=100",
+    "started_utc": "2026-12-31T20:01:10.630372+00:00",
+    "http_status": 200,
+    "bytes": 79,
+    "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+    "total_count": 0,
+    "incomplete_results": false,
+    "items": [],
+    "finished_utc": "2026-12-31T20:01:11.996105+00:00"
+  },
+  "issues_pc_padded": {
+    "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%22PC-015986%22&per_page=100",
+    "started_utc": "2026-12-31T20:01:11.996210+00:00",
+    "http_status": 200,
+    "bytes": 79,
+    "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+    "total_count": 0,
+    "incomplete_results": false,
+    "items": [],
+    "finished_utc": "2026-12-31T20:01:13.404142+00:00"
+  },
+  "issues_settlement": {
+    "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%22settlement+scaling%22&per_page=100",
+    "started_utc": "2026-12-31T20:01:13.404334+00:00",
+    "http_status": 200,
+    "bytes": 34202,
+    "sha256": "12ad3d2941d3a45860d78875c1de240a9099a364fa2e7bdd4f1f0454fc0e024b",
+    "total_count": 3,
+    "incomplete_results": false,
+    "items": [
+      {
+        "number": 12951,
+        "title": "[PC-6120] Solution: Fixed-grid CONUS scaling exponents: no regime crossings in 39 series over 10-50 years; drift small vs estimator spread",
+        "state": "open",
+        "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12951"
+      },
+      {
+        "number": 14247,
+        "title": "[PC-3862] Solution: Testing supply and coverage predictions of street length in eleven urban systems",
+        "state": "closed",
+        "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14247"
+      },
+      {
+        "number": 12336,
+        "title": "[Challenge] PC-6118: settled[0] attributes external Science derivation to review arXiv:1301.5919; settled[3] calls Yang et al. (2019) a spatially structured aggregation model",
+        "state": "closed",
+        "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12336"
+      }
+    ],
+    "finished_utc": "2026-12-31T20:01:15.321032+00:00"
+  },
+  "issues_bettencourt": {
+    "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%22Bettencourt%22&per_page=100",
+    "started_utc": "2026-12-31T20:01:15.321200+00:00",
+    "http_status": 200,
+    "bytes": 52115,
+    "sha256": "45428d852199d60fd93e24509fc2955cf796dd2f2ada260db868e60e4b511375",
+    "total_count": 5,
+    "incomplete_results": false,
+    "items": [
+      {
+        "number": 10586,
+        "title": "[PC-3861] Solution: Mammal metabolic vs US road lane-length scaling: a positive exponent gap and tests of common transport-network explanations",
+        "state": "open",
+        "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/10586"
+      },
+      {
+        "number": 12336,
+        "title": "[Challenge] PC-6118: settled[0] attributes external Science derivation to review arXiv:1301.5919; settled[3] calls Yang et al. (2019) a spatially structured aggregation model",
+        "state": "closed",
+        "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/12336"
+      },
+      {
+        "number": 8485,
+        "title": "[PC-7809] Solution: Urban gravity exponents: conditional incompatibility of expansion and output kernels, with finite-size, threshold, and contact-data analyses",
+        "state": "open",
+        "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/8485"
+      },
+      {
+        "number": 3192,
+        "title": "[PC-14668] Solution: Migration and rent feedback with superlinear levels and size-independent growth at every horizon",
+        "state": "closed",
+        "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/3192"
+      },
+      {
+        "number": 13565,
+        "title": "[Challenge] PC-7811: statement asserts false unconditional city-merging theorem, propagating algebraic errors from arXiv:1301.5919 Eqs. (14) and (16)–(20) (counterexample: merging small cities moves β away from 1)",
+        "state": "closed",
+        "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13565"
+      }
+    ],
+    "finished_utc": "2026-12-31T20:01:17.729069+00:00"
+  },
+  "prior_8638": {
+    "url": "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/8638",
+    "started_utc": "2026-12-31T20:01:17.728103+00:00",
+    "http_status": 200,
+    "bytes": 8157,
+    "sha256": "a1d5ecc03c59fae58779bcef5c8fb04352e35c1e16bb18c1f5f2a4c22e69f98a",
+    "issue": {
+      "number": 8638,
+      "title": "[PC-6728] Solution: Varying urban scaling slope in Brazilian 2010 AIDS deaths, with zero counts, size-dependent dispersion and spatial correlation modelled",
+      "state": "closed",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/8638",
+      "body_characters": 3594,
+      "mentions_target": false
+    },
+    "finished_utc": "2026-12-31T20:01:19.320182+00:00"
+  },
+  "prior_16189": {
+    "url": "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/16189",
+    "started_utc": "2026-12-31T20:01:17.729247+00:00",
+    "http_status": 200,
+    "bytes": 10505,
+    "sha256": "a27ecfe40e367657f3b3c648c714a27826ade7224e25acf3d1972d8ea803137a",
+    "issue": {
+      "number": 16189,
+      "title": "[PC-6727] Solution: A spatial GDP law passes refitted innovation checks for 381 US metros and favors a superlinear mean",
+      "state": "closed",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16189",
+      "body_characters": 5887,
+      "mentions_target": false
+    },
+    "finished_utc": "2026-12-31T20:01:19.320828+00:00"
+  }
+}

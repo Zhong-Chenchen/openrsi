@@ -1,0 +1,11 @@
+RUN python -B src/fetch_data.py --verify-only
+RUN python -B src/analyze.py --replicates 10000 --seed 9921 --dt .1 --name results
+RUN python -B src/analyze.py --replicates 3000 --seed 9922 --dt .025 --name step0025
+RUN python -B src/check.py --name results
+RUN python -B src/check.py --name step0025
+RUN python -B src/alarms.py
+RUN python -B src/verify_alarms.py
+RUN python -B src/reversibility.py
+RUN python -B src/audit_tail.py
+RUN python -B src/parameter_sensitivity.py
+PASS all commands; complete output: check_output.txt

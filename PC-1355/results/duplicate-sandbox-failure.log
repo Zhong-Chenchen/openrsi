@@ -1,0 +1,45 @@
+Traceback (most recent call last):
+  File "$HOME/.conda/envs/swift/lib/python3.10/urllib/request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "$HOME/.conda/envs/swift/lib/python3.10/http/client.py", line 1283, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "$HOME/.conda/envs/swift/lib/python3.10/http/client.py", line 1329, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "$HOME/.conda/envs/swift/lib/python3.10/http/client.py", line 1278, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "$HOME/.conda/envs/swift/lib/python3.10/http/client.py", line 1038, in _send_output
+    self.send(msg)
+  File "$HOME/.conda/envs/swift/lib/python3.10/http/client.py", line 976, in send
+    self.connect()
+  File "$HOME/.conda/envs/swift/lib/python3.10/http/client.py", line 1448, in connect
+    super().connect()
+  File "$HOME/.conda/envs/swift/lib/python3.10/http/client.py", line 942, in connect
+    self.sock = self._create_connection(
+  File "$HOME/.conda/envs/swift/lib/python3.10/socket.py", line 836, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+  File "$HOME/.conda/envs/swift/lib/python3.10/socket.py", line 967, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno -2] Name or service not known
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<repository>/src/duplicate_scan.py", line 77, in <module>
+    main()
+  File "<repository>/src/duplicate_scan.py", line 46, in main
+    data, sha = fetch(url)
+  File "<repository>/src/duplicate_scan.py", line 23, in fetch
+    with urllib.request.urlopen(request, timeout=60) as response:
+  File "$HOME/.conda/envs/swift/lib/python3.10/urllib/request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "$HOME/.conda/envs/swift/lib/python3.10/urllib/request.py", line 519, in open
+    response = self._open(req, data)
+  File "$HOME/.conda/envs/swift/lib/python3.10/urllib/request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "$HOME/.conda/envs/swift/lib/python3.10/urllib/request.py", line 496, in _call_chain
+    result = func(*args)
+  File "$HOME/.conda/envs/swift/lib/python3.10/urllib/request.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "$HOME/.conda/envs/swift/lib/python3.10/urllib/request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno -2] Name or service not known>

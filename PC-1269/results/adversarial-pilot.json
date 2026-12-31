@@ -1,0 +1,1386 @@
+{
+  "description": "Retrospective pseudo-prospective conditional simulation; no causal attribution.",
+  "cut_raw_data_year": 2010.0,
+  "train_center_start": 1905.0,
+  "holdout_centers": [
+    2015.0,
+    2021.5
+  ],
+  "threshold_fractions": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "simulation_count": 300,
+  "base_seed": 126901,
+  "settings": {
+    "6y_0.840cpy_Q127_Tf1y": {
+      "width_years": 6.0,
+      "frequency_cpy": 0.84,
+      "Q": 127,
+      "forcing_correlation_years": 1.0,
+      "seed": 126901,
+      "training_centers": [
+        1905.0,
+        2007.0
+      ],
+      "conditioning_center": 2007.0,
+      "conditioning_value_mas": [
+        18.602970880564314,
+        -124.85291424436684
+      ],
+      "training_rms_mas": 162.52308583393204,
+      "filtered_variance_per_unit_force": 0.020069318008720506,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum": {
+        "year": 2017.15,
+        "mas": 11.178364020727573,
+        "ratio_to_training_rms": 0.06878016106677763
+      },
+      "thresholds": {
+        "0.1": {
+          "mas": 16.252308583393205,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 13,
+            "n": 300,
+            "fraction": 0.043333333333333335,
+            "mc_95_interval": [
+              0.023271841004682374,
+              0.0729614642202821
+            ]
+          }
+        },
+        "0.2": {
+          "mas": 32.50461716678641,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 27,
+            "n": 300,
+            "fraction": 0.09,
+            "mc_95_interval": [
+              0.06014952983765153,
+              0.12824250877329826
+            ]
+          }
+        },
+        "0.3": {
+          "mas": 48.75692575017961,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 45,
+            "n": 300,
+            "fraction": 0.15,
+            "mc_95_interval": [
+              0.1115625224301255,
+              0.19551644068402696
+            ]
+          }
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 10,
+        "n": 300,
+        "fraction": 0.03333333333333333,
+        "mc_95_interval": [
+          0.016098167562619323,
+          0.0604453222012656
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        19.6248370948782,
+        98.4534557312559,
+        194.46972476501398
+      ]
+    },
+    "6y_0.848cpy_Q127_Tf1y": {
+      "width_years": 6.0,
+      "frequency_cpy": 0.848,
+      "Q": 127,
+      "forcing_correlation_years": 1.0,
+      "seed": 127901,
+      "training_centers": [
+        1905.0,
+        2007.0
+      ],
+      "conditioning_center": 2007.0,
+      "conditioning_value_mas": [
+        -25.67074322039586,
+        -126.88251094171167
+      ],
+      "training_rms_mas": 167.07232173335206,
+      "filtered_variance_per_unit_force": 0.020263539038165423,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum": {
+        "year": 2017.1,
+        "mas": 11.44753041459964,
+        "ratio_to_training_rms": 0.06851841343816323
+      },
+      "thresholds": {
+        "0.1": {
+          "mas": 16.707232173335207,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 17,
+            "n": 300,
+            "fraction": 0.056666666666666664,
+            "mc_95_interval": [
+              0.033353311516684594,
+              0.08918040443416299
+            ]
+          }
+        },
+        "0.2": {
+          "mas": 33.414464346670414,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 36,
+            "n": 300,
+            "fraction": 0.12,
+            "mc_95_interval": [
+              0.08547880229171961,
+              0.1622439423302428
+            ]
+          }
+        },
+        "0.3": {
+          "mas": 50.121696520005614,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 61,
+            "n": 300,
+            "fraction": 0.20333333333333334,
+            "mc_95_interval": [
+              0.15925249587592086,
+              0.25338118370802776
+            ]
+          }
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 12,
+        "n": 300,
+        "fraction": 0.04,
+        "mc_95_interval": [
+          0.020836576306413706,
+          0.0688289881894961
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        14.721167952212124,
+        105.40530626384947,
+        188.98264362130075
+      ]
+    },
+    "6y_0.856cpy_Q127_Tf1y": {
+      "width_years": 6.0,
+      "frequency_cpy": 0.856,
+      "Q": 127,
+      "forcing_correlation_years": 1.0,
+      "seed": 128901,
+      "training_centers": [
+        1905.0,
+        2007.0
+      ],
+      "conditioning_center": 2007.0,
+      "conditioning_value_mas": [
+        -69.23577287155432,
+        -113.60252543773302
+      ],
+      "training_rms_mas": 172.1158739975039,
+      "filtered_variance_per_unit_force": 0.020461611707116665,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum": {
+        "year": 2017.05,
+        "mas": 11.734967602826906,
+        "ratio_to_training_rms": 0.06818062349668626
+      },
+      "thresholds": {
+        "0.1": {
+          "mas": 17.211587399750393,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 12,
+            "n": 300,
+            "fraction": 0.04,
+            "mc_95_interval": [
+              0.020836576306413706,
+              0.0688289881894961
+            ]
+          }
+        },
+        "0.2": {
+          "mas": 34.423174799500785,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 31,
+            "n": 300,
+            "fraction": 0.10333333333333333,
+            "mc_95_interval": [
+              0.07129644602853308,
+              0.14346052148741445
+            ]
+          }
+        },
+        "0.3": {
+          "mas": 51.63476219925117,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 56,
+            "n": 300,
+            "fraction": 0.18666666666666668,
+            "mc_95_interval": [
+              0.14419644918548247,
+              0.2354482467872977
+            ]
+          }
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 8,
+        "n": 300,
+        "fraction": 0.02666666666666667,
+        "mc_95_interval": [
+          0.011581567754333921,
+          0.05186581196093096
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        19.89464090748439,
+        111.67032601522746,
+        202.23402142110973
+      ]
+    },
+    "8y_0.840cpy_Q127_Tf1y": {
+      "width_years": 8.0,
+      "frequency_cpy": 0.84,
+      "Q": 127,
+      "forcing_correlation_years": 1.0,
+      "seed": 129901,
+      "training_centers": [
+        1905.0,
+        2006.0
+      ],
+      "conditioning_center": 2006.0,
+      "conditioning_value_mas": [
+        35.76555753205146,
+        -119.74410421569044
+      ],
+      "training_rms_mas": 162.46216093035696,
+      "filtered_variance_per_unit_force": 0.019903195870024273,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum": {
+        "year": 2017.85,
+        "mas": 13.363257832098936,
+        "ratio_to_training_rms": 0.08225458627149122
+      },
+      "thresholds": {
+        "0.1": {
+          "mas": 16.246216093035695,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 16,
+            "n": 300,
+            "fraction": 0.05333333333333334,
+            "mc_95_interval": [
+              0.030788319773478064,
+              0.08516676490951426
+            ]
+          }
+        },
+        "0.2": {
+          "mas": 32.49243218607139,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 36,
+            "n": 300,
+            "fraction": 0.12,
+            "mc_95_interval": [
+              0.08547880229171961,
+              0.1622439423302428
+            ]
+          }
+        },
+        "0.3": {
+          "mas": 48.73864827910709,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 53,
+            "n": 300,
+            "fraction": 0.17666666666666667,
+            "mc_95_interval": [
+              0.13522561708140543,
+              0.22462688674139336
+            ]
+          }
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 11,
+        "n": 300,
+        "fraction": 0.03666666666666667,
+        "mc_95_interval": [
+          0.018443460812459775,
+          0.06465851819629818
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        15.940200830440755,
+        103.90654329967998,
+        190.07077097974576
+      ]
+    },
+    "8y_0.848cpy_Q127_Tf1y": {
+      "width_years": 8.0,
+      "frequency_cpy": 0.848,
+      "Q": 127,
+      "forcing_correlation_years": 1.0,
+      "seed": 130901,
+      "training_centers": [
+        1905.0,
+        2006.0
+      ],
+      "conditioning_center": 2006.0,
+      "conditioning_value_mas": [
+        -1.2421248441884827,
+        -125.37407842986018
+      ],
+      "training_rms_mas": 164.8136563964054,
+      "filtered_variance_per_unit_force": 0.020081545781949678,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum": {
+        "year": 2017.75,
+        "mas": 13.807496827425819,
+        "ratio_to_training_rms": 0.08377641227870339
+      },
+      "thresholds": {
+        "0.1": {
+          "mas": 16.48136563964054,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 14,
+            "n": 300,
+            "fraction": 0.04666666666666667,
+            "mc_95_interval": [
+              0.025744649467230953,
+              0.0770598381063587
+            ]
+          }
+        },
+        "0.2": {
+          "mas": 32.96273127928108,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 30,
+            "n": 300,
+            "fraction": 0.1,
+            "mc_95_interval": [
+              0.06849168449107343,
+              0.13967330735510228
+            ]
+          }
+        },
+        "0.3": {
+          "mas": 49.44409691892162,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 66,
+            "n": 300,
+            "fraction": 0.22,
+            "mc_95_interval": [
+              0.17442888111751437,
+              0.2711958609829472
+            ]
+          }
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 12,
+        "n": 300,
+        "fraction": 0.04,
+        "mc_95_interval": [
+          0.020836576306413706,
+          0.0688289881894961
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        19.234981796250143,
+        101.71523880081381,
+        199.43530392378867
+      ]
+    },
+    "8y_0.856cpy_Q127_Tf1y": {
+      "width_years": 8.0,
+      "frequency_cpy": 0.856,
+      "Q": 127,
+      "forcing_correlation_years": 1.0,
+      "seed": 131901,
+      "training_centers": [
+        1905.0,
+        2006.0
+      ],
+      "conditioning_center": 2006.0,
+      "conditioning_value_mas": [
+        -38.432254600995655,
+        -119.84126542768146
+      ],
+      "training_rms_mas": 167.2267925068076,
+      "filtered_variance_per_unit_force": 0.0202620879548064,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum": {
+        "year": 2017.65,
+        "mas": 14.212618593044148,
+        "ratio_to_training_rms": 0.08499008071607646
+      },
+      "thresholds": {
+        "0.1": {
+          "mas": 16.722679250680763,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 14,
+            "n": 300,
+            "fraction": 0.04666666666666667,
+            "mc_95_interval": [
+              0.025744649467230953,
+              0.0770598381063587
+            ]
+          }
+        },
+        "0.2": {
+          "mas": 33.445358501361525,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 30,
+            "n": 300,
+            "fraction": 0.1,
+            "mc_95_interval": [
+              0.06849168449107343,
+              0.13967330735510228
+            ]
+          }
+        },
+        "0.3": {
+          "mas": 50.16803775204228,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 55,
+            "n": 300,
+            "fraction": 0.18333333333333332,
+            "mc_95_interval": [
+              0.14120072116427862,
+              0.23184646860873365
+            ]
+          }
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 10,
+        "n": 300,
+        "fraction": 0.03333333333333333,
+        "mc_95_interval": [
+          0.016098167562619323,
+          0.0604453222012656
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        17.206331672877344,
+        105.14153142582973,
+        204.52047718258186
+      ]
+    },
+    "10y_0.840cpy_Q127_Tf1y": {
+      "width_years": 10.0,
+      "frequency_cpy": 0.84,
+      "Q": 127,
+      "forcing_correlation_years": 1.0,
+      "seed": 132901,
+      "training_centers": [
+        1905.0,
+        2005.0
+      ],
+      "conditioning_center": 2005.0,
+      "conditioning_value_mas": [
+        51.81274278742689,
+        -115.00476126043634
+      ],
+      "training_rms_mas": 162.54859884727122,
+      "filtered_variance_per_unit_force": 0.01977940432874752,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum": {
+        "year": 2018.1,
+        "mas": 15.048023356521167,
+        "ratio_to_training_rms": 0.09257553410632666
+      },
+      "thresholds": {
+        "0.1": {
+          "mas": 16.25485988472712,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 7,
+            "n": 300,
+            "fraction": 0.023333333333333334,
+            "mc_95_interval": [
+              0.00943150206179463,
+              0.047482565029781855
+            ]
+          }
+        },
+        "0.2": {
+          "mas": 32.50971976945424,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 28,
+            "n": 300,
+            "fraction": 0.09333333333333334,
+            "mc_95_interval": [
+              0.06291765926872078,
+              0.13206482584964852
+            ]
+          }
+        },
+        "0.3": {
+          "mas": 48.76457965418137,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 49,
+            "n": 300,
+            "fraction": 0.16333333333333333,
+            "mc_95_interval": [
+              0.12334431516706466,
+              0.2101202737992447
+            ]
+          }
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 7,
+        "n": 300,
+        "fraction": 0.023333333333333334,
+        "mc_95_interval": [
+          0.00943150206179463,
+          0.047482565029781855
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        25.092969315827798,
+        109.42673745036782,
+        204.63548212160055
+      ]
+    },
+    "10y_0.848cpy_Q127_Tf1y": {
+      "width_years": 10.0,
+      "frequency_cpy": 0.848,
+      "Q": 127,
+      "forcing_correlation_years": 1.0,
+      "seed": 133901,
+      "training_centers": [
+        1905.0,
+        2005.0
+      ],
+      "conditioning_center": 2005.0,
+      "conditioning_value_mas": [
+        22.156152232942773,
+        -122.43736728948093
+      ],
+      "training_rms_mas": 163.2153521951682,
+      "filtered_variance_per_unit_force": 0.019948209357046037,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum": {
+        "year": 2018.05,
+        "mas": 15.634730513115896,
+        "ratio_to_training_rms": 0.09579203367107486
+      },
+      "thresholds": {
+        "0.1": {
+          "mas": 16.32153521951682,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 14,
+            "n": 300,
+            "fraction": 0.04666666666666667,
+            "mc_95_interval": [
+              0.025744649467230953,
+              0.0770598381063587
+            ]
+          }
+        },
+        "0.2": {
+          "mas": 32.64307043903364,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 34,
+            "n": 300,
+            "fraction": 0.11333333333333333,
+            "mc_95_interval": [
+              0.07977583132468702,
+              0.15475953514267193
+            ]
+          }
+        },
+        "0.3": {
+          "mas": 48.96460565855046,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 62,
+            "n": 300,
+            "fraction": 0.20666666666666667,
+            "mc_95_interval": [
+              0.1622784967390147,
+              0.2569532425409742
+            ]
+          }
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 14,
+        "n": 300,
+        "fraction": 0.04666666666666667,
+        "mc_95_interval": [
+          0.025744649467230953,
+          0.0770598381063587
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        19.035866824901298,
+        99.72514108248103,
+        194.5807924669738
+      ]
+    },
+    "10y_0.856cpy_Q127_Tf1y": {
+      "width_years": 10.0,
+      "frequency_cpy": 0.856,
+      "Q": 127,
+      "forcing_correlation_years": 1.0,
+      "seed": 134901,
+      "training_centers": [
+        1905.0,
+        2005.0
+      ],
+      "conditioning_center": 2005.0,
+      "conditioning_value_mas": [
+        -7.9080615108431065,
+        -121.98922148603265
+      ],
+      "training_rms_mas": 163.25076111525692,
+      "filtered_variance_per_unit_force": 0.020116321222118046,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum": {
+        "year": 2017.95,
+        "mas": 16.10539383178471,
+        "ratio_to_training_rms": 0.0986543261529673
+      },
+      "thresholds": {
+        "0.1": {
+          "mas": 16.325076111525693,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 14,
+            "n": 300,
+            "fraction": 0.04666666666666667,
+            "mc_95_interval": [
+              0.025744649467230953,
+              0.0770598381063587
+            ]
+          }
+        },
+        "0.2": {
+          "mas": 32.650152223051386,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 28,
+            "n": 300,
+            "fraction": 0.09333333333333334,
+            "mc_95_interval": [
+              0.06291765926872078,
+              0.13206482584964852
+            ]
+          }
+        },
+        "0.3": {
+          "mas": 48.975228334577075,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 44,
+            "n": 300,
+            "fraction": 0.14666666666666667,
+            "mc_95_interval": [
+              0.10863385720382923,
+              0.19184911591534626
+            ]
+          }
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 14,
+        "n": 300,
+        "fraction": 0.04666666666666667,
+        "mc_95_interval": [
+          0.025744649467230953,
+          0.0770598381063587
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        20.280252139574927,
+        104.48502580237141,
+        207.62003714461844
+      ]
+    },
+    "8y_0.848cpy_Q50_Tf1y": {
+      "width_years": 8.0,
+      "frequency_cpy": 0.848,
+      "Q": 50,
+      "forcing_correlation_years": 1.0,
+      "seed": 135901,
+      "training_centers": [
+        1905.0,
+        2006.0
+      ],
+      "conditioning_center": 2006.0,
+      "conditioning_value_mas": [
+        -1.2421248441884827,
+        -125.37407842986018
+      ],
+      "training_rms_mas": 164.8136563964054,
+      "filtered_variance_per_unit_force": 0.0477798805190694,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum": {
+        "year": 2017.75,
+        "mas": 13.807496827425819,
+        "ratio_to_training_rms": 0.08377641227870339
+      },
+      "thresholds": {
+        "0.1": {
+          "mas": 16.48136563964054,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 14,
+            "n": 300,
+            "fraction": 0.04666666666666667,
+            "mc_95_interval": [
+              0.025744649467230953,
+              0.0770598381063587
+            ]
+          }
+        },
+        "0.2": {
+          "mas": 32.96273127928108,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 38,
+            "n": 300,
+            "fraction": 0.12666666666666668,
+            "mc_95_interval": [
+              0.09121842374575387,
+              0.16969290735849538
+            ]
+          }
+        },
+        "0.3": {
+          "mas": 49.44409691892162,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 72,
+            "n": 300,
+            "fraction": 0.24,
+            "mc_95_interval": [
+              0.19278538925167332,
+              0.2924308482986915
+            ]
+          }
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 11,
+        "n": 300,
+        "fraction": 0.03666666666666667,
+        "mc_95_interval": [
+          0.018443460812459775,
+          0.06465851819629818
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        18.60370309338584,
+        97.86327245151338,
+        214.42880590602329
+      ]
+    },
+    "8y_0.848cpy_Q179_Tf1y": {
+      "width_years": 8.0,
+      "frequency_cpy": 0.848,
+      "Q": 179,
+      "forcing_correlation_years": 1.0,
+      "seed": 136901,
+      "training_centers": [
+        1905.0,
+        2006.0
+      ],
+      "conditioning_center": 2006.0,
+      "conditioning_value_mas": [
+        -1.2421248441884827,
+        -125.37407842986018
+      ],
+      "training_rms_mas": 164.8136563964054,
+      "filtered_variance_per_unit_force": 0.014428715867231826,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum": {
+        "year": 2017.75,
+        "mas": 13.807496827425819,
+        "ratio_to_training_rms": 0.08377641227870339
+      },
+      "thresholds": {
+        "0.1": {
+          "mas": 16.48136563964054,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 12,
+            "n": 300,
+            "fraction": 0.04,
+            "mc_95_interval": [
+              0.020836576306413706,
+              0.0688289881894961
+            ]
+          }
+        },
+        "0.2": {
+          "mas": 32.96273127928108,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 26,
+            "n": 300,
+            "fraction": 0.08666666666666667,
+            "mc_95_interval": [
+              0.05739483254705112,
+              0.12440736286509173
+            ]
+          }
+        },
+        "0.3": {
+          "mas": 49.44409691892162,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 45,
+            "n": 300,
+            "fraction": 0.15,
+            "mc_95_interval": [
+              0.1115625224301255,
+              0.19551644068402696
+            ]
+          }
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 11,
+        "n": 300,
+        "fraction": 0.03666666666666667,
+        "mc_95_interval": [
+          0.018443460812459775,
+          0.06465851819629818
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        22.664832669228712,
+        110.0706275480373,
+        196.95254087015874
+      ]
+    },
+    "8y_0.848cpy_Q127_Tf0.25y": {
+      "width_years": 8.0,
+      "frequency_cpy": 0.848,
+      "Q": 127,
+      "forcing_correlation_years": 0.25,
+      "seed": 137901,
+      "training_centers": [
+        1905.0,
+        2006.0
+      ],
+      "conditioning_center": 2006.0,
+      "conditioning_value_mas": [
+        -1.2421248441884827,
+        -125.37407842986018
+      ],
+      "training_rms_mas": 164.8136563964054,
+      "filtered_variance_per_unit_force": 0.005065252790350375,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum": {
+        "year": 2017.75,
+        "mas": 13.807496827425819,
+        "ratio_to_training_rms": 0.08377641227870339
+      },
+      "thresholds": {
+        "0.1": {
+          "mas": 16.48136563964054,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 11,
+            "n": 300,
+            "fraction": 0.03666666666666667,
+            "mc_95_interval": [
+              0.018443460812459775,
+              0.06465851819629818
+            ]
+          }
+        },
+        "0.2": {
+          "mas": 32.96273127928108,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 35,
+            "n": 300,
+            "fraction": 0.11666666666666667,
+            "mc_95_interval": [
+              0.08262256693053999,
+              0.15850632718324556
+            ]
+          }
+        },
+        "0.3": {
+          "mas": 49.44409691892162,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 62,
+            "n": 300,
+            "fraction": 0.20666666666666667,
+            "mc_95_interval": [
+              0.1622784967390147,
+              0.2569532425409742
+            ]
+          }
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 11,
+        "n": 300,
+        "fraction": 0.03666666666666667,
+        "mc_95_interval": [
+          0.018443460812459775,
+          0.06465851819629818
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        21.05963024489903,
+        94.39965516470801,
+        199.33767326725808
+      ]
+    },
+    "8y_0.848cpy_Q127_Tf3y": {
+      "width_years": 8.0,
+      "frequency_cpy": 0.848,
+      "Q": 127,
+      "forcing_correlation_years": 3.0,
+      "seed": 138901,
+      "training_centers": [
+        1905.0,
+        2006.0
+      ],
+      "conditioning_center": 2006.0,
+      "conditioning_value_mas": [
+        -1.2421248441884827,
+        -125.37407842986018
+      ],
+      "training_rms_mas": 164.8136563964054,
+      "filtered_variance_per_unit_force": 0.05847659632216048,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum": {
+        "year": 2017.75,
+        "mas": 13.807496827425819,
+        "ratio_to_training_rms": 0.08377641227870339
+      },
+      "thresholds": {
+        "0.1": {
+          "mas": 16.48136563964054,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 3,
+            "n": 300,
+            "fraction": 0.01,
+            "mc_95_interval": [
+              0.0020670072350923168,
+              0.028944511255692605
+            ]
+          }
+        },
+        "0.2": {
+          "mas": 32.96273127928108,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 12,
+            "n": 300,
+            "fraction": 0.04,
+            "mc_95_interval": [
+              0.020836576306413706,
+              0.0688289881894961
+            ]
+          }
+        },
+        "0.3": {
+          "mas": 49.44409691892162,
+          "observed_hit": true,
+          "conditional_probability": {
+            "count": 37,
+            "n": 300,
+            "fraction": 0.12333333333333334,
+            "mc_95_interval": [
+              0.08834419456105248,
+              0.16597270217334056
+            ]
+          }
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 3,
+        "n": 300,
+        "fraction": 0.01,
+        "mc_95_interval": [
+          0.0020670072350923168,
+          0.028944511255692605
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        35.90163721910248,
+        111.37775451702973,
+        197.50136408269952
+      ]
+    }
+  },
+  "phase_sensitivity": {
+    "6y_0.840cpy": {
+      "1920s": {
+        "year": 1926.25,
+        "amplitude_mas": 28.388591510665233,
+        "phase_by_half_span_years": {
+          "2": 120.14038119909276,
+          "3": 133.60826215832617,
+          "4": 152.28045283098774,
+          "5": 169.02448557781884
+        }
+      },
+      "modern": {
+        "year": 2017.15,
+        "amplitude_mas": 11.178364020727573,
+        "phase_by_half_span_years": {
+          "2": 52.25988601902104,
+          "3": 60.92659118694921,
+          "4": 62.050568890151716,
+          "5": 75.47985498153369
+        }
+      }
+    },
+    "6y_0.848cpy": {
+      "1920s": {
+        "year": 1926.25,
+        "amplitude_mas": 30.17231441879532,
+        "phase_by_half_span_years": {
+          "2": 107.50680156471061,
+          "3": 115.7330846298305,
+          "4": 129.3272020139099,
+          "5": 139.68851719079916
+        }
+      },
+      "modern": {
+        "year": 2017.1,
+        "amplitude_mas": 11.44753041459964,
+        "phase_by_half_span_years": {
+          "2": 38.979193846069066,
+          "3": 42.20473979772664,
+          "4": 38.110799785042836,
+          "5": 47.093412478238946
+        }
+      }
+    },
+    "6y_0.856cpy": {
+      "1920s": {
+        "year": 1926.3,
+        "amplitude_mas": 32.025114212666786,
+        "phase_by_half_span_years": {
+          "2": 95.79630485270579,
+          "3": 98.61841558842222,
+          "4": 105.94519461373714,
+          "5": 110.124163237725
+        }
+      },
+      "modern": {
+        "year": 2017.05,
+        "amplitude_mas": 11.734967602826906,
+        "phase_by_half_span_years": {
+          "2": 25.62429679833121,
+          "3": 23.586550020296105,
+          "4": 14.26658855733521,
+          "5": 18.638385352334847
+        }
+      }
+    },
+    "8y_0.840cpy": {
+      "1920s": {
+        "year": 1926.6,
+        "amplitude_mas": 34.590167089146895,
+        "phase_by_half_span_years": {
+          "2": 113.33047992929897,
+          "3": 134.81562757174302,
+          "4": 150.78156337684933,
+          "5": 164.19504891911888
+        }
+      },
+      "modern": {
+        "year": 2017.85,
+        "amplitude_mas": 13.363257832098936,
+        "phase_by_half_span_years": {
+          "2": 44.579377876482596,
+          "3": 47.39486490367088,
+          "4": 48.40631525070905,
+          "5": 53.48977568516076
+        }
+      }
+    },
+    "8y_0.848cpy": {
+      "1920s": {
+        "year": 1926.6,
+        "amplitude_mas": 37.124519411076804,
+        "phase_by_half_span_years": {
+          "2": 99.49513555152161,
+          "3": 116.13753525636484,
+          "4": 127.12247562915078,
+          "5": 135.13059682990553
+        }
+      },
+      "modern": {
+        "year": 2017.75,
+        "amplitude_mas": 13.807496827425819,
+        "phase_by_half_span_years": {
+          "2": 29.490992042689253,
+          "3": 27.471672140148037,
+          "4": 23.642906785528986,
+          "5": 25.19621817435693
+        }
+      }
+    },
+    "8y_0.856cpy": {
+      "1920s": {
+        "year": 1926.65,
+        "amplitude_mas": 39.67062323771911,
+        "phase_by_half_span_years": {
+          "2": 86.10871981463087,
+          "3": 97.67927985019566,
+          "4": 103.42241270624524,
+          "5": 106.20450312689599
+        }
+      },
+      "modern": {
+        "year": 2017.65,
+        "amplitude_mas": 14.212618593044148,
+        "phase_by_half_span_years": {
+          "2": 14.692967676444425,
+          "3": 7.750987702288223,
+          "4": -1.0633199154444315,
+          "5": -3.1716485364503004
+        }
+      }
+    },
+    "10y_0.840cpy": {
+      "1920s": {
+        "year": 1926.75,
+        "amplitude_mas": 39.49111322003709,
+        "phase_by_half_span_years": {
+          "2": 107.51916161293681,
+          "3": 131.58049207512957,
+          "4": 149.53603360179417,
+          "5": 163.51411585637993
+        }
+      },
+      "modern": {
+        "year": 2018.1,
+        "amplitude_mas": 15.048023356521167,
+        "phase_by_half_span_years": {
+          "2": 34.70463778681638,
+          "3": 37.76543976716149
+        }
+      }
+    },
+    "10y_0.848cpy": {
+      "1920s": {
+        "year": 1926.8,
+        "amplitude_mas": 43.292131296616716,
+        "phase_by_half_span_years": {
+          "2": 92.34175732280183,
+          "3": 111.75459535389517,
+          "4": 125.08620512236998,
+          "5": 134.34578493375378
+        }
+      },
+      "modern": {
+        "year": 2018.05,
+        "amplitude_mas": 15.634730513115896,
+        "phase_by_half_span_years": {
+          "2": 17.77348622893348,
+          "3": 15.408716741297653
+        }
+      }
+    },
+    "10y_0.856cpy": {
+      "1920s": {
+        "year": 1926.85,
+        "amplitude_mas": 46.861866920984205,
+        "phase_by_half_span_years": {
+          "2": 77.48161450376708,
+          "3": 92.08006668719551,
+          "4": 100.6765022106027,
+          "5": 105.2112327602001
+        }
+      },
+      "modern": {
+        "year": 2017.95,
+        "amplitude_mas": 16.10539383178471,
+        "phase_by_half_span_years": {
+          "2": 1.0497207587372452,
+          "3": -6.507396600967773
+        }
+      }
+    }
+  },
+  "training_spectrum": {
+    "seed": 147101,
+    "n": 500,
+    "training_only_raw_through": 2010.0,
+    "Q": 127,
+    "forcing_correlation_years": 1.0,
+    "lag_years": [
+      1,
+      5,
+      10,
+      20
+    ],
+    "theoretical_real_imag": [
+      [
+        0.9969209938925621,
+        -0.0044854490998347965
+      ],
+      [
+        0.9408889646078341,
+        -0.012976851025267775
+      ],
+      [
+        0.8484067158073579,
+        -0.012142116054082185
+      ],
+      [
+        0.6878712919005977,
+        -0.009847286794618862
+      ]
+    ],
+    "observed_real_imag": [
+      [
+        0.9984813575440242,
+        -0.037394853752902794
+      ],
+      [
+        0.9075210984365905,
+        -0.1617342588161011
+      ],
+      [
+        0.730236707606885,
+        -0.23700500659144066
+      ],
+      [
+        0.4785192215256063,
+        -0.19864182163798746
+      ]
+    ],
+    "simulated_real_5_50_95": [
+      [
+        0.9815989161817695,
+        0.9957828847851495,
+        1.0042062252226396
+      ],
+      [
+        0.8014403948303355,
+        0.9255803981684148,
+        0.9913884870076011
+      ],
+      [
+        0.5323943396226152,
+        0.80880976549929,
+        0.9655814295269666
+      ],
+      [
+        0.16474680929717472,
+        0.62078578356323,
+        0.9258065984834216
+      ]
+    ],
+    "simulated_imag_5_50_95": [
+      [
+        -0.03297185888670434,
+        -0.005550489663784839,
+        0.021793692762744166
+      ],
+      [
+        -0.14828052506707282,
+        -0.014736143328913674,
+        0.11523340598532687
+      ],
+      [
+        -0.2501843101743691,
+        -0.01474285559325168,
+        0.21891167909749648
+      ],
+      [
+        -0.38378362817369666,
+        -0.01836399531561278,
+        0.36336326404052693
+      ]
+    ],
+    "max_complex_deviation_observed": 0.28190719351768817,
+    "max_complex_deviation_model_exceedance": {
+      "count": 244,
+      "n": 500,
+      "fraction": 0.488,
+      "mc_95_interval": [
+        0.4433694629331013,
+        0.5327732030581831
+      ]
+    },
+    "simulated_max_deviation_5_50_95": [
+      0.07437965854950042,
+      0.27783231397523683,
+      0.6138003654548181
+    ]
+  }
+}

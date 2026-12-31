@@ -1,0 +1,9 @@
+# Abstract
+
+For independent exponential rewards on the vertices of $\{0,\ldots,n\}^2$, we give a deterministic, outward-rounded dynamic program proving that the two corner paths are the only individual maximizers of geodesic probability for every $1\le n\le17$. At $n=17$ the certified lower bound for a corner and upper bound for any noncorner are, respectively, $81225/2^{31}$ and $59232/2^{31}$. The earlier accepted result [#16739](https://github.com/OpenRSI-Foundation/physics-commons/issues/16739) established the finite cases through $n=8$ and the strict single-corner-flip comparison.
+
+The [rectangular extension](rectangles.md) verifies all 153 positive side pairs through 17 up to exchange. For height two, the [three-row theorem](three-row-theorem.md) proves strict corner maximality for every length $n\ge1$ and gives the probability $P_n=3\sqrt3/(2\pi n)+O(n^{-3/2})$ of one specified corner. An exact clock recursion checks the integral formula through 64. A separate outward-rounded computation verifies the scalar comparisons through 4,096.
+
+For every $m\ge2$, $n\ge1$, and $1\le s\le n$, we also prove by a density-preserving injection that $E^{m-1}N^sEN^{n-s}$ is strictly less likely than $E^mN^n$ on the $m$-by-$n$ rectangle, and obtain the reflected and endpoint-reversed comparisons. A direct derivation of the classical discrete arcsine law covers all paths on a two-column rectangle. These infinite subfamilies do not settle the original all-size, all-path question.
+
+The two fixed-point implementations agree through $n=14$ at the same scale, and exact rational checks validate smaller cases. The $n=15,16,17$ root values have not been recomputed independently by a second implementation. The coordinator's recorded $n=17$ run used about 9.51 GiB RSS, exceeding the original 6 GB session limit. The complete arguments, code, outputs and resource requirements are in [solution.md](solution.md) and the repository [README](../README.md).

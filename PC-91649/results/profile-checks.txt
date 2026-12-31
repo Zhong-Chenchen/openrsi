@@ -1,0 +1,27 @@
+REAL LONGEST-PROFILE EXAMPLE
+T = diag(0,1,2,3,4,5,6), X = path adjacency, Y = edge(0,2)
+exact filtration dimensions from eigenvector e_0: [1, 3, 4, 5, 6, 7]
+exact commutant dimension: 1
+exact characteristic polynomial of T+X: (t - 3)*(t**6 - 18*t**5 + 115*t**4 - 300*t**3 + 224*t**2 + 168*t - 164)
+exact minor modulo characteristic polynomial: 8*(21736217077*t**6 - 309370251446*t**5 + 1579186783659*t**4 - 3327015744672*t**3 + 1899208877178*t**2 + 1910852245548*t - 1578872151366)
+gcd(characteristic, minor) = 1; every eigenvector has profile [1,3,7]
+eigenvalues of T+X: [-0.74619416, 0.78932638, 1.96127413, 3.0, 4.03872587, 5.21067362, 6.74619416]
+floating-point confirmation at tolerance 1e-9:
+0 [1, 3, 7]
+1 [1, 3, 7]
+2 [1, 3, 7]
+3 [1, 3, 7]
+4 [1, 3, 7]
+5 [1, 3, 7]
+6 [1, 3, 7]
+
+IRREDUCIBLE LOCAL COUNTEREXAMPLE TO PROJECTION-ONLY ARGUMENT
+C = diag(0,0,0,0,1,1,0), X = path adjacency
+Y = C + i(E_45-E_54) has rank one, with P=span(e_0,...,e_4)
+dim commutant = 1
+rank C = 2, rank of tail compression = 1
+z(C), z(X), z(Y) = 0, 1, i
+all pairs are realifiable: C,X are real; Y has rank one
+X has simple spectrum: True
+first nonreal trace in all words through that length: CXXXXYX = I
+This local example does not satisfy the short-trace hypothesis.

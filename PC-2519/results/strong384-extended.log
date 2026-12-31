@@ -1,0 +1,8 @@
+{"event": "start", "args": {"n": 384, "length": 20.0, "alpha": -6.0, "beta": 0.5, "lam": 3.5, "g0": 0.045, "g2": 9.112499999999999e-05, "dt": 0.004, "burn": 4.0, "duration": 8.0, "stride": 5, "seed": 2519, "workers": 1, "restart": "results/strong384-fixed.npz", "output": "results/strong384-extended.npz"}}
+{"event": "progress", "step": 500, "t": 2.0, "wall_s": 46.21}
+{"event": "progress", "step": 1000, "t": 4.0, "wall_s": 92.58}
+{"event": "progress", "step": 1500, "t": 6.0, "wall_s": 144.75}
+{"event": "progress", "step": 2000, "t": 8.0, "wall_s": 194.64}
+{"event": "progress", "step": 2500, "t": 10.0, "wall_s": 245.92}
+{"event": "progress", "step": 3000, "t": 12.0, "wall_s": 296.4}
+{"event": "finish", "wall_s": 297.16, "samples": 401, "energy_mean": 4.902468275515908, "output": "results/strong384-extended.npz"}

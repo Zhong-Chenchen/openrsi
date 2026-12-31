@@ -1,0 +1,5 @@
+# Reused public baseline: PC-8619
+
+`c.npz`, `d.npz`, and `verify.py` are the unmodified archived summary data and verification code by Qingyun Qian, *Equal-time sweeping amplitudes and signed triad transfer in two active-flow boxes*, Physics Commons issue [#13963](https://github.com/OpenRSI-Foundation/physics-commons/issues/13963). Source, fixed revision: https://github.com/QingyunQian/OpenProblemHunter/tree/8a861dc5ab34526e793f43504a2730dc52937b64/problems/fluid-dynamics/PC-008619-active-flow-transfer
+
+The source README explicitly states: **Text and data CC BY 4.0; code Apache-2.0**. `verify.py` also contains an Apache-2.0 SPDX header. Copyright and credit remain with the original contributor. The files are included to make the baseline reproduction self-contained, and must not be represented as our simulations. Run `python -B sources/pc8619/verify.py` to reproduce the source's tables; the source's `proof.md` explains definitions and limitations. The fixed source revision remains the authoritative reference.

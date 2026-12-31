@@ -1,0 +1,34 @@
+{
+  "runs": 21,
+  "stages": 114,
+  "high_stages": 24,
+  "age_stages": 2,
+  "maximum_abs_energy_residual": 1.1232259566895664e-10,
+  "matched_pin_seeds": [
+    135510,
+    135511
+  ],
+  "verified": [
+    "probe-cp",
+    "probe-rp",
+    "implant-probe",
+    "base-cp-135510",
+    "base-cp-135511",
+    "base-rp-135510",
+    "base-rp-135511",
+    "matched-rp-135510",
+    "matched-rp-135511",
+    "small-cp-135530",
+    "small-rp-135530",
+    "large-cp-135530",
+    "large-rp-135530",
+    "small-cp-135531",
+    "small-rp-135531",
+    "large-cp-135531",
+    "large-rp-135531",
+    "small-cp-135532",
+    "small-rp-135532",
+    "large-cp-135532",
+    "large-rp-135532"
+  ]
+}

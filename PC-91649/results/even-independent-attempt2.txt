@@ -1,0 +1,23 @@
+Precision: 100 decimal digits; no random seed; zero tolerance 1e-76
+qutrit QQ: 62 shorter binary words real; target Im=20736/78125
+d=6 k=3: ranks 2,2,2; binary shorter counts [2, 4, 8, 16, 32]
+  t=0.36730718598736 eigengap(K)=1.174271 F3-next=0.2919162
+  max shorter |Im|=4.5259e-103; witness order 12 Im=0.00020551487191572
+  normalized witness Im=1.4751910747236e-15; pencil min gap=0.03432656, pole distance=0.03318006
+  explicit real CS bases: maximum residual 2.22e-16
+d=8 k=4: ranks 3,2,3; binary shorter counts [2, 4, 8, 16, 32, 64, 128, 256]
+  t=0.74915513141543 eigengap(K)=0.0192558 F3-next=0.0105966
+  max shorter |Im|=1.088e-103; witness order 18 Im=1.1751280862206e-9
+  normalized witness Im=1.2855763693282e-28; pencil min gap=0.0002665616, pole distance=0.00161782
+  explicit real CS bases: maximum residual 3.33e-16
+d=10 k=5: ranks 4,2,4; binary shorter counts [2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048]
+  t=0.74978841364682 eigengap(K)=0.002193244 F3-next=0.001200652
+  max shorter |Im|=7.9735e-104; witness order 24 Im=1.5572165943533e-13
+  normalized witness Im=3.3616914933317e-41; pencil min gap=3.419999e-6, pole distance=0.0001834282
+  explicit real CS bases: maximum residual 3.33e-16
+d=12 k=6: ranks 5,2,5; binary shorter counts [2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384]
+  t=0.74787527522904 eigengap(K)=0.0002804415 F3-next=0.0001532322
+  max shorter |Im|=1.5054e-104; witness order 30 Im=2.8020774048987e-17
+  normalized witness Im=2.5978937672925e-54; pencil min gap=4.574089e-8, pole distance=2.341216e-5
+  explicit real CS bases: maximum residual 7.77e-16
+PASS independent projection-lift audit

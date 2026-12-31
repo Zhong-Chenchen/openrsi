@@ -1,0 +1,10 @@
+Independent full-paper page-10 extraction: horizontal strokes 32725 C=0.35 markers 26447
+ K=2000 count=8606 fit_alpha=1.612246
+ K=3000 count=15095 fit_alpha=1.510555
+ K=4000 count=20612 fit_alpha=1.356300
+ K=5000 count=26447 fit_alpha=1.251530
+ Direct complex sums on quantized points (no FFT):
+  target 1.013097938 amplitude 0.01274831
+  target 1.281047131 amplitude 0.02340225
+  target 1.297973092 amplitude 0.02025485
+PASS: independent full-paper marker extraction, root-equation fit, and direct DFT.

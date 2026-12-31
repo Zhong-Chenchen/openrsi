@@ -1,0 +1,1 @@
+spectral sets {'long': 299, 'ordinary': 3718} ordered edge budgets 131304 PASS

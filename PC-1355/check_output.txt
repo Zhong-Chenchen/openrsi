@@ -1,0 +1,427 @@
+PC-1355: no checking program for this problem
+The following are complete local verification outputs, not an official verdict.
+
+===== results/takeover-replay-check.log =====
+{
+  "stages": [
+    "fluid",
+    "cool0",
+    "cool1",
+    "cool2",
+    "low_warmup",
+    "low",
+    "near_warmup",
+    "near"
+  ],
+  "pin_positions_identical": true,
+  "all_positions_identical": true,
+  "simulation_stdout": [
+    "2026-12-31T20:23:05+00:00 fluid {\"attempts\": 1742400, \"accepted\": 904304, \"acceptance\": 0.5189990817263544, \"energy_change\": 208.50782173509296, \"energy_residual\": 3.552713678800501e-12, \"mean_accepted_jump2\": 0.05569528697920037, \"name\": \"fluid\", \"gamma_inverse\": 0.2, \"temperature\": 0.05036497650713027, \"sweeps\": 400, \"frames\": 1, \"width\": 0.32, \"seed\": 7554257889338895155, \"elapsed_seconds\": 4.710486587136984, \"sha256\": \"e550cbde8696f0fea37bd01ff60cdc31a55c2a01dcffea8f4d7ffb886fa13688\"}",
+    "2026-12-31T20:23:07+00:00 cool0 {\"attempts\": 840800, \"accepted\": 298550, \"acceptance\": 0.35507849666983826, \"energy_change\": -141.07047954790545, \"energy_residual\": 1.7621459846850485e-12, \"mean_accepted_jump2\": 0.022864812968198388, \"name\": \"cool0\", \"gamma_inverse\": 0.05, \"temperature\": 0.012591244126782567, \"sweeps\": 200, \"frames\": 1, \"width\": 0.22283440581246222, \"seed\": 3900743531442741202, \"elapsed_seconds\": 2.2492409627884626, \"sha256\": \"d7e67ef7a113b3b4c0f1c58f0acda46418fd083c9025e7b04298020c97264ad8\"}",
+    "2026-12-31T20:23:09+00:00 cool1 {\"attempts\": 840800, \"accepted\": 290761, \"acceptance\": 0.3458147002854424, \"energy_change\": -33.66362008515555, \"energy_residual\": 2.0605739337042905e-13, \"mean_accepted_jump2\": 0.009017157444713344, \"name\": \"cool1\", \"gamma_inverse\": 0.02, \"temperature\": 0.005036497650713027, \"sweeps\": 200, \"frames\": 1, \"width\": 0.14093285268352884, \"seed\": 7794406227710441834, \"elapsed_seconds\": 2.2439144756644964, \"sha256\": \"e22dccecb157330c43efe9ed2190a694dec1cdc38ff4d39b40b195a8e083b7d7\"}",
+    "2026-12-31T20:23:12+00:00 cool2 {\"attempts\": 840800, \"accepted\": 287823, \"acceptance\": 0.34232040913415795, \"energy_change\": -11.998334613746891, \"energy_residual\": -2.842170943040401e-14, \"mean_accepted_jump2\": 0.004480867764563235, \"name\": \"cool2\", \"gamma_inverse\": 0.01, \"temperature\": 0.0025182488253565134, \"sweeps\": 200, \"frames\": 1, \"width\": 0.09965457582448796, \"seed\": 6498373494883304593, \"elapsed_seconds\": 2.245898723602295, \"sha256\": \"784ba65749c5de2436e9388523afc03a34c58c920f2f9e1a09f4b5bf58b2884d\"}",
+    "2026-12-31T20:23:16+00:00 low_warmup {\"attempts\": 1681600, \"accepted\": 571892, \"acceptance\": 0.34008801141769746, \"energy_change\": -6.80090587736612, \"energy_residual\": -2.8332891588433995e-13, \"mean_accepted_jump2\": 0.0024921144914331877, \"name\": \"low_warmup\", \"gamma_inverse\": 0.0056, \"temperature\": 0.0014102193421996474, \"sweeps\": 400, \"frames\": 4, \"width\": 0.07457465595190384, \"seed\": 6254464160771161077, \"elapsed_seconds\": 4.349197702482343, \"sha256\": \"7e7e95c15c8a0b30505879edd3580bca0dde6bddb1a1099938a441eb34803f35\"}",
+    "2026-12-31T20:23:20+00:00 low {\"attempts\": 1681600, \"accepted\": 568654, \"acceptance\": 0.33816246431969554, \"energy_change\": -0.7307476162190039, \"energy_residual\": -1.0125233984581428e-13, \"mean_accepted_jump2\": 0.002487005810597227, \"name\": \"low\", \"gamma_inverse\": 0.0056, \"temperature\": 0.0014102193421996474, \"sweeps\": 400, \"frames\": 4, \"width\": 0.07457465595190384, \"seed\": 5520970722408634278, \"elapsed_seconds\": 4.349981339648366, \"sha256\": \"700526ee96559b6cbd3ece51547f7258c75b91ba1d8c10ec9daa8796c0888052\"}",
+    "2026-12-31T20:23:25+00:00 near_warmup {\"attempts\": 1681600, \"accepted\": 570926, \"acceptance\": 0.3395135585156993, \"energy_change\": 8.958419789869263, \"energy_residual\": 1.0480505352461478e-13, \"mean_accepted_jump2\": 0.006215532336365943, \"name\": \"near_warmup\", \"gamma_inverse\": 0.014, \"temperature\": 0.0035255483554991187, \"sweeps\": 400, \"frames\": 4, \"width\": 0.11791288426572419, \"seed\": 1680263882711460459, \"elapsed_seconds\": 4.462393939495087, \"sha256\": \"c029aa0775bedd8f7f73b6721d766213b9200acdffcafa4fa421438bd31648c8\"}",
+    "2026-12-31T20:23:29+00:00 near {\"attempts\": 1681600, \"accepted\": 571663, \"acceptance\": 0.3399518315889629, \"energy_change\": -0.6420763654972685, \"energy_residual\": 3.6348701826227625e-13, \"mean_accepted_jump2\": 0.0062434354009540905, \"name\": \"near\", \"gamma_inverse\": 0.014, \"temperature\": 0.0035255483554991187, \"sweeps\": 400, \"frames\": 4, \"width\": 0.11791288426572419, \"seed\": 4808903086150400784, \"elapsed_seconds\": 4.456831898540258, \"sha256\": \"05577a520bf94e89d0595b0721235f6f05f53e81f3d2190dcb68356306cd2479\"}"
+  ]
+}
+Replay of 8 stages and pin map passed
+
+===== results/takeover-sampler-check.log =====
+[
+  {
+    "gamma_inverse": 0.0056,
+    "seed": 135590,
+    "proposals": 9880,
+    "accepted": 3782,
+    "identical_positions": true,
+    "energy_increment_difference": 7.105427357601002e-15
+  },
+  {
+    "gamma_inverse": 0.014,
+    "seed": 135591,
+    "proposals": 9880,
+    "accepted": 3459,
+    "identical_positions": true,
+    "energy_increment_difference": -1.0658141036401503e-14
+  },
+  {
+    "gamma_inverse": 0.2,
+    "seed": 135592,
+    "proposals": 9880,
+    "accepted": 5107,
+    "identical_positions": true,
+    "energy_increment_difference": 6.439293542825908e-15
+  }
+]
+Independent all-pairs trajectory comparisons passed
+
+===== results/takeover-geometry-check.log =====
+{
+  "perturbed_crystal": {
+    "n": 256,
+    "defects": 0,
+    "defect_density": 0.0,
+    "defect5": 0,
+    "defect7": 0,
+    "dislocation_pairs": 0,
+    "largest_defect_cluster": 0,
+    "cluster_ge6_defects": 0,
+    "array_pairs": 0,
+    "gb_pairs": 0,
+    "array_fraction": null,
+    "gb_fraction": null,
+    "cluster_ge6_fraction": null,
+    "psi6": 0.9999999980705254,
+    "psiT": 0.9999999986423483,
+    "largest_array": 0
+  },
+  "synthetic_arrays": "same-sign string detected, zero-jump and alternating chains rejected, periodic translation invariant",
+  "bicrystal": {
+    "designed_misorientation_degrees": 13.173551107258925,
+    "removed_overlap_sites": 11,
+    "n": 592,
+    "defects": 16,
+    "defect_density": 0.02702702702702703,
+    "defect5": 8,
+    "defect7": 8,
+    "dislocation_pairs": 8,
+    "largest_defect_cluster": 2,
+    "cluster_ge6_defects": 0,
+    "array_pairs": 8,
+    "gb_pairs": 8,
+    "array_fraction": 1.0,
+    "gb_fraction": 1.0,
+    "cluster_ge6_fraction": 0.0,
+    "psi6": 0.7563406395311595,
+    "psiT": 0.020046490713056107,
+    "largest_array": 4
+  },
+  "independent_full_tiling": [
+    {
+      "run": "probe-cp",
+      "stage": "low",
+      "n": 4356,
+      "bonds": 26136,
+      "defects": 0,
+      "translation_invariant": true
+    },
+    {
+      "run": "probe-cp",
+      "stage": "near",
+      "n": 4356,
+      "bonds": 26136,
+      "defects": 8,
+      "translation_invariant": true
+    },
+    {
+      "run": "probe-rp",
+      "stage": "low",
+      "n": 4356,
+      "bonds": 26136,
+      "defects": 676,
+      "translation_invariant": true
+    },
+    {
+      "run": "probe-rp",
+      "stage": "near",
+      "n": 4356,
+      "bonds": 26136,
+      "defects": 691,
+      "translation_invariant": true
+    }
+  ],
+  "independent_energy": {
+    "n": 256,
+    "difference": 3.552713678800501e-15
+  }
+}
+All independent checks passed
+
+===== results/baseline-coverage-audit.log =====
+{
+  "prefix": "study",
+  "runs": 18,
+  "frames_per_parameter_pass": 424,
+  "parameter_passes": 3,
+  "map_groups": 150,
+  "population_groups": 66,
+  "missing_age_frames": 0,
+  "result": "passed"
+}
+All coverage and independent aggregation checks passed
+
+===== results/age-cp-135510.log =====
+2026-12-31T18:48:55+00:00 {"attempts": 168160000, "accepted": 57050685, "acceptance": 0.3392643018553758, "energy_change": 0.10402074682733352, "energy_residual": -8.791578576250458e-14, "mean_accepted_jump2": 0.009339632978151293, "name": "age", "seed": 335510, "sweeps": 40000, "frames": 20, "width": 0.1444132002754357, "gamma_inverse": 0.021, "sha256": "38154f8a3f24bbc70c4c4302951e0ec7ad4384b1170ba5d9be4d27fd1a45c11a", "source_high_sha256": "a9b4d35ef69616a9094272b9705d54caed93cedf8b2d7ec1eca2d44e0d84df57", "elapsed_seconds": 453.84264540299773}
+
+===== results/age-rp-135510.log =====
+2026-12-31T18:48:30+00:00 {"attempts": 168160000, "accepted": 57109258, "acceptance": 0.33961261893434824, "energy_change": -0.23302940879389822, "energy_residual": 5.984102102729594e-13, "mean_accepted_jump2": 0.007207177590378098, "name": "age", "seed": 335510, "sweeps": 40000, "frames": 20, "width": 0.12683956741517594, "gamma_inverse": 0.0162, "sha256": "4ba2be42f2948a70620115dc69245660d23d953b830df9bb802f158cd9e0ac39", "source_high_sha256": "6a44cad356366bc3f84b7264d7154ceddf8234dc48dc9b6af04fce56258769aa", "elapsed_seconds": 428.7457136567682}
+
+===== results/age-cp-135511.log =====
+2026-12-31T20:31:28+00:00 {"attempts": 168160000, "accepted": 57044240, "acceptance": 0.33922597526165554, "energy_change": -0.41286758021386666, "energy_residual": 3.5177416535248085e-13, "mean_accepted_jump2": 0.009339187535011966, "name": "age", "seed": 335511, "sweeps": 40000, "frames": 20, "width": 0.1444132002754357, "gamma_inverse": 0.021, "sha256": "da85465c40fa65992dd4ddd050dc6f7030e8df3c456ab2913a820db09e405139", "source_high_sha256": "c85696d0b81cb717f62516387e643fd136d8198fa6887f88d8ca58492b95c661", "elapsed_seconds": 460.8209166303277}
+
+===== results/age-rp-135511.log =====
+2026-12-31T20:30:55+00:00 {"attempts": 168160000, "accepted": 57092139, "acceptance": 0.3395108170789724, "energy_change": -0.25590432177707617, "energy_residual": -4.30822044705792e-13, "mean_accepted_jump2": 0.007206215028600609, "name": "age", "seed": 335511, "sweeps": 40000, "frames": 20, "width": 0.12683956741517594, "gamma_inverse": 0.0162, "sha256": "ef6cc0102c9026be1cd386ad005fdf559c7dfff2a74cf72c6c906cb3a9c200db", "source_high_sha256": "b41fb60a26b109ef5038015799be2956fcb779341bb4234cc031d095f55a4936", "elapsed_seconds": 427.2938087787479}
+
+===== results/final-data-audit.log =====
+{
+  "runs": 21,
+  "stages": 114,
+  "high_stages": 24,
+  "age_stages": 4,
+  "maximum_abs_energy_residual": 1.1232259566895664e-10,
+  "matched_pin_seeds": [
+    135510,
+    135511
+  ],
+  "verified": [
+    "probe-cp",
+    "probe-rp",
+    "implant-probe",
+    "base-cp-135510",
+    "base-cp-135511",
+    "base-rp-135510",
+    "base-rp-135511",
+    "matched-rp-135510",
+    "matched-rp-135511",
+    "small-cp-135530",
+    "small-rp-135530",
+    "large-cp-135530",
+    "large-rp-135530",
+    "small-cp-135531",
+    "small-rp-135531",
+    "large-cp-135531",
+    "large-rp-135531",
+    "small-cp-135532",
+    "small-rp-135532",
+    "large-cp-135532",
+    "large-rp-135532"
+  ]
+}
+All data integrity and energy checks passed
+
+===== results/lineage-audit.log =====
+{
+  "runs": 21,
+  "original_stages": 114,
+  "fluid_maps": 12,
+  "optimal_implant_assignments": 9,
+  "result": "passed"
+}
+Independent seed, pin selection, assignment and stage-lineage checks passed
+
+===== results/tiled-bicrystal.log =====
+{'copies_per_direction': 1, 'n': 592, 'density': np.float64(0.628), 'angle_deg': np.float64(13.173551107258925), 'total_defects': 16, 'isolated_pair_components': 8, 'largest_component': 2, 'max_boundary_distance_over_a': np.float64(0.7868037057552195), 'cluster_ge6_fraction': 0.0, 'proxy_fraction': 1.0}
+{'copies_per_direction': 2, 'n': 2368, 'density': np.float64(0.628), 'angle_deg': np.float64(13.173551107258925), 'total_defects': 64, 'isolated_pair_components': 32, 'largest_component': 2, 'max_boundary_distance_over_a': np.float64(0.7868037057552216), 'cluster_ge6_fraction': 0.0, 'proxy_fraction': 1.0}
+{'copies_per_direction': 3, 'n': 5328, 'density': np.float64(0.628), 'angle_deg': np.float64(13.173551107258925), 'total_defects': 144, 'isolated_pair_components': 72, 'largest_component': 2, 'max_boundary_distance_over_a': np.float64(0.7868037057552216), 'cluster_ge6_fraction': 0.0, 'proxy_fraction': 1.0}
+{'copies_per_direction': 4, 'n': 9472, 'density': np.float64(0.628), 'angle_deg': np.float64(13.173551107258925), 'total_defects': 256, 'isolated_pair_components': 128, 'largest_component': 2, 'max_boundary_distance_over_a': np.float64(0.7868037057552268), 'cluster_ge6_fraction': 0.0, 'proxy_fraction': 1.0}
+Independent full-tiling and union-find checks passed
+
+===== results/orientation-original.log =====
+Independent direct all-pairs correlation passed
+{"run": "base-cp-135510", "stage": "high", "frame": 0, "defects": 42, "psi6": 0.7551063176908216, "psiT": 0.7371042582553714, "pairs_2_4": 91671, "g6_2_4": 0.5677527434092187, "pairs_8_10": 283040, "g6_8_10": 0.5699774081667074, "pairs_16_18": 523726, "g6_16_18": 0.5690713941582273}
+{"run": "base-cp-135510", "stage": "high", "frame": 1, "defects": 28, "psi6": 0.7549390555745974, "psiT": 0.7329650007414343, "pairs_2_4": 91737, "g6_2_4": 0.5682421154662484, "pairs_8_10": 282867, "g6_8_10": 0.5699849788343346, "pairs_16_18": 523562, "g6_16_18": 0.5694193904586676}
+{"run": "base-cp-135510", "stage": "high", "frame": 2, "defects": 16, "psi6": 0.7692128238213362, "psiT": 0.7553011432714333, "pairs_2_4": 91773, "g6_2_4": 0.5891319311092605, "pairs_8_10": 282830, "g6_8_10": 0.5910569372251923, "pairs_16_18": 523164, "g6_16_18": 0.5905535889253394}
+{"run": "base-cp-135510", "stage": "high", "frame": 3, "defects": 16, "psi6": 0.7658471784507808, "psiT": 0.7461263789209708, "pairs_2_4": 91674, "g6_2_4": 0.5836682897193878, "pairs_8_10": 282725, "g6_8_10": 0.5861303566537955, "pairs_16_18": 523173, "g6_16_18": 0.5857482675433312}
+{"run": "base-cp-135510", "stage": "high", "frame": 4, "defects": 20, "psi6": 0.7627711521999262, "psiT": 0.7436044526148474, "pairs_2_4": 91670, "g6_2_4": 0.5804647785807459, "pairs_8_10": 282993, "g6_8_10": 0.5816617279989884, "pairs_16_18": 523209, "g6_16_18": 0.5809239703157905}
+{"run": "base-cp-135510", "stage": "high", "frame": 5, "defects": 50, "psi6": 0.7605258141828537, "psiT": 0.7499755817741218, "pairs_2_4": 91746, "g6_2_4": 0.5765116496083318, "pairs_8_10": 282850, "g6_8_10": 0.5777825179069062, "pairs_16_18": 523110, "g6_16_18": 0.5770925479134047}
+{"run": "base-cp-135510", "stage": "high", "frame": 6, "defects": 26, "psi6": 0.7599627188996071, "psiT": 0.7400652748967449, "pairs_2_4": 91741, "g6_2_4": 0.5760286956172681, "pairs_8_10": 283163, "g6_8_10": 0.5766567139700995, "pairs_16_18": 523201, "g6_16_18": 0.5767497747681885}
+{"run": "base-cp-135510", "stage": "high", "frame": 7, "defects": 16, "psi6": 0.7641351879735666, "psiT": 0.7623067828623885, "pairs_2_4": 91775, "g6_2_4": 0.5815839791972572, "pairs_8_10": 282811, "g6_8_10": 0.583159856651152, "pairs_16_18": 522845, "g6_16_18": 0.5830399565090736}
+{"run": "base-cp-135510", "stage": "age", "frame": 0, "defects": 38, "psi6": 0.7540595870053146, "psiT": 0.739712385649919, "pairs_2_4": 91737, "g6_2_4": 0.5661255899188795, "pairs_8_10": 282931, "g6_8_10": 0.5680938806701602, "pairs_16_18": 523167, "g6_16_18": 0.5679913931893491}
+{"run": "base-cp-135510", "stage": "age", "frame": 1, "defects": 50, "psi6": 0.7453680715099023, "psiT": 0.7178609052148143, "pairs_2_4": 91799, "g6_2_4": 0.5538598058262875, "pairs_8_10": 283242, "g6_8_10": 0.5551875055585681, "pairs_16_18": 524039, "g6_16_18": 0.5544535169254954}
+{"run": "base-cp-135510", "stage": "age", "frame": 2, "defects": 38, "psi6": 0.7646967308702134, "psiT": 0.7632708246815366, "pairs_2_4": 91630, "g6_2_4": 0.5818862233513308, "pairs_8_10": 282863, "g6_8_10": 0.5838506627473856, "pairs_16_18": 522838, "g6_16_18": 0.5841684751610957}
+{"run": "base-cp-135510", "stage": "age", "frame": 3, "defects": 14, "psi6": 0.767127827316326, "psiT": 0.7795664230923028, "pairs_2_4": 91749, "g6_2_4": 0.5863070161356942, "pairs_8_10": 282752, "g6_8_10": 0.5881452457440307, "pairs_16_18": 522732, "g6_16_18": 0.5871986769795277}
+{"run": "base-cp-135510", "stage": "age", "frame": 4, "defects": 24, "psi6": 0.7658889618486783, "psiT": 0.7612569712427777, "pairs_2_4": 91777, "g6_2_4": 0.584579331612744, "pairs_8_10": 282679, "g6_8_10": 0.5861330104348415, "pairs_16_18": 523077, "g6_16_18": 0.5859104419583937}
+{"run": "base-cp-135510", "stage": "age", "frame": 15, "defects": 12, "psi6": 0.7576097853864032, "psiT": 0.7503986018732295, "pairs_2_4": 91769, "g6_2_4": 0.570223730421738, "pairs_8_10": 283070, "g6_8_10": 0.5740995008519911, "pairs_16_18": 523626, "g6_16_18": 0.5728422241196817}
+{"run": "base-cp-135510", "stage": "age", "frame": 16, "defects": 16, "psi6": 0.7617044978405072, "psiT": 0.7505137610963718, "pairs_2_4": 91666, "g6_2_4": 0.5782407367268264, "pairs_8_10": 283014, "g6_8_10": 0.5793279043241382, "pairs_16_18": 523288, "g6_16_18": 0.5788886628741244}
+{"run": "base-cp-135510", "stage": "age", "frame": 17, "defects": 8, "psi6": 0.7665379581404522, "psiT": 0.7715541948247607, "pairs_2_4": 91801, "g6_2_4": 0.5839227713966064, "pairs_8_10": 282985, "g6_8_10": 0.587345843921438, "pairs_16_18": 522922, "g6_16_18": 0.5864900781595376}
+{"run": "base-cp-135510", "stage": "age", "frame": 18, "defects": 20, "psi6": 0.7595512748698138, "psiT": 0.7413642094559957, "pairs_2_4": 91686, "g6_2_4": 0.5742182474285648, "pairs_8_10": 282827, "g6_8_10": 0.5759968115109189, "pairs_16_18": 523049, "g6_16_18": 0.5760661887802022}
+{"run": "base-cp-135510", "stage": "age", "frame": 19, "defects": 24, "psi6": 0.7680876478062872, "psiT": 0.7687256966389049, "pairs_2_4": 91642, "g6_2_4": 0.5872604836936391, "pairs_8_10": 282828, "g6_8_10": 0.5890490380859281, "pairs_16_18": 522353, "g6_16_18": 0.5891649514205819}
+{"run": "matched-rp-135510", "stage": "high", "frame": 0, "defects": 339, "psi6": 0.6187076389118891, "psiT": 0.2553138984831537, "pairs_2_4": 92716, "g6_2_4": 0.42408381156140124, "pairs_8_10": 284655, "g6_8_10": 0.3829269757066714, "pairs_16_18": 535534, "g6_16_18": 0.3827557936035029}
+{"run": "matched-rp-135510", "stage": "high", "frame": 1, "defects": 330, "psi6": 0.6249214211584697, "psiT": 0.2464576947032732, "pairs_2_4": 92611, "g6_2_4": 0.4287385696878902, "pairs_8_10": 284967, "g6_8_10": 0.39015920762165934, "pairs_16_18": 535837, "g6_16_18": 0.3914843547482093}
+{"run": "matched-rp-135510", "stage": "high", "frame": 2, "defects": 304, "psi6": 0.6322626301870539, "psiT": 0.21625074723756693, "pairs_2_4": 92548, "g6_2_4": 0.43894793959338807, "pairs_8_10": 284625, "g6_8_10": 0.3988426605687682, "pairs_16_18": 535855, "g6_16_18": 0.39978048515482995}
+{"run": "matched-rp-135510", "stage": "high", "frame": 3, "defects": 298, "psi6": 0.6502184627862944, "psiT": 0.23717830898213677, "pairs_2_4": 92482, "g6_2_4": 0.4588594831714502, "pairs_8_10": 284879, "g6_8_10": 0.42346667979408875, "pairs_16_18": 535819, "g6_16_18": 0.4240953415723746}
+{"run": "matched-rp-135510", "stage": "high", "frame": 4, "defects": 324, "psi6": 0.6252289874452832, "psiT": 0.2266930199048103, "pairs_2_4": 92514, "g6_2_4": 0.43184617515564494, "pairs_8_10": 284851, "g6_8_10": 0.3904940939904127, "pairs_16_18": 536137, "g6_16_18": 0.39285624069198427}
+{"run": "matched-rp-135510", "stage": "high", "frame": 5, "defects": 338, "psi6": 0.6092519418177869, "psiT": 0.2520197089511866, "pairs_2_4": 92622, "g6_2_4": 0.4137746252189092, "pairs_8_10": 284279, "g6_8_10": 0.3704355641296993, "pairs_16_18": 536265, "g6_16_18": 0.3728308379707661}
+{"run": "matched-rp-135510", "stage": "high", "frame": 6, "defects": 292, "psi6": 0.6260377191839125, "psiT": 0.2348802460291461, "pairs_2_4": 92573, "g6_2_4": 0.43901969956242176, "pairs_8_10": 284749, "g6_8_10": 0.3957710456420988, "pairs_16_18": 535751, "g6_16_18": 0.3933303917193678}
+{"run": "matched-rp-135510", "stage": "high", "frame": 7, "defects": 316, "psi6": 0.6131035022297503, "psiT": 0.2410738196299103, "pairs_2_4": 92576, "g6_2_4": 0.4239427292107007, "pairs_8_10": 284636, "g6_8_10": 0.3793615437686615, "pairs_16_18": 535723, "g6_16_18": 0.3748180274088746}
+{"run": "matched-rp-135510", "stage": "age", "frame": 0, "defects": 341, "psi6": 0.6075362545933667, "psiT": 0.22408836349041134, "pairs_2_4": 92587, "g6_2_4": 0.4245458743887158, "pairs_8_10": 284361, "g6_8_10": 0.37592072547043076, "pairs_16_18": 535370, "g6_16_18": 0.367542163018043}
+{"run": "matched-rp-135510", "stage": "age", "frame": 1, "defects": 341, "psi6": 0.592172988518381, "psiT": 0.23293623853983694, "pairs_2_4": 92700, "g6_2_4": 0.40919540759439366, "pairs_8_10": 284934, "g6_8_10": 0.3578590251890106, "pairs_16_18": 535601, "g6_16_18": 0.349281176903624}
+{"run": "matched-rp-135510", "stage": "age", "frame": 2, "defects": 363, "psi6": 0.5929116491058304, "psiT": 0.24507615768338314, "pairs_2_4": 92534, "g6_2_4": 0.41771291381372266, "pairs_8_10": 284550, "g6_8_10": 0.36261271619316876, "pairs_16_18": 535842, "g6_16_18": 0.350732881842469}
+{"run": "matched-rp-135510", "stage": "age", "frame": 3, "defects": 329, "psi6": 0.6084612860604871, "psiT": 0.23779997871551442, "pairs_2_4": 92565, "g6_2_4": 0.4292311871615843, "pairs_8_10": 284803, "g6_8_10": 0.37912855942864326, "pairs_16_18": 535933, "g6_16_18": 0.3716584280151186}
+{"run": "matched-rp-135510", "stage": "age", "frame": 4, "defects": 343, "psi6": 0.6055708005553283, "psiT": 0.21849705369891914, "pairs_2_4": 92457, "g6_2_4": 0.42586769161127014, "pairs_8_10": 284449, "g6_8_10": 0.37880435254409545, "pairs_16_18": 537090, "g6_16_18": 0.3649349605735796}
+{"run": "matched-rp-135510", "stage": "age", "frame": 15, "defects": 334, "psi6": 0.6053908792515577, "psiT": 0.11755146420877005, "pairs_2_4": 92642, "g6_2_4": 0.4378205513939667, "pairs_8_10": 284918, "g6_8_10": 0.38758399394535764, "pairs_16_18": 537309, "g6_16_18": 0.3722623644666561}
+{"run": "matched-rp-135510", "stage": "age", "frame": 16, "defects": 314, "psi6": 0.6140386370977866, "psiT": 0.1771654051869954, "pairs_2_4": 92536, "g6_2_4": 0.4464120137815271, "pairs_8_10": 284764, "g6_8_10": 0.4031401870139033, "pairs_16_18": 536545, "g6_16_18": 0.383547380789676}
+{"run": "matched-rp-135510", "stage": "age", "frame": 17, "defects": 304, "psi6": 0.6085831262019181, "psiT": 0.1389683811027652, "pairs_2_4": 92504, "g6_2_4": 0.4368148846191733, "pairs_8_10": 284774, "g6_8_10": 0.3985476476955682, "pairs_16_18": 536485, "g6_16_18": 0.3786054512382249}
+{"run": "matched-rp-135510", "stage": "age", "frame": 18, "defects": 292, "psi6": 0.609987444757616, "psiT": 0.13721515360339365, "pairs_2_4": 92443, "g6_2_4": 0.43953521221687103, "pairs_8_10": 284831, "g6_8_10": 0.3995921702302816, "pairs_16_18": 536551, "g6_16_18": 0.3771413507401359}
+{"run": "matched-rp-135510", "stage": "age", "frame": 19, "defects": 312, "psi6": 0.6099039985134187, "psiT": 0.1248501266396732, "pairs_2_4": 92500, "g6_2_4": 0.434607649453545, "pairs_8_10": 284386, "g6_8_10": 0.3867306406730218, "pairs_16_18": 536491, "g6_16_18": 0.3775120831911318}
+frames 36 max_order_difference 1.1102230246251565e-16
+
+===== results/orientation-replicate.log =====
+Independent direct all-pairs correlation passed
+{"run": "base-cp-135511", "stage": "high", "frame": 0, "defects": 16, "psi6": 0.7646504665617981, "psiT": 0.7535765105262511, "pairs_2_4": 91699, "g6_2_4": 0.5832070452869764, "pairs_8_10": 283037, "g6_8_10": 0.5834401371536725, "pairs_16_18": 523143, "g6_16_18": 0.5840363546317711}
+{"run": "base-cp-135511", "stage": "high", "frame": 1, "defects": 20, "psi6": 0.7717301694678477, "psiT": 0.7588590229378173, "pairs_2_4": 91725, "g6_2_4": 0.5935288044480829, "pairs_8_10": 282891, "g6_8_10": 0.5947545882670374, "pairs_16_18": 523031, "g6_16_18": 0.5947420983720175}
+{"run": "base-cp-135511", "stage": "high", "frame": 2, "defects": 56, "psi6": 0.7584322778654445, "psiT": 0.7491155900715935, "pairs_2_4": 91746, "g6_2_4": 0.5731418137364149, "pairs_8_10": 283022, "g6_8_10": 0.5750807787497703, "pairs_16_18": 523549, "g6_16_18": 0.5744303513626774}
+{"run": "base-cp-135511", "stage": "high", "frame": 3, "defects": 32, "psi6": 0.7572913606084163, "psiT": 0.7353374536735899, "pairs_2_4": 91711, "g6_2_4": 0.5709831238895149, "pairs_8_10": 282979, "g6_8_10": 0.5728209823630126, "pairs_16_18": 523589, "g6_16_18": 0.5724501900179492}
+{"run": "base-cp-135511", "stage": "high", "frame": 4, "defects": 8, "psi6": 0.774859924784182, "psiT": 0.7590424360038779, "pairs_2_4": 91701, "g6_2_4": 0.599453867221163, "pairs_8_10": 282842, "g6_8_10": 0.6003808487150553, "pairs_16_18": 522694, "g6_16_18": 0.5994388130984416}
+{"run": "base-cp-135511", "stage": "high", "frame": 5, "defects": 52, "psi6": 0.7531292482585364, "psiT": 0.7375787667944972, "pairs_2_4": 91775, "g6_2_4": 0.5641967202678903, "pairs_8_10": 282911, "g6_8_10": 0.5660722253004007, "pairs_16_18": 523226, "g6_16_18": 0.5660296875522859}
+{"run": "base-cp-135511", "stage": "high", "frame": 6, "defects": 28, "psi6": 0.7719603000434027, "psiT": 0.7490214513295987, "pairs_2_4": 91706, "g6_2_4": 0.5946863873335714, "pairs_8_10": 283013, "g6_8_10": 0.5956207210581823, "pairs_16_18": 522932, "g6_16_18": 0.5949255621508364}
+{"run": "base-cp-135511", "stage": "high", "frame": 7, "defects": 32, "psi6": 0.7646735232249, "psiT": 0.7461255559097368, "pairs_2_4": 91688, "g6_2_4": 0.5835187208952569, "pairs_8_10": 282701, "g6_8_10": 0.584356346961196, "pairs_16_18": 523249, "g6_16_18": 0.5841264893609064}
+{"run": "base-cp-135511", "stage": "age", "frame": 0, "defects": 18, "psi6": 0.7599586666141519, "psiT": 0.7360828646756663, "pairs_2_4": 91782, "g6_2_4": 0.5756920568984913, "pairs_8_10": 283119, "g6_8_10": 0.5769850658561368, "pairs_16_18": 523702, "g6_16_18": 0.5763122258100868}
+{"run": "base-cp-135511", "stage": "age", "frame": 1, "defects": 24, "psi6": 0.7650362602709976, "psiT": 0.7389558152498686, "pairs_2_4": 91672, "g6_2_4": 0.5830871705659653, "pairs_8_10": 283229, "g6_8_10": 0.5847413039566431, "pairs_16_18": 523464, "g6_16_18": 0.5846288868520805}
+{"run": "base-cp-135511", "stage": "age", "frame": 2, "defects": 24, "psi6": 0.7672956645192354, "psiT": 0.740095772687131, "pairs_2_4": 91754, "g6_2_4": 0.5863261305318307, "pairs_8_10": 282994, "g6_8_10": 0.587610974031357, "pairs_16_18": 523038, "g6_16_18": 0.5877869675937646}
+{"run": "base-cp-135511", "stage": "age", "frame": 3, "defects": 32, "psi6": 0.7630265863627824, "psiT": 0.7453931946755024, "pairs_2_4": 91669, "g6_2_4": 0.5799579764798402, "pairs_8_10": 282937, "g6_8_10": 0.581602284357036, "pairs_16_18": 523408, "g6_16_18": 0.5812882484224133}
+{"run": "base-cp-135511", "stage": "age", "frame": 4, "defects": 8, "psi6": 0.7635473234428194, "psiT": 0.7615536302519781, "pairs_2_4": 91769, "g6_2_4": 0.5806924937728012, "pairs_8_10": 282961, "g6_8_10": 0.5827217110472565, "pairs_16_18": 523057, "g6_16_18": 0.5819544915990345}
+{"run": "base-cp-135511", "stage": "age", "frame": 15, "defects": 48, "psi6": 0.7567435404225236, "psiT": 0.7537687249732817, "pairs_2_4": 91802, "g6_2_4": 0.5709676966573307, "pairs_8_10": 282771, "g6_8_10": 0.5721399164129466, "pairs_16_18": 523083, "g6_16_18": 0.5716204377963614}
+{"run": "base-cp-135511", "stage": "age", "frame": 16, "defects": 28, "psi6": 0.7557204855639131, "psiT": 0.7357566393812321, "pairs_2_4": 91737, "g6_2_4": 0.5695263260236576, "pairs_8_10": 282975, "g6_8_10": 0.5707923494551298, "pairs_16_18": 523390, "g6_16_18": 0.5703033461275995}
+{"run": "base-cp-135511", "stage": "age", "frame": 17, "defects": 22, "psi6": 0.7649551620844213, "psiT": 0.7340152865241502, "pairs_2_4": 91648, "g6_2_4": 0.5834427519331182, "pairs_8_10": 282841, "g6_8_10": 0.5843520144191702, "pairs_16_18": 523206, "g6_16_18": 0.58410920321317}
+{"run": "base-cp-135511", "stage": "age", "frame": 18, "defects": 28, "psi6": 0.7635303721287819, "psiT": 0.7578432098945546, "pairs_2_4": 91595, "g6_2_4": 0.5808707711943717, "pairs_8_10": 282849, "g6_8_10": 0.5820313182436178, "pairs_16_18": 523249, "g6_16_18": 0.5819612993615731}
+{"run": "base-cp-135511", "stage": "age", "frame": 19, "defects": 12, "psi6": 0.7674835376521301, "psiT": 0.7655533296820315, "pairs_2_4": 91821, "g6_2_4": 0.5853070638600139, "pairs_8_10": 282808, "g6_8_10": 0.588139467755359, "pairs_16_18": 522486, "g6_16_18": 0.5880122209584991}
+{"run": "matched-rp-135511", "stage": "high", "frame": 0, "defects": 367, "psi6": 0.6063257953664868, "psiT": 0.23857627503761678, "pairs_2_4": 92390, "g6_2_4": 0.43292140074116037, "pairs_8_10": 284824, "g6_8_10": 0.3884886091975042, "pairs_16_18": 535032, "g6_16_18": 0.36504273963962613}
+{"run": "matched-rp-135511", "stage": "high", "frame": 1, "defects": 348, "psi6": 0.6099809926501372, "psiT": 0.18563368359473373, "pairs_2_4": 92396, "g6_2_4": 0.4301996043523541, "pairs_8_10": 284300, "g6_8_10": 0.3898372628586328, "pairs_16_18": 535346, "g6_16_18": 0.3709430842424917}
+{"run": "matched-rp-135511", "stage": "high", "frame": 2, "defects": 314, "psi6": 0.6227922124879819, "psiT": 0.18509632828888367, "pairs_2_4": 92504, "g6_2_4": 0.45006349608659446, "pairs_8_10": 284731, "g6_8_10": 0.4076439845678235, "pairs_16_18": 535590, "g6_16_18": 0.3847601559187532}
+{"run": "matched-rp-135511", "stage": "high", "frame": 3, "defects": 340, "psi6": 0.6059607103344858, "psiT": 0.222939036223112, "pairs_2_4": 92546, "g6_2_4": 0.4308980376672622, "pairs_8_10": 284743, "g6_8_10": 0.3874344310538639, "pairs_16_18": 535112, "g6_16_18": 0.3647698533110706}
+{"run": "matched-rp-135511", "stage": "high", "frame": 4, "defects": 356, "psi6": 0.6089035132092451, "psiT": 0.19256869688652847, "pairs_2_4": 92518, "g6_2_4": 0.4362169238197476, "pairs_8_10": 284990, "g6_8_10": 0.39445800539242176, "pairs_16_18": 535299, "g6_16_18": 0.37054727458514786}
+{"run": "matched-rp-135511", "stage": "high", "frame": 5, "defects": 359, "psi6": 0.6102661871457241, "psiT": 0.21658644048939577, "pairs_2_4": 92509, "g6_2_4": 0.43288992191014347, "pairs_8_10": 284942, "g6_8_10": 0.39167932092744856, "pairs_16_18": 536036, "g6_16_18": 0.3726099898649822}
+{"run": "matched-rp-135511", "stage": "high", "frame": 6, "defects": 327, "psi6": 0.6136753680663624, "psiT": 0.19905560480721624, "pairs_2_4": 92509, "g6_2_4": 0.43671380910029245, "pairs_8_10": 284349, "g6_8_10": 0.39747153989963274, "pairs_16_18": 535457, "g6_16_18": 0.37620757168738883}
+{"run": "matched-rp-135511", "stage": "high", "frame": 7, "defects": 342, "psi6": 0.6033788073505818, "psiT": 0.19562327007656635, "pairs_2_4": 92472, "g6_2_4": 0.42971784798817325, "pairs_8_10": 284477, "g6_8_10": 0.38539572430095387, "pairs_16_18": 535532, "g6_16_18": 0.36317996027169014}
+{"run": "matched-rp-135511", "stage": "age", "frame": 0, "defects": 339, "psi6": 0.6173180048119394, "psiT": 0.13842756740918505, "pairs_2_4": 92484, "g6_2_4": 0.4403531419781584, "pairs_8_10": 284435, "g6_8_10": 0.39281580252548304, "pairs_16_18": 535818, "g6_16_18": 0.3804038245805558}
+{"run": "matched-rp-135511", "stage": "age", "frame": 1, "defects": 304, "psi6": 0.6143617013424746, "psiT": 0.1467816121865575, "pairs_2_4": 92500, "g6_2_4": 0.4362502762145549, "pairs_8_10": 284659, "g6_8_10": 0.388970065809269, "pairs_16_18": 536174, "g6_16_18": 0.3785046883053144}
+{"run": "matched-rp-135511", "stage": "age", "frame": 2, "defects": 304, "psi6": 0.6177947401588633, "psiT": 0.17986434221278838, "pairs_2_4": 92456, "g6_2_4": 0.4499930098593383, "pairs_8_10": 284413, "g6_8_10": 0.40464870312299234, "pairs_16_18": 536262, "g6_16_18": 0.386741147902459}
+{"run": "matched-rp-135511", "stage": "age", "frame": 3, "defects": 294, "psi6": 0.6042079012694328, "psiT": 0.15122063155580998, "pairs_2_4": 92569, "g6_2_4": 0.4329720924428238, "pairs_8_10": 284474, "g6_8_10": 0.3890451113522937, "pairs_16_18": 536153, "g6_16_18": 0.370664434174682}
+{"run": "matched-rp-135511", "stage": "age", "frame": 4, "defects": 365, "psi6": 0.6034063368036462, "psiT": 0.17736355010227195, "pairs_2_4": 92535, "g6_2_4": 0.42367603853627456, "pairs_8_10": 284835, "g6_8_10": 0.3783463548989474, "pairs_16_18": 535358, "g6_16_18": 0.3657919545042932}
+{"run": "matched-rp-135511", "stage": "age", "frame": 15, "defects": 303, "psi6": 0.603845059928102, "psiT": 0.10287775149292155, "pairs_2_4": 92498, "g6_2_4": 0.44252042326485286, "pairs_8_10": 284575, "g6_8_10": 0.3961241224589406, "pairs_16_18": 536433, "g6_16_18": 0.36558551141990264}
+{"run": "matched-rp-135511", "stage": "age", "frame": 16, "defects": 324, "psi6": 0.5977779202441832, "psiT": 0.05486875525781723, "pairs_2_4": 92483, "g6_2_4": 0.43940447314848113, "pairs_8_10": 284449, "g6_8_10": 0.3844845368865588, "pairs_16_18": 536481, "g6_16_18": 0.3608197893419586}
+{"run": "matched-rp-135511", "stage": "age", "frame": 17, "defects": 326, "psi6": 0.6207054941280681, "psiT": 0.03062203161570777, "pairs_2_4": 92480, "g6_2_4": 0.46115609513516903, "pairs_8_10": 284744, "g6_8_10": 0.4155407323812291, "pairs_16_18": 536638, "g6_16_18": 0.38905546916951544}
+{"run": "matched-rp-135511", "stage": "age", "frame": 18, "defects": 284, "psi6": 0.6064604325074533, "psiT": 0.09759821496952129, "pairs_2_4": 92432, "g6_2_4": 0.4490044530395814, "pairs_8_10": 284856, "g6_8_10": 0.40136958949475415, "pairs_16_18": 536091, "g6_16_18": 0.36823428482916387}
+{"run": "matched-rp-135511", "stage": "age", "frame": 19, "defects": 309, "psi6": 0.5980651864125428, "psiT": 0.06573724935640987, "pairs_2_4": 92509, "g6_2_4": 0.44039154379085643, "pairs_8_10": 284412, "g6_8_10": 0.3929386677241828, "pairs_16_18": 536395, "g6_16_18": 0.3593590363645737}
+frames 36 max_order_difference 1.1102230246251565e-16
+
+===== results/orientation-verified.log =====
+{
+  "frames": 72,
+  "independent_full_tile": true,
+  "independent_all_pairs_annuli": true,
+  "max_abs_order_difference": 1.1102230246251565e-16,
+  "result": "passed"
+}
+Independent orientation comparison passed
+
+===== results/combine-age.log =====
+56 preserved 424 added 40 total 464
+215 preserved 424 added 40 total 464
+angle5 preserved 424 added 40 total 464
+
+===== results/final-coverage-audit.log =====
+{
+  "prefix": "final",
+  "runs": 18,
+  "frames_per_parameter_pass": 464,
+  "parameter_passes": 3,
+  "map_groups": 156,
+  "population_groups": 66,
+  "missing_age_frames": 0,
+  "result": "passed"
+}
+All coverage and independent aggregation checks passed
+
+===== results/reanalysis-audit.log =====
+{
+  "rows": {
+    "56": 464,
+    "215": 464,
+    "angle5": 464,
+    "maps": 156,
+    "summary": 66
+  },
+  "max_abs_numeric_difference": 0.0,
+  "result": "passed"
+}
+Fresh full reanalysis agrees with all archived final rows
+
+===== results/manifest-check.log =====
+All 266 raw-data and source file hashes verified
+
+===== results/aging-report.log =====
+Aging blocks and paired late-minus-early differences
+{'run': 'base-cp-135510', 'gamma_inverse': 0.021, 'psi6_late_minus_early': 0.003269997098605759, 'psiT_late_minus_early': 0.004177790801582426, 'defect_density_late_minus_early': -0.003856749311294767, 'gb_fraction_late_minus_early': 0.0, 'g6_2_4_late_minus_early': 0.004221600564487726, 'g6_8_10_late_minus_early': 0.004881758707885653, 'g6_16_18_late_minus_early': 0.004745920228053313}
+{'run': 'base-cp-135511', 'gamma_inverse': 0.021, 'psi6_late_minus_early': -0.0020862806716432925, 'psiT_late_minus_early': 0.00497118258302065, 'defect_density_late_minus_early': 0.0014692378328741967, 'gb_fraction_late_minus_early': 0.0, 'g6_2_4_late_minus_early': -0.003128243716087331, 'g6_8_10_late_minus_early': -0.0032412545924411784, 'g6_16_18_late_minus_early': -0.0031928625640352815}
+{'run': 'matched-rp-135510', 'gamma_inverse': 0.0162, 'psi6_late_minus_early': 0.008250221397780644, 'psiT_late_minus_early': -0.0925294522772935, 'defect_density_late_minus_early': -0.007392102846648305, 'gb_fraction_late_minus_early': 0.00036381983881134117, 'g6_2_4_late_minus_early': 0.01772744737907933, 'g6_8_10_late_minus_early': 0.02425385214655673, 'g6_16_18_late_minus_early': 0.016983804014598092}
+{'run': 'matched-rp-135511', 'gamma_inverse': 0.0162, 'psi6_late_minus_early': -0.00604691823320147, 'psiT_late_minus_early': -0.08839074015484702, 'defect_density_late_minus_early': -0.0027548209366391185, 'gb_fraction_late_minus_early': 0.0009778982115901114, 'g6_2_4_late_minus_early': 0.00984648586955822, 'g6_8_10_late_minus_early': 0.007326322247335981, 'g6_16_18_late_minus_early': -0.007810391668437999}
+Within-map high-minus-near temperature differences
+{'n': 1024, 'protocol': 'commensurate', 'initial': 'commensurate', 'maps': 3, 'psi6_delta_mean': -0.03708157160933508, 'psi6_delta_sem': 0.005171299231568308, 'psi6_delta_maps': 3, 'psiT_delta_mean': -0.04677410852455999, 'psiT_delta_sem': 0.008332536443244495, 'psiT_delta_maps': 3, 'defect_density_delta_mean': 0.006184895833333333, 'defect_density_delta_sem': 0.0014671025697688758, 'defect_density_delta_maps': 3, 'gb_fraction_delta_mean': 0.0, 'gb_fraction_delta_sem': 0.0, 'gb_fraction_delta_maps': 3}
+{'n': 1024, 'protocol': 'random', 'initial': 'implanted', 'maps': 3, 'psi6_delta_mean': -0.017403424491397684, 'psi6_delta_sem': 0.004275454796255116, 'psi6_delta_maps': 3, 'psiT_delta_mean': -0.06729485898788745, 'psiT_delta_sem': 0.028206661862692533, 'psiT_delta_maps': 3, 'defect_density_delta_mean': 0.0087890625, 'defect_density_delta_sem': 0.002692012517419123, 'defect_density_delta_maps': 3, 'gb_fraction_delta_mean': 0.02209798831317056, 'gb_fraction_delta_sem': 0.013988990520770803, 'gb_fraction_delta_maps': 3}
+{'n': 4356, 'protocol': 'commensurate', 'initial': 'commensurate', 'maps': 2, 'psi6_delta_mean': -0.03510221401731384, 'psi6_delta_sem': 0.0012113994498573755, 'psi6_delta_maps': 2, 'psiT_delta_mean': -0.043686208321684294, 'psiT_delta_sem': 0.0012514508301368354, 'psiT_delta_maps': 2, 'defect_density_delta_mean': 0.004247015610651973, 'defect_density_delta_sem': 0.00028696051423324166, 'defect_density_delta_maps': 2, 'gb_fraction_delta_mean': 0.0, 'gb_fraction_delta_sem': 0.0, 'gb_fraction_delta_maps': 2}
+{'n': 4356, 'protocol': 'random', 'initial': 'implanted', 'maps': 2, 'psi6_delta_mean': -0.03963621124999911, 'psi6_delta_sem': 0.004986588798540692, 'psi6_delta_maps': 2, 'psiT_delta_mean': -0.09002622553933215, 'psiT_delta_sem': 0.005775767385253039, 'psiT_delta_maps': 2, 'defect_density_delta_mean': 0.013042355371900832, 'defect_density_delta_sem': 0.0005021808999081702, 'defect_density_delta_maps': 2, 'gb_fraction_delta_mean': 0.030350790876368914, 'gb_fraction_delta_sem': 0.0006663829856027419, 'gb_fraction_delta_maps': 2}
+{'n': 9216, 'protocol': 'commensurate', 'initial': 'commensurate', 'maps': 1, 'psi6_delta_mean': -0.03404989769816136, 'psi6_delta_sem': nan, 'psi6_delta_maps': 1, 'psiT_delta_mean': -0.03608646391611736, 'psiT_delta_sem': nan, 'psiT_delta_maps': 1, 'defect_density_delta_mean': 0.004964192708333333, 'defect_density_delta_sem': nan, 'defect_density_delta_maps': 1, 'gb_fraction_delta_mean': 0.0, 'gb_fraction_delta_sem': nan, 'gb_fraction_delta_maps': 1}
+{'n': 9216, 'protocol': 'random', 'initial': 'implanted', 'maps': 1, 'psi6_delta_mean': -0.039216698078179735, 'psi6_delta_sem': nan, 'psi6_delta_maps': 1, 'psiT_delta_mean': -0.08285559754971278, 'psiT_delta_sem': nan, 'psiT_delta_maps': 1, 'defect_density_delta_mean': 0.015218098958333329, 'defect_density_delta_sem': nan, 'defect_density_delta_maps': 1, 'gb_fraction_delta_mean': 0.0046464881618357295, 'gb_fraction_delta_sem': nan, 'gb_fraction_delta_maps': 1}
+
+===== results/form-audit.log =====
+Official cached solution.yml labels match all 18 headings
+Title, 18 ordered fields, 1–3 result sentences, checker verdict, credit and four pending boxes passed
+
+===== results/duplicate-final.log =====
+accepted matches 0
+index matches 0
+graph matches 0
+results matches 0
+github PC-1355 search hits 1 literal matches 0
+github PC-001355 search hits 0 literal matches 0
+github "2307.09327" search hits 1 literal matches 1
+Read-only duplicate refresh completed
+
+===== results/duplicate-final.json =====
+{
+  "checked_utc": "2026-12-31T20:42:55+00:00",
+  "endpoints": {
+    "accepted": {
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons_contributions.json",
+      "sha256": "52ee015e89f00d5c1ca4a9c54f86597a6bbf27b58d56b5e8731f48b8d0d8c41b",
+      "matches": []
+    },
+    "index": {
+      "url": "https://openrsi.foundation/openrsi-physics/data/records/index.json",
+      "sha256": "8d08123ab64fa7ced8f26fc8a6c3003c29a425e70e9e9bced6e03ac043574928",
+      "matches": []
+    },
+    "graph": {
+      "url": "https://openrsi.foundation/openrsi-physics/data/records/graph.json",
+      "sha256": "021dd6b2bb637501097cf32c6b5066b9aa84fac7c2260821cd4f057736223b4a",
+      "matches": []
+    },
+    "results": {
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons/results.json",
+      "sha256": "fa3db4de71cc0cc15d3bed3d9c1f79accee86a509b1316ea052238eafcceca31",
+      "matches": []
+    }
+  },
+  "github": {
+    "PC-1355": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%22PC-1355%22&per_page=100",
+      "sha256": "94b5efbbd709bcec96b725f0f4055a363bfdd4ac67d3a9c90f054a2cc5f5ea13",
+      "search_hits": 1,
+      "matches": []
+    },
+    "PC-001355": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%22PC-001355%22&per_page=100",
+      "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+      "search_hits": 0,
+      "matches": []
+    },
+    "\"2307.09327\"": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%222307.09327%22&per_page=100",
+      "sha256": "f37819422e2eb8c21684157d94321f2490a96c82f4a8b481a9ba176c7beae793",
+      "search_hits": 1,
+      "matches": [
+        {
+          "number": 14844,
+          "title": "[PC-1352] Solution: Finite-scale T->0 solid threshold for 1/r^3 dipolar colloids with random pinning: c* = 0.59 +/- 0.14% at N=2500, 0.59 +/- 0.03% at N=4900",
+          "state": "open",
+          "html_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14844",
+          "updated_at": "2026-12-31T12:40:38Z"
+        }
+      ]
+    }
+  }
+}

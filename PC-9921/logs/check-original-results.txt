@@ -1,0 +1,13 @@
+PASS SHA-256 AMOC_transport_depth_0-1000m.nc: 28b21d2e851af4a7348860059cbbcd8e80671fe0592065c006f7720a55f215a5
+PASS full/forward trajectory agreement max absolute error 5.51162138707e-08 Sv
+PASS SHA-256 AMOC_hysteresis_4400.nc: b48e26fb08f045c3fd53ee7ef1b9b9a53c61ae5501ef85fcda0729f97cbbb71e
+PASS paper fold forcing=2.3, state=8.4: f=0, df/dX=-2.83e-16
+PASS paper fold forcing=0.4, state=10.85: f=1.11e-16, df/dX=-2.83e-16
+PASS paper X_PI=7.066840341, Fig. 2 ODE integrators agree
+PASS held-out window 1001-1200: variance, r1, r2, r5, D = [ 0.36434381  0.24552992 -0.01292657  0.07930223  0.09222881]
+PASS held-out window 1201-1400: variance, r1, r2, r5, D = [0.40551259 0.40031337 0.11804373 0.21717206 0.09912833]
+PASS held-out window 1401-1600: variance, r1, r2, r5, D = [ 0.28932896  0.15928449 -0.17361921 -0.03893651  0.13468271]
+PASS training moments = [0.46054988 0.32915893 0.08186349 0.25523091 0.17336742]
+PASS CESM fold calibration and AR(10) stationarity, max root 0.935549152
+PASS held-out mean D=0.108679945 and first-escape accounting
+PASS independent checks; expert review is required for the physical assumptions

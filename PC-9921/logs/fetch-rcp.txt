@@ -1,0 +1,7 @@
+data/qe_half.nc 17991 SHA256 a68df1815b6d904cd96c59b3bf244a5ee790be37ce317714740f31cae18ddda8 https://api.github.com/repos/RenevanWesten/AMOC-Saddle-Node/git/blobs/6657ff93b895d94b3566880484145eccf120a0de
+sources/plot_half.py 9149 SHA256 0fc47c8fb1e42fa0245c82a3944b4c1b0cde4760b664b7604f5d6c4a2df0950a https://api.github.com/repos/RenevanWesten/AMOC-Saddle-Node/git/blobs/853701ae0004195b43e803a71562b848e38800ce
+data/0600_RCP45.nc 15016 SHA256 320b99234c2a4c69d2cbc27180eedb426eb66b10cbab22dd46ef5da3f3207975 https://api.github.com/repos/RenevanWesten/AMOC-Saddle-Node/git/blobs/84c9507426e58295c51e6c3842b8fd5e52418f4e
+data/0600_RCP85.nc 15162 SHA256 d9b8bbbd51ade63bb60e4c9c2192e29963e58691e9117bdd5b44279e39cee3c8 https://api.github.com/repos/RenevanWesten/AMOC-Saddle-Node/git/blobs/eec0f1dde30ad8798bcb3ecc28e304ec5ac60408
+data/1500_RCP45.nc 15214 SHA256 46278a1a58ec2e22d29c795228d8a52eec6c4fbfc88148becb708556e572641f https://api.github.com/repos/RenevanWesten/AMOC-Saddle-Node/git/blobs/fdc99b651d3c9773667ab96f655f6eb5d0b64777
+data/1500_RCP85.nc 15233 SHA256 3e094d06e6233cd105ae31d88419883a3a41d7b0ba2de4492222ba4a0c104ab4 https://api.github.com/repos/RenevanWesten/AMOC-Saddle-Node/git/blobs/d7ad43cf12cf90185f20960b6e5fbf2daa0d6846
+sources/plot_rcp.py 4397 SHA256 21bc3688dffa54ebe4980eae25cb2e6cf1dfb9971c92507d61dea2f1f3ca3b3d https://api.github.com/repos/RenevanWesten/AMOC-Saddle-Node/git/blobs/d48ecfde5fc56e52006dd8d20ea42b782735523f

@@ -1,0 +1,28 @@
+{
+  "title": "What order of Bargmann invariants detects a missing common real basis when every pair passes?",
+  "status": [
+    "PC-91649",
+    "free",
+    "open",
+    0,
+    0,
+    0,
+    "",
+    []
+  ],
+  "asof": "2026-12-31T18:13:25Z",
+  "page_sha256": "ed59f5538b746ee52f0241c6b9df4bbfae5b8a0e46c83c55ec5ad0905f28e593",
+  "checker": "expert",
+  "accepted": [],
+  "record": [],
+  "threads": [],
+  "recent": [],
+  "github_checked": "2026-12-31T18:16:51.938284+00:00",
+  "hits": [
+    [
+      16459,
+      "[New problem] What order of Bargmann invariants detects a missing common real basis when every pair passes?"
+    ]
+  ],
+  "matching": []
+}

@@ -1,0 +1,10 @@
+{"event": "start", "args": {"n": 256, "length": 20.0, "alpha": -6.0, "beta": 0.5, "lam": 3.5, "g0": 0.045, "g2": 9.112499999999999e-05, "dt": 0.004, "burn": 4.0, "duration": 12.0, "stride": 5, "seed": 2519, "workers": 1, "output": "results/strong256-fixed.npz"}}
+{"event": "progress", "step": 500, "t": 2.0, "wall_s": 20.75}
+{"event": "progress", "step": 1000, "t": 4.0, "wall_s": 42.24}
+{"event": "progress", "step": 1500, "t": 6.0, "wall_s": 63.89}
+{"event": "progress", "step": 2000, "t": 8.0, "wall_s": 85.93}
+{"event": "progress", "step": 2500, "t": 10.0, "wall_s": 108.25}
+{"event": "progress", "step": 3000, "t": 12.0, "wall_s": 130.26}
+{"event": "progress", "step": 3500, "t": 14.0, "wall_s": 154.35}
+{"event": "progress", "step": 4000, "t": 16.0, "wall_s": 178.13}
+{"event": "finish", "wall_s": 179.09, "samples": 601, "energy_mean": 5.404833088803991, "output": "results/strong256-fixed.npz"}

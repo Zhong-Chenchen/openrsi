@@ -1,0 +1,7 @@
+11 inputs: independent character tokenization, each block count, full-size sampler invariants, OLS, Q, DM/hypergeom scores, order statistic and Monte Carlo summaries PASS
+max abs errors: fit=2.66e-15, DM=3.13e-13, hypergeom=9.75e-10, Q=5.41e-16, order=4.11e-15
+independent 10000-permutation order normalizers, six held-out texts: max log-LR difference=0.05631 PASS
+exhaustive small case: 6 sequences, equal exact Simon path probability 81/546875; AAB/ABA probability ratio = 2 PASS
+Fenwick conditional sampler: 40000 samples over 6 valid paths, chi-square=5.9129, p=0.3148 PASS
+independent set-based vs Fenwick sampler on Alice 500-token prefix: mean Q=0.127287 vs 0.128595; difference/se=-0.575 PASS
+ALL CHECKS PASSED

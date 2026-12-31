@@ -1,0 +1,28 @@
+n shapes marked scale corner_lower noncorner_upper adaptive_upper verdict max_shapes max_tags
+13 40116600 280816200 2147483648 743683 535771 743733 PASS 723354 5248345
+14 155117520 1163381400 2147483648 426478 307912 426535 PASS 2527074 19607444
+15 601080390 4808643120 2147483648 245029 177409 245093 PASS 8908546 73542388
+16 2333606220 19835652870 2147483648 140992 102421 141063 PASS 31630390 277008084
+	Command being timed: "/tmp/pc91648-layers 13 14 15 16"
+	User time (seconds): 1395.96
+	System time (seconds): 13.95
+	Percent of CPU this job got: 795%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:57.28
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 2673788
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 6883244
+	Voluntary context switches: 891
+	Involuntary context switches: 16652
+	Swaps: 0
+	File system inputs: 24
+	File system outputs: 0
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

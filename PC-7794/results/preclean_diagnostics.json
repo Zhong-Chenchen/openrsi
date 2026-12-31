@@ -1,0 +1,443 @@
+{
+  "kappa": 33.699302855098146,
+  "bounds": [
+    10,
+    100
+  ],
+  "blocks": 20,
+  "simon_simulations_train": 99,
+  "simon_simulations_test": 499,
+  "order_permutations": 10000,
+  "base_seed": 1927794,
+  "results": [
+    {
+      "id": "158",
+      "title": "Emma",
+      "split": "train",
+      "selected_types": 1232,
+      "q_observed": 0.08079078750009483,
+      "q_uniform_expected": 0.04999410373698943,
+      "q_simon_conditional_mean": 0.05185372979180636,
+      "q_simon_conditional_025": 0.05059341937105201,
+      "q_simon_conditional_975": 0.05265065090753869,
+      "q_simon_conditional_p_upper": 0.01,
+      "q_dm_expected": 0.07737807165657287,
+      "mean_dm_minus_uniform_log_score": 0.8914215234741578,
+      "order": {
+        "observed": 1.0326005079330256,
+        "mean_exact": 0.919209212499905,
+        "sd_mc": 0.01924274313194954,
+        "z": 5.892678328426693,
+        "p_upper_mc": 9.999000099990002e-05,
+        "log_lr_beta1_mc": 5.359403475398401
+      },
+      "bands": [
+        {
+          "range": "10-20",
+          "types": 637,
+          "q_observed": 0.0880041060173842
+        },
+        {
+          "range": "21-50",
+          "types": 415,
+          "q_observed": 0.07830912362543656
+        },
+        {
+          "range": "51-100",
+          "types": 180,
+          "q_observed": 0.06098526868048288
+        }
+      ]
+    },
+    {
+      "id": "2701",
+      "title": "Moby Dick",
+      "split": "train",
+      "selected_types": 1968,
+      "q_observed": 0.10404833914314558,
+      "q_uniform_expected": 0.049995614747956954,
+      "q_simon_conditional_mean": 0.0519238121217381,
+      "q_simon_conditional_025": 0.051074228238093294,
+      "q_simon_conditional_975": 0.052988609627430225,
+      "q_simon_conditional_p_upper": 0.01,
+      "q_dm_expected": 0.07737807175901158,
+      "mean_dm_minus_uniform_log_score": 2.2450066918476903,
+      "order": {
+        "observed": 1.0819483392651477,
+        "mean_exact": 0.8959516608568542,
+        "sd_mc": 0.024826268505961882,
+        "z": 7.4919305075439535,
+        "p_upper_mc": 9.999000099990002e-05,
+        "log_lr_beta1_mc": 6.945716672768745
+      },
+      "bands": [
+        {
+          "range": "10-20",
+          "types": 1181,
+          "q_observed": 0.11562682763205487
+        },
+        {
+          "range": "21-50",
+          "types": 585,
+          "q_observed": 0.08793843489550002
+        },
+        {
+          "range": "51-100",
+          "types": 202,
+          "q_observed": 0.08300922567517927
+        }
+      ]
+    },
+    {
+      "id": "76",
+      "title": "Adventures of Huckleberry Finn",
+      "split": "train",
+      "selected_types": 905,
+      "q_observed": 0.11776752676485354,
+      "q_uniform_expected": 0.04999162059543019,
+      "q_simon_conditional_mean": 0.05406745512245783,
+      "q_simon_conditional_025": 0.05305721733800666,
+      "q_simon_conditional_975": 0.0551758659020823,
+      "q_simon_conditional_p_upper": 0.01,
+      "q_dm_expected": 0.07737807203061173,
+      "mean_dm_minus_uniform_log_score": 2.9533845360160966,
+      "order": {
+        "observed": 1.1464606130657367,
+        "mean_exact": 0.8822324732351461,
+        "sd_mc": 0.03998957779128936,
+        "z": 6.6074250948492255,
+        "p_upper_mc": 9.999000099990002e-05,
+        "log_lr_beta1_mc": 6.031646105358667
+      },
+      "bands": [
+        {
+          "range": "10-20",
+          "types": 480,
+          "q_observed": 0.1396270382488455
+        },
+        {
+          "range": "21-50",
+          "types": 311,
+          "q_observed": 0.10028668978406849
+        },
+        {
+          "range": "51-100",
+          "types": 114,
+          "q_observed": 0.07341642842018688
+        }
+      ]
+    },
+    {
+      "id": "84",
+      "title": "Frankenstein",
+      "split": "train",
+      "selected_types": 851,
+      "q_observed": 0.09496869651991073,
+      "q_uniform_expected": 0.04998737307496427,
+      "q_simon_conditional_mean": 0.0522486752099555,
+      "q_simon_conditional_025": 0.05093004213210837,
+      "q_simon_conditional_975": 0.05356052340214494,
+      "q_simon_conditional_p_upper": 0.01,
+      "q_dm_expected": 0.0773780724802105,
+      "mean_dm_minus_uniform_log_score": 1.6297393039426347,
+      "order": {
+        "observed": 1.078153784259755,
+        "mean_exact": 0.905031303480089,
+        "sd_mc": 0.03297650484291254,
+        "z": 5.249873557078149,
+        "p_upper_mc": 9.999000099990002e-05,
+        "log_lr_beta1_mc": 4.726413531724432
+      },
+      "bands": [
+        {
+          "range": "10-20",
+          "types": 500,
+          "q_observed": 0.10450119098307951
+        },
+        {
+          "range": "21-50",
+          "types": 277,
+          "q_observed": 0.08499496231267258
+        },
+        {
+          "range": "51-100",
+          "types": 74,
+          "q_observed": 0.0678940633282967
+        }
+      ]
+    },
+    {
+      "id": "1661",
+      "title": "The Adventures of Sherlock Holmes",
+      "split": "train",
+      "selected_types": 990,
+      "q_observed": 0.10347332948204263,
+      "q_uniform_expected": 0.049990978405653246,
+      "q_simon_conditional_mean": 0.0548325949699843,
+      "q_simon_conditional_025": 0.05358125139668609,
+      "q_simon_conditional_975": 0.05593545382067369,
+      "q_simon_conditional_p_upper": 0.01,
+      "q_dm_expected": 0.07737807181422483,
+      "mean_dm_minus_uniform_log_score": 1.524342636913413,
+      "order": {
+        "observed": 1.2251120920655687,
+        "mean_exact": 0.8965266705179573,
+        "sd_mc": 0.032083860003759825,
+        "z": 10.24145540808074,
+        "p_upper_mc": 9.999000099990002e-05,
+        "log_lr_beta1_mc": 9.65505227524098
+      },
+      "bands": [
+        {
+          "range": "10-20",
+          "types": 576,
+          "q_observed": 0.11873082072869225
+        },
+        {
+          "range": "21-50",
+          "types": 300,
+          "q_observed": 0.09047939449459262
+        },
+        {
+          "range": "51-100",
+          "types": 114,
+          "q_observed": 0.06057741315015521
+        }
+      ]
+    },
+    {
+      "id": "98",
+      "title": "A Tale of Two Cities",
+      "split": "fiction_test",
+      "selected_types": 1158,
+      "q_observed": 0.10416479271486767,
+      "q_uniform_expected": 0.049993090303422236,
+      "q_simon_conditional_mean": 0.052873628888911596,
+      "q_simon_conditional_025": 0.05170741787005263,
+      "q_simon_conditional_975": 0.05388302762500252,
+      "q_simon_conditional_p_upper": 0.002,
+      "q_dm_expected": 0.07737807184924583,
+      "mean_dm_minus_uniform_log_score": 2.496644367372781,
+      "order": {
+        "observed": 1.0051822682244838,
+        "mean_exact": 0.8958352072851323,
+        "sd_mc": 0.024894857603769808,
+        "z": 4.392355348230355,
+        "p_upper_mc": 9.999000099990002e-05,
+        "log_lr_beta1_mc": 3.8757976183775487
+      },
+      "bands": [
+        {
+          "range": "10-20",
+          "types": 654,
+          "q_observed": 0.11545828373305865
+        },
+        {
+          "range": "21-50",
+          "types": 367,
+          "q_observed": 0.09327050239599646
+        },
+        {
+          "range": "51-100",
+          "types": 137,
+          "q_observed": 0.07943677389099058
+        }
+      ]
+    },
+    {
+      "id": "174",
+      "title": "The Picture of Dorian Gray",
+      "split": "fiction_test",
+      "selected_types": 758,
+      "q_observed": 0.08186873541824648,
+      "q_uniform_expected": 0.04998809186878684,
+      "q_simon_conditional_mean": 0.052748820873842736,
+      "q_simon_conditional_025": 0.05142066484486099,
+      "q_simon_conditional_975": 0.05405615002839089,
+      "q_simon_conditional_p_upper": 0.002,
+      "q_dm_expected": 0.07737807229752665,
+      "mean_dm_minus_uniform_log_score": 1.0293355201385406,
+      "order": {
+        "observed": 1.0716432993464489,
+        "mean_exact": 0.9181312645817533,
+        "sd_mc": 0.024556603056644487,
+        "z": 6.251354652375606,
+        "p_upper_mc": 9.999000099990002e-05,
+        "log_lr_beta1_mc": 5.735093418420424
+      },
+      "bands": [
+        {
+          "range": "10-20",
+          "types": 420,
+          "q_observed": 0.09067353782800487
+        },
+        {
+          "range": "21-50",
+          "types": 249,
+          "q_observed": 0.07370673154209724
+        },
+        {
+          "range": "51-100",
+          "types": 89,
+          "q_observed": 0.06315325174479282
+        }
+      ]
+    },
+    {
+      "id": "35",
+      "title": "The Time Machine",
+      "split": "fiction_test",
+      "selected_types": 358,
+      "q_observed": 0.09600128172600857,
+      "q_uniform_expected": 0.04997101542420115,
+      "q_simon_conditional_mean": 0.05390715715714056,
+      "q_simon_conditional_025": 0.05185336926968999,
+      "q_simon_conditional_975": 0.056228102019456945,
+      "q_simon_conditional_p_upper": 0.002,
+      "q_dm_expected": 0.0773780759970304,
+      "mean_dm_minus_uniform_log_score": 1.9265358569041007,
+      "order": {
+        "observed": 1.150998820333489,
+        "mean_exact": 0.9039987182739913,
+        "sd_mc": 0.04617123513798524,
+        "z": 5.349653335487445,
+        "p_upper_mc": 9.999000099990002e-05,
+        "log_lr_beta1_mc": 4.792275936935918
+      },
+      "bands": [
+        {
+          "range": "10-20",
+          "types": 199,
+          "q_observed": 0.11197112253633247
+        },
+        {
+          "range": "21-50",
+          "types": 117,
+          "q_observed": 0.07820908738423024
+        },
+        {
+          "range": "51-100",
+          "types": 42,
+          "q_observed": 0.06989862498157048
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "title": "Alice's Adventures in Wonderland",
+      "split": "fiction_test",
+      "selected_types": 352,
+      "q_observed": 0.10524209473573604,
+      "q_uniform_expected": 0.04996452360448213,
+      "q_simon_conditional_mean": 0.055391267273736305,
+      "q_simon_conditional_025": 0.05310621617336489,
+      "q_simon_conditional_975": 0.05764054273658942,
+      "q_simon_conditional_p_upper": 0.002,
+      "q_dm_expected": 0.07737807599126985,
+      "mean_dm_minus_uniform_log_score": 2.336163523380431,
+      "order": {
+        "observed": 1.172911341745602,
+        "mean_exact": 0.8947579052642636,
+        "sd_mc": 0.03956796925702651,
+        "z": 7.029762752657411,
+        "p_upper_mc": 9.999000099990002e-05,
+        "log_lr_beta1_mc": 6.40478153770099
+      },
+      "bands": [
+        {
+          "range": "10-20",
+          "types": 188,
+          "q_observed": 0.12340561156268288
+        },
+        {
+          "range": "21-50",
+          "types": 107,
+          "q_observed": 0.08603131565142619
+        },
+        {
+          "range": "51-100",
+          "types": 57,
+          "q_observed": 0.08139669471038766
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "title": "The Federalist Papers",
+      "split": "nonfiction_test",
+      "selected_types": 1683,
+      "q_observed": 0.09376545420133262,
+      "q_uniform_expected": 0.049995165315412544,
+      "q_simon_conditional_mean": 0.05134347432820103,
+      "q_simon_conditional_025": 0.050406115228304973,
+      "q_simon_conditional_975": 0.052289380931780566,
+      "q_simon_conditional_p_upper": 0.002,
+      "q_dm_expected": 0.07737807177102328,
+      "mean_dm_minus_uniform_log_score": 2.407655772957212,
+      "order": {
+        "observed": 1.0974334342082992,
+        "mean_exact": 0.9062345457986671,
+        "sd_mc": 0.025113442799750443,
+        "z": 7.613408083241062,
+        "p_upper_mc": 9.999000099990002e-05,
+        "log_lr_beta1_mc": 7.070380206110938
+      },
+      "bands": [
+        {
+          "range": "10-20",
+          "types": 900,
+          "q_observed": 0.10036092873605772
+        },
+        {
+          "range": "21-50",
+          "types": 563,
+          "q_observed": 0.08865840384974807
+        },
+        {
+          "range": "51-100",
+          "types": 220,
+          "q_observed": 0.07985337359537581
+        }
+      ]
+    },
+    {
+      "id": "4938",
+      "title": "U.S. Presidential Inaugural Addresses",
+      "split": "nonfiction_test",
+      "selected_types": 1379,
+      "q_observed": 0.0956777641927482,
+      "q_uniform_expected": 0.049992968223773325,
+      "q_simon_conditional_mean": 0.056043731004890095,
+      "q_simon_conditional_025": 0.05490188270330395,
+      "q_simon_conditional_975": 0.05716768804372992,
+      "q_simon_conditional_p_upper": 0.002,
+      "q_dm_expected": 0.07737807170712117,
+      "mean_dm_minus_uniform_log_score": 2.2650534172623167,
+      "order": {
+        "observed": 1.2639282515023906,
+        "mean_exact": 0.9043222358072516,
+        "sd_mc": 0.052942353209929766,
+        "z": 6.792407097380251,
+        "p_upper_mc": 9.999000099990002e-05,
+        "log_lr_beta1_mc": 6.2690181327234376
+      },
+      "bands": [
+        {
+          "range": "10-20",
+          "types": 804,
+          "q_observed": 0.10444129743665348
+        },
+        {
+          "range": "21-50",
+          "types": 419,
+          "q_observed": 0.0866130164749581
+        },
+        {
+          "range": "51-100",
+          "types": 156,
+          "q_observed": 0.07485884474181373
+        }
+      ]
+    }
+  ]
+}

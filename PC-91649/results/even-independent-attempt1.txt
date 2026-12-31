@@ -1,0 +1,9 @@
+Precision: 100 decimal digits; no random seed; zero tolerance 1e-76
+Traceback (most recent call last):
+  File "<workspace>/even_independent_check.py", line 253, in <module>
+    run(dim)
+  File "<workspace>/even_independent_check.py", line 172, in run
+    factor = rational_qutrit()
+  File "<workspace>/even_independent_check.py", line 45, in rational_qutrit
+    assert u.H*u == sp.eye(3) and b.eigenvals() == {0: 1, 1: 1, 2: 1}
+AssertionError

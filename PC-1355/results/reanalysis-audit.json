@@ -1,0 +1,11 @@
+{
+  "rows": {
+    "56": 464,
+    "215": 464,
+    "angle5": 464,
+    "maps": 156,
+    "summary": 66
+  },
+  "max_abs_numeric_difference": 0.0,
+  "result": "passed"
+}

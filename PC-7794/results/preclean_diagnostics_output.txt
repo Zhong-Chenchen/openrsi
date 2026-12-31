@@ -1,0 +1,12 @@
+B=20; selected exact counts [10,100]; training kappa=33.699302855; 99 training / 499 held-out Simon conditional draws; 10000 block-order permutations
+  158 train           W=1232 Q=0.08079 Simon=0.05185 [0.05059,0.05265] p=0.010 DM=0.07738 DM-score=0.891 order-Z=5.89 order-p=0.00010 order-logLR=5.359
+ 2701 train           W=1968 Q=0.10405 Simon=0.05192 [0.05107,0.05299] p=0.010 DM=0.07738 DM-score=2.245 order-Z=7.49 order-p=0.00010 order-logLR=6.946
+   76 train           W= 905 Q=0.11777 Simon=0.05407 [0.05306,0.05518] p=0.010 DM=0.07738 DM-score=2.953 order-Z=6.61 order-p=0.00010 order-logLR=6.032
+   84 train           W= 851 Q=0.09497 Simon=0.05225 [0.05093,0.05356] p=0.010 DM=0.07738 DM-score=1.630 order-Z=5.25 order-p=0.00010 order-logLR=4.726
+ 1661 train           W= 990 Q=0.10347 Simon=0.05483 [0.05358,0.05594] p=0.010 DM=0.07738 DM-score=1.524 order-Z=10.24 order-p=0.00010 order-logLR=9.655
+   98 fiction_test    W=1158 Q=0.10416 Simon=0.05287 [0.05171,0.05388] p=0.002 DM=0.07738 DM-score=2.497 order-Z=4.39 order-p=0.00010 order-logLR=3.876
+  174 fiction_test    W= 758 Q=0.08187 Simon=0.05275 [0.05142,0.05406] p=0.002 DM=0.07738 DM-score=1.029 order-Z=6.25 order-p=0.00010 order-logLR=5.735
+   35 fiction_test    W= 358 Q=0.09600 Simon=0.05391 [0.05185,0.05623] p=0.002 DM=0.07738 DM-score=1.927 order-Z=5.35 order-p=0.00010 order-logLR=4.792
+   11 fiction_test    W= 352 Q=0.10524 Simon=0.05539 [0.05311,0.05764] p=0.002 DM=0.07738 DM-score=2.336 order-Z=7.03 order-p=0.00010 order-logLR=6.405
+   18 nonfiction_test W=1683 Q=0.09377 Simon=0.05134 [0.05041,0.05229] p=0.002 DM=0.07738 DM-score=2.408 order-Z=7.61 order-p=0.00010 order-logLR=7.070
+ 4938 nonfiction_test W=1379 Q=0.09568 Simon=0.05604 [0.05490,0.05717] p=0.002 DM=0.07738 DM-score=2.265 order-Z=6.79 order-p=0.00010 order-logLR=6.269

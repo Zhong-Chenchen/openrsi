@@ -1,0 +1,10 @@
+PASS 50 5 0.95 5 max threshold discrepancy 5.63e-12
+PASS 25 5 0.95 5 max threshold discrepancy 1.71e-12
+PASS 100 5 0.95 5 max threshold discrepancy 1.31e-11
+PASS 50 1 0.95 5 max threshold discrepancy 5.63e-12
+PASS 50 10 0.95 5 max threshold discrepancy 5.63e-12
+PASS 50 5 0.9 5 max threshold discrepancy 5.64e-12
+PASS 50 5 0.99 5 max threshold discrepancy 5.41e-12
+PASS 50 5 0.95 4 max threshold discrepancy 5.63e-12
+PASS 50 5 0.95 6 max threshold discrepancy 5.63e-12
+PASS independent restricted Gaussian likelihood, 288 run-method-settings and all flag dates

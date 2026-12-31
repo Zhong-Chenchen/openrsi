@@ -1,0 +1,3 @@
+start=101 pairs=543653 max_degree=939 max_weighted_degree=349.01231698 lambda_max=49.05462915 h_linear_limit=0.04077087 h05_multiplier=-1.45273146 eigen_residual=4.67e-11 finite_difference_relative_error=6.57e-10
+start=102 pairs=555349 max_degree=897 max_weighted_degree=678.26460217 lambda_max=95.20531174 h_linear_limit=0.02100723 h05_multiplier=-3.76026559 eigen_residual=5.85e-10 finite_difference_relative_error=6.05e-10
+PASS actual-checkpoint frozen-position angular Jacobians; not a long-time stability theorem

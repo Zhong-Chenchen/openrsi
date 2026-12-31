@@ -1,0 +1,4 @@
+independent Bareiss determinants: 511 out of 511 have absolute value 1
+exhaustive 3x3 environments: 19683; unique target cases {1: 729, 2: 1314}
+external entry and crossing comparisons (s,entry,crossing): {(1, 0, 1): 729, (1, 0, 2): 729, (1, 1, 1): 729, (1, 1, 2): 729, (1, 2, 2): 729, (2, 0, 1): 1314, (2, 0, 2): 1314, (2, 1, 1): 1314, (2, 1, 2): 1314, (2, 2, 2): 1314}
+all images distinct, all exterior weights fixed, all transformed corners uniquely optimal: PASS

@@ -1,0 +1,106 @@
+{
+  "seed": 1598602,
+  "bootstrap_replicates": 2000,
+  "audit": {
+    "rows": 2964624,
+    "in_month": 2964606,
+    "five_borough_od": 2925970,
+    "baseline_rows": 2726359
+  },
+  "baseline_gamma_score_equation": 1.4023031313227357,
+  "baseline_mean_trip_miles": 3.153514177700018,
+  "cases": {
+    "centroid_2_to_10_km": {
+      "development_records": 890519,
+      "holdout_records": 459528,
+      "development_log_intercept": 0.011007737098030075,
+      "development_slope": 1.1542040328743763,
+      "holdout_log_intercept": 0.005163833626454843,
+      "holdout_slope": 1.156160877238973,
+      "holdout_minus_development_slope": 0.001956844364596755,
+      "development_day_bootstrap_95": [
+        1.1446918258683354,
+        1.163321732748503
+      ],
+      "holdout_day_bootstrap_95": [
+        1.1398636003455163,
+        1.1679985464930078
+      ],
+      "difference_day_bootstrap_95": [
+        -0.016632087941130802,
+        0.01727692909075628
+      ],
+      "holdout_prediction_mean_log_error": -0.003309692158083194,
+      "holdout_prediction_log_rmse": 0.26103744342982865
+    },
+    "centroid_4_to_10_km": {
+      "development_records": 335927,
+      "holdout_records": 168662,
+      "development_log_intercept": -0.3177135002494768,
+      "development_slope": 1.334816780197679,
+      "holdout_log_intercept": -0.32996878002758434,
+      "holdout_slope": 1.3410246143902727,
+      "holdout_minus_development_slope": 0.006207834192593742,
+      "development_day_bootstrap_95": [
+        1.3182577314832318,
+        1.3491703289699295
+      ],
+      "holdout_day_bootstrap_95": [
+        1.3182586093727653,
+        1.3575264053012308
+      ],
+      "difference_day_bootstrap_95": [
+        -0.02080956805160763,
+        0.02922535071462874
+      ],
+      "holdout_prediction_mean_log_error": -0.0011931963311451147,
+      "holdout_prediction_log_rmse": 0.24129189306608598
+    },
+    "representative_2_to_10_km": {
+      "development_records": 880269,
+      "holdout_records": 454013,
+      "development_log_intercept": 0.006901427388400011,
+      "development_slope": 1.153454316710454,
+      "holdout_log_intercept": 0.00033743084409049515,
+      "holdout_slope": 1.1561317346690827,
+      "holdout_minus_development_slope": 0.002677417958628636,
+      "development_day_bootstrap_95": [
+        1.1435439096319402,
+        1.16278142008808
+      ],
+      "holdout_day_bootstrap_95": [
+        1.1400981736231646,
+        1.1682708809184281
+      ],
+      "difference_day_bootstrap_95": [
+        -0.015229357194510811,
+        0.01891791930501035
+      ],
+      "holdout_prediction_mean_log_error": -0.0030869380506059977,
+      "holdout_prediction_log_rmse": 0.2624347765459748
+    },
+    "representative_4_to_10_km": {
+      "development_records": 331335,
+      "holdout_records": 166669,
+      "development_log_intercept": -0.30621406852353744,
+      "development_slope": 1.3256460518974091,
+      "holdout_log_intercept": -0.31761361610975714,
+      "holdout_slope": 1.3316869182901834,
+      "holdout_minus_development_slope": 0.006040866392774236,
+      "development_day_bootstrap_95": [
+        1.3080066320667079,
+        1.3411120986455005
+      ],
+      "holdout_day_bootstrap_95": [
+        1.3084557596916566,
+        1.3487680694573654
+      ],
+      "difference_day_bootstrap_95": [
+        -0.022796219878056377,
+        0.03012273913532906
+      ],
+      "holdout_prediction_mean_log_error": -0.0006400600132680166,
+      "holdout_prediction_log_rmse": 0.2418724270019005
+    }
+  }
+}

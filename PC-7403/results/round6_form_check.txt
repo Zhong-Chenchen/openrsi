@@ -1,0 +1,1 @@
+PASS 18 exact issue headings, 3 Result sentences, four unticked boxes, contributor and local entry points

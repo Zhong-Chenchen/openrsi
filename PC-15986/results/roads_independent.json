@@ -1,0 +1,16 @@
+{
+  "graph_components": 13,
+  "largest_component_nodes": 3749,
+  "origins_checked_by_split": {
+    "development": 8,
+    "holdout": 8
+  },
+  "path_length_and_chord_comparisons": 756,
+  "maximum_distance_difference_m": 1.1368683772161603e-13,
+  "real_route_box_slopes_checked": 16,
+  "maximum_box_slope_difference": 2.220446049250313e-16,
+  "synthetic_polylines": 40,
+  "synthetic_grid_comparisons": 640,
+  "maximum_synthetic_grid_cell_difference": 0,
+  "max_bootstrap_quantile_difference": 0.0
+}

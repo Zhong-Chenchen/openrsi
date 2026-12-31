@@ -1,0 +1,5 @@
+PASS projected-column tests with and without a complex phase 80
+PASS exact moment and four real branching filtrations 9 test counts [2, 5, 2, 3]
+PASS exact moment and four real branching filtrations 11 test counts [2, 5, 2, 3]
+PASS exact moment and four real branching filtrations 13 test counts [2, 5, 2, 3]
+PASS finite tests. See submission/top-order.md for the general argument.

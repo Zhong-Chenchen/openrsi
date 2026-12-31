@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<repository>/independent_encoding.py", line 60, in <module>
+    main()
+  File "<repository>/independent_encoding.py", line 54, in main
+    check(mask,m)
+  File "<repository>/independent_encoding.py", line 38, in check
+    assert ((j-1) in after_bits) == ((y+1) in after_rows)
+AssertionError

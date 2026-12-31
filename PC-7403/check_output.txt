@@ -1,0 +1,214 @@
+Physics Commons PC-7403: no checking program for this problem.
+The following are complete local outputs, not an expert or formal-proof verdict.
+The 40 per-trajectory commands and solver logs are additionally retained in results/coupled/.
+
+Command: Original 2031bd1 local checks
+Physics Commons PC-7403 has no official checking program. The following are local checks, not an expert verdict. The analytic derivation requires mathematical review.
+
+Command: python code/verify.py
+RUN <ROOT>/rvm_verify --n 250 --steps 1 --sample 1 --seed 327 --verify 1 --initial random --output <TMP>/random.csv
+direct_cell_max_error=4.4408920985006262e-15 sum_torque=7.9936057773011271e-15
+N=250 L=3.5355339059327378 steps=1 dt=0.050000000000000003 omega=3 seed=327
+RUN <ROOT>/rvm_verify --n 250 --steps 1 --sample 1 --seed 419 --verify 1 --initial dense --output <TMP>/dense.csv
+direct_cell_max_error=1.2789769243681803e-13 sum_torque=4.2632564145606011e-14
+N=250 L=3.5355339059327378 steps=1 dt=0.050000000000000003 omega=3 seed=419
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 11 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_11.final --output <TMP>/free_11.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=11
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 12 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_12.final --output <TMP>/free_12.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=12
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 13 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_13.final --output <TMP>/free_13.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=13
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 14 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_14.final --output <TMP>/free_14.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=14
+FREE cos measured=-0.36211559 expected=-0.36419789 standard_error=0.00432338 z=0.482
+FREE sin measured=0.06257011 expected=0.05191515 standard_error=0.00495565 z=2.150
+PASS independent direct-pair and noninteracting angular-diffusion checks
+
+Command: python code/two_particle.py
+exact I1(1.4)/I0(1.4) = 0.5704227994
+dt=0.05 replica_mean=0.54254615 se=0.00460307 bias=-0.02787665 replicas=12
+dt=0.025 replica_mean=0.55090875 se=0.00404888 bias=-0.01951405 replicas=12
+dt=0.0125 replica_mean=0.55838239 se=0.00539390 bias=-0.01204040 replicas=12
+linear h->0 intercept=0.56256370 se=0.00835256 z=-0.941
+PASS two-particle stationary-marginal check
+
+Command: python code/cluster_histograms.py
+PASS independent 1/3-link cluster sizes for 23 checkpoints; 19 match C++ sample output
+
+Command: python code/restart_experiment.py
+dt=.05 t=12.5..25 P=0.69304630 se=0.01288560 n=4 replica_means=0.71079948,0.69125045,0.71287722,0.65725806
+dt=.01 t=12.5..25 P=0.98802379 se=0.00007617 n=4 replica_means=0.98816579,0.98797954,0.98812108,0.98782877
+dt=.005 t=12.5..25 P=0.99070775 se=0.00003127 n=4 replica_means=0.99063646,0.99070824,0.99069761,0.99078868
+
+Command: python code/reproduce_runs.py --audit
+PASS base_o02_s101 rows 61 final_time 7500
+PASS base_o02_s102 rows 61 final_time 7500
+PASS base_o3_s101 rows 61 final_time 7500
+PASS base_o3_s102 rows 61 final_time 7500
+PASS alt_o3_s201 rows 61 final_time 7500
+PASS alt_o3_s202 rows 61 final_time 7500
+PASS large_o3_s301 rows 41 final_time 2000
+PASS alt_o02_s301 rows 51 final_time 5000
+PASS alt_o3_dt025_s401 rows 41 final_time 2000
+PASS alt_o3_dense_s402 rows 41 final_time 4000
+PASS diagnostic_o02_s103 rows 11 final_time 500
+PASS all 11 many-particle trajectory lengths and checkpoint dimensions
+
+Command: python code/verify.py (baseline replay)
+RUN <ROOT>/rvm_verify --n 250 --steps 1 --sample 1 --seed 327 --verify 1 --initial random --output <TMP>/random.csv
+direct_cell_max_error=4.4408920985006262e-15 sum_torque=7.9936057773011271e-15
+N=250 L=3.5355339059327378 steps=1 dt=0.050000000000000003 omega=3 seed=327
+RUN <ROOT>/rvm_verify --n 250 --steps 1 --sample 1 --seed 419 --verify 1 --initial dense --output <TMP>/dense.csv
+direct_cell_max_error=1.2789769243681803e-13 sum_torque=4.2632564145606011e-14
+N=250 L=3.5355339059327378 steps=1 dt=0.050000000000000003 omega=3 seed=419
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 11 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_11.final --output <TMP>/free_11.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=11
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 12 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_12.final --output <TMP>/free_12.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=12
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 13 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_13.final --output <TMP>/free_13.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=13
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 14 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_14.final --output <TMP>/free_14.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=14
+FREE cos measured=-0.36211559 expected=-0.36419789 standard_error=0.00432338 z=0.482
+FREE sin measured=0.06257011 expected=0.05191515 standard_error=0.00495565 z=2.150
+PASS independent direct-pair and noninteracting angular-diffusion checks
+
+Command: python code/restart_experiment.py (baseline CSV replay)
+dt=.05 t=12.5..25 P=0.69304630 se=0.01288560 n=4 replica_means=0.71079948,0.69125045,0.71287722,0.65725806
+dt=.01 t=12.5..25 P=0.98802379 se=0.00007617 n=4 replica_means=0.98816579,0.98797954,0.98812108,0.98782877
+dt=.005 t=12.5..25 P=0.99070775 se=0.00003127 n=4 replica_means=0.99063646,0.99070824,0.99069761,0.99078868
+
+Command: python code/reproduce_runs.py --audit
+PASS base_o02_s101 rows 61 final_time 7500
+PASS base_o02_s102 rows 61 final_time 7500
+PASS base_o3_s101 rows 61 final_time 7500
+PASS base_o3_s102 rows 61 final_time 7500
+PASS alt_o3_s201 rows 61 final_time 7500
+PASS alt_o3_s202 rows 61 final_time 7500
+PASS large_o3_s301 rows 41 final_time 2000
+PASS alt_o02_s301 rows 51 final_time 5000
+PASS alt_o3_dt025_s401 rows 41 final_time 2000
+PASS alt_o3_dense_s402 rows 41 final_time 4000
+PASS diagnostic_o02_s103 rows 11 final_time 500
+PASS all 11 many-particle trajectory lengths and checkpoint dimensions
+
+Command: python code/verify_coupling.py
+PASS L=4 n=12 five h: max direct state error=2.22e-15; max nested increment error=0
+PASS L=1.5 n=12 five h: max direct state error=3.11e-15; max nested increment error=0
+PASS unmodified-noise default exactly reproduces all printed baseline fields at steps 0, 25, 50
+
+Command: python code/check_stiffness.py
+start=101 pairs=543653 max_degree=939 max_weighted_degree=349.01231698 lambda_max=49.05462915 h_linear_limit=0.04077087 h05_multiplier=-1.45273146 eigen_residual=4.67e-11 finite_difference_relative_error=6.57e-10
+start=102 pairs=555349 max_degree=897 max_weighted_degree=678.26460217 lambda_max=95.20531174 h_linear_limit=0.02100723 h05_multiplier=-3.76026559 eigen_residual=5.85e-10 finite_difference_relative_error=6.05e-10
+PASS actual-checkpoint frozen-position angular Jacobians; not a long-time stability theorem
+
+Command: python code/coupled_restart.py (40 production runs)
+COMPLETE start101_seed601_h05.csv
+COMPLETE start101_seed601_h025.csv
+COMPLETE start101_seed601_h01.csv
+COMPLETE start101_seed601_h005.csv
+COMPLETE start101_seed602_h05.csv
+COMPLETE start101_seed602_h025.csv
+COMPLETE start101_seed602_h01.csv
+COMPLETE start101_seed601_h0025.csv
+COMPLETE start101_seed602_h005.csv
+COMPLETE start101_seed603_h05.csv
+COMPLETE start101_seed603_h025.csv
+COMPLETE start101_seed603_h01.csv
+COMPLETE start101_seed602_h0025.csv
+COMPLETE start101_seed603_h005.csv
+COMPLETE start101_seed604_h05.csv
+COMPLETE start101_seed604_h025.csv
+COMPLETE start101_seed604_h01.csv
+COMPLETE start101_seed603_h0025.csv
+COMPLETE start101_seed604_h005.csv
+COMPLETE start102_seed601_h05.csv
+COMPLETE start102_seed601_h025.csv
+COMPLETE start102_seed601_h01.csv
+COMPLETE start101_seed604_h0025.csv
+COMPLETE start102_seed601_h005.csv
+COMPLETE start102_seed602_h05.csv
+COMPLETE start102_seed602_h025.csv
+COMPLETE start102_seed602_h01.csv
+COMPLETE start102_seed601_h0025.csv
+COMPLETE start102_seed602_h005.csv
+COMPLETE start102_seed603_h05.csv
+COMPLETE start102_seed603_h025.csv
+COMPLETE start102_seed603_h01.csv
+COMPLETE start102_seed602_h0025.csv
+COMPLETE start102_seed603_h005.csv
+COMPLETE start102_seed604_h05.csv
+COMPLETE start102_seed604_h025.csv
+COMPLETE start102_seed604_h01.csv
+COMPLETE start102_seed604_h005.csv
+COMPLETE start102_seed603_h0025.csv
+COMPLETE start102_seed604_h0025.csv
+start=101 h=0.05 P=0.678545085 SE=0.008429463 paired(h-0.0025)=-0.313026654 SE=0.008391145 n=4
+start=101 h=0.025 P=0.869061240 SE=0.002699944 paired(h-0.0025)=-0.122510498 SE=0.002677967 n=4
+start=101 h=0.01 P=0.988129065 SE=0.000057751 paired(h-0.0025)=-0.003442673 SE=0.000028410 n=4
+start=101 h=0.005 P=0.990719976 SE=0.000041127 paired(h-0.0025)=-0.000851762 SE=0.000004042 n=4
+start=101 h=0.0025 P=0.991571739 SE=0.000043304 paired(h-0.0025)=+0.000000000 SE=0.000000000 n=4
+start=102 h=0.05 P=0.674968143 SE=0.012009621 paired(h-0.0025)=-0.316865146 SE=0.012069505 n=4
+start=102 h=0.025 P=0.854018049 SE=0.001340624 paired(h-0.0025)=-0.137815239 SE=0.001363306 n=4
+start=102 h=0.01 P=0.988331529 SE=0.000074341 paired(h-0.0025)=-0.003501760 SE=0.000016814 n=4
+start=102 h=0.005 P=0.990974820 SE=0.000052660 paired(h-0.0025)=-0.000858469 SE=0.000009525 n=4
+start=102 h=0.0025 P=0.991833289 SE=0.000061484 paired(h-0.0025)=+0.000000000 SE=0.000000000 n=4
+PASS all paired paths and summary rows
+
+Command: python code/coupled_restart.py --audit
+start=101 h=0.05 P=0.678545085 SE=0.008429463 paired(h-0.0025)=-0.313026654 SE=0.008391145 n=4
+start=101 h=0.025 P=0.869061240 SE=0.002699944 paired(h-0.0025)=-0.122510498 SE=0.002677967 n=4
+start=101 h=0.01 P=0.988129065 SE=0.000057751 paired(h-0.0025)=-0.003442673 SE=0.000028410 n=4
+start=101 h=0.005 P=0.990719976 SE=0.000041127 paired(h-0.0025)=-0.000851762 SE=0.000004042 n=4
+start=101 h=0.0025 P=0.991571739 SE=0.000043304 paired(h-0.0025)=+0.000000000 SE=0.000000000 n=4
+start=102 h=0.05 P=0.674968143 SE=0.012009621 paired(h-0.0025)=-0.316865146 SE=0.012069505 n=4
+start=102 h=0.025 P=0.854018049 SE=0.001340624 paired(h-0.0025)=-0.137815239 SE=0.001363306 n=4
+start=102 h=0.01 P=0.988331529 SE=0.000074341 paired(h-0.0025)=-0.003501760 SE=0.000016814 n=4
+start=102 h=0.005 P=0.990974820 SE=0.000052660 paired(h-0.0025)=-0.000858469 SE=0.000009525 n=4
+start=102 h=0.0025 P=0.991833289 SE=0.000061484 paired(h-0.0025)=+0.000000000 SE=0.000000000 n=4
+PASS all paired paths and summary rows
+
+Command: python code/crosscheck_results.py
+PASS 40 raw paths and independent means/paired SE; max endpoint P error=4.89e-13; max endpoint S error=4.96e-09
+PASS independently rebuilt R/3 connected components at 10 endpoints
+
+Command: python code/two_particle_spectral.py
+continuous exact I1/I0=0.570422799433
+h=0.05 Euler=0.546132323597 bias=-0.024290475836 cross_error=2.22e-16 old_MC_z=-0.7790837020703455
+h=0.025 Euler=0.558451567924 bias=-0.011971231509 cross_error=3.33e-16 old_MC_z=-1.8629378599159114
+h=0.0125 Euler=0.564479103011 bias=-0.005943696422 cross_error=8.88e-16 old_MC_z=-1.130297181697008
+h=0.00625 Euler=0.567461221024 bias=-0.002961578409 cross_error=4e-15 old_MC_z=NA
+h=0.0025 Euler=0.569240605180 bias=-0.001182194253 cross_error=3.11e-15 old_MC_z=NA
+PASS Fourier truncation and independent wrapped-normal quadrature
+
+Command: python code/verify_speed.py
+N_at_rho20=2000 L=10 t=6.25 h=0.05 independent_tagged_paths=16384 P_start0(A)=1 P_start_Lover2(A)=0 uniform_A=0.25054932 exact_uniform_A=0.25000000 z=0.162 TV_lower_bound=0.75000000
+N_at_rho20=8000 L=20 t=12.5 h=0.05 independent_tagged_paths=16384 P_start0(A)=1 P_start_Lover2(A)=0 uniform_A=0.24975586 exact_uniform_A=0.25000000 z=-0.072 TV_lower_bound=0.75000000
+PASS free special case; the proof itself covers interacting disk torques
+
+Command: python code/plot_coupled.py
+PASS saved results/coupled_timestep.png
+
+Command: python code/check_submission.py
+PASS 18 exact issue headings, 3 Result sentences, four unticked boxes, contributor and local entry points
+
+Command: python code/check_duplicates.py --online
+UTC 2026-12-31T20:47:05Z
+mode online
+accepted_solutions 0 []
+record_index 0 []
+results_problem_indices []
+results_rows 0 []
+graph_threads 0 []
+github_all_states PC-7403 total 0 incomplete False items []
+github_all_states PC-007403 total 0 incomplete False items []
+github_all_states 7403 total 2 incomplete False items [[7403, "closed", "[PC-3280] Solution: Spectral-localizer markers for line-gapped non-Hermitian AZ and AZ-dagger classes in d=1,2,3 and some crystalline symmetries", "https://github.com/OpenRSI-Foundation/physics-commons/issues/7403"], [11557, "closed", "[PC-445] Solution: Thermodynamic and symmetry constraints on the URu2Si2 hidden-order parameter, reconciling the ~60x ultrasound vs dilatometry gap", "https://github.com/OpenRSI-Foundation/physics-commons/issues/11557"]]
+reviewed_issue 7403 comments 2 problem_terms [] 7403_contexts []
+reviewed_issue 11557 comments 6 problem_terms [] 7403_contexts ["015), DOI: `10.1038/ncomms7425`, `arXiv:1405.7403`, <https://arxiv.org/abs/1405.7403>. 8. H.-H", "rXiv:1405.7403`, <https://arxiv.org/abs/1405.7403>. 8. H.-H. Kung et al., *Chirality density w"]
+github_all_states rotating Vicsek total 1 incomplete False items [[15107, "open", "[PC-7405] Solution: Rotating Vicsek microflocks do not arrest or follow t^(1/3): strict condensation plus Brownian coalescence gives slower coarsening", "https://github.com/OpenRSI-Foundation/physics-commons/issues/15107"]]
+reviewed_issue 15107 comments 4 problem_terms ['Vicsek', 'microflock'] 7403_contexts []
+classification related_PC7405_read_issue_comments_and_pinned_solution; claims not independently accepted
+github_all_states microflock total 1 incomplete False items [[15107, "open", "[PC-7405] Solution: Rotating Vicsek microflocks do not arrest or follow t^(1/3): strict condensation plus Brownian coalescence gives slower coarsening", "https://github.com/OpenRSI-Foundation/physics-commons/issues/15107"]]
+reviewed_issue 15107 comments 4 problem_terms ['Vicsek', 'microflock'] 7403_contexts []
+classification related_PC7405_read_issue_comments_and_pinned_solution; claims not independently accepted
+PASS no matching PC-7403 accepted results, records, threads or issue-number hits; related broad hits reviewed

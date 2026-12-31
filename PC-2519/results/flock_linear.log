@@ -1,0 +1,21 @@
+{
+  "uniform_u": [
+    2.0,
+    0
+  ],
+  "wavevector": [
+    3.0,
+    4.0
+  ],
+  "measured_eigenvalue": [
+    -1.4919531248728315,
+    -21.000000000049873
+  ],
+  "predicted_eigenvalue": [
+    -1.4919531250000004,
+    -21.0
+  ],
+  "abs_error": 1.3659888510934968e-10,
+  "comoving_imaginary_part": -4.987299462300143e-11
+}
+PASS linearized uniform-flock mode and comoving frequency

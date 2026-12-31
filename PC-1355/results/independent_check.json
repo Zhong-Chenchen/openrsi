@@ -1,0 +1,79 @@
+{
+  "perturbed_crystal": {
+    "n": 256,
+    "defects": 0,
+    "defect_density": 0.0,
+    "defect5": 0,
+    "defect7": 0,
+    "dislocation_pairs": 0,
+    "largest_defect_cluster": 0,
+    "cluster_ge6_defects": 0,
+    "array_pairs": 0,
+    "gb_pairs": 0,
+    "array_fraction": null,
+    "gb_fraction": null,
+    "cluster_ge6_fraction": null,
+    "psi6": 0.9999999980705254,
+    "psiT": 0.9999999986423483,
+    "largest_array": 0
+  },
+  "synthetic_arrays": "same-sign string detected, zero-jump and alternating chains rejected, periodic translation invariant",
+  "bicrystal": {
+    "designed_misorientation_degrees": 13.173551107258925,
+    "removed_overlap_sites": 11,
+    "n": 592,
+    "defects": 16,
+    "defect_density": 0.02702702702702703,
+    "defect5": 8,
+    "defect7": 8,
+    "dislocation_pairs": 8,
+    "largest_defect_cluster": 2,
+    "cluster_ge6_defects": 0,
+    "array_pairs": 8,
+    "gb_pairs": 8,
+    "array_fraction": 1.0,
+    "gb_fraction": 1.0,
+    "cluster_ge6_fraction": 0.0,
+    "psi6": 0.7563406395311595,
+    "psiT": 0.020046490713056107,
+    "largest_array": 4
+  },
+  "independent_full_tiling": [
+    {
+      "run": "probe-cp",
+      "stage": "low",
+      "n": 4356,
+      "bonds": 26136,
+      "defects": 0,
+      "translation_invariant": true
+    },
+    {
+      "run": "probe-cp",
+      "stage": "near",
+      "n": 4356,
+      "bonds": 26136,
+      "defects": 8,
+      "translation_invariant": true
+    },
+    {
+      "run": "probe-rp",
+      "stage": "low",
+      "n": 4356,
+      "bonds": 26136,
+      "defects": 676,
+      "translation_invariant": true
+    },
+    {
+      "run": "probe-rp",
+      "stage": "near",
+      "n": 4356,
+      "bonds": 26136,
+      "defects": 691,
+      "translation_invariant": true
+    }
+  ],
+  "independent_energy": {
+    "n": 256,
+    "difference": 3.552713678800501e-15
+  }
+}

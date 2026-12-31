@@ -1,0 +1,6 @@
+exact I1(1.4)/I0(1.4) = 0.5704227994
+dt=0.05 replica_mean=0.54254615 se=0.00460307 bias=-0.02787665 replicas=12
+dt=0.025 replica_mean=0.55090875 se=0.00404888 bias=-0.01951405 replicas=12
+dt=0.0125 replica_mean=0.55838239 se=0.00539390 bias=-0.01204040 replicas=12
+linear h->0 intercept=0.56256370 se=0.00835256 z=-0.941
+PASS two-particle stationary-marginal check

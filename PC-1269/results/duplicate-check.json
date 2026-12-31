@@ -1,0 +1,82 @@
+{
+  "checked_utc": "2026-12-31T20:58:39.918877+00:00",
+  "sources": {
+    "accepted": {
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons_contributions.json",
+      "bytes": 46697303,
+      "sha256": "8c23d80eca155b8ead0fa38d3a39a0d1309a868807c726fc9eb953d2ea16e845"
+    },
+    "records_index": {
+      "url": "https://openrsi.foundation/openrsi-physics/data/records/index.json",
+      "bytes": 605934,
+      "sha256": "8d08123ab64fa7ced8f26fc8a6c3003c29a425e70e9e9bced6e03ac043574928"
+    },
+    "threads_graph": {
+      "url": "https://openrsi.foundation/openrsi-physics/data/records/graph.json",
+      "bytes": 395985,
+      "sha256": "021dd6b2bb637501097cf32c6b5066b9aa84fac7c2260821cd4f057736223b4a"
+    },
+    "results": {
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons/results.json",
+      "bytes": 2888188,
+      "sha256": "fa3db4de71cc0cc15d3bed3d9c1f79accee86a509b1316ea052238eafcceca31"
+    }
+  },
+  "accepted_solutions": [],
+  "records_index_matches": [],
+  "graph_thread_matches": [],
+  "graph_edge_matches": [],
+  "results_problems_matches": [],
+  "results_rows_matches": [],
+  "github": {
+    "\"PC-1269\"": {
+      "total": 2,
+      "issues": [
+        {
+          "number": 4403,
+          "state": "closed",
+          "title": "[PC-3405] Solution: Closed-loop parameter identifiability, adaptive filtering, and regulation without resets",
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/4403",
+          "literal_pc1269_in_title_or_body": false
+        },
+        {
+          "number": 1529,
+          "state": "closed",
+          "title": "[PC-3405] Verifier: Exact switched homodyne record equivalence and finite-budget TV witness from physical operators",
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/1529",
+          "literal_pc1269_in_title_or_body": false
+        }
+      ]
+    },
+    "\"PC-001269\"": {
+      "total": 0,
+      "issues": []
+    },
+    "\"Chandler wobble\"": {
+      "total": 3,
+      "issues": [
+        {
+          "number": 539,
+          "state": "open",
+          "title": "[PC-1268] Solution: Chandler wobble T = 431.1 ± 0.7 d, Q ≈ 53 from IERS C04 and ESMGFZ excitation, 1980–2026.8 (partial; excitation-model limited)",
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/539",
+          "literal_pc1269_in_title_or_body": false
+        },
+        {
+          "number": 14916,
+          "state": "closed",
+          "title": "[PC-2190] Solution: Equatorial-symmetric |m|=1 core waves carry zero equatorial torque in Seuren model; corrected polar motion 34-451 uas, 5-140x below excitati",
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14916",
+          "literal_pc1269_in_title_or_body": false
+        },
+        {
+          "number": 15145,
+          "state": "closed",
+          "title": "[PC-7803] Solution: Venus core phase: solid-core tidal-dissipation barrier tightens Dumoulin 2017 viscosity band; rotational equilibrium excludes some cores",
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/15145",
+          "literal_pc1269_in_title_or_body": false
+        }
+      ]
+    }
+  }
+}

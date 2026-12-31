@@ -1,0 +1,22 @@
+{
+  "checked_utc": "2026-12-31T20:17:47.896358+00:00",
+  "accepted": [],
+  "record_index": [],
+  "short_result_rows": [],
+  "thread_edges": [],
+  "github_query_counts": {
+    "PC-9921": 0,
+    "PC-009921": 0,
+    "Early-warning skill of a noise-driven tipping": 0
+  },
+  "matching_github_issues": [],
+  "source_sha256": {
+    "accepted": "a32adc324de3a5217dbc0a263d8979b90328ce550d091efa9f95d43ae5b48ad6",
+    "index": "8d08123ab64fa7ced8f26fc8a6c3003c29a425e70e9e9bced6e03ac043574928",
+    "graph": "021dd6b2bb637501097cf32c6b5066b9aa84fac7c2260821cd4f057736223b4a",
+    "results": "f7534120889b7ea930220b0120e6b8a58ccdd466553b5d8e674a72b62b2ad38c",
+    "github-1": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+    "github-2": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+    "github-3": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0"
+  }
+}

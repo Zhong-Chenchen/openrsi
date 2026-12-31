@@ -1,0 +1,4 @@
+n=14 peak_shapes=2527074 peak_tags=19607444 allocated_value_bytes=197292736 allocated_value_GiB=0.183743
+n=15 peak_shapes=8908546 peak_tags=73542388 allocated_value_bytes=730875840 allocated_value_GiB=0.680681
+n=16 peak_shapes=31630390 peak_tags=277008084 allocated_value_bytes=2722150912 allocated_value_GiB=2.535201
+n=17 peak_shapes=113093022 peak_tags=1046657461 allocated_value_bytes=10182748040 allocated_value_GiB=9.483423

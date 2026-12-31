@@ -1,0 +1,58 @@
+{
+  "scope": "finite network series on held-out population design, without GDP",
+  "heldout_metros": 91,
+  "population_min_max": [
+    79549.0,
+    5863458.0
+  ],
+  "cases": {
+    "H1_b2": {
+      "asymptotic_beta": 1.1666666666666667,
+      "finite_curve_ols_slope_on_observed_population_design": 1.1480287692073605,
+      "local_slope_min_max": [
+        1.1404658454458898,
+        1.1548235875918182
+      ]
+    },
+    "H1_b4": {
+      "asymptotic_beta": 1.1666666666666667,
+      "finite_curve_ols_slope_on_observed_population_design": 1.1502683450093103,
+      "local_slope_min_max": [
+        1.1437179873711265,
+        1.1561968506881093
+      ]
+    },
+    "H1_b10": {
+      "asymptotic_beta": 1.1666666666666667,
+      "finite_curve_ols_slope_on_observed_population_design": 1.1527898770521534,
+      "local_slope_min_max": [
+        1.1473449008820191,
+        1.1577588969781003
+      ]
+    },
+    "H2_b2": {
+      "asymptotic_beta": 1.25,
+      "finite_curve_ols_slope_on_observed_population_design": 1.2417023946700783,
+      "local_slope_min_max": [
+        1.2368225143042846,
+        1.2456536005148353
+      ]
+    },
+    "H2_b4": {
+      "asymptotic_beta": 1.25,
+      "finite_curve_ols_slope_on_observed_population_design": 1.2430613452770942,
+      "local_slope_min_max": [
+        1.2390112548785022,
+        1.2463552101468072
+      ]
+    },
+    "H2_b10": {
+      "asymptotic_beta": 1.25,
+      "finite_curve_ols_slope_on_observed_population_design": 1.2445148522254041,
+      "local_slope_min_max": [
+        1.2413389126676706,
+        1.2471100312401737
+      ]
+    }
+  }
+}

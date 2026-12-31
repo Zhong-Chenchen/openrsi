@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "<repository>/src/check.py", line 144, in <module>
+    main()
+  File "<repository>/src/check.py", line 67, in main
+    assert max(map(len,array_components(centers,alternating,box_test)))==1
+AssertionError

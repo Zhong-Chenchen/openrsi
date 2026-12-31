@@ -1,0 +1,9 @@
+s 1 integer strips, entries, inverses, distinct images 3
+s 2 integer strips, entries, inverses, distinct images 20
+s 3 integer strips, entries, inverses, distinct images 149
+s 4 integer strips, entries, inverses, distinct images 1169
+s 5 integer strips, entries, inverses, distinct images 9447
+full rectangles with all competing paths checked 312
+strictness examples verified for each rectangle and height
+symbolic integer Jacobians with absolute determinant 1 511
+PASS strip transformation

@@ -1,0 +1,12 @@
+g++ -O3 -DNDEBUG -std=c++17 code/rvm.cpp -o rvm_latest
+./rvm_latest --n 2000 --steps 150000 --sample 2500 --seed 101 --density 20 --speed 0.2 --g 0.14 --omega 0.2 --dt 0.05 --initial random --output data/base_o02_s101.csv --save data/base_o02_s101.final
+./rvm_latest --n 2000 --steps 150000 --sample 2500 --seed 102 --density 20 --speed 0.2 --g 0.14 --omega 0.2 --dt 0.05 --initial random --output data/base_o02_s102.csv --save data/base_o02_s102.final
+./rvm_latest --n 2000 --steps 150000 --sample 2500 --seed 101 --density 20 --speed 0.2 --g 0.14 --omega 3 --dt 0.05 --initial random --output data/base_o3_s101.csv --save data/base_o3_s101.final
+./rvm_latest --n 2000 --steps 150000 --sample 2500 --seed 102 --density 20 --speed 0.2 --g 0.14 --omega 3 --dt 0.05 --initial random --output data/base_o3_s102.csv --save data/base_o3_s102.final
+./rvm_latest --n 2000 --steps 150000 --sample 2500 --seed 201 --density 20 --speed 0.2 --g 0.044563384065730695 --omega 3 --dt 0.05 --initial random --output data/alt_o3_s201.csv --save data/alt_o3_s201.final
+./rvm_latest --n 2000 --steps 150000 --sample 2500 --seed 202 --density 20 --speed 0.2 --g 0.044563384065730695 --omega 3 --dt 0.05 --initial random --output data/alt_o3_s202.csv --save data/alt_o3_s202.final
+./rvm_latest --n 8000 --steps 40000 --sample 1000 --seed 301 --density 20 --speed 0.2 --g 0.044563384065730695 --omega 3 --dt 0.05 --initial random --output data/large_o3_s301.csv --save data/large_o3_s301.final
+./rvm_latest --n 2000 --steps 100000 --sample 2000 --seed 301 --density 20 --speed 0.2 --g 0.044563384065730695 --omega 0.2 --dt 0.05 --initial random --output data/alt_o02_s301.csv --save data/alt_o02_s301.final
+./rvm_latest --n 2000 --steps 80000 --sample 2000 --seed 401 --density 20 --speed 0.2 --g 0.044563384065730695 --omega 3 --dt 0.025 --initial random --output data/alt_o3_dt025_s401.csv --save data/alt_o3_dt025_s401.final
+./rvm_latest --n 2000 --steps 80000 --sample 2000 --seed 402 --density 20 --speed 0.2 --g 0.044563384065730695 --omega 3 --dt 0.05 --initial dense --output data/alt_o3_dense_s402.csv --save data/alt_o3_dense_s402.final
+./rvm_latest --n 2000 --steps 10000 --sample 1000 --seed 103 --density 20 --speed 0.2 --g 0.14 --omega 0.2 --dt 0.05 --initial random --output data/diagnostic_o02_s103.csv --save data/diagnostic_o02_s103.final

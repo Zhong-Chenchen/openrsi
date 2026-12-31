@@ -1,0 +1,101 @@
+no checking program for this problem
+Independent reproducibility replay; expert review remains necessary.
+Python 3.10.15 sympy 1.13.2 mpmath 1.3.0 numpy 2.0.1 scipy 1.14.1
+Threads: OMP=2 OPENBLAS=2 MKL=2
+No random seeds: all inputs are deterministic.
+
+=== python -B baseline.py ===
+d 3 moment system and length 5 imaginary part 1
+  length 1 real: 3
+  length 2 real: 9
+  length 3 real: 27
+  length 4 real: 81
+d 4 moment system and length 7 imaginary part 1
+  length 1 real: 3
+  length 2 real: 9
+  length 3 real: 27
+  length 4 real: 81
+  length 5 real: 243
+  length 6 real: 729
+d 5 moment system and length 9 imaginary part 1
+d 6 moment system and length 11 imaginary part 1
+d 7 moment system and length 13 imaginary part 1
+d 8 moment system and length 15 imaginary part 1
+d 9 moment system and length 17 imaginary part 1
+d 10 moment system and length 19 imaginary part 1
+d 11 moment system and length 21 imaginary part 1
+d 12 moment system and length 23 imaginary part 1
+exit 0
+
+=== python -B walk_check.py ===
+Four vertices, 4096 two-label support patterns. Minimum offending cycle (0=none): [(0, 646), (2, 2800), (3, 606), (4, 44)]
+Chordless rings d=3..18 use all 2d-1 letters
+12 branched excursions saturate the interpolation budget
+PASS combinatorial lemma. These tests use realifiability with the diagonal input only.
+exit 0
+
+=== python -B point_check.py ===
+spectral sets {'long': 299, 'ordinary': 3718} ordered edge budgets 131304 PASS
+exit 0
+
+=== python -B rank_check.py ===
+PASS 32 exact core configurations, 1136 matrix-unit reconstructions
+PASS 3+1 persistent scalar collision, J squared and all nine matrix units
+PASS degenerate projector chains d=3,...,10
+exit 0
+
+=== python -B odd_independent_check.py ===
+PASS pairwise inputs do not pass to a simple sum:
+  discriminant 1101/117649 binary trace Im -5/111132
+PASS d=7: 9 shortest-product/rank endpoint tests; plane entry costs 15
+PASS d=9: 13 shortest-product/rank endpoint tests; plane entry costs 21
+PASS d=11: 17 shortest-product/rank endpoint tests; plane entry costs 27
+PASS CXC and UXU squares use five letters; d=7 bound saturated
+PASS X^2[C,H] test: Cp=0 versus Cp=p gives Im [0, -2]
+PASS exact terminal-plane audit (finite tests, not a universal proof)
+exit 0
+
+=== python -B even_independent_check.py ===
+Precision: 100 decimal digits; no random seed; zero tolerance 1e-76
+qutrit QQ: 62 shorter binary words real; target Im=20736/78125
+d=6 k=3: ranks 2,2,2; binary shorter counts [2, 4, 8, 16, 32]
+  t=0.36730718598736 eigengap(K)=1.174271 F3-next=0.2919162
+  max shorter |Im|=4.5259e-103; witness order 12 Im=0.00020551487191572
+  normalized witness Im=1.4751910747236e-15; pencil min gap=0.03432656, pole distance=0.03318006
+  explicit real CS bases: maximum residual 2.22e-16
+d=8 k=4: ranks 3,2,3; binary shorter counts [2, 4, 8, 16, 32, 64, 128, 256]
+  t=0.74915513141543 eigengap(K)=0.0192558 F3-next=0.0105966
+  max shorter |Im|=1.088e-103; witness order 18 Im=1.1751280862206e-9
+  normalized witness Im=1.2855763693282e-28; pencil min gap=0.0002665616, pole distance=0.00161782
+  explicit real CS bases: maximum residual 3.33e-16
+d=10 k=5: ranks 4,2,4; binary shorter counts [2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048]
+  t=0.74978841364682 eigengap(K)=0.002193244 F3-next=0.001200652
+  max shorter |Im|=7.9735e-104; witness order 24 Im=1.5572165943533e-13
+  normalized witness Im=3.3616914933317e-41; pencil min gap=3.419999e-6, pole distance=0.0001834282
+  explicit real CS bases: maximum residual 3.33e-16
+d=12 k=6: ranks 5,2,5; binary shorter counts [2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096, 8192, 16384]
+  t=0.74787527522904 eigengap(K)=0.0002804415 F3-next=0.0001532322
+  max shorter |Im|=1.5054e-104; witness order 30 Im=2.8020774048987e-17
+  normalized witness Im=2.5978937672925e-54; pencil min gap=4.574089e-8, pole distance=2.341216e-5
+  explicit real CS bases: maximum residual 7.77e-16
+PASS independent projection-lift audit
+exit 0
+
+=== python -B lift_check.py ===
+d 6 L 12 Im trace -0.000125664206466 gap 0.0888386 relative error 1.5115e-160
+  exhaustive reduced binary check 62
+d 8 L 18 Im trace 1.17512808622e-9 gap 0.0004664728 relative error 7.2011e-157
+  exhaustive reduced binary check 510
+d 10 L 24 Im trace 1.55721659435e-13 gap 4.653982e-6 relative error 2.7634e-154
+  exhaustive reduced binary check 4094
+d 12 L 30 Im trace 2.8020774049e-17 gap 4.851561e-8 relative error 7.2719e-152
+d 14 L 36 Im trace 6.42756209239e-21 gap 5.275089e-10 relative error 2.8407e-152
+d 16 L 42 Im trace 1.75932416505e-24 gap 5.92053e-12 relative error 1.6565e-148
+d 18 L 48 Im trace 5.49483336837e-28 gap 6.807619e-14 relative error 3.5354e-146
+d 20 L 54 Im trace 1.90038812308e-31 gap 7.978444e-16 relative error 2.1567e-143
+d 22 L 60 Im trace 7.12789545535e-35 gap 9.497354e-18 relative error 3.5458e-142
+d 24 L 66 Im trace 2.85623740968e-38 gap 1.145419e-19 relative error 4.2105e-141
+PASS analytic witness illustration
+exit 0
+
+Overall: PASS

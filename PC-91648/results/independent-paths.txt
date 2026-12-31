@@ -1,0 +1,5 @@
+square n=1: all 2 path probabilities match
+square n=2: all 6 path probabilities match
+square n=3: all 20 path probabilities match
+square n=4: all 70 path probabilities match
+square n=5: all 252 path probabilities match

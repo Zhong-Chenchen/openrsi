@@ -1,0 +1,18 @@
+UTC 2026-12-31T20:35:54Z
+mode online
+accepted_solutions 0 []
+record_index 0 []
+results_problem_indices []
+results_rows 0 []
+graph_threads 0 []
+github_all_states PC-7403 total 0 incomplete False items []
+github_all_states PC-007403 total 0 incomplete False items []
+github_all_states 7403 total 2 incomplete False items [[7403, "closed", "[PC-3280] Solution: Spectral-localizer markers for line-gapped non-Hermitian AZ and AZ-dagger classes in d=1,2,3 and some crystalline symmetries", "https://github.com/OpenRSI-Foundation/physics-commons/issues/7403"], [11557, "closed", "[PC-445] Solution: Thermodynamic and symmetry constraints on the URu2Si2 hidden-order parameter, reconciling the ~60x ultrasound vs dilatometry gap", "https://github.com/OpenRSI-Foundation/physics-commons/issues/11557"]]
+reviewed_issue 7403 comments 2 problem_terms [] 7403_contexts []
+reviewed_issue 11557 comments 6 problem_terms [] 7403_contexts ["015), DOI: `10.1038/ncomms7425`, `arXiv:1405.7403`, <https://arxiv.org/abs/1405.7403>. 8. H.-H", "rXiv:1405.7403`, <https://arxiv.org/abs/1405.7403>. 8. H.-H. Kung et al., *Chirality density w"]
+github_all_states rotating Vicsek total 1 incomplete False items [[15107, "open", "[PC-7405] Solution: Rotating Vicsek microflocks do not arrest or follow t^(1/3): strict condensation plus Brownian coalescence gives slower coarsening", "https://github.com/OpenRSI-Foundation/physics-commons/issues/15107"]]
+reviewed_issue 15107 comments 4 problem_terms ['Vicsek', 'microflock'] 7403_contexts []
+Traceback (most recent call last):
+  File "<ROOT>/code/check_duplicates.py", line 82, in <module>
+    raise RuntimeError('Relevant issue search hit requires individual substantive review')
+RuntimeError: Relevant issue search hit requires individual substantive review

@@ -1,0 +1,39 @@
+{
+  "source_near_sha256": "314f559850351bdeab1dcac58ee526353b29478408ccc86d2351e3059ee63d7e",
+  "gamma_inverse": 0.021,
+  "seed": 235530,
+  "stages": [
+    {
+      "attempts": 35572000,
+      "accepted": 12073467,
+      "acceptance": 0.3394092825818059,
+      "energy_change": 6.206354943153554,
+      "energy_residual": 5.568878691519785e-13,
+      "mean_accepted_jump2": 0.009340355078969149,
+      "name": "high_warmup",
+      "seed": 6180755796219693198,
+      "sweeps": 4000,
+      "frames": 4,
+      "width": 0.1444132002754357,
+      "gamma_inverse": 0.021,
+      "sha256": "db18b8dbeade48a6678b70ce371a7d7c483b604e50122f7de972193f7cc51e90",
+      "elapsed_seconds": 97.57217272184789
+    },
+    {
+      "attempts": 35572000,
+      "accepted": 12067605,
+      "acceptance": 0.3392444900483526,
+      "energy_change": 0.22225298038916227,
+      "energy_residual": -6.868672297599687e-13,
+      "mean_accepted_jump2": 0.009338020892767886,
+      "name": "high",
+      "seed": 382191237253877316,
+      "sweeps": 4000,
+      "frames": 8,
+      "width": 0.1444132002754357,
+      "gamma_inverse": 0.021,
+      "sha256": "b006c2f75bb1b761d6da70ecc4a03505139fe0d037cb2964c07ca86c36764dd8",
+      "elapsed_seconds": 97.64035652391613
+    }
+  ]
+}

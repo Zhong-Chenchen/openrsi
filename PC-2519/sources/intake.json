@@ -1,0 +1,96 @@
+{
+  "screening": {
+    "title": "Origin of the −3/2 kinetic-energy spectrum in strongly driven Toner–Tu–Swift–Hohenberg flow",
+    "status": [
+      "PC-2519",
+      "free",
+      "partially_resolved",
+      0,
+      0,
+      0,
+      "",
+      []
+    ],
+    "asof": "2026-12-31T18:13:25Z",
+    "page_sha256": "ea79d226f3f86c2b1131c4456d2f3d6b89c12da540e402388109d7361a480f17",
+    "checker": "expert",
+    "accepted": [],
+    "record": [],
+    "threads": [],
+    "recent": [],
+    "github_checked": "2026-12-31T18:17:10.164158+00:00",
+    "hits": [
+      [
+        2519,
+        "[Solution review] #2512 — PC-1150: full Hölder perturbations, clock reduction and a fixed correlation test"
+      ],
+      [
+        2512,
+        "[Solution] PC-1150: Dense non-mixing saddle basic sets in an open family of C^(3/2) Axiom A flows on a closed 3-manifold"
+      ]
+    ],
+    "matching": []
+  },
+  "problem": {
+    "id": "PC-002519",
+    "no": 2519,
+    "title": "Origin of the −3/2 kinetic-energy spectrum in strongly driven Toner–Tu–Swift–Hohenberg flow",
+    "summary": "Why does a model of swimming bacteria show the same distribution of energy across length scales whenever activity is strong?",
+    "statement": "Consider the two-dimensional, horizontally periodic, incompressible Toner–Tu–Swift–Hohenberg equation ∂tu + λ(u·∇)u = −∇p − Γ₀Δu − Γ₂Δ²u − (α + β|u|²)u with ∇·u = 0, Γ₀, Γ₂, β > 0, and λ > 0 as in the pusher-suspension model. Increasing activity means making α more negative. For a statistically steady state, E(k) is the kinetic-energy spectrum at wavenumber magnitude k. Simulations find an activity-independent slope close to −3/2 over a finite range of k after a crossover to strong driving. Can the model explain this slope and the onset of the regime from its energy-transfer dynamics, with the transfer time and spectral slope predicted by the theory? In particular, can the resemblance to wave or magnetohydrodynamic turbulence be grounded in a corresponding energy-transfer mechanism?",
+    "field": "soft_matter",
+    "sub": "active-matter",
+    "also": [
+      "fluid_dynamics",
+      "statistical",
+      "nonlinear_dynamics"
+    ],
+    "tags": [
+      "Toner–Tu–Swift–Hohenberg equation",
+      "active turbulence",
+      "spectral closure",
+      "energy transfer",
+      "scaling laws"
+    ],
+    "type": "explain_phenomenon",
+    "status": "partially_resolved",
+    "recently_solved": false,
+    "year": 2022,
+    "evidence": "E2",
+    "tier": "research_frontier",
+    "checked": "2026-12-05",
+    "sources": [
+      {
+        "title": "Intermittency, fluctuations and maximal chaos in an emergent universal state of active turbulence",
+        "venue": "Nat. Phys.",
+        "year": 2022,
+        "url": "https://arxiv.org/abs/2207.12227",
+        "role": "posed"
+      },
+      {
+        "title": "A Reynolds-like Criterion for the Onset of Universal Active Turbulence",
+        "venue": "arXiv",
+        "year": 2026,
+        "url": "https://arxiv.org/abs/2609.39999",
+        "role": "progress"
+      }
+    ],
+    "verification": "expert",
+    "still_open": "In particular, can the resemblance to wave or magnetohydrodynamic turbulence be grounded in a corresponding energy-transfer mechanism?",
+    "settled": [
+      {
+        "text": "Nondimensional analysis and simulations give a calibrated Reynolds-like parameter for the crossover across multiple TTSH parameter routes.",
+        "url": "https://arxiv.org/abs/2609.39999",
+        "locator": "Abstract and discussion of Eq. (3)"
+      },
+      {
+        "text": "TTSH simulations demonstrate Eulerian and Lagrangian multiscaling on the intermittent side and compare scaling predictions for velocity structure functions.",
+        "url": "https://arxiv.org/abs/2408.06950",
+        "locator": ""
+      }
+    ],
+    "difficulty": 2,
+    "importance": 1,
+    "entry_point": "Measure scale-resolved transfer times and nonlinear fluxes in simulations at several activities and test which phenomenological closure predicts them.",
+    "importance_why": "It would explain an apparently universal spectrum in a standard bacterial turbulence model and test the proposed analogy with wave turbulence."
+  }
+}

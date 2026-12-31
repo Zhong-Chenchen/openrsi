@@ -1,0 +1,16 @@
+{"event": "start", "args": {"n": 256, "length": 20.0, "alpha": -1.0, "beta": 0.5, "lam": 3.5, "g0": 0.045, "g2": 9.112499999999999e-05, "dt": 0.004, "burn": 4.0, "duration": 12.0, "stride": 5, "seed": 2519, "workers": 1, "output": "results/weak256.npz"}}
+{"event": "progress", "step": 500, "t": 2.0, "wall_s": 24.21}
+{"event": "progress", "step": 1000, "t": 4.0, "wall_s": 48.76}
+{"event": "progress", "step": 1500, "t": 6.0, "wall_s": 70.0}
+<workspace>/src/ttsh.py:87: RuntimeWarning: overflow encountered in multiply
+  s = u*u+v*v
+<workspace>/src/ttsh.py:89: RuntimeWarning: overflow encountered in multiply
+  adv = np.stack((self.lam*v*w, -self.lam*u*w))
+<workspace>/src/ttsh.py:94: RuntimeWarning: invalid value encountered in add
+  return self.project(self.forward(adv+cub))
+Traceback (most recent call last):
+  File "<workspace>/src/ttsh.py", line 181, in <module>
+    main()
+  File "<workspace>/src/ttsh.py", line 167, in main
+    raise FloatingPointError('Nonfinite field at step %d'%i)
+FloatingPointError: Nonfinite field at step 1531

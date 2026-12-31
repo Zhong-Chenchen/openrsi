@@ -1,0 +1,27 @@
+[
+  {
+    "gamma_inverse": 0.0056,
+    "seed": 135590,
+    "proposals": 9880,
+    "accepted": 3782,
+    "identical_positions": true,
+    "energy_increment_difference": 7.105427357601002e-15
+  },
+  {
+    "gamma_inverse": 0.014,
+    "seed": 135591,
+    "proposals": 9880,
+    "accepted": 3459,
+    "identical_positions": true,
+    "energy_increment_difference": -1.0658141036401503e-14
+  },
+  {
+    "gamma_inverse": 0.2,
+    "seed": 135592,
+    "proposals": 9880,
+    "accepted": 5107,
+    "identical_positions": true,
+    "energy_increment_difference": 6.439293542825908e-15
+  }
+]
+Independent all-pairs trajectory comparisons passed

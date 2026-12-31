@@ -1,0 +1,11 @@
+{
+  "prefix": "study",
+  "runs": 18,
+  "frames_per_parameter_pass": 424,
+  "parameter_passes": 3,
+  "map_groups": 150,
+  "population_groups": 66,
+  "missing_age_frames": 0,
+  "result": "passed"
+}
+All coverage and independent aggregation checks passed

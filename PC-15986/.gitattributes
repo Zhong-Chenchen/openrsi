@@ -1,0 +1,2 @@
+# Python's CSV writer emits CRLF; preserve the validated files and treat CR as EOL.
+*.csv -text whitespace=cr-at-eol

@@ -1,0 +1,8 @@
+PASS pairwise inputs do not pass to a simple sum:
+  discriminant 1101/117649 binary trace Im -5/111132
+PASS d=7: 9 shortest-product/rank endpoint tests; plane entry costs 15
+PASS d=9: 13 shortest-product/rank endpoint tests; plane entry costs 21
+PASS d=11: 17 shortest-product/rank endpoint tests; plane entry costs 27
+PASS CXC and UXU squares use five letters; d=7 bound saturated
+PASS X^2[C,H] test: Cp=0 versus Cp=p gives Im [0, -2]
+PASS exact terminal-plane audit (finite tests, not a universal proof)

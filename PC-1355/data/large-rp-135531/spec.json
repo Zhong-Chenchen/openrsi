@@ -1,0 +1,33 @@
+{
+  "out": "data/large-rp-135531",
+  "seed": 135531,
+  "side": 96,
+  "protocol": "random",
+  "initial": "implanted",
+  "fluid_gamma": 0.2,
+  "fluid_sweeps": 4000,
+  "cool": [
+    0.01
+  ],
+  "cool_sweeps": 2000,
+  "low": 0.0056,
+  "near": 0.014,
+  "equil": 4000,
+  "blocks": 4,
+  "production": 4000,
+  "frames": 8,
+  "n": 9216,
+  "pins": 323,
+  "box": [
+    130.17455308249765,
+    112.73446989572888
+  ],
+  "density": 0.628,
+  "cutoff": 4.0,
+  "temperature_scale": 0.25182488253565133,
+  "created_utc": "2026-12-31T18:40:15+00:00",
+  "code_sha256": {
+    "mc.cpp": "4b38287cea3caccfefc186f2b667774da7efff1923e5537b367a52121d9d3abe",
+    "simulate.py": "6cbd074e7709bc8257297baeacbae0618706c839919ff1bb16dd8b5ae3103561"
+  }
+}

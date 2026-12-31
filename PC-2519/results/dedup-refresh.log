@@ -1,0 +1,50 @@
+{
+  "checked_utc": "2026-12-31T19:31:52.808099+00:00",
+  "snapshot_mtime_utc": {
+    "accepted": "2026-12-31T19:31:37.239675+00:00",
+    "index": "2026-12-31T19:31:32.003700+00:00",
+    "graph": "2026-12-31T19:31:31.267704+00:00",
+    "results": "2026-12-31T19:31:32.083700+00:00",
+    "issues": "2026-12-31T19:31:32.075700+00:00"
+  },
+  "sha256": {
+    "accepted": "133ce279c85f02dda12f6823d04b0b1a8d8f0233fd0c41fe8f278e63aa1d45fd",
+    "index": "8d08123ab64fa7ced8f26fc8a6c3003c29a425e70e9e9bced6e03ac043574928",
+    "graph": "7b137c99eb1d05581256b040049a61a1bffc68fa09883035fd6970f254cd16ed",
+    "results": "7dad3b1d1a4674a9b6ca9ca5ff84b7df615ec184674ac6b9af52c863186664f8",
+    "issues": "4c5cd47752bc134819f991119ee9568516e4afb9de32835ad90322de8d876cc9"
+  },
+  "accepted_same_problem": [],
+  "record_entries": [],
+  "graph_thread_ids": [],
+  "result_problem_rows": [],
+  "github_total_search_hits": 2,
+  "github_incomplete": false,
+  "github_hits": [
+    {
+      "number": 2519,
+      "title": "[Solution review] #2512 — PC-1150: full Hölder perturbations, clock reduction and a fixed correlation test",
+      "state": "closed",
+      "literal_problem_match": false
+    },
+    {
+      "number": 2512,
+      "title": "[Solution] PC-1150: Dense non-mixing saddle basic sets in an open family of C^(3/2) Axiom A flows on a closed 3-manifold",
+      "state": "closed",
+      "literal_problem_match": false
+    }
+  ],
+  "related_other_problems": [
+    {
+      "issue": 13963,
+      "problem": "PC-8619",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13963"
+    },
+    {
+      "issue": 14849,
+      "problem": "PC-1653",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/14849"
+    }
+  ],
+  "scope": "GitHub search uses all issue states and two exact PC identifiers; false-positive hits are checked against title/body."
+}

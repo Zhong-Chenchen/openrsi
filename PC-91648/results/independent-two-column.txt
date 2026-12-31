@@ -1,0 +1,14 @@
+width=1 height=1: corner=1/2, 2 exact probabilities and strict interior comparisons PASS
+width=1 height=2: corner=3/8, 3 exact probabilities and strict interior comparisons PASS
+width=1 height=3: corner=5/16, 4 exact probabilities and strict interior comparisons PASS
+width=1 height=4: corner=35/128, 5 exact probabilities and strict interior comparisons PASS
+width=1 height=5: corner=63/256, 6 exact probabilities and strict interior comparisons PASS
+width=1 height=6: corner=231/1024, 7 exact probabilities and strict interior comparisons PASS
+width=1 height=7: corner=429/2048, 8 exact probabilities and strict interior comparisons PASS
+width=1 height=8: corner=6435/32768, 9 exact probabilities and strict interior comparisons PASS
+width=1 height=9: corner=12155/65536, 10 exact probabilities and strict interior comparisons PASS
+width=1 height=10: corner=46189/262144, 11 exact probabilities and strict interior comparisons PASS
+width=1 height=11: corner=88179/524288, 12 exact probabilities and strict interior comparisons PASS
+width=1 height=12: corner=676039/4194304, 13 exact probabilities and strict interior comparisons PASS
+width=1 height=13: corner=1300075/8388608, 14 exact probabilities and strict interior comparisons PASS
+width=1 height=14: corner=5014575/33554432, 15 exact probabilities and strict interior comparisons PASS

@@ -1,0 +1,4 @@
+Four vertices, 4096 two-label support patterns. Minimum offending cycle (0=none): [(0, 646), (2, 2800), (3, 606), (4, 44)]
+Chordless rings d=3..18 use all 2d-1 letters
+12 branched excursions saturate the interpolation budget
+PASS combinatorial lemma. These tests use realifiability with the diagonal input only.

@@ -1,0 +1,66 @@
+decay rates 1.121211746610298 0.2666619916975763
+thresholds {'tangent': -5.203306990225521, 'variance': 0.45930824116107927, 'lag1': 0.2913456725086181, 'weak_level': -14.052792153901196}
+primary columns: run, outcome year, per-method (first, hit lead within 100, early or false years, total flagged years)
+('tangent', 'variance', 'lag1', 'weak_level')
+0600_RCP45 None [(2037, None, 5, 5), (2037, None, 4, 4), (2144, None, 49, 49), (2058, None, 187, 187)]
+0600_RCP85 2147 [(None, None, 0, 0), (None, None, 0, 0), (2043, 100, 4, 9), (2058, 89, 0, 89)]
+1500_RCP45 2202 [(None, None, 0, 0), (None, None, 0, 0), (2067, None, 2, 2), (2010, 100, 92, 192)]
+1500_RCP85 2108 [(2047, 61, 0, 2), (2045, 63, 0, 10), (None, None, 0, 0), (2010, 98, 0, 98)]
+qe_half 2559 [(2158, None, 6, 6), (2154, None, 10, 10), (2068, 69, 65, 68), (2052, 100, 407, 507)]
+branch_0600 None [(949, None, 47, 47), (859, None, 56, 56), (819, None, 29, 29), (None, None, 0, 0)]
+branch_1500 None [(1856, None, 40, 40), (1855, None, 41, 41), (1601, None, 11, 11), (1554, None, 447, 447)]
+branch_1550 None [(None, None, 0, 0), (None, None, 0, 0), (1646, None, 1, 1), (1604, None, 447, 447)]
+window 50 quantile 0.95 persistence 5 cutoff 5
+columns: method, number of hits in final 100y / events, flags on recovery, early years on collapsing RCPs, half-rate lead within 100y, flagged fixed runs
+tangent 1 / 3 5 0 None 2
+variance 1 / 3 4 0 None 2
+lag1 1 / 3 49 6 69 3
+weak_level 3 / 3 187 92 100 2
+window 25 quantile 0.95 persistence 5 cutoff 5
+columns: method, number of hits in final 100y / events, flags on recovery, early years on collapsing RCPs, half-rate lead within 100y, flagged fixed runs
+tangent 0 / 3 0 0 None 3
+variance 0 / 3 0 0 None 3
+lag1 0 / 3 35 1 92 3
+weak_level 3 / 3 186 92 100 2
+window 100 quantile 0.95 persistence 5 cutoff 5
+columns: method, number of hits in final 100y / events, flags on recovery, early years on collapsing RCPs, half-rate lead within 100y, flagged fixed runs
+tangent 2 / 3 164 17 None 2
+variance 2 / 3 138 7 None 2
+lag1 2 / 3 249 42 None 2
+weak_level 3 / 3 190 92 100 2
+window 50 quantile 0.95 persistence 1 cutoff 5
+columns: method, number of hits in final 100y / events, flags on recovery, early years on collapsing RCPs, half-rate lead within 100y, flagged fixed runs
+tangent 2 / 3 20 5 None 3
+variance 1 / 3 10 0 None 3
+lag1 1 / 3 81 21 73 3
+weak_level 3 / 3 191 98 100 2
+window 50 quantile 0.95 persistence 10 cutoff 5
+columns: method, number of hits in final 100y / events, flags on recovery, early years on collapsing RCPs, half-rate lead within 100y, flagged fixed runs
+tangent 0 / 3 0 0 None 2
+variance 1 / 3 0 0 None 2
+lag1 1 / 3 33 0 None 2
+weak_level 3 / 3 182 87 100 2
+window 50 quantile 0.9 persistence 5 cutoff 5
+columns: method, number of hits in final 100y / events, flags on recovery, early years on collapsing RCPs, half-rate lead within 100y, flagged fixed runs
+tangent 1 / 3 15 4 None 3
+variance 2 / 3 7 0 None 3
+lag1 1 / 3 57 13 70 3
+weak_level 3 / 3 187 92 100 2
+window 50 quantile 0.99 persistence 5 cutoff 5
+columns: method, number of hits in final 100y / events, flags on recovery, early years on collapsing RCPs, half-rate lead within 100y, flagged fixed runs
+tangent 0 / 3 0 0 None 2
+variance 1 / 3 0 0 None 2
+lag1 1 / 3 34 3 None 2
+weak_level 3 / 3 184 92 100 2
+window 50 quantile 0.95 persistence 5 cutoff 4
+columns: method, number of hits in final 100y / events, flags on recovery, early years on collapsing RCPs, half-rate lead within 100y, flagged fixed runs
+tangent 1 / 3 5 0 None 2
+variance 1 / 3 4 0 None 2
+lag1 0 / 3 49 11 69 3
+weak_level 3 / 3 187 131 100 2
+window 50 quantile 0.95 persistence 5 cutoff 6
+columns: method, number of hits in final 100y / events, flags on recovery, early years on collapsing RCPs, half-rate lead within 100y, flagged fixed runs
+tangent 1 / 3 5 0 None 2
+variance 1 / 3 4 0 None 2
+lag1 1 / 3 49 2 69 3
+weak_level 3 / 3 187 80 100 2

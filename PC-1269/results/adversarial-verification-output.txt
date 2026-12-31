@@ -1,0 +1,14 @@
+PASS independent direct weighted least squares center=1926.6 error=1.9e-11
+PASS independent direct weighted least squares center=2006 error=2.06e-13
+PASS independent direct weighted least squares center=2017.75 error=4.43e-14
+PASS independent direct weighted least squares center=2021.5 error=5.88e-14
+PASS training raw support ends by 2010 and target raw support starts at or after 2010
+PASS direct double-sum covariance versus convolution, max error=1.04e-17
+PASS separately implemented original filtered variance=0.0200815457819
+Independent dense-Gaussian sampler seed=8359269, samples=20000, target samples=131
+Conditional covariance minimum eigenvalue=-1.0217e-10
+PASS 0.1 RMS: independent=760/20000=0.038000, path_sampler=184/5000=0.036800, combined_se=0.002986
+PASS 0.2 RMS: independent=1816/20000=0.090800, path_sampler=460/5000=0.092000, combined_se=0.004565
+PASS 0.3 RMS: independent=3231/20000=0.161550, path_sampler=817/5000=0.163400, combined_se=0.005841
+PASS observed depth (post hoc): independent=606/20000=0.030300, path_sampler=155/5000=0.031000, combined_se=0.002734
+PASS independent numerical cross-check completed; there is no official checker

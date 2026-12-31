@@ -1,0 +1,14 @@
+{"event": "start", "args": {"n": 256, "length": 8.0, "alpha": -1.0, "beta": 0.5, "lam": 3.5, "g0": 0.045, "g2": 9.112499999999999e-05, "dt": 0.002, "burn": 4.0, "duration": 8.0, "stride": 5, "seed": 2519, "workers": 1, "restart": null, "output": "results/reference8-weak.npz"}}
+{"event": "progress", "step": 500, "t": 1.0, "wall_s": 19.94}
+{"event": "progress", "step": 1000, "t": 2.0, "wall_s": 39.85}
+{"event": "progress", "step": 1500, "t": 3.0, "wall_s": 60.79}
+{"event": "progress", "step": 2000, "t": 4.0, "wall_s": 81.48}
+{"event": "progress", "step": 2500, "t": 5.0, "wall_s": 101.49}
+{"event": "progress", "step": 3000, "t": 6.0, "wall_s": 120.81}
+{"event": "progress", "step": 3500, "t": 7.0, "wall_s": 139.9}
+{"event": "progress", "step": 4000, "t": 8.0, "wall_s": 158.93}
+{"event": "progress", "step": 4500, "t": 9.0, "wall_s": 177.51}
+{"event": "progress", "step": 5000, "t": 10.0, "wall_s": 195.98}
+{"event": "progress", "step": 5500, "t": 11.0, "wall_s": 214.4}
+{"event": "progress", "step": 6000, "t": 12.0, "wall_s": 231.54}
+{"event": "finish", "wall_s": 232.39, "samples": 801, "energy_mean": 1.553461069925319, "output": "results/reference8-weak.npz"}

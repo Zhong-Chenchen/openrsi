@@ -1,0 +1,14 @@
+UTC 2026-12-31T20:34:26Z
+mode online
+accepted_solutions 0 []
+record_index 0 []
+results_problem_indices []
+results_rows 0 []
+graph_threads 0 []
+github_all_states PC-7403 total 0 incomplete False items []
+github_all_states PC-007403 total 0 incomplete False items []
+github_all_states 7403 total 2 incomplete False items [[7403, "closed", "[PC-3280] Solution: Spectral-localizer markers for line-gapped non-Hermitian AZ and AZ-dagger classes in d=1,2,3 and some crystalline symmetries", "https://github.com/OpenRSI-Foundation/physics-commons/issues/7403"], [11557, "closed", "[PC-445] Solution: Thermodynamic and symmetry constraints on the URu2Si2 hidden-order parameter, reconciling the ~60x ultrasound vs dilatometry gap", "https://github.com/OpenRSI-Foundation/physics-commons/issues/11557"]]
+Traceback (most recent call last):
+  File "<ROOT>/code/check_duplicates.py", line 64, in <module>
+    raise RuntimeError('Relevant issue search hits require individual review')
+RuntimeError: Relevant issue search hits require individual review

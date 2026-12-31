@@ -1,0 +1,19 @@
+PASS Q50_1940: train through 1940, target minimum 1945.00, independent direct-fit error=1.4e-12
+PASS Q50_1950: train through 1950, target minimum 1961.50, independent direct-fit error=6.19e-13
+PASS Q50_1960: train through 1960, target minimum 1969.00, independent direct-fit error=2.96e-13
+PASS Q50_1970: train through 1970, target minimum 1975.00, independent direct-fit error=4.07e-13
+PASS Q50_1980: train through 1980, target minimum 1988.15, independent direct-fit error=8.43e-11
+PASS Q50_1990: train through 1990, target minimum 2001.50, independent direct-fit error=6.7e-14
+PASS Q50_2000: train through 2000, target minimum 2011.50, independent direct-fit error=6.28e-14
+PASS Q50_2010: train through 2010, target minimum 2017.75, independent direct-fit error=4.43e-14
+PASS Q127_1940: train through 1940, target minimum 1945.00, independent direct-fit error=1.4e-12
+PASS Q127_1950: train through 1950, target minimum 1961.50, independent direct-fit error=6.19e-13
+PASS Q127_1960: train through 1960, target minimum 1969.00, independent direct-fit error=2.96e-13
+PASS Q127_1970: train through 1970, target minimum 1975.00, independent direct-fit error=4.07e-13
+PASS Q127_1980: train through 1980, target minimum 1988.15, independent direct-fit error=8.43e-11
+PASS Q127_1990: train through 1990, target minimum 2001.50, independent direct-fit error=6.7e-14
+PASS Q127_2000: train through 2000, target minimum 2011.50, independent direct-fit error=6.28e-14
+PASS Q127_2010: train through 2010, target minimum 2017.75, independent direct-fit error=4.43e-14
+PASS Q50 2010 independent seeds: rolling=283/5000, original=299/5000, combined_se=0.004682
+PASS Q127 2010 independent seeds: rolling=198/5000, original=184/5000, combined_se=0.003833
+PASS rolling checks; retrospective, not an official checker

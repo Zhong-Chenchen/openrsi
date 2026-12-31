@@ -1,0 +1,5 @@
+PASS issue: title, 18 ordered fields, 4 unchecked confirmations
+PASS local Markdown links in 12 documents
+PASS private home paths absent from 30 text artifacts
+PASS final public search records accepted issue 16738
+PASS research-package checks

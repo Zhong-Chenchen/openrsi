@@ -1,0 +1,213 @@
+Official checker: no checking program for this problem
+Input integrity:
+taxi: SHA-256 c4d59da7bbc8abaeeeb1727947ee93d9891a71acb42854bd80db1571b2030510 OK
+lookup: SHA-256 1a99e105092230f8620f301edcca7f80d3080642ff404d28ed957d3fa222c8ed OK
+zones: SHA-256 f6d711917bb4340f8f644d5366c51665489eb2d426dd1a4a55677721ae5adf17 OK
+roads: canonical feature SHA-256 2d9ba46dba1b60847c5af21076005b713318bab9df80f45743619edd49186417 OK
+gdp: SHA-256 a1ee70522610140edd0eb8cdd40bb3aa1501071f89baaa1965e14687996e5189 OK
+Private road route cache missing; rebuilding it from the pinned input.
+Independent road graph and grid calculation:
+{
+  "graph_components": 13,
+  "largest_component_nodes": 3749,
+  "origins_checked_by_split": {
+    "development": 8,
+    "holdout": 8
+  },
+  "path_length_and_chord_comparisons": 756,
+  "maximum_distance_difference_m": 1.1368683772161603e-13,
+  "real_route_box_slopes_checked": 16,
+  "maximum_box_slope_difference": 2.220446049250313e-16,
+  "synthetic_polylines": 40,
+  "synthetic_grid_comparisons": 640,
+  "maximum_synthetic_grid_cell_difference": 0,
+  "max_bootstrap_quantile_difference": 0.0
+}
+Independent NYC taxi calculation:
+{
+  "baseline_rows": 2726359,
+  "baseline_gamma_direct_likelihood": 1.4023031523438945,
+  "cases": {
+    "centroid_2_to_10_km": {
+      "development": {
+        "records": 890519,
+        "slope_direct_lstsq": 1.1542040328743755,
+        "absolute_difference": 8.881784197001252e-16
+      },
+      "holdout": {
+        "records": 459528,
+        "slope_direct_lstsq": 1.1561608772390919,
+        "absolute_difference": 1.1879386363489175e-13
+      }
+    },
+    "centroid_4_to_10_km": {
+      "development": {
+        "records": 335927,
+        "slope_direct_lstsq": 1.3348167801979758,
+        "absolute_difference": 2.9687363678476686e-13
+      },
+      "holdout": {
+        "records": 168662,
+        "slope_direct_lstsq": 1.341024614390821,
+        "absolute_difference": 5.484501741648273e-13
+      }
+    },
+    "representative_2_to_10_km": {
+      "development": {
+        "records": 880269,
+        "slope_direct_lstsq": 1.1534543167109517,
+        "absolute_difference": 4.976019596369952e-13
+      },
+      "holdout": {
+        "records": 454013,
+        "slope_direct_lstsq": 1.156131734669635,
+        "absolute_difference": 5.522249324485529e-13
+      }
+    },
+    "representative_4_to_10_km": {
+      "development": {
+        "records": 331335,
+        "slope_direct_lstsq": 1.3256460518975142,
+        "absolute_difference": 1.0502709812953981e-13
+      },
+      "holdout": {
+        "records": 166669,
+        "slope_direct_lstsq": 1.3316869182903424,
+        "absolute_difference": 1.5898393712632242e-13
+      }
+    }
+  },
+  "maximum_slope_difference": 5.522249324485529e-13
+}
+Independent GDP, mean and unit calculations:
+{
+  "groups": {
+    "development": {
+      "log_ols": {
+        "slope": 1.1134879860621552,
+        "state_cluster_se": 0.012709389760608078
+      },
+      "gamma_qmle": {
+        "slope": 1.108606839977733,
+        "state_cluster_se": 0.014170745543560567
+      },
+      "poisson_qmle": {
+        "slope": 1.1191251000610851,
+        "state_cluster_se": 0.01032483891376557
+      }
+    },
+    "holdout": {
+      "log_ols": {
+        "slope": 1.1057271678723828,
+        "state_cluster_se": 0.01992352417132869
+      },
+      "gamma_qmle": {
+        "slope": 1.1000953099496125,
+        "state_cluster_se": 0.02246776496220371
+      },
+      "poisson_qmle": {
+        "slope": 1.0895191904450952,
+        "state_cluster_se": 0.014513651162950907
+      }
+    },
+    "all": {
+      "log_ols": {
+        "slope": 1.1127588806209106,
+        "state_cluster_se": 0.010611463703024536
+      },
+      "gamma_qmle": {
+        "slope": 1.107831354044778,
+        "state_cluster_se": 0.01219225893694103
+      },
+      "poisson_qmle": {
+        "slope": 1.1210314501994443,
+        "state_cluster_se": 0.009249770849540859
+      }
+    }
+  },
+  "max_abs_slope_difference": 7.327246587252034e-09,
+  "max_abs_state_cluster_se_difference": 3.6625338872831037e-10,
+  "bootstrap_draws_checked": 25,
+  "max_abs_bootstrap_slope_difference": 1.0464495714401778e-08,
+  "saved_bootstrap_values_checked": 48000,
+  "max_abs_bootstrap_quantile_difference": 0.0,
+  "leave_one_state_out_refits_checked": 33,
+  "max_abs_leave_one_state_slope_difference": 1.0420635909724751e-08,
+  "planar_exponent_endpoints": [
+    "7/6",
+    "5/4"
+  ],
+  "mean_vs_logmean_counterexample_beta": 1.1666666666666667,
+  "mean_vs_logmean_counterexample_log_slope": 1.1266666666666667,
+  "length_unit_conversion_relative_error": 8.881784197001252e-16
+}
+Finite hierarchical model on held-out population design:
+{
+  "scope": "finite network series on held-out population design, without GDP",
+  "heldout_metros": 91,
+  "population_min_max": [
+    79549.0,
+    5863458.0
+  ],
+  "cases": {
+    "H1_b2": {
+      "asymptotic_beta": 1.1666666666666667,
+      "finite_curve_ols_slope_on_observed_population_design": 1.1480287692073605,
+      "local_slope_min_max": [
+        1.1404658454458898,
+        1.1548235875918182
+      ]
+    },
+    "H1_b4": {
+      "asymptotic_beta": 1.1666666666666667,
+      "finite_curve_ols_slope_on_observed_population_design": 1.1502683450093103,
+      "local_slope_min_max": [
+        1.1437179873711265,
+        1.1561968506881093
+      ]
+    },
+    "H1_b10": {
+      "asymptotic_beta": 1.1666666666666667,
+      "finite_curve_ols_slope_on_observed_population_design": 1.1527898770521534,
+      "local_slope_min_max": [
+        1.1473449008820191,
+        1.1577588969781003
+      ]
+    },
+    "H2_b2": {
+      "asymptotic_beta": 1.25,
+      "finite_curve_ols_slope_on_observed_population_design": 1.2417023946700783,
+      "local_slope_min_max": [
+        1.2368225143042846,
+        1.2456536005148353
+      ]
+    },
+    "H2_b4": {
+      "asymptotic_beta": 1.25,
+      "finite_curve_ols_slope_on_observed_population_design": 1.2430613452770942,
+      "local_slope_min_max": [
+        1.2390112548785022,
+        1.2463552101468072
+      ]
+    },
+    "H2_b10": {
+      "asymptotic_beta": 1.25,
+      "finite_curve_ols_slope_on_observed_population_design": 1.2445148522254041,
+      "local_slope_min_max": [
+        1.2413389126676706,
+        1.2471100312401737
+      ]
+    }
+  }
+}
+Delivery structure and result consistency:
+{
+  "optional_issue_check": "not requested",
+  "road_routes": 6493,
+  "taxi_baseline_records": 2726359,
+  "gdp_metros": 381,
+  "holdout_metros": 91,
+  "text_files_scanned_for_absolute_home_paths": 62,
+  "result_consistency": "passed"
+}
+All independent local checks completed.

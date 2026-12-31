@@ -1,0 +1,17 @@
+RUN <ROOT>/rvm_verify --n 250 --steps 1 --sample 1 --seed 327 --verify 1 --initial random --output <TMP>/random.csv
+direct_cell_max_error=4.4408920985006262e-15 sum_torque=7.9936057773011271e-15
+N=250 L=3.5355339059327378 steps=1 dt=0.050000000000000003 omega=3 seed=327
+RUN <ROOT>/rvm_verify --n 250 --steps 1 --sample 1 --seed 419 --verify 1 --initial dense --output <TMP>/dense.csv
+direct_cell_max_error=1.2789769243681803e-13 sum_torque=4.2632564145606011e-14
+N=250 L=3.5355339059327378 steps=1 dt=0.050000000000000003 omega=3 seed=419
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 11 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_11.final --output <TMP>/free_11.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=11
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 12 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_12.final --output <TMP>/free_12.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=12
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 13 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_13.final --output <TMP>/free_13.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=13
+RUN <ROOT>/rvm_verify --n 5000 --steps 20 --sample 20 --seed 14 --g 0 --omega 3 --dt .05 --load <TMP>/initial.txt --save <TMP>/free_14.final --output <TMP>/free_14.csv
+N=5000 L=15.8114 steps=20 dt=0.05 omega=3 seed=14
+FREE cos measured=-0.36211559 expected=-0.36419789 standard_error=0.00432338 z=0.482
+FREE sin measured=0.06257011 expected=0.05191515 standard_error=0.00495565 z=2.150
+PASS independent direct-pair and noninteracting angular-diffusion checks

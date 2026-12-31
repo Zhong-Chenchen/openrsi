@@ -1,0 +1,89 @@
+{
+  "checked_utc": "2026-12-31T19:21:07.945821+00:00",
+  "method": "Unauthenticated read-only GET; GitHub issue search has no state restriction.",
+  "sources": {
+    "contributions": {
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons_contributions.json",
+      "sha256": "133ce279c85f02dda12f6823d04b0b1a8d8f0233fd0c41fe8f278e63aa1d45fd",
+      "http_date": "Thu, 31 Dec 2026 19:21:09 GMT",
+      "matches": []
+    },
+    "records_index": {
+      "url": "https://openrsi.foundation/openrsi-physics/data/records/index.json",
+      "sha256": "8d08123ab64fa7ced8f26fc8a6c3003c29a425e70e9e9bced6e03ac043574928",
+      "http_date": "Thu, 31 Dec 2026 19:21:15 GMT",
+      "matches": []
+    },
+    "records_graph": {
+      "url": "https://openrsi.foundation/openrsi-physics/data/records/graph.json",
+      "sha256": "7b137c99eb1d05581256b040049a61a1bffc68fa09883035fd6970f254cd16ed",
+      "http_date": "Thu, 31 Dec 2026 19:21:16 GMT",
+      "literal_identifier_occurrences": {
+        "PC-16146": 0,
+        "PC-016146": 0
+      }
+    },
+    "results": {
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons/results.json",
+      "sha256": "7dad3b1d1a4674a9b6ca9ca5ff84b7df615ec184674ac6b9af52c863186664f8",
+      "http_date": "Thu, 31 Dec 2026 19:21:17 GMT",
+      "literal_identifier_occurrences": {
+        "PC-16146": 0,
+        "PC-016146": 0
+      }
+    },
+    "issue_number": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%2216146%22&per_page=100",
+      "sha256": "7213e0a5c1c58e081cffb432763014ed5cc75c2f65d1c1c50df9869b95716942",
+      "http_date": "Thu, 31 Dec 2026 19:21:20 GMT",
+      "total_count": 3,
+      "incomplete_results": false,
+      "relevant_items": []
+    },
+    "issue_exact": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%22PC-16146%22+OR+%22PC-016146%22&per_page=100",
+      "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+      "http_date": "Thu, 31 Dec 2026 19:21:22 GMT",
+      "total_count": 0,
+      "incomplete_results": false,
+      "relevant_items": []
+    },
+    "issue_topic": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%22four-sphere%22&per_page=100",
+      "sha256": "1df4f069bc7fd1b85e557d52c17be033cc748e7d5b2b6f1c3a7a89b7d3dfd921",
+      "http_date": "Thu, 31 Dec 2026 19:21:24 GMT",
+      "total_count": 54,
+      "incomplete_results": false,
+      "relevant_items": [
+        {
+          "number": 5781,
+          "title": "[New problem] Lanford's theorem for inelastic hard spheres: short-time Boltzmann–Grad derivation of the nonlinear inelastic Boltzmann equation of granular gases",
+          "state": "closed",
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/5781"
+        },
+        {
+          "number": 5819,
+          "title": "[New problem] Static de Sitter uniqueness (Boucher–Gibbons 1983): is the round hemisphere the only compact simply connected static triple with Λ > 0 and connected horizon?",
+          "state": "closed",
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/5819"
+        }
+      ]
+    },
+    "issue_paper": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%221008.0718%22&per_page=100",
+      "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+      "http_date": "Thu, 31 Dec 2026 19:21:27 GMT",
+      "total_count": 0,
+      "incomplete_results": false,
+      "relevant_items": []
+    },
+    "issue_chains_paper": {
+      "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%221403.7771%22&per_page=100",
+      "sha256": "c9938edecb99d754b2d039ac9eec320a94c769b6a6417921e2dcbef9e2fe01a0",
+      "http_date": "Thu, 31 Dec 2026 19:21:28 GMT",
+      "total_count": 0,
+      "incomplete_results": false,
+      "relevant_items": []
+    }
+  }
+}

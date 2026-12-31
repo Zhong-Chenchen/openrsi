@@ -1,0 +1,5 @@
+{"n": 1, "orders": 2, "probabilities": {"EN": "1/2", "NE": "1/2"}}
+{"n": 2, "orders": 42, "probabilities": {"EENN": "23/96", "ENEN": "11/96", "ENNE": "7/48", "NEEN": "7/48", "NENE": "11/96", "NNEE": "23/96"}}
+{"n": 3, "orders": 24024, "probabilities": {"EEENNN": "4255/34992", "EENENN": "14453/279936", "EENNEN": "4013/93312", "EENNNE": "353/5832", "ENEENN": "4013/93312", "ENENEN": "3295/139968", "ENENNE": "8375/279936", "ENNEEN": "10169/279936", "ENNENE": "8375/279936", "ENNNEE": "353/5832", "NEEENN": "353/5832", "NEENEN": "8375/279936", "NEENNE": "10169/279936", "NENEEN": "8375/279936", "NENENE": "3295/139968", "NENNEE": "4013/93312", "NNEEEN": "353/5832", "NNEENE": "4013/93312", "NNENEE": "14453/279936", "NNNEEE": "4255/34992"}}
+MN Theorem 2 saddle, h/2 - h^3/192 with h=4 sqrt(2)
+5.656854249492381 1.8856180831641267

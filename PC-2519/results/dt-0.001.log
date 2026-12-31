@@ -1,0 +1,2 @@
+{"event": "start", "args": {"n": 256, "length": 20.0, "alpha": -6.0, "beta": 0.5, "lam": 3.5, "g0": 0.045, "g2": 9.112499999999999e-05, "dt": 0.001, "burn": 0.0, "duration": 0.1, "stride": 5, "seed": 2519, "workers": 1, "restart": "results/strong256-fixed.npz", "output": "results/dt-0.001.npz"}}
+{"event": "finish", "wall_s": 4.66, "samples": 21, "energy_mean": 5.4050390626713885, "output": "results/dt-0.001.npz"}

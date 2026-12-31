@@ -1,0 +1,47 @@
+UTC 2026-12-31T20:34:14Z
+mode online
+Traceback (most recent call last):
+  File "<PYTHON>/lib/python3.10/urllib/request.py", line 1348, in do_open
+    h.request(req.get_method(), req.selector, req.data, headers,
+  File "<PYTHON>/lib/python3.10/http/client.py", line 1283, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "<PYTHON>/lib/python3.10/http/client.py", line 1329, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "<PYTHON>/lib/python3.10/http/client.py", line 1278, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "<PYTHON>/lib/python3.10/http/client.py", line 1038, in _send_output
+    self.send(msg)
+  File "<PYTHON>/lib/python3.10/http/client.py", line 976, in send
+    self.connect()
+  File "<PYTHON>/lib/python3.10/http/client.py", line 1448, in connect
+    super().connect()
+  File "<PYTHON>/lib/python3.10/http/client.py", line 942, in connect
+    self.sock = self._create_connection(
+  File "<PYTHON>/lib/python3.10/socket.py", line 836, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+  File "<PYTHON>/lib/python3.10/socket.py", line 967, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+socket.gaierror: [Errno -2] Name or service not known
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<ROOT>/code/check_duplicates.py", line 37, in <module>
+    accepted = get('accepted.json', BASE+'data/commons_contributions.json')
+  File "<ROOT>/code/check_duplicates.py", line 26, in get
+    return fetch(url)
+  File "<ROOT>/code/check_duplicates.py", line 20, in fetch
+    with urlopen(request, timeout=90) as response:
+  File "<PYTHON>/lib/python3.10/urllib/request.py", line 216, in urlopen
+    return opener.open(url, data, timeout)
+  File "<PYTHON>/lib/python3.10/urllib/request.py", line 519, in open
+    response = self._open(req, data)
+  File "<PYTHON>/lib/python3.10/urllib/request.py", line 536, in _open
+    result = self._call_chain(self.handle_open, protocol, protocol +
+  File "<PYTHON>/lib/python3.10/urllib/request.py", line 496, in _call_chain
+    result = func(*args)
+  File "<PYTHON>/lib/python3.10/urllib/request.py", line 1391, in https_open
+    return self.do_open(http.client.HTTPSConnection, req,
+  File "<PYTHON>/lib/python3.10/urllib/request.py", line 1351, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [Errno -2] Name or service not known>

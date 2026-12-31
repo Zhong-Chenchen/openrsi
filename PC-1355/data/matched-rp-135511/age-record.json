@@ -1,0 +1,17 @@
+{
+  "attempts": 168160000,
+  "accepted": 57092139,
+  "acceptance": 0.3395108170789724,
+  "energy_change": -0.25590432177707617,
+  "energy_residual": -4.30822044705792e-13,
+  "mean_accepted_jump2": 0.007206215028600609,
+  "name": "age",
+  "seed": 335511,
+  "sweeps": 40000,
+  "frames": 20,
+  "width": 0.12683956741517594,
+  "gamma_inverse": 0.0162,
+  "sha256": "ef6cc0102c9026be1cd386ad005fdf559c7dfff2a74cf72c6c906cb3a9c200db",
+  "source_high_sha256": "b41fb60a26b109ef5038015799be2956fcb779341bb4234cc031d095f55a4936",
+  "elapsed_seconds": 427.2938087787479
+}

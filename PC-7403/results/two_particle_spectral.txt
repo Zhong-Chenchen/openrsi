@@ -1,0 +1,7 @@
+continuous exact I1/I0=0.570422799433
+h=0.05 Euler=0.546132323597 bias=-0.024290475836 cross_error=2.22e-16 old_MC_z=-0.7790837020703455
+h=0.025 Euler=0.558451567924 bias=-0.011971231509 cross_error=3.33e-16 old_MC_z=-1.8629378599159114
+h=0.0125 Euler=0.564479103011 bias=-0.005943696422 cross_error=8.88e-16 old_MC_z=-1.130297181697008
+h=0.00625 Euler=0.567461221024 bias=-0.002961578409 cross_error=4e-15 old_MC_z=NA
+h=0.0025 Euler=0.569240605180 bias=-0.001182194253 cross_error=3.11e-15 old_MC_z=NA
+PASS Fourier truncation and independent wrapped-normal quadrature

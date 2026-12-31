@@ -1,0 +1,5 @@
+{'copies_per_direction': 1, 'n': 592, 'density': np.float64(0.615536676975267), 'angle_deg': np.float64(13.173551107258925), 'total_defects': 16, 'isolated_pair_components': 8, 'largest_component': 2, 'cluster_ge6_fraction': 0.0, 'proxy_fraction': 1.0}
+{'copies_per_direction': 2, 'n': 2368, 'density': np.float64(0.615536676975267), 'angle_deg': np.float64(13.173551107258925), 'total_defects': 64, 'isolated_pair_components': 32, 'largest_component': 2, 'cluster_ge6_fraction': 0.0, 'proxy_fraction': 1.0}
+{'copies_per_direction': 3, 'n': 5328, 'density': np.float64(0.6155366769752669), 'angle_deg': np.float64(13.173551107258925), 'total_defects': 144, 'isolated_pair_components': 72, 'largest_component': 2, 'cluster_ge6_fraction': 0.0, 'proxy_fraction': 1.0}
+{'copies_per_direction': 4, 'n': 9472, 'density': np.float64(0.615536676975267), 'angle_deg': np.float64(13.173551107258925), 'total_defects': 256, 'isolated_pair_components': 128, 'largest_component': 2, 'cluster_ge6_fraction': 0.0, 'proxy_fraction': 1.0}
+Independent full-tiling and union-find checks passed

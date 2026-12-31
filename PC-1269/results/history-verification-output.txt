@@ -1,0 +1,7 @@
+Independent dense three-history sampler seed=3231269, samples=20000, target samples=131
+Conditioning covariance condition number=103.97241; minimum eigenvalue=-1.05408e-10
+PASS 0.1 RMS: independent=808/20000=0.040400, path_sampler=200/5000=0.040000, combined_se=0.003101
+PASS 0.2 RMS: independent=1958/20000=0.097900, path_sampler=472/5000=0.094400, combined_se=0.004638
+PASS 0.3 RMS: independent=3461/20000=0.173050, path_sampler=813/5000=0.162600, combined_se=0.005864
+PASS observed depth (post hoc): independent=662/20000=0.033100, path_sampler=164/5000=0.032800, combined_se=0.002819
+PASS independent three-history numerical check; there is no official checker

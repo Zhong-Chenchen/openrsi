@@ -1,0 +1,9 @@
+{
+  "stage_1": "passed: no issue draft and no road caches; caches reconstructed",
+  "stage_2": "passed: no issue draft, no aggregate results and no road caches; full reproduction and independent checks",
+  "inputs": "five pre-obtained, hash-verified source files only",
+  "common_result_files_compared_by_sha256": 29,
+  "different_common_files": [],
+  "issue_draft_absent_during_both_stages": true,
+  "original_issue_and_caches_restored_after_checks": true
+}

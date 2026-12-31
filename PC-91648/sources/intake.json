@@ -1,0 +1,28 @@
+{
+  "title": "Is a corner path the most probable ground state of a directed polymer with exponential site rewards?",
+  "status": [
+    "PC-91648",
+    "free",
+    "open",
+    0,
+    0,
+    0,
+    "",
+    []
+  ],
+  "asof": "2026-12-31T18:13:25Z",
+  "page_sha256": "c5ed7c1b75494635111bb12aeb37bb098e2b2dac5aeee717a0f85841a4b3f789",
+  "checker": "expert",
+  "accepted": [],
+  "record": [],
+  "threads": [],
+  "recent": [],
+  "github_checked": "2026-12-31T18:16:49.120677+00:00",
+  "hits": [
+    [
+      16457,
+      "[New problem] Is a corner path the most probable ground state of a directed polymer with exponential site rewards?"
+    ]
+  ],
+  "matching": []
+}

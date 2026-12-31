@@ -1,0 +1,13 @@
+{
+  "checked_utc": "2026-12-31T20:02:14Z",
+  "issue": 16738,
+  "issue_url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/16738",
+  "pinned_proof": "https://github.com/DTitovAI/physics-commons-research/blob/ae0ca3732953359bdd70c96fe2994a183dda17e2/pc-91649/proof.md",
+  "created_utc": "2026-12-31T18:42:15Z",
+  "accepted_utc": "2026-12-31T19:49:44Z",
+  "status": "accepted, AI-checked; expert review is a separate matter",
+  "overlap": "Same upper bound max(2d-1,3d-6), exact d=3,4,5; the exceptional terminal-plane pattern and its quadratic constraint; a narrower irreducible-original-pair subclass.",
+  "beyond_stated_result": "The present package states L(d,n)=3d-6 for every even d>=6, improves the odd-dimensional upper bound to 3d-7, and proves broader supplemental subclasses; odd d>=7 remains open.",
+  "pinned_check_output_sha256": "ac7cc461a3512549fa1e849d181ea4ece06bfb3dde772a92caa0698c1922a886",
+  "catalogue_note": "The bulk accepted-solutions feed returned no matching entry on the 19:57 UTC check; the later issue label and acceptance comment establish the more recent status."
+}

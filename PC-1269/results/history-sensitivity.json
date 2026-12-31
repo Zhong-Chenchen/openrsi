@@ -1,0 +1,227 @@
+{
+  "description": "Three exact pre-2010 filtered coefficients; retrospective; not full-history conditioning.",
+  "settings": {
+    "Q50": {
+      "Q": 50,
+      "forcing_correlation_years": 1.0,
+      "seed": 9291269,
+      "conditioning_centers": [
+        1996.0,
+        2001.0,
+        2006.0
+      ],
+      "conditioning_values_mas": [
+        [
+          91.84564263857239,
+          -164.67528958641395
+        ],
+        [
+          62.29008408917573,
+          -129.11587274819462
+        ],
+        [
+          -1.2421248441884827,
+          -125.37407842986018
+        ]
+      ],
+      "training_rms_mas": 164.8136563964054,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum_mas": 13.807496827425817,
+      "conditioning_covariance_condition_number": 37.21591695038606,
+      "thresholds": {
+        "0.1": {
+          "count": 325,
+          "n": 5000,
+          "fraction": 0.065,
+          "mc_95_interval": [
+            0.05832230984024371,
+            0.07219085061945482
+          ]
+        },
+        "0.2": {
+          "count": 716,
+          "n": 5000,
+          "fraction": 0.1432,
+          "mc_95_interval": [
+            0.13360138927045892,
+            0.15321717971569881
+          ]
+        },
+        "0.3": {
+          "count": 1179,
+          "n": 5000,
+          "fraction": 0.2358,
+          "mc_95_interval": [
+            0.2240906602738355,
+            0.24781855501725464
+          ]
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 265,
+        "n": 5000,
+        "fraction": 0.053,
+        "mc_95_interval": [
+          0.04695273102478969,
+          0.059575575707645996
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        13.049118589051139,
+        94.18295408273693,
+        215.37259174510123
+      ]
+    },
+    "Q127": {
+      "Q": 127,
+      "forcing_correlation_years": 1.0,
+      "seed": 9292269,
+      "conditioning_centers": [
+        1996.0,
+        2001.0,
+        2006.0
+      ],
+      "conditioning_values_mas": [
+        [
+          91.84564263857239,
+          -164.67528958641395
+        ],
+        [
+          62.29008408917573,
+          -129.11587274819462
+        ],
+        [
+          -1.2421248441884827,
+          -125.37407842986018
+        ]
+      ],
+      "training_rms_mas": 164.8136563964054,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum_mas": 13.807496827425817,
+      "conditioning_covariance_condition_number": 103.97241336097582,
+      "thresholds": {
+        "0.1": {
+          "count": 200,
+          "n": 5000,
+          "fraction": 0.04,
+          "mc_95_interval": [
+            0.03473851352366431,
+            0.04580675369823151
+          ]
+        },
+        "0.2": {
+          "count": 472,
+          "n": 5000,
+          "fraction": 0.0944,
+          "mc_95_interval": [
+            0.08643419849019572,
+            0.10284287236336656
+          ]
+        },
+        "0.3": {
+          "count": 813,
+          "n": 5000,
+          "fraction": 0.1626,
+          "mc_95_interval": [
+            0.15247121617825943,
+            0.17312432660865074
+          ]
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 164,
+        "n": 5000,
+        "fraction": 0.0328,
+        "mc_95_interval": [
+          0.028037452317842573,
+          0.03811764177591078
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        18.99422829515801,
+        102.92587330145426,
+        201.0881361989892
+      ]
+    },
+    "Q179": {
+      "Q": 179,
+      "forcing_correlation_years": 1.0,
+      "seed": 9293269,
+      "conditioning_centers": [
+        1996.0,
+        2001.0,
+        2006.0
+      ],
+      "conditioning_values_mas": [
+        [
+          91.84564263857239,
+          -164.67528958641395
+        ],
+        [
+          62.29008408917573,
+          -129.11587274819462
+        ],
+        [
+          -1.2421248441884827,
+          -125.37407842986018
+        ]
+      ],
+      "training_rms_mas": 164.8136563964054,
+      "holdout_centers": [
+        2015.0,
+        2021.5
+      ],
+      "observed_minimum_mas": 13.807496827425817,
+      "conditioning_covariance_condition_number": 149.54807106640322,
+      "thresholds": {
+        "0.1": {
+          "count": 151,
+          "n": 5000,
+          "fraction": 0.0302,
+          "mc_95_interval": [
+            0.02563235792467643,
+            0.035326405780355
+          ]
+        },
+        "0.2": {
+          "count": 362,
+          "n": 5000,
+          "fraction": 0.0724,
+          "mc_95_interval": [
+            0.06536813142015255,
+            0.07993583921164854
+          ]
+        },
+        "0.3": {
+          "count": 672,
+          "n": 5000,
+          "fraction": 0.1344,
+          "mc_95_interval": [
+            0.1250613350367454,
+            0.14416771142799226
+          ]
+        }
+      },
+      "observed_depth_tail_posthoc": {
+        "count": 118,
+        "n": 5000,
+        "fraction": 0.0236,
+        "mc_95_interval": [
+          0.019572380830904505,
+          0.028196142524949706
+        ]
+      },
+      "conditional_minimum_quantiles_mas_5_50_95": [
+        25.21111215796474,
+        104.79895137709983,
+        186.8625178865188
+      ]
+    }
+  }
+}

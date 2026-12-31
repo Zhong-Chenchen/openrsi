@@ -1,0 +1,80 @@
+{
+  "screening": {
+    "title": "Origin of the modulations in four-sphere resonance counts",
+    "status": [
+      "PC-16146",
+      "free",
+      "partially_resolved",
+      0,
+      0,
+      0,
+      "",
+      []
+    ],
+    "asof": "2026-12-31T18:13:25Z",
+    "page_sha256": "c1c99a3d9a24817e66026b85fd78f6cfc969260b45d8710f62ee586bd020d462",
+    "checker": "expert",
+    "accepted": [],
+    "record": [],
+    "threads": [],
+    "recent": [],
+    "github_checked": "2026-12-31T18:17:32.842595+00:00",
+    "hits": [],
+    "matching": []
+  },
+  "problem": {
+    "id": "PC-016146",
+    "no": 16146,
+    "title": "Origin of the modulations in four-sphere resonance counts",
+    "summary": "Why do resonance counts for waves scattering off four spheres wobble around the predicted power law, and does periodic orbit length clustering explain it?",
+    "statement": "Take four identical hard spheres of radius R whose centers form a regular tetrahedron of edge d, with separations such as d/R = 6, 8 or 10. In the fully symmetric sector A₁ let kⱼ denote the complex wavenumbers of resonances found by the semiclassical periodic-orbit expansion. For fixed C > 0, count the resonances with 0 < Re kⱼ ≤ K and −C < Im kⱼ < 0, choosing a strip that contains many converged resonances. The fractal Weyl law predicts a count proportional to K^(1+d_H), where d_H is the Hausdorff dimension obtained from a cross section of the classical rays that stay trapped forward in time. The measured counts deviate systematically from a fitted power law. What mechanism produces this modulation, and how does its size relative to the fitted count change as the available K range grows? In particular, can clustering of the lengths of classical periodic rays explain the deviations and quantify the bias in the exponent fitted from a finite spectrum?",
+    "field": "mathematical_physics",
+    "sub": "spectral-theory-and-quantum-chaos",
+    "also": [
+      "quantum_physics",
+      "nonlinear_dynamics"
+    ],
+    "tags": [
+      "semiclassical scattering",
+      "cycle expansion",
+      "periodic orbits",
+      "resonance counting",
+      "finite-frequency corrections"
+    ],
+    "type": "explain_phenomenon",
+    "status": "partially_resolved",
+    "recently_solved": false,
+    "year": 2010,
+    "evidence": "E2",
+    "tier": "open_problem",
+    "checked": "2026-12-13",
+    "sources": [
+      {
+        "title": "Fractal Weyl law for three-dimensional chaotic hard-sphere scattering systems",
+        "venue": "Physical Review E",
+        "year": 2010,
+        "url": "https://doi.org/10.1103/physreve.82.046201",
+        "role": "posed"
+      },
+      {
+        "venue": "Nonlinearity",
+        "year": 2014,
+        "url": "https://arxiv.org/abs/1403.7771",
+        "role": "progress"
+      }
+    ],
+    "verification": "expert",
+    "still_open": "In particular, can clustering of the lengths of classical periodic rays explain the deviations and quantify the bias in the exponent fitted from a finite spectrum?",
+    "settled": [
+      {
+        "text": "Connects observed chains in well-separated tetrahedral four-sphere spectra to classical orbit-length clustering. The amplitude and high-frequency behavior of the cumulative modulation remain open.",
+        "url": "https://arxiv.org/abs/1403.7771",
+        "locator": "Sec. 4, discussion following Fig. 13"
+      }
+    ],
+    "difficulty": 2,
+    "importance": 1,
+    "entry_point": "Compute the length spectrum of short periodic orbits for the tetrahedral configuration and model resonance counts from length clusters, comparing with existing strip counts.",
+    "importance_why": "Explaining the modulations would quantify finite-range bias in fitted fractal Weyl exponents, improving numerical tests of resonance counting in open chaotic systems."
+  }
+}

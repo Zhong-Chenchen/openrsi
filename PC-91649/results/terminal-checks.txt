@@ -1,0 +1,6 @@
+Exact complex terminal-link tests
+d=7: 9 symmetric/skew path identities passed; odd-core parity and moments passed; quadratic=12, cubic=13, budget=13
+d=9: 13 symmetric/skew path identities passed; odd-core parity and moments passed; quadratic=16, cubic=17, budget=19
+d=11: 17 symmetric/skew path identities passed; odd-core parity and moments passed; quadratic=20, cubic=21, budget=25
+even-core control: invertible anticommuting partner exists
+All checks passed. Finite examples do not prove the general bound.

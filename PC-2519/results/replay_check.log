@@ -1,0 +1,22 @@
+{
+  "replayed_arrays": [
+    "time",
+    "energy",
+    "adv",
+    "cubic",
+    "linear",
+    "global_",
+    "probe_shell",
+    "probe_i",
+    "probe_j",
+    "probe_velocity",
+    "probe_adv",
+    "last_h"
+  ],
+  "maximum_absolute_error": 0.0,
+  "replay_window": [
+    16.0,
+    16.1
+  ]
+}
+PASS fresh-process deterministic restart replay

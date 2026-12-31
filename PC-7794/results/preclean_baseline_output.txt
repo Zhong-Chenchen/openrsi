@@ -1,0 +1,11 @@
+  158 train           N= 161120 V=  7202 rank exponent=1.1948 R2=0.9987; Simon alpha=0.04469, V=7206, exponent=1.0006 R2=0.9973
+ 2701 train           N= 216631 V= 17369 rank exponent=1.1193 R2=0.9981; Simon alpha=0.08017, V=17408, exponent=0.9651 R2=0.9958
+   76 train           N= 113369 V=  6349 rank exponent=1.2244 R2=0.9983; Simon alpha=0.05599, V=6292, exponent=0.9912 R2=0.9960
+   84 train           N=  75232 V=  7019 rank exponent=0.9423 R2=0.9967; Simon alpha=0.09329, V=7003, exponent=0.9248 R2=0.9952
+ 1661 train           N= 105302 V=  7944 rank exponent=1.0803 R2=0.9984; Simon alpha=0.07543, V=8002, exponent=0.9467 R2=0.9968
+   98 fiction_test    N= 137485 V=  9852 rank exponent=1.1692 R2=0.9986; Simon alpha=0.07165, V=9968, exponent=0.9429 R2=0.9971
+  174 fiction_test    N=  79774 V=  6899 rank exponent=1.1716 R2=0.9986; Simon alpha=0.08647, V=6956, exponent=0.9432 R2=0.9966
+   35 fiction_test    N=  32772 V=  4626 rank exponent=1.0683 R2=0.9941; Simon alpha=0.14113, V=4649, exponent=0.8955 R2=0.9912
+   11 fiction_test    N=  26776 V=  2635 rank exponent=1.2312 R2=0.9928; Simon alpha=0.09838, V=2657, exponent=1.0212 R2=0.9792
+   18 nonfiction_test N= 196493 V=  8726 rank exponent=1.0372 R2=0.9986; Simon alpha=0.04440, V=8654, exponent=1.0489 R2=0.9972
+ 4938 nonfiction_test N= 135101 V=  9144 rank exponent=0.9953 R2=0.9993; Simon alpha=0.06768, V=9101, exponent=0.9461 R2=0.9953
