@@ -54,3 +54,22 @@ python3 -B src/inverse_coverage_half_even_verify.py
 Updated the comparison with accepted PCR-14180 using the final proof at commit `83a357280ce0ea8f27b4b32856f47b1801dabf53`. Reviewed the revised problem, the #14501 discussion and the all-state GitHub search. Some separate records endpoints returned 404 and bulk downloads timed out. We used the accepted entry on the official problem page and its linked material.
 
 The offline review recomputed QR regressions and the fixed-city survey interval [−0.151441, −0.006114]. The city-level HC3 interval [−0.394367, +0.236812] answers a different uncertainty question. We repeated the one-million-draw gap calculation from city summaries and the 99-city CR2 calculation. All six README commands in a clean directory exited 0. [Full output](check_output.txt) · [Machine-readable estimates](results/submission_replay.json)
+
+## 2026-12-31 16:57–17:06 UTC · Revision of the level comparison
+
+Read the [revision request](https://github.com/OpenRSI-Foundation/physics-commons/issues/16125#issuecomment-8259246326), full issue, [problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-012982/) and PCR-14180 proof at `83a357280ce0ea8f27b4b32856f47b1801dabf53`. The all-state issue search returned #14501, #14180 and #16125. The official export contained 10,559 accepted entries, with only #14180 for this question and no corresponding thread edges. Web preview failed and a direct sandbox lookup failed DNS. GitHub's public REST responses and the official site supplied the records. The first fresh IBGE workbook transfer timed out at 1,482,752 bytes after 30 s. A retry with 180 s and two retries matched the stored 1,755,776-byte workbook and its [SHA-256](inputs.tsv).
+
+Verified the prior file manifest. Replayed the pre-revision `src/baseline.py` and `src/review_submission.py`, obtaining byte-identical results to their saved baseline and JSON. These reproduce the 319-city prediction 4.88150393 and the capital-only difference 2.48425804, including its one-million-draw bootstrap. The latter quantifies sampling within a chosen set. The manuscript had given that set too much weight.
+
+Recomputed both area sources for capitals, phone municipalities, fixed 319 membership and contemporaneous 100,000 and 300,000 thresholds for 2010, 2013, 2019 and 2022. The 99-city workbook calculation yielded 3.38915343, reproducing the accepted 3.38915. The rounded API series gives 3.38918762. Holding membership and area fixed and changing the population series moves the 319-city prediction from 3.7756 to 4.8815. With 2019 population and area, the three sets imply 2.7768, 3.7668 and 4.1288. We report the three original specifications and the complete common-source fixed-list comparison. The survey always covers 26 capitals. These checks leave the magnitude of disagreement unresolved.
+
+```sh
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONNOUSERSITE=1
+python3 -B src/fetch.py
+python3 -B src/baseline.py
+python3 -B src/review_submission.py
+python3 -B src/level_inputs.py
+python3 -B src/level_comparison.py
+```
+
+The last command refits the main, fixed-membership and threshold sensitivity rows using both scalar centered sums and a two-column least-squares solve. [Offline inputs](results/level_inputs.csv) · [Numerical results](results/level_comparison.json) · [Full replay](check_output.txt)

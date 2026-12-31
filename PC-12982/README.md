@@ -2,7 +2,7 @@
 
 Chen Zhong · Wuhan University · Physics Commons PC-12982 · Partial result
 
-**Across 26 Brazilian state capitals, the estimated association between built-up area and discussion partners is weakly negative.** A fixed-capital analysis can resolve the negative slope given the estimated survey error alone. Allowing for variation between cities makes the interval wide enough to include zero. The city-average discussion network has 5.0453 people. Applying the proposed formula to the area exponent fitted in these same capitals gives 2.5611.
+**In 26 Brazilian state capitals, the area elasticity of mean discussion-network size at fixed population is −0.078777.** Its city-level 95% interval includes zero. The survey mean is 5.0453 partners. Fitting the model's area exponent to 26, 99 and 319 cities gives predictions of 2.5611, 3.3892 and 4.8815. The comparison leaves both the size of the discrepancy and whether it is large unresolved.
 
 The accepted result by Qingyun Qian studies the average degree of users of one operator, with sensitivity to a power of sampled coverage. This analysis adds a population survey, compares both measures on the same cities, and bounds the city-specific departures from a coverage correction that could reverse the sign of the area coefficient. The 99-municipality phone regression is a replication. [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-012982/) · [PCR-14180](https://openrsi.foundation/openrsi-physics/commons/r/PCR-14180/) · [Accepted derivation](https://github.com/QingyunQian/OpenProblemHunter/blob/83a357280ce0ea8f27b4b32856f47b1801dabf53/problems/interdisciplinary/PC-012982-brazil-contact-area/proof.md) · [Challenge #14501](https://github.com/OpenRSI-Foundation/physics-commons/issues/14501)
 
@@ -22,9 +22,27 @@ For these **fixed** capitals, propagate only the PNS mean covariance V. For city
 
 ## Does the measured level agree with the area prediction?
 
-For d = 2, the proposed relationship is n_c = 1/(1−β). In the **same 26 capitals**, log urbanized area regressed on log population gives β = 0.609536. The resulting 2.5611 is 2.4843 below the equal-city survey mean of 5.0453 (approximate survey-design 95% interval [4.9333, 5.1573]). In a million resamples of whole city triples, recomputing both quantities gives a central 95% range of [1.4027, 3.2263] for the difference. This resampling assumes exchangeability of the observed capitals. One draw crossed β = 1, where the formula has a pole. Deleting each city in turn gives positive gaps from 2.2504 to 2.6870. [Joint calculation](results/pns2013_joint_uncertainty_seed20261230.json) · [Second seed](results/pns2013_joint_uncertainty_seed20261231.json)
+**The size of any disagreement, including whether there is a large one, is undetermined.** The model assigns one contact number to a national urban system. The survey identifies a mean for the 26 state capitals. Those capitals allow matching to phone observations, but that match alone gives no reason to choose the capitals as the system defining β. The survey allows discussion partners anywhere, gives no reference period and may include rural respondents. Its correspondence to the model's effective close ties is an additional assumption. [Questionnaire](https://ftp.ibge.gov.br/PNS/2013/Microdados/Documentacao/Questionario_PNS_2013.pdf) · [Area model](https://arxiv.org/abs/2407.12681) · [Contact relation preceding Eq. 3](https://arxiv.org/pdf/2412.14134)
 
-The national benchmark β = 0.80 quoted in the problem gives five. Agreement with that number depends on the choice of urban system. The survey allows partners anywhere, with no reference period. The result quantifies a discrepancy for a specified discussion network. Its interpretation as a test of the model's effective close-contact count depends on whether those definitions coincide. The capital domain can include rural residents and the area product postdates the survey. [Questionnaire](https://ftp.ibge.gov.br/PNS/2013/Microdados/Documentacao/Questionario_PNS_2013.pdf) · [Area model](https://arxiv.org/abs/2407.12681) · [Contact relation preceding Eq. 3](https://arxiv.org/pdf/2412.14134)
+Keep the **same** equal-city PNS mean of 5.0453123 in every row. Regress log 2019 urbanized area on an intercept and log population with equal weights for municipalities, then compute the model prediction 1/(1−β) for d = 2. Differences below use unrounded estimates. Only the first row observes discussion partners for every city in the fit.
+
+| Cities defining β | Population year | β | Prediction | Capital mean minus prediction |
+|---|---:|---:|---:|---:|
+| 26 PNS state capitals | 2013 | 0.609536 | 2.5611 | 2.4843 |
+| 99 phone municipalities in PCR-14180 | 2010 | 0.704941 | 3.3892 | 1.6562 |
+| 319 Brazilian municipalities above 100,000 residents | 2022 | 0.795145 | 4.8815 | 0.1638 |
+
+The middle row reproduces the 2019 IBGE workbook calculation in PCR-14180, using column E of `MUNICIPIOS_2021` and excluding the ambiguous Cascavel row. The other two rows use IBGE table 8418, variable 12749. Using that table's rounded areas in the 99-city calculation gives 3.389188 versus 3.389153 with workbook precision. The 93 municipalities above 300,000 residents in 2022 give 4.4949. The published benchmark β = 0.80 gives 5.0000. The exponent that exactly matches the survey mean would be 0.801796. [Accepted fit](https://github.com/QingyunQian/OpenProblemHunter/blob/83a357280ce0ea8f27b4b32856f47b1801dabf53/problems/interdisciplinary/PC-012982-brazil-contact-area/proof.md) · [IBGE workbook](https://geoftp.ibge.gov.br/organizacao_do_territorio/tipologias_do_territorio/areas_urbanizadas_do_brasil/2019/Tabelas/areas_por_recorte_territorial_2019.xlsx) · [Baseline](results/baseline.txt)
+
+Both membership and the population year vary in the original fits. The next table holds **each list of cities fixed** and uses the same 2019 area series from table 8418 throughout. For the 319-city list, the 100,000 cutoff is applied only in 2022. Within a column only membership varies, within a row only the population series varies. The entries are predicted contacts. [Municipal aggregates](results/level_inputs.csv) · [All coefficients and comparisons](results/level_comparison.json)
+
+| Fixed list | 2010 population | 2013 population | 2019 population | 2022 population |
+|---|---:|---:|---:|---:|
+| 26 capitals | 2.4935 | 2.5611 | 2.7768 | 2.9824 |
+| 99 municipalities | 3.3892 | 3.5154 | 3.7668 | 4.4081 |
+| 319 municipalities | 3.7756 | 3.9111 | 4.1288 | 4.8815 |
+
+The survey-design 95% interval [4.9333, 5.1573] covers sampling uncertainty in the capital mean alone. The central 95% range [1.4027, 3.2263] from a million resamples concerns only the first row of the original comparison. It assumes exchangeable capitals and refits both the mean and β on each draw. One draw crossed the pole at β = 1. Neither interval accounts for the choice of urban system. The two wider samples provide sensitivity checks, and their own equal-city discussion means remain unobserved here. [Joint calculation](results/pns2013_joint_uncertainty_seed20261230.json) · [Second seed](results/pns2013_joint_uncertainty_seed20261231.json)
 
 ## How much does the phone result depend on calibration?
 
@@ -41,6 +59,7 @@ Run from the `PC-12982/` directory with assertions enabled. The offline replay u
 ```sh
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
 python3 -B src/review_submission.py
+python3 -B src/level_comparison.py
 python3 -B src/pns2013/paired_compare_check.py
 python3 -B src/pns2013/paired_robust_verify.py
 python3 -B src/graph_threshold_refutation.py
@@ -48,6 +67,6 @@ python3 -B src/inverse_coverage_integer_verify.py
 python3 -B src/inverse_coverage_half_even_verify.py
 ```
 
-The first program refits both regressions, propagates the survey variance, reruns the million-draw paired comparison with seed 20261230 and checks the 99-city CR2 interval. The other commands check the paired bootstrap, deletion diagnostics and graph constructions. The archive contains aggregate estimates, code and source instructions. For a raw rebuild use a fresh working copy, install openpyxl 3.1.5, run `python3 -B src/fetch.py`, `python3 -B src/paired.py`, `python3 -B src/exploratory.py` and `python3 -B src/calibration_audit_terra.py`, then follow the PNS and graph commands in the linked notes. Use your Python executable in place of the example environment path. Source versions are pinned by digest. [PNS reconstruction](notes/pns2013.md) · [Pairing](notes/pns_cdr_paired.md) · [Graph thresholds](notes/inverse_coverage_sensitivity.md) · [Work log](log.md) · [Verification output](check_output.txt)
+The first program refits both regressions, propagates the survey variance, reruns the million-draw paired comparison with seed 20261230 and checks the 99-city CR2 interval. The second recomputes the three levels and the year-by-city-set sensitivity from the published aggregates. The other commands check the paired bootstrap, deletion diagnostics and graph constructions. The archive contains aggregate estimates, code and source instructions. For a raw rebuild use a fresh working copy, install openpyxl 3.1.5, run `python3 -B src/fetch.py`, `python3 -B src/level_inputs.py`, `python3 -B src/paired.py`, `python3 -B src/exploratory.py` and `python3 -B src/calibration_audit_terra.py`, then follow the PNS and graph commands in the linked notes. Use your Python executable in place of the example environment path. Source versions are pinned by digest. [PNS reconstruction](notes/pns2013.md) · [Pairing](notes/pns_cdr_paired.md) · [Graph thresholds](notes/inverse_coverage_sensitivity.md) · [Work log](log.md) · [Verification output](check_output.txt)
 
 This V6 problem uses expert review. The supplied checks verify the stated calculations. Original code is Apache-2.0 and original text and derived results are CC BY 4.0. External sources retain their own terms.

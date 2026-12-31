@@ -2,7 +2,7 @@ Physics Commons V6 expert review. Author verification transcript.
 Python 3.10.15 with assertions enabled.
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 PYTHONNOUSERSITE=1
 
-UTC 2026-12-31T13:11:39.883220+00:00
+UTC2026-12-31T17:05:32.737373+00:00
 $ python3 -B src/review_submission.py
 [stdout]
 {
@@ -59,7 +59,158 @@ $ python3 -B src/review_submission.py
 [stderr]
 [exit] 0
 
-UTC 2026-12-31T13:11:41.339392+00:00
+UTC2026-12-31T17:05:37.030006+00:00
+$ python3 -B src/level_comparison.py
+[stdout]
+{
+  "pns_26_equal_city_mean": 5.045312296606445,
+  "beta_matching_mean": 0.8017962137502141,
+  "original_specs": [
+    {
+      "n": 26,
+      "population_year": 2013,
+      "area_2019": "api",
+      "beta": 0.6095358012191909,
+      "classical_se": 0.07092188727761782,
+      "predicted_contacts": 2.5610542608577536,
+      "capital_mean_minus_prediction": 2.4842580357486916
+    },
+    {
+      "n": 99,
+      "population_year": 2010,
+      "area_2019": "workbook",
+      "beta": 0.7049410655061039,
+      "classical_se": 0.05718058462480174,
+      "predicted_contacts": 3.389153430365577,
+      "capital_mean_minus_prediction": 1.6561588662408684
+    },
+    {
+      "n": 319,
+      "population_year": 2022,
+      "area_2019": "api",
+      "beta": 0.7951450997069619,
+      "classical_se": 0.02569547131488111,
+      "predicted_contacts": 4.881503925800815,
+      "capital_mean_minus_prediction": 0.16380837080563015
+    }
+  ],
+  "fixed_membership_api": {
+    "capitals": [
+      {
+        "n": 26,
+        "population_year": 2010,
+        "area_2019": "api",
+        "beta": 0.5989576254706033,
+        "classical_se": 0.07045691938948867,
+        "predicted_contacts": 2.4935020923249076
+      },
+      {
+        "n": 26,
+        "population_year": 2013,
+        "area_2019": "api",
+        "beta": 0.6095358012191909,
+        "classical_se": 0.07092188727761782,
+        "predicted_contacts": 2.5610542608577536
+      },
+      {
+        "n": 26,
+        "population_year": 2019,
+        "area_2019": "api",
+        "beta": 0.6398762341086751,
+        "classical_se": 0.07009687607367826,
+        "predicted_contacts": 2.7768231222533966
+      },
+      {
+        "n": 26,
+        "population_year": 2022,
+        "area_2019": "api",
+        "beta": 0.6647043829941012,
+        "classical_se": 0.06633242688519402,
+        "predicted_contacts": 2.9824428035467196
+      }
+    ],
+    "phone": [
+      {
+        "n": 99,
+        "population_year": 2010,
+        "area_2019": "api",
+        "beta": 0.7049440420449734,
+        "classical_se": 0.057181702837336486,
+        "predicted_contacts": 3.389187620310393
+      },
+      {
+        "n": 99,
+        "population_year": 2013,
+        "area_2019": "api",
+        "beta": 0.7155388795808894,
+        "classical_se": 0.05688800923390939,
+        "predicted_contacts": 3.5154189033870447
+      },
+      {
+        "n": 99,
+        "population_year": 2019,
+        "area_2019": "api",
+        "beta": 0.7345236585598867,
+        "classical_se": 0.05616530824300598,
+        "predicted_contacts": 3.7668140014863885
+      },
+      {
+        "n": 99,
+        "population_year": 2022,
+        "area_2019": "api",
+        "beta": 0.7731427159019814,
+        "classical_se": 0.0557418670110749,
+        "predicted_contacts": 4.408057708951184
+      }
+    ],
+    "over_100k_in_2022": [
+      {
+        "n": 319,
+        "population_year": 2010,
+        "area_2019": "api",
+        "beta": 0.735140055385689,
+        "classical_se": 0.026986340984766665,
+        "predicted_contacts": 3.7755803409843645
+      },
+      {
+        "n": 319,
+        "population_year": 2013,
+        "area_2019": "api",
+        "beta": 0.7443160933797281,
+        "classical_se": 0.026823982200507367,
+        "predicted_contacts": 3.9110791649673393
+      },
+      {
+        "n": 319,
+        "population_year": 2019,
+        "area_2019": "api",
+        "beta": 0.7578011985246965,
+        "classical_se": 0.026417081365023458,
+        "predicted_contacts": 4.128839589249446
+      },
+      {
+        "n": 319,
+        "population_year": 2022,
+        "area_2019": "api",
+        "beta": 0.7951450997069619,
+        "classical_se": 0.02569547131488111,
+        "predicted_contacts": 4.881503925800815
+      }
+    ]
+  },
+  "alternative_threshold": {
+    "n": 93,
+    "population_year": 2022,
+    "area_2019": "api",
+    "beta": 0.7775253419353607,
+    "classical_se": 0.05630491326176888,
+    "predicted_contacts": 4.494893974438442
+  }
+}
+[stderr]
+[exit] 0
+
+UTC2026-12-31T17:05:37.318721+00:00
 $ python3 -B src/pns2013/paired_compare_check.py
 [stdout]
 {
@@ -81,7 +232,7 @@ $ python3 -B src/pns2013/paired_compare_check.py
 [stderr]
 [exit] 0
 
-UTC 2026-12-31T13:11:43.133834+00:00
+UTC2026-12-31T17:05:39.042615+00:00
 $ python3 -B src/pns2013/paired_robust_verify.py
 [stdout]
 {
@@ -104,7 +255,7 @@ $ python3 -B src/pns2013/paired_robust_verify.py
 [stderr]
 [exit] 0
 
-UTC 2026-12-31T13:11:43.196138+00:00
+UTC2026-12-31T17:05:39.096638+00:00
 $ python3 -B src/graph_threshold_refutation.py
 [stdout]
 Primary exact factor: 59478035694/58322711287
@@ -129,7 +280,7 @@ All checks passed. Decimal precision 80; integer/rational comparisons exact.
 [stderr]
 [exit] 0
 
-UTC 2026-12-31T13:11:43.879318+00:00
+UTC2026-12-31T17:05:39.747219+00:00
 $ python3 -B src/inverse_coverage_integer_verify.py
 [stdout]
 Independent 90-digit interval verification, centered two-variable covariance formula
@@ -150,7 +301,7 @@ minimum N-2U, T-L-N, unused outside capacity = 177954 7161250 41257965252
 [stderr]
 [exit] 0
 
-UTC 2026-12-31T13:11:44.375843+00:00
+UTC2026-12-31T17:05:40.222768+00:00
 $ python3 -B src/inverse_coverage_half_even_verify.py
 [stdout]
 Existing 90-digit covariance verifier with independently checked rational endpoints
