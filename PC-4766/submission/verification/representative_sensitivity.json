@@ -1,0 +1,421 @@
+{
+  "catalog_sha256": "6c259b51191785489ebc63ae4e49ed3821ee4404e8e741311d1fffeb2dc86a9b",
+  "target_degrees": [
+    180,
+    -60
+  ],
+  "abs_dot_threshold": 0.8,
+  "excluded_names": [
+    "ACS",
+    "Monoceros",
+    "Yangtze"
+  ],
+  "groups": [
+    [
+      "AAU-AliqaUma",
+      "AAU-ATLAS"
+    ],
+    [
+      "Cetus",
+      "Cetus-New",
+      "Cetus-Palca"
+    ],
+    [
+      "Jhelum-a",
+      "Jhelum-b"
+    ]
+  ],
+  "asencio_representatives": [
+    "AAU-AliqaUma",
+    "Cetus",
+    "Jhelum-a"
+  ],
+  "simplified": {
+    "unmerged": {
+      "n": 138,
+      "hits": 29,
+      "isotropic_tail": 0.41607303651843125,
+      "latitude_tail": 0.8834095386645616
+    },
+    "fixed_131_hits": 29,
+    "group_members": {
+      "AAU-AliqaUma": {
+        "abs_projection": 0.060886083934616475,
+        "latitude_hit_probability": 0.12479489315287606
+      },
+      "AAU-ATLAS": {
+        "abs_projection": 0.09460678407718298,
+        "latitude_hit_probability": 0.0778040245054713
+      },
+      "Cetus": {
+        "abs_projection": 0.17008792280084972,
+        "latitude_hit_probability": 0.0
+      },
+      "Cetus-New": {
+        "abs_projection": 0.1058926846091251,
+        "latitude_hit_probability": 0.20057692069983413
+      },
+      "Cetus-Palca": {
+        "abs_projection": 0.03771931938862888,
+        "latitude_hit_probability": 0.15943067184038262
+      },
+      "Jhelum-a": {
+        "abs_projection": 0.3510682963009546,
+        "latitude_hit_probability": 0.0
+      },
+      "Jhelum-b": {
+        "abs_projection": 0.3377265573877581,
+        "latitude_hit_probability": 0.0
+      }
+    },
+    "minimum_threshold_margin": 0.0010537650687563183,
+    "choices": [
+      {
+        "representatives": [
+          "AAU-AliqaUma",
+          "Cetus",
+          "Jhelum-a"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8639145332042367
+      },
+      {
+        "representatives": [
+          "AAU-AliqaUma",
+          "Cetus",
+          "Jhelum-b"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8639145332042367
+      },
+      {
+        "representatives": [
+          "AAU-AliqaUma",
+          "Cetus-New",
+          "Jhelum-a"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8731909730435832
+      },
+      {
+        "representatives": [
+          "AAU-AliqaUma",
+          "Cetus-New",
+          "Jhelum-b"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8731909730435832
+      },
+      {
+        "representatives": [
+          "AAU-AliqaUma",
+          "Cetus-Palca",
+          "Jhelum-a"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.871288008830015
+      },
+      {
+        "representatives": [
+          "AAU-AliqaUma",
+          "Cetus-Palca",
+          "Jhelum-b"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.871288008830015
+      },
+      {
+        "representatives": [
+          "AAU-ATLAS",
+          "Cetus",
+          "Jhelum-a"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8616657404905821
+      },
+      {
+        "representatives": [
+          "AAU-ATLAS",
+          "Cetus",
+          "Jhelum-b"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8616657404905821
+      },
+      {
+        "representatives": [
+          "AAU-ATLAS",
+          "Cetus-New",
+          "Jhelum-a"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8710635631157787
+      },
+      {
+        "representatives": [
+          "AAU-ATLAS",
+          "Cetus-New",
+          "Jhelum-b"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8710635631157787
+      },
+      {
+        "representatives": [
+          "AAU-ATLAS",
+          "Cetus-Palca",
+          "Jhelum-a"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8691356984984331
+      },
+      {
+        "representatives": [
+          "AAU-ATLAS",
+          "Cetus-Palca",
+          "Jhelum-b"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8691356984984331
+      }
+    ],
+    "ranges": {
+      "hits": [
+        29,
+        29
+      ],
+      "isotropic_tail": [
+        0.34988566515302877,
+        0.34988566515302877
+      ],
+      "latitude_tail": [
+        0.8616657404905821,
+        0.8731909730435832
+      ]
+    },
+    "three_group_means": {
+      "n": 134,
+      "hits": 29,
+      "isotropic_tail": 0.34988566515302877,
+      "latitude_tail": 0.8629569329772483
+    }
+  },
+  "rotated": {
+    "unmerged": {
+      "n": 138,
+      "hits": 29,
+      "isotropic_tail": 0.41607303651843125,
+      "latitude_tail": 0.8842448540733558
+    },
+    "fixed_131_hits": 29,
+    "group_members": {
+      "AAU-AliqaUma": {
+        "abs_projection": 0.058720745552750586,
+        "latitude_hit_probability": 0.12707304619025317
+      },
+      "AAU-ATLAS": {
+        "abs_projection": 0.09244636439198278,
+        "latitude_hit_probability": 0.0813797542658744
+      },
+      "Cetus": {
+        "abs_projection": 0.16893144385093622,
+        "latitude_hit_probability": 0.0
+      },
+      "Cetus-New": {
+        "abs_projection": 0.10757930063163046,
+        "latitude_hit_probability": 0.20157600510085893
+      },
+      "Cetus-Palca": {
+        "abs_projection": 0.03955950933799118,
+        "latitude_hit_probability": 0.16089209936700366
+      },
+      "Jhelum-a": {
+        "abs_projection": 0.35004615804973205,
+        "latitude_hit_probability": 0.0
+      },
+      "Jhelum-b": {
+        "abs_projection": 0.33668745203920536,
+        "latitude_hit_probability": 0.0
+      }
+    },
+    "minimum_threshold_margin": 0.0013962830258980041,
+    "choices": [
+      {
+        "representatives": [
+          "AAU-AliqaUma",
+          "Cetus",
+          "Jhelum-a"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8645670105688958
+      },
+      {
+        "representatives": [
+          "AAU-AliqaUma",
+          "Cetus",
+          "Jhelum-b"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8645670105688958
+      },
+      {
+        "representatives": [
+          "AAU-AliqaUma",
+          "Cetus-New",
+          "Jhelum-a"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8738563389944114
+      },
+      {
+        "representatives": [
+          "AAU-AliqaUma",
+          "Cetus-New",
+          "Jhelum-b"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8738563389944114
+      },
+      {
+        "representatives": [
+          "AAU-AliqaUma",
+          "Cetus-Palca",
+          "Jhelum-a"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.871981482104548
+      },
+      {
+        "representatives": [
+          "AAU-AliqaUma",
+          "Cetus-Palca",
+          "Jhelum-b"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.871981482104548
+      },
+      {
+        "representatives": [
+          "AAU-ATLAS",
+          "Cetus",
+          "Jhelum-a"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8623866120907905
+      },
+      {
+        "representatives": [
+          "AAU-ATLAS",
+          "Cetus",
+          "Jhelum-b"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8623866120907905
+      },
+      {
+        "representatives": [
+          "AAU-ATLAS",
+          "Cetus-New",
+          "Jhelum-a"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8717944237011146
+      },
+      {
+        "representatives": [
+          "AAU-ATLAS",
+          "Cetus-New",
+          "Jhelum-b"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.8717944237011146
+      },
+      {
+        "representatives": [
+          "AAU-ATLAS",
+          "Cetus-Palca",
+          "Jhelum-a"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.869895653455495
+      },
+      {
+        "representatives": [
+          "AAU-ATLAS",
+          "Cetus-Palca",
+          "Jhelum-b"
+        ],
+        "n": 134,
+        "hits": 29,
+        "isotropic_tail": 0.34988566515302877,
+        "latitude_tail": 0.869895653455495
+      }
+    ],
+    "ranges": {
+      "hits": [
+        29,
+        29
+      ],
+      "isotropic_tail": [
+        0.34988566515302877,
+        0.34988566515302877
+      ],
+      "latitude_tail": [
+        0.8623866120907905,
+        0.8738563389944114
+      ]
+    },
+    "three_group_means": {
+      "n": 134,
+      "hits": 29,
+      "isotropic_tail": 0.34988566515302877,
+      "latitude_tail": 0.8636321497591704
+    }
+  }
+}

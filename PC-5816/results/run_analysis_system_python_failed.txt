@@ -1,0 +1,10 @@
+Failure record (2027-01-01T22:12:40+08:00):
+Command: python3 -B src/run_analysis.py > results/run_analysis_stdout.txt 2> results/run_analysis_stderr.txt
+Exit status: 1
+stderr:
+Traceback (most recent call last):
+  File "src/run_analysis.py", line 12, in <module>
+    import numpy as np
+ModuleNotFoundError: No module named 'numpy'
+
+The replay was then run with the documented swift Python environment (exit 0).

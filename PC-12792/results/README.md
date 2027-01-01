@@ -1,0 +1,5 @@
+# Result-file provenance
+
+Authoritative current outputs are likelihood_results.json, likelihood_summary.txt, validation_window.json, clock_sensitivity.json, scan_results.json, scan_summary.txt, sn-profile-bounded.json, sn-scan.json, and sn-mc.json, regenerated after the broad clock boxes, deterministic physical warm start, and final Baksan [-5.247,13] exposure were set. The independent profile audit is the best conditional feasible pulse point; it is not a proof of a global optimum.
+
+Files named joint_quick_output.txt, joint_quick_output_current.txt, joint_quick_output_final.txt, joint_quick_output_final2.txt, joint_quick_output_final3.txt, and joint_quick_output_final4.txt are retained intermediate/legacy replays. In particular, final4 records a local broad-clock optimum with log likelihood -141.623755 before the warm-start correction; it is preserved as a failure/diagnostic record and is not the final result. validation.json and profile_results.json likewise preserve earlier smoke or optimizer diagnostics. The final transcript is in ../check_output.txt.

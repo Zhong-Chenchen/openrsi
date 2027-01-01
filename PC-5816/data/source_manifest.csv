@@ -1,0 +1,14 @@
+local_file,public_url,public_sha256,role
+data/raw/cosmo.tex,https://arxiv.org/e-print/2412.19665,bbe9384b8e5faf23bc965a3f0771a36f03ae34f0f5d38bbcd016a16efc1839ac,extracted 41-source table from source archive
+data/raw/2411.02488.txt,https://arxiv.org/pdf/2411.02488,72a82f196058a73c7bd1f41d3b1f4188d581ddb6dcd24f546d3b9a63c1243211,Table 4 IFU sigma and Table 3 identities (text extraction)
+data/raw/1305.2447.txt,https://arxiv.org/pdf/1305.2447,de4f06718a9a9095cea7ee38a6054c31dc1dd2c4e195e513ca4c1dc21a5cfbe2,Table 1/6 coordinates and sigma (text extraction)
+data/raw/1305.2946.txt,https://arxiv.org/pdf/1305.2946,312fa61c903735b41864bb590b6f45ba131ed00e2df2fd377e063fb8af1ad58f,Table 1/4 NIR and optical sigma (text extraction)
+data/raw/2602.06116.txt,https://arxiv.org/pdf/2602.06116,488774994ed39c854011bfa674e0506b7c213b6d1a64bbf04e2aa3996c1846b4,host coordinates/redshifts and CARAMEL exclusion audit (text extraction)
+data/raw/2603.07047.txt,https://arxiv.org/pdf/2603.07047,374201219e7c099e28fa7b1e7df29162926c4fc08d82726d64d67a215a807472,aggregate H-beta fundamental-plane systematics (text extraction)
+data/raw/2508.14304.txt,https://arxiv.org/pdf/2508.14304,4676af7e520a1192f125ab6a49a4dcea60b125942c559821daa2056d8c4fb401,KCWI aperture sensitivity (text extraction)
+data/raw/astro-ph-0610719.txt,https://arxiv.org/pdf/astro-ph/0610719,8fdef6109e20d259d2a6db66dacb80d6a4aa6298fa864b6bf6cc4ca7b30f5649,independent H-band sigma check (text extraction)
+data/raw/cho2306_ms.tex,https://arxiv.org/e-print/2306.16683,845dd80e6da7beaf8cc8d481e2bab4107cf8d7006c7bf33b7c5c0578ab1ca790,original Cho et al. lag/luminosity table and fit method
+data/raw/edd.pdf,https://arxiv.org/e-print/2412.19665,bbe9384b8e5faf23bc965a3f0771a36f03ae34f0f5d38bbcd016a16efc1839ac,original Figure edd.pdf extracted for published correlations
+data/raw/2610.41594.txt,https://arxiv.org/pdf/2610.41594,fea6f86b6f4eb3977ad5dc1de0630b23e8d3ff0e036c04f3b829af1e02390b4a,FRADO viewing-angle/systematics background; no independent sigma table
+table1_apj.fits,https://ariel.astro.illinois.edu/sdssrm/paper_data/Shen_2015_msigma/table1_apj.fits,1b28d14d68ad39a2328be9749b96eba253c5ab7b213051e236b4767ff9af7555,Shen et al. Table 1 stellar dispersions and flags
+1502.01034.pdf,https://arxiv.org/pdf/1502.01034,a83d4cbcb1b3830ad6af160a7458d21a8bac2d243dda323e9b684e856e084d91,Table 1 format and sample definitions

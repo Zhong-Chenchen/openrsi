@@ -1,0 +1,49 @@
+{
+  "generated_utc": "2027-01-01T17:21:00.567581+00:00",
+  "replay_revision": "85b71a9c6cf79d8bdc6b5546d456c6eb9ef01db8",
+  "command": "env CHECK_MODE=logarea PYTHON=python3 bash check_harness.sh",
+  "harness_verdict": "PASS",
+  "metrics": {
+    "tv_lower": 0.2951699659154018,
+    "fixed_z1_log_variance_lower": 0.05376954803247463,
+    "shape_log_variance": 0.07032240013172104
+  },
+  "replay_outputs": {
+    "results/head_replay/dimensions.json": {
+      "sha256": "97c0b518ddb9a5aae0865b5c1a64c8d3468bb81ee3bb701d66c7bef046c67046",
+      "bytes": 7939
+    },
+    "results/head_replay/dimensions_independent.json": {
+      "sha256": "b9780d5c4d2dbbd379757daf4f40417b3faef9d6247a74469abade6ec0ac1a34",
+      "bytes": 7418
+    },
+    "results/head_replay/interval.json": {
+      "sha256": "620e360ac0e17e5a89d64b4703f3a621c996c1192fd75198d2365b520e213d7d",
+      "bytes": 27877
+    },
+    "results/head_replay/log_area_certificate.json": {
+      "sha256": "f9880749d4d6c9810b11f7bddd84f7c5e17655b545fbe4a241c59e8f56f33b38",
+      "bytes": 1437
+    },
+    "results/head_replay/log_area_independent.json": {
+      "sha256": "6f93055b6b69f75d79cf984ba99ada69b875babb4f9055a15a1a51abeac0861d",
+      "bytes": 629
+    },
+    "results/head_replay/lune.json": {
+      "sha256": "3c1522d1a4f0a3771309a9aa66ef46045d548e4861078386f57d1befdf6ac44a",
+      "bytes": 1571
+    },
+    "results/head_replay/marked_tv.json": {
+      "sha256": "aaa053e0210fd5d07a403215eae095c8bf29c568fb43ad99760cddb345349857",
+      "bytes": 526
+    },
+    "results/head_replay/sampling_independent.json": {
+      "sha256": "e2084a1019b14c917748b15556c782a1e100f8573832111a977bb2eb6e21155b",
+      "bytes": 921
+    },
+    "results/head_replay/sampling_laws.json": {
+      "sha256": "18712cd9813393949a4b58946c0bb7d4704560357078ae77327c2384da152eda",
+      "bytes": 3307
+    }
+  }
+}

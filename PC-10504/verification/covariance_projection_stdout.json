@@ -1,0 +1,8 @@
+{
+  "input_min_eigenvalue": -3.107167194794155e-05,
+  "projected_min_eigenvalue": 9.997715139879297e-13,
+  "frobenius_change": 4.2038849249421735e-05,
+  "max_entry_change": 1.8922895198447698e-05,
+  "projection": "eigenvalue clipping at 1e-12 followed by diagonal renormalization",
+  "used_for_physical_conclusions": false
+}

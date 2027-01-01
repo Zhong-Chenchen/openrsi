@@ -1,0 +1,419 @@
+{
+  "name": "PC-3960",
+  "revision": "748129af3cd5a75a81a0c9480b5be99f0f7bb050",
+  "started": "20270101T091327Z",
+  "checks": [
+    {
+      "cmd": [
+        "env",
+        "PYTHON=python3",
+        "sh",
+        "check_all.sh"
+      ],
+      "status": 0,
+      "finished": "20270101T091352Z",
+      "stdout": "499971ddbb537942708a39df2242ea3a9ee0c49e97040f15000ab2fb7b095b96",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "env",
+        "MODES_DIR=observed",
+        "PYTHON=python3",
+        "sh",
+        "dns/run_all.sh",
+        "rebuilt"
+      ],
+      "status": 0,
+      "finished": "20270101T093811Z",
+      "stdout": "aed4eec85a32ad9a3e738015005a538e026eaa21e15a00f8718f38b2d78fee90",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/abc-k3-n24-t80.npz",
+        "rebuilt/abc-k3-n24-t80.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093812Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/abc-k4-n24-dt002-t20.npz",
+        "rebuilt/abc-k4-n24-dt002-t20.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093812Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/abc-k4-n24-t80.npz",
+        "rebuilt/abc-k4-n24-t80.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093812Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/abc-k4-n24-t80to200.npz",
+        "rebuilt/abc-k4-n24-t80to200.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093812Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/abc-k4-n32-t80.npz",
+        "rebuilt/abc-k4-n32-t80.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093813Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/abc-k4-n40-fixed-t80.npz",
+        "rebuilt/abc-k4-n40-fixed-t80.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093814Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/abc-k5-n30-t80.npz",
+        "rebuilt/abc-k5-n30-t80.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093814Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/cba-k3-n24-t80.npz",
+        "rebuilt/cba-k3-n24-t80.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093814Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/cba-k4-n24-t80.npz",
+        "rebuilt/cba-k4-n24-t80.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093815Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/cba-k4-n24-t80to200.npz",
+        "rebuilt/cba-k4-n24-t80to200.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093815Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/cba-k4-n32-t80.npz",
+        "rebuilt/cba-k4-n32-t80.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093815Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/cba-k4-n40-fixed-t80.npz",
+        "rebuilt/cba-k4-n40-fixed-t80.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093816Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/cba-k5-n30-t80.npz",
+        "rebuilt/cba-k5-n30-t80.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093816Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/cba-mixedphase-k4-n24-t80.npz",
+        "rebuilt/cba-mixedphase-k4-n24-t80.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093817Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/pilot-abc.npz",
+        "rebuilt/pilot-abc.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093818Z",
+      "stdout": "aed7e92fc2d51f70e63833086cfb19aefda09eaf36d6aa648f87a52e742f9c9d",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/pilot-n32-embedded.npz",
+        "rebuilt/pilot-n32-embedded.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093818Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/pilot-n40-integer.npz",
+        "rebuilt/pilot-n40-integer.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093819Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/pilot-shift.npz",
+        "rebuilt/pilot-shift.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093819Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "dns/compare_runs.py",
+        "dns/runs/pilot-triad.npz",
+        "rebuilt/pilot-triad.npz",
+        "--rtol",
+        "0",
+        "--atol",
+        "0"
+      ],
+      "status": 0,
+      "finished": "20270101T093819Z",
+      "stdout": "2bb90c006fb9b5cbd647db7b14da78ea9d583c9b0486a884bd65a1769f638b7a",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "equilibrium/analyze_runs.py",
+        "--output-dir",
+        "analysis-final-v1",
+        "--start",
+        "40.0",
+        "--end",
+        "80.0",
+        "rebuilt/abc-k3-n24-t80.npz",
+        "rebuilt/cba-k3-n24-t80.npz",
+        "rebuilt/abc-k4-n24-t80.npz",
+        "rebuilt/cba-k4-n24-t80.npz",
+        "rebuilt/abc-k5-n30-t80.npz",
+        "rebuilt/cba-k5-n30-t80.npz",
+        "rebuilt/abc-k4-n32-t80.npz",
+        "rebuilt/cba-k4-n32-t80.npz",
+        "rebuilt/abc-k4-n40-fixed-t80.npz",
+        "rebuilt/cba-k4-n40-fixed-t80.npz",
+        "rebuilt/cba-mixedphase-k4-n24-t80.npz"
+      ],
+      "status": 0,
+      "finished": "20270101T093823Z",
+      "stdout": "bdb5aac69f7543c4d3ffb6662d2131f3a6a040205b2cf0db0d2f42d7632b3fcd",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "cmd": [
+        "python3",
+        "-B",
+        "equilibrium/analyze_runs.py",
+        "--output-dir",
+        "analysis-continuation-final",
+        "--start",
+        "80.0",
+        "--end",
+        "200.0",
+        "rebuilt/abc-k4-n24-t80to200.npz",
+        "rebuilt/cba-k4-n24-t80to200.npz"
+      ],
+      "status": 0,
+      "finished": "20270101T093826Z",
+      "stdout": "cf82669146b96908713db994829b6d73e52b5bdd589c8a93cc63300815b7de81",
+      "stderr": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "identical": {
+    "analysis-final-v1/summary.csv": "211f6d207a5b2b97dc25ff7496811e2b0f6141da6354ee0b40dc8d26370f3ba5",
+    "analysis-final-v1/rhs_cross.csv": "69e39e9a085cded1cdf530ca1d18389841fa991ade1a10065d16c0b0a08df6d3",
+    "analysis-final-v1/sample_equilibrium.csv": "fa772905e23dc4c9dbeaa2b71b39883c60282dff5437978141ca0ad06fef521e",
+    "analysis-final-v1/results.json": "97bee90d63d21ab2f701f620f82b2de9c69c3aee6d78255b2a4f73f9918a2676",
+    "analysis-final-v1/blocks.csv": "79fe7f4980597611c2cf2f635afe1b808bd5659627aa4fd0d47ff2fa17982056",
+    "analysis-final-v1/FH_source_cross.csv": "d3f6d6ef99b808586bb6336d1a8c644555b7d3f92ff59da64e1f8638217b19b7",
+    "analysis-continuation-final/summary.csv": "9f49ac88682d7b8541ca4afd174b847ac7b8f28bc14d148b3b160574fbcc05f5",
+    "analysis-continuation-final/rhs_cross.csv": "c1e50b47a65eeba1fd845dda11fb666dc89547da5e00ac37120ad231b0341312",
+    "analysis-continuation-final/sample_equilibrium.csv": "5f424a3f9aef9531b51f67ffafaceac7c2049027c369433dc2b21cb990e3d07d",
+    "analysis-continuation-final/results.json": "f56db461e5c749b768465e603437d66f66804e2c639f64840b890621b7b9ec24",
+    "analysis-continuation-final/blocks.csv": "33bc6d0e0747b3611f8f5da8fe4526da0724847d65c1eb284f262d7aecd51976",
+    "analysis-continuation-final/FH_source_cross.csv": "6834f9e5e2815afab61af5e210ed3a90b86b0a49e503db1b641e67e1531baf5f"
+  },
+  "finished": "20270101T093826Z",
+  "verdict": "PASS"
+}

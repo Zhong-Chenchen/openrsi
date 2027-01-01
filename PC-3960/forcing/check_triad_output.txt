@@ -1,0 +1,22 @@
+numpy=2.0.1 scipy=1.14.1 FFT norm=forward
+N=24 kf=4 seed=3960001 retained=abs(k_i)<N/3 targets=[[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+ FFT_vs_direct_max_abs=6.7882e-18 relative=1.5164e-15
+ target_helicity_reconstruction=2.2351e-19 source_helicity_reconstruction=4.4492e-18
+ cross_closure=1.7072e-21 helical_cross_closure=1.6941e-21
+ full_rhs_with_viscosity_and_synthetic_force=6.7882e-18 full_cross_closure=6.7796e-21
+ divergence_max=0.0000e+00 double_forced_max=0.0000e+00 low_forced_max=1.2454e-19
+ conjugacy=9.3374e-18 helical_conjugacy=5.0926e-18
+ translated_group_covariance=7.4613e-18 translated_cross_invariance=2.7952e-20
+ random-field mean group norms: LL=6.05989e-07 LF=1.68092e-38 FF=0 LH=3.76123e-07 FH=6.37748e-08 HH=1.15493e-05
+ random-field total=1.29443e-05 diagonal_sum=1.25952e-05 signed_interference=3.49039e-07
+N=30 kf=6 seed=3960002 retained=abs(k_i)<N/3 targets=[[1, 0, 0], [0, 1, 0], [0, 0, 1]]
+ FFT_vs_direct_max_abs=7.7192e-18 relative=2.7070e-15
+ target_helicity_reconstruction=1.0842e-19 source_helicity_reconstruction=1.1950e-17
+ cross_closure=3.3885e-21 helical_cross_closure=1.7462e-21
+ full_rhs_with_viscosity_and_synthetic_force=7.7397e-18 full_cross_closure=1.7072e-21
+ divergence_max=0.0000e+00 double_forced_max=0.0000e+00 low_forced_max=1.8816e-20
+ conjugacy=1.3961e-17 helical_conjugacy=7.3440e-18
+ translated_group_covariance=9.5441e-18 translated_cross_invariance=5.4210e-20
+ random-field mean group norms: LL=8.53296e-07 LF=2.77342e-40 FF=0 LH=1.66883e-07 FH=4.96438e-09 HH=7.59194e-06
+ random-field total=8.76115e-06 diagonal_sum=8.61708e-06 signed_interference=1.44069e-07
+ALL CHECKS PASS

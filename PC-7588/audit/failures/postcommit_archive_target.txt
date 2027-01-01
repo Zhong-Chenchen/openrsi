@@ -1,0 +1,4 @@
+2027-01-01 UTC, first post-commit standalone archive extraction:
+tar failed because the destination directory had not yet been created.
+The directory was created and the same committed scripts were archived again;
+the subsequent full standalone replay passed. No input or output was removed.

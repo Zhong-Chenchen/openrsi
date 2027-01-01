@@ -1,0 +1,7 @@
+2027-01-01 14:44 UTC, topic-root command:
+python -B scripts/check_figures.py <source>/2304.11150.pdf
+  File "scripts/check_figures.py", line 19
+    out = Path(directory) / f"page-{page}.svg"
+                                             ^
+SyntaxError: invalid syntax
+Cause: the unqualified python executable is Python 2.7.18. The Python 3.10.15 swift environment was used for all successful checks.

@@ -1,0 +1,20 @@
+{
+  "success": true,
+  "python": "3.10.12",
+  "isolated_python": true,
+  "input_pdf_sha256": "85a67d5ba6ee2952a5052764be8e07c638a55c8c64388ee34e8f9701a36db99b",
+  "files_initially_copied": [
+    "baseline/analyze.py",
+    "submission/selection_bounds.py",
+    "paper.pdf"
+  ],
+  "issue_md_exists": false,
+  "gamma_2_ratio_interval": [
+    0.22952309358915737,
+    0.5221180344295295
+  ],
+  "gamma_threshold": 7.949915601355088,
+  "bootstrap_replicates": 100,
+  "pdftotext": "/usr/bin/pdftotext",
+  "stderr": ""
+}

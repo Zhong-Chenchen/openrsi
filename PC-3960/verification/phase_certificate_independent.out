@@ -1,0 +1,333 @@
+{
+  "scope": "independent FH reconstruction, real-field phase transform, Laurent triangle and direct terminal convolution",
+  "results": [
+    {
+      "name": "abc-k3-n24-t80.npz",
+      "frames": 100,
+      "max_reconstruction_error": 6.087001062749908e-18,
+      "max_transversality_error": 1.3877787807814457e-17,
+      "max_conjugacy_error": 0.0,
+      "max_phase_model_error": 6.508826038821075e-18,
+      "max_phase_energy_helicity_error": 5.551115123125783e-17,
+      "actual_ratio": 2.0402640295848964,
+      "without_fh_ratio": 1.8768121704493879,
+      "phase_ratio_lower_bound": 1.0873507947962928,
+      "gram_witness": {
+        "min_ratio": 0.4577876660167108,
+        "max_ratio": 0.8253139079233889,
+        "min_squared": 0.20956954715702752,
+        "max_squared": 0.681143046611776,
+        "min_gradient": 1.862645149230957e-09,
+        "max_gradient": 1.4901161193847656e-08
+      },
+      "laurent_frequency_count": 85
+    },
+    {
+      "name": "cba-k3-n24-t80.npz",
+      "frames": 100,
+      "max_reconstruction_error": 2.6020852139652106e-18,
+      "max_transversality_error": 3.878959614448864e-18,
+      "max_conjugacy_error": 0.0,
+      "max_phase_model_error": 1.8526854844795106e-18,
+      "max_phase_energy_helicity_error": 2.6020852139652106e-17,
+      "actual_ratio": 0.5980649509665854,
+      "without_fh_ratio": 0.6000524144370526,
+      "phase_ratio_lower_bound": 0.26172025747503136,
+      "gram_witness": {
+        "min_ratio": 1.6289680723434314,
+        "max_ratio": 2.902099339019616,
+        "min_squared": 2.653536980714275,
+        "max_squared": 8.422180573538093,
+        "min_gradient": 5.960464477539063e-08,
+        "max_gradient": 0.0
+      },
+      "laurent_frequency_count": 85
+    },
+    {
+      "name": "abc-k4-n24-t80.npz",
+      "frames": 100,
+      "max_reconstruction_error": 5.6918032563206405e-18,
+      "max_transversality_error": 0.0,
+      "max_conjugacy_error": 0.0,
+      "max_phase_model_error": 3.9091465258659385e-18,
+      "max_phase_energy_helicity_error": 5.551115123125783e-17,
+      "actual_ratio": 5.40609524791859,
+      "without_fh_ratio": 4.261790985497099,
+      "phase_ratio_lower_bound": 1.9367253358377232,
+      "gram_witness": {
+        "min_ratio": 0.17319429459684577,
+        "max_ratio": 0.4673723058776108,
+        "min_squared": 0.029996263680899003,
+        "max_squared": 0.218436872301355,
+        "min_gradient": 1.3969838619232178e-09,
+        "max_gradient": 3.725290298461914e-09
+      },
+      "laurent_frequency_count": 85
+    },
+    {
+      "name": "cba-k4-n24-t80.npz",
+      "frames": 100,
+      "max_reconstruction_error": 1.7482234731686756e-18,
+      "max_transversality_error": 0.0,
+      "max_conjugacy_error": 0.0,
+      "max_phase_model_error": 1.734723475976807e-18,
+      "max_phase_energy_helicity_error": 3.382710778154774e-17,
+      "actual_ratio": 1.0453867617872215,
+      "without_fh_ratio": 1.0091722605535902,
+      "phase_ratio_lower_bound": 0.4437302310648074,
+      "gram_witness": {
+        "min_ratio": 0.9258486484656028,
+        "max_ratio": 1.914157154439253,
+        "min_squared": 0.8571957198655833,
+        "max_squared": 3.6639976118909785,
+        "min_gradient": 1.4901161193847656e-08,
+        "max_gradient": 2.9802322387695312e-08
+      },
+      "laurent_frequency_count": 85
+    },
+    {
+      "name": "abc-k5-n30-t80.npz",
+      "frames": 100,
+      "max_reconstruction_error": 7.102972443793695e-18,
+      "max_transversality_error": 1.4304896245381992e-17,
+      "max_conjugacy_error": 0.0,
+      "max_phase_model_error": 5.006150173489722e-18,
+      "max_phase_energy_helicity_error": 8.326672684688674e-17,
+      "actual_ratio": 5.455405115024898,
+      "without_fh_ratio": 5.221740079367562,
+      "phase_ratio_lower_bound": 2.5143528002480635,
+      "gram_witness": {
+        "min_ratio": 0.16327612957915533,
+        "max_ratio": 0.34895248506216264,
+        "min_squared": 0.026659094490349124,
+        "max_squared": 0.12176783683105884,
+        "min_gradient": 2.3283064365386963e-10,
+        "max_gradient": 1.862645149230957e-09
+      },
+      "laurent_frequency_count": 85
+    },
+    {
+      "name": "cba-k5-n30-t80.npz",
+      "frames": 100,
+      "max_reconstruction_error": 1.9635736478923075e-18,
+      "max_transversality_error": 3.878959614448864e-18,
+      "max_conjugacy_error": 0.0,
+      "max_phase_model_error": 1.3189888700125505e-18,
+      "max_phase_energy_helicity_error": 6.591949208711867e-17,
+      "actual_ratio": 1.1589528849159587,
+      "without_fh_ratio": 1.1319775067405282,
+      "phase_ratio_lower_bound": 0.41859061258159996,
+      "gram_witness": {
+        "min_ratio": 0.8470465711233834,
+        "max_ratio": 2.0803528280827708,
+        "min_squared": 0.717487893651881,
+        "max_squared": 4.327867889311983,
+        "min_gradient": 1.4901161193847656e-08,
+        "max_gradient": 5.960464477539063e-08
+      },
+      "laurent_frequency_count": 85
+    },
+    {
+      "name": "abc-k4-n32-t80.npz",
+      "frames": 100,
+      "max_reconstruction_error": 7.467626932500668e-18,
+      "max_transversality_error": 0.0,
+      "max_conjugacy_error": 0.0,
+      "max_phase_model_error": 3.469446951953614e-18,
+      "max_phase_energy_helicity_error": 1.1102230246251565e-16,
+      "actual_ratio": 5.08197707522283,
+      "without_fh_ratio": 4.20690044613117,
+      "phase_ratio_lower_bound": 2.0780205481528466,
+      "gram_witness": {
+        "min_ratio": 0.18499827499546032,
+        "max_ratio": 0.4454184383538345,
+        "min_squared": 0.03422436175129596,
+        "max_squared": 0.19839758522556866,
+        "min_gradient": 1.3969838619232178e-09,
+        "max_gradient": 3.725290298461914e-09
+      },
+      "laurent_frequency_count": 85
+    },
+    {
+      "name": "cba-k4-n32-t80.npz",
+      "frames": 100,
+      "max_reconstruction_error": 1.735570302229821e-18,
+      "max_transversality_error": 0.0,
+      "max_conjugacy_error": 0.0,
+      "max_phase_model_error": 1.3010426069826053e-18,
+      "max_phase_energy_helicity_error": 1.973247953923618e-17,
+      "actual_ratio": 0.9094425960400926,
+      "without_fh_ratio": 0.9141028796071144,
+      "phase_ratio_lower_bound": 0.44905937191104217,
+      "gram_witness": {
+        "min_ratio": 1.05225179545255,
+        "max_ratio": 1.839320686009304,
+        "min_squared": 1.1072338410331153,
+        "max_squared": 3.3831005859817367,
+        "min_gradient": 2.9802322387695312e-08,
+        "max_gradient": 5.960464477539063e-08
+      },
+      "laurent_frequency_count": 85
+    },
+    {
+      "name": "abc-k4-n40-fixed-t80.npz",
+      "frames": 100,
+      "max_reconstruction_error": 6.939740885162004e-18,
+      "max_transversality_error": 0.0,
+      "max_conjugacy_error": 0.0,
+      "max_phase_model_error": 3.878959614448864e-18,
+      "max_phase_energy_helicity_error": 5.551115123125783e-17,
+      "actual_ratio": 4.77859104988351,
+      "without_fh_ratio": 3.9037570747644383,
+      "phase_ratio_lower_bound": 1.9874915311228272,
+      "gram_witness": {
+        "min_ratio": 0.2041816442928922,
+        "max_ratio": 0.4647265784749596,
+        "min_squared": 0.04169014386614916,
+        "max_squared": 0.21597079274104275,
+        "min_gradient": 1.3969838619232178e-09,
+        "max_gradient": 3.725290298461914e-09
+      },
+      "laurent_frequency_count": 85
+    },
+    {
+      "name": "cba-k4-n40-fixed-t80.npz",
+      "frames": 100,
+      "max_reconstruction_error": 1.7482234731686756e-18,
+      "max_transversality_error": 0.0,
+      "max_conjugacy_error": 0.0,
+      "max_phase_model_error": 1.5636586103463756e-18,
+      "max_phase_energy_helicity_error": 3.5561831257524545e-17,
+      "actual_ratio": 0.933485611879469,
+      "without_fh_ratio": 0.9048220976690464,
+      "phase_ratio_lower_bound": 0.43873308256403837,
+      "gram_witness": {
+        "min_ratio": 1.0168964430222573,
+        "max_ratio": 1.9273681902449171,
+        "min_squared": 1.034078375831319,
+        "max_squared": 3.714748140767967,
+        "min_gradient": 1.4901161193847656e-08,
+        "max_gradient": 2.9802322387695312e-08
+      },
+      "laurent_frequency_count": 85
+    },
+    {
+      "name": "cba-mixedphase-k4-n24-t80.npz",
+      "frames": 100,
+      "max_reconstruction_error": 2.6020852139652106e-18,
+      "max_transversality_error": 0.0,
+      "max_conjugacy_error": 0.0,
+      "max_phase_model_error": 1.2266347333466993e-18,
+      "max_phase_energy_helicity_error": 2.7972416050126014e-17,
+      "actual_ratio": 0.8576832299436639,
+      "without_fh_ratio": 1.1301060717087275,
+      "phase_ratio_lower_bound": 0.4723083265346908,
+      "gram_witness": {
+        "min_ratio": 0.9020086148636098,
+        "max_ratio": 1.7328406696403102,
+        "min_squared": 0.813619541288168,
+        "max_squared": 3.0027367863594785,
+        "min_gradient": 1.4901161193847656e-08,
+        "max_gradient": 5.960464477539063e-08
+      },
+      "laurent_frequency_count": 85
+    },
+    {
+      "name": "abc-k4-n24-t80to200.npz",
+      "frames": 300,
+      "max_reconstruction_error": 6.2492288380402136e-18,
+      "max_transversality_error": 0.0,
+      "max_conjugacy_error": 0.0,
+      "max_phase_model_error": 2.8975797488159303e-18,
+      "max_phase_energy_helicity_error": 5.551115123125783e-17,
+      "actual_ratio": 4.999011070324822,
+      "without_fh_ratio": 4.160050427636784,
+      "phase_ratio_lower_bound": 2.1477368640991066,
+      "gram_witness": {
+        "min_ratio": 0.19670027248543104,
+        "max_ratio": 0.4315725448292509,
+        "min_squared": 0.03869099719584282,
+        "max_squared": 0.18625486145039577,
+        "min_gradient": 1.3969838619232178e-09,
+        "max_gradient": 1.862645149230957e-09
+      },
+      "laurent_frequency_count": 85
+    },
+    {
+      "name": "cba-k4-n24-t80to200.npz",
+      "frames": 300,
+      "max_reconstruction_error": 2.528772284819897e-18,
+      "max_transversality_error": 0.0,
+      "max_conjugacy_error": 0.0,
+      "max_phase_model_error": 1.7482234731686756e-18,
+      "max_phase_energy_helicity_error": 3.426078865054194e-17,
+      "actual_ratio": 1.1857268038048694,
+      "without_fh_ratio": 1.140347215999029,
+      "phase_ratio_lower_bound": 0.48221134538388805,
+      "gram_witness": {
+        "min_ratio": 0.8253229819519818,
+        "max_ratio": 1.7506427298944227,
+        "min_squared": 0.6811580245381113,
+        "max_squared": 3.0647499677321965,
+        "min_gradient": 7.450580596923828e-09,
+        "max_gradient": 2.9802322387695312e-08
+      },
+      "laurent_frequency_count": 85
+    }
+  ],
+  "terminal_direct_convolution": [
+    {
+      "name": "abc-k3-n24-t80.npz",
+      "terminal_direct_group_max_error": 0.0
+    },
+    {
+      "name": "cba-k3-n24-t80.npz",
+      "terminal_direct_group_max_error": 0.0
+    },
+    {
+      "name": "abc-k4-n24-t80.npz",
+      "terminal_direct_group_max_error": 0.0
+    },
+    {
+      "name": "cba-k4-n24-t80.npz",
+      "terminal_direct_group_max_error": 0.0
+    },
+    {
+      "name": "abc-k5-n30-t80.npz",
+      "terminal_direct_group_max_error": 0.0
+    },
+    {
+      "name": "cba-k5-n30-t80.npz",
+      "terminal_direct_group_max_error": 0.0
+    },
+    {
+      "name": "abc-k4-n32-t80.npz",
+      "terminal_direct_group_max_error": 0.0
+    },
+    {
+      "name": "cba-k4-n32-t80.npz",
+      "terminal_direct_group_max_error": 0.0
+    },
+    {
+      "name": "abc-k4-n40-fixed-t80.npz",
+      "terminal_direct_group_max_error": 0.0
+    },
+    {
+      "name": "cba-k4-n40-fixed-t80.npz",
+      "terminal_direct_group_max_error": 0.0
+    },
+    {
+      "name": "cba-mixedphase-k4-n24-t80.npz",
+      "terminal_direct_group_max_error": 0.0
+    },
+    {
+      "name": "abc-k4-n24-t80to200.npz",
+      "terminal_direct_group_max_error": 0.0
+    },
+    {
+      "name": "cba-k4-n24-t80to200.npz",
+      "terminal_direct_group_max_error": 0.0
+    }
+  ]
+}
+INDEPENDENT PHASE CERTIFICATE CHECKS PASS

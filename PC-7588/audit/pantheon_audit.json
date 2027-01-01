@@ -1,0 +1,604 @@
+{
+  "covariance": {
+    "Pantheon+SH0ES_STAT+SYS.cov": {
+      "bytes": 33284960,
+      "diag_max": 0.3910331,
+      "diag_min": 0.00644455,
+      "duplicate_cid_offdiag": {
+        "count": 191,
+        "gt_1e-3": 184,
+        "max": 0.08048044,
+        "mean": 0.014441333455497385,
+        "median": 0.00853093,
+        "min": -0.00013157
+      },
+      "finite": true,
+      "max_abs_asymmetry": 3.0000000000038676e-08,
+      "max_abs_asymmetry_zero_based_pair": [
+        84,
+        97
+      ],
+      "n": 1701,
+      "nonduplicate_local_offdiag": {
+        "count": 100000,
+        "gt_1e-3": 15341,
+        "max": 0.0567247,
+        "mean": 0.00018654818430000102,
+        "median": 0.00010237000000000001,
+        "min": -0.01893075
+      },
+      "offdiag_nonzero_upper_triangle_pairs": 1445842,
+      "same_coordinate_distinct_cid_offdiag": {
+        "count": 10,
+        "gt_1e-3": 6,
+        "max": 0.01244308,
+        "mean": 0.0023854920000000003,
+        "median": 0.00115109,
+        "min": 0.00023203
+      },
+      "sha256": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc"
+    },
+    "Pantheon+SH0ES_STATONLY.cov": {
+      "bytes": 31827416,
+      "diag_max": 0.38477209,
+      "diag_min": 0.00600625,
+      "duplicate_cid_offdiag": {
+        "count": 191,
+        "gt_1e-3": 182,
+        "max": 0.07732443,
+        "mean": 0.01269000947643979,
+        "median": 0.00727823,
+        "min": 0.0
+      },
+      "finite": true,
+      "max_abs_asymmetry": 3.0000000000038676e-08,
+      "max_abs_asymmetry_zero_based_pair": [
+        38,
+        95
+      ],
+      "n": 1701,
+      "nonduplicate_local_offdiag": {
+        "count": 100000,
+        "gt_1e-3": 32,
+        "max": 0.05463299,
+        "mean": 1.3392836400000034e-05,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "offdiag_nonzero_upper_triangle_pairs": 3069,
+      "same_coordinate_distinct_cid_offdiag": {
+        "count": 10,
+        "gt_1e-3": 1,
+        "max": 0.01198507,
+        "mean": 0.0011985070000000001,
+        "median": 0.0,
+        "min": 0.0
+      },
+      "sha256": "9f177129a332735d3637affd20054080d5260815f3ca0809120c05b2c902297f"
+    }
+  },
+  "method_notes": [
+    "Rows are parsed by whitespace according to the public README; covariance files are sequential row-major N^2 values after the first-line dimension.",
+    "Duplicate-CID covariance summaries use each unordered pair once; nonduplicate summaries use the first deterministic local 100000 pairs and are descriptive only.",
+    "No host coordinate is available in this table: HOST_RA/HOST_DEC are -999 or -9 sentinels. Host-level matching therefore requires an external, versioned host map.",
+    "The released table has no exact duplicate lines. Repeated CIDs are distinct survey light curves and have nonzero covariance in the supplied matrices; ten same-SN-coordinate pairs have distinct CIDs and are reported separately as possible remeasurements."
+  ],
+  "run": {
+    "argv": [
+      "PC-7588/scripts/audit_pantheon.py",
+      "--source-dir",
+      "research/submission-refresh/round11/sources",
+      "--output",
+      "PC-7588/audit/pantheon_audit.json"
+    ],
+    "deterministic": true,
+    "platform": "Linux-x86_64",
+    "python": "3.10.12",
+    "random_seed": null,
+    "source_dir_argument": "research/submission-refresh/round11/sources",
+    "utc_end": "2027-01-01T11:38:02.742882+00:00",
+    "utc_start": "2027-01-01T11:37:35.303026+00:00"
+  },
+  "table": {
+    "bytes": 579283,
+    "calibrator_hf_CID_overlap": 0,
+    "calibrator_hf_row_overlap": 0,
+    "cid_multiplicity": {
+      "1": 1416,
+      "2": 98,
+      "3": 27,
+      "4": 2
+    },
+    "columns": [
+      "CID",
+      "IDSURVEY",
+      "zHD",
+      "zHDERR",
+      "zCMB",
+      "zCMBERR",
+      "zHEL",
+      "zHELERR",
+      "m_b_corr",
+      "m_b_corr_err_DIAG",
+      "MU_SH0ES",
+      "MU_SH0ES_ERR_DIAG",
+      "CEPH_DIST",
+      "IS_CALIBRATOR",
+      "USED_IN_SH0ES_HF",
+      "c",
+      "cERR",
+      "x1",
+      "x1ERR",
+      "mB",
+      "mBERR",
+      "x0",
+      "x0ERR",
+      "COV_x1_c",
+      "COV_x1_x0",
+      "COV_c_x0",
+      "RA",
+      "DEC",
+      "HOST_RA",
+      "HOST_DEC",
+      "HOST_ANGSEP",
+      "VPEC",
+      "VPECERR",
+      "MWEBV",
+      "HOST_LOGMASS",
+      "HOST_LOGMASS_ERR",
+      "PKMJD",
+      "PKMJDERR",
+      "NDOF",
+      "FITCHI2",
+      "FITPROB",
+      "m_b_corr_err_RAW",
+      "m_b_corr_err_VPEC",
+      "biasCor_m_b",
+      "biasCorErr_m_b",
+      "biasCor_m_b_COVSCALE",
+      "biasCor_m_b_COVADD"
+    ],
+    "duplicate_CID_groups": 127,
+    "duplicate_extra_rows": 158,
+    "duplicate_field_invariance": {
+      "CEPH_DIST": {
+        "examples": [],
+        "varying_duplicate_cids": 0
+      },
+      "HOST_LOGMASS": {
+        "examples": [],
+        "varying_duplicate_cids": 0
+      },
+      "IS_CALIBRATOR": {
+        "examples": [],
+        "varying_duplicate_cids": 0
+      },
+      "VPEC": {
+        "examples": [],
+        "varying_duplicate_cids": 0
+      },
+      "VPECERR": {
+        "examples": [],
+        "varying_duplicate_cids": 0
+      },
+      "zCMB": {
+        "examples": [],
+        "varying_duplicate_cids": 0
+      },
+      "zCMBERR": {
+        "examples": [],
+        "varying_duplicate_cids": 0
+      },
+      "zHD": {
+        "examples": [],
+        "varying_duplicate_cids": 0
+      },
+      "zHDERR": {
+        "examples": [],
+        "varying_duplicate_cids": 0
+      },
+      "zHEL": {
+        "examples": [],
+        "varying_duplicate_cids": 0
+      },
+      "zHELERR": {
+        "examples": [],
+        "varying_duplicate_cids": 0
+      }
+    },
+    "exact_duplicate_lines": 0,
+    "file": "Pantheon+SH0ES.dat",
+    "host_coordinate_nonmissing_rows": 0,
+    "is_calibrator_rows": 77,
+    "is_calibrator_unique_CEPH_DIST": 37,
+    "is_calibrator_unique_CID": 43,
+    "mixed_HF_flags_for_duplicate_CIDs": [
+      {
+        "CID": "2001ah",
+        "rows": [
+          {
+            "IDSURVEY": "63",
+            "USED_IN_SH0ES_HF": "1",
+            "row_index": 675
+          },
+          {
+            "IDSURVEY": "57",
+            "USED_IN_SH0ES_HF": "0",
+            "row_index": 676
+          }
+        ]
+      },
+      {
+        "CID": "2002bf",
+        "rows": [
+          {
+            "IDSURVEY": "63",
+            "USED_IN_SH0ES_HF": "0",
+            "row_index": 392
+          },
+          {
+            "IDSURVEY": "50",
+            "USED_IN_SH0ES_HF": "1",
+            "row_index": 393
+          }
+        ]
+      },
+      {
+        "CID": "2006ot",
+        "rows": [
+          {
+            "IDSURVEY": "5",
+            "USED_IN_SH0ES_HF": "1",
+            "row_index": 656
+          },
+          {
+            "IDSURVEY": "64",
+            "USED_IN_SH0ES_HF": "0",
+            "row_index": 657
+          }
+        ]
+      },
+      {
+        "CID": "2007ux",
+        "rows": [
+          {
+            "IDSURVEY": "5",
+            "USED_IN_SH0ES_HF": "1",
+            "row_index": 512
+          },
+          {
+            "IDSURVEY": "65",
+            "USED_IN_SH0ES_HF": "0",
+            "row_index": 513
+          }
+        ]
+      },
+      {
+        "CID": "2008gp",
+        "rows": [
+          {
+            "IDSURVEY": "5",
+            "USED_IN_SH0ES_HF": "0",
+            "row_index": 525
+          },
+          {
+            "IDSURVEY": "51",
+            "USED_IN_SH0ES_HF": "1",
+            "row_index": 526
+          }
+        ]
+      }
+    ],
+    "multi_survey_duplicate_CID_groups": 127,
+    "rows": 1701,
+    "same_SN_coordinate_distinct_CID_groups": 10,
+    "same_SN_coordinate_distinct_CID_pairs": [
+      {
+        "CIDs": [
+          "2005df",
+          "2005df_ANU"
+        ],
+        "IDSURVEY": [
+          "50",
+          "50"
+        ],
+        "IS_CALIBRATOR": [
+          "1",
+          "1"
+        ],
+        "PKMJD": [
+          "53599.2",
+          "53599.1"
+        ],
+        "coordinates": [
+          "64.4077",
+          "-62.7693"
+        ],
+        "row_indices": [
+          15,
+          16
+        ]
+      },
+      {
+        "CIDs": [
+          "2016coj",
+          "SN2016coj"
+        ],
+        "IDSURVEY": [
+          "51",
+          "150"
+        ],
+        "IS_CALIBRATOR": [
+          "0",
+          "0"
+        ],
+        "PKMJD": [
+          "57547.9",
+          "57548.1"
+        ],
+        "coordinates": [
+          "182.028",
+          "65.1772"
+        ],
+        "row_indices": [
+          31,
+          32
+        ]
+      },
+      {
+        "CIDs": [
+          "AT2017cfd",
+          "2017cfd"
+        ],
+        "IDSURVEY": [
+          "150",
+          "51"
+        ],
+        "IS_CALIBRATOR": [
+          "0",
+          "0"
+        ],
+        "PKMJD": [
+          "57843.6",
+          "57844"
+        ],
+        "coordinates": [
+          "130.204",
+          "73.4875"
+        ],
+        "row_indices": [
+          145,
+          146
+        ]
+      },
+      {
+        "CIDs": [
+          "2016ffh",
+          "ATLAS16cpu"
+        ],
+        "IDSURVEY": [
+          "51",
+          "150"
+        ],
+        "IS_CALIBRATOR": [
+          "0",
+          "0"
+        ],
+        "PKMJD": [
+          "57631.5",
+          "57630.9"
+        ],
+        "coordinates": [
+          "227.956",
+          "46.251"
+        ],
+        "row_indices": [
+          253,
+          254
+        ]
+      },
+      {
+        "CIDs": [
+          "2016hpw",
+          "ATLAS16dqf"
+        ],
+        "IDSURVEY": [
+          "18",
+          "150"
+        ],
+        "IS_CALIBRATOR": [
+          "0",
+          "0"
+        ],
+        "PKMJD": [
+          "57703.6",
+          "57703.5"
+        ],
+        "coordinates": [
+          "317.283",
+          "-18.1039"
+        ],
+        "row_indices": [
+          274,
+          275
+        ]
+      },
+      {
+        "CIDs": [
+          "2012bh",
+          "370356"
+        ],
+        "IDSURVEY": [
+          "51",
+          "15"
+        ],
+        "IS_CALIBRATOR": [
+          "0",
+          "0"
+        ],
+        "PKMJD": [
+          "56016.3",
+          "56015.8"
+        ],
+        "coordinates": [
+          "183.406",
+          "46.4835"
+        ],
+        "row_indices": [
+          387,
+          388
+        ]
+      },
+      {
+        "CIDs": [
+          "2016fbk",
+          "AT2016fbk"
+        ],
+        "IDSURVEY": [
+          "51",
+          "150"
+        ],
+        "IS_CALIBRATOR": [
+          "0",
+          "0"
+        ],
+        "PKMJD": [
+          "57626.2",
+          "57625.2"
+        ],
+        "coordinates": [
+          "26.0272",
+          "34.3827"
+        ],
+        "row_indices": [
+          552,
+          553
+        ]
+      },
+      {
+        "CIDs": [
+          "7876",
+          "2005ir"
+        ],
+        "IDSURVEY": [
+          "1",
+          "5"
+        ],
+        "IS_CALIBRATOR": [
+          "0",
+          "0"
+        ],
+        "PKMJD": [
+          "53685.5",
+          "53685.8"
+        ],
+        "coordinates": [
+          "19.1825",
+          "0.7946"
+        ],
+        "row_indices": [
+          714,
+          715
+        ]
+      },
+      {
+        "CIDs": [
+          "17186",
+          "2007hx"
+        ],
+        "IDSURVEY": [
+          "1",
+          "5"
+        ],
+        "IS_CALIBRATOR": [
+          "0",
+          "0"
+        ],
+        "PKMJD": [
+          "54353.8",
+          "54354.9"
+        ],
+        "coordinates": [
+          "31.6128",
+          "-0.8995"
+        ],
+        "row_indices": [
+          721,
+          722
+        ]
+      },
+      {
+        "CIDs": [
+          "580104",
+          "1261579"
+        ],
+        "IDSURVEY": [
+          "15",
+          "10"
+        ],
+        "IS_CALIBRATOR": [
+          "0",
+          "0"
+        ],
+        "PKMJD": [
+          "56638.8",
+          "56638.5"
+        ],
+        "coordinates": [
+          "36.1196",
+          "-4.9673"
+        ],
+        "row_indices": [
+          1262,
+          1263
+        ]
+      }
+    ],
+    "same_survey_duplicate_CID_groups": 0,
+    "sentinel_counts": {
+      "CEPH_DIST": {
+        "-9": 1624
+      },
+      "HOST_ANGSEP": {
+        "-9": 989
+      },
+      "HOST_DEC": {
+        "-9": 321,
+        "-999": 1380
+      },
+      "HOST_LOGMASS_ERR": {
+        "-9": 215
+      },
+      "HOST_RA": {
+        "-9": 321,
+        "-999": 1380
+      }
+    },
+    "sha256": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+    "survey_rows": {
+      "1": 321,
+      "10": 203,
+      "100": 16,
+      "101": 6,
+      "106": 8,
+      "15": 269,
+      "150": 179,
+      "18": 15,
+      "4": 160,
+      "5": 89,
+      "50": 46,
+      "51": 48,
+      "56": 57,
+      "57": 105,
+      "61": 13,
+      "62": 24,
+      "63": 34,
+      "64": 58,
+      "65": 38,
+      "66": 12
+    },
+    "unique_CID": 1543,
+    "used_in_sh0es_hf_rows": 277,
+    "used_in_sh0es_hf_unique_CID": 238
+  }
+}

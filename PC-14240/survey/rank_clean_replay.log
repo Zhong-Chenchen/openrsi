@@ -1,0 +1,22 @@
+{
+  "success": true,
+  "files_copied": [
+    "survey/rank_bruteforce.py",
+    "survey/rank_actual_witness.py",
+    "survey/independent_check.py",
+    "submission/verify14240_rank.py",
+    "submission/verify14240_threshold.py",
+    "submission/solar-rank.json",
+    "submission/solar-threshold.json",
+    "inputs/source.tar.gz"
+  ],
+  "issue_md_exists": false,
+  "git_exists": false,
+  "pythonpath_provided": false,
+  "rank_bound_comparisons": 1636,
+  "interior_weight_comparisons": 138,
+  "generic_threshold_pass": 12,
+  "generic_threshold_expected_assertions": 13,
+  "recorded_rank_witnesses_checked": 256,
+  "actual_root_witness_polynomials_match": true
+}

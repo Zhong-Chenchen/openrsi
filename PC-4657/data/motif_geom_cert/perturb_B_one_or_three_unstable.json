@@ -1,0 +1,708 @@
+{
+  "h": 0.8,
+  "eta": 0.001,
+  "trials": 100,
+  "failures": 0,
+  "values": [
+    {
+      "root_radius": 1.1552320630052848,
+      "basin_area": 4.133901916935914,
+      "ratio": 2.3845136339161783,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1544864918414097,
+      "basin_area": 4.1328840641781,
+      "ratio": 2.387007264182963,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1552079442347158,
+      "basin_area": 4.13299099482873,
+      "ratio": 2.384088207916037,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1549962776355907,
+      "basin_area": 4.132150892298821,
+      "ratio": 2.3844783916272565,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1545883412222255,
+      "basin_area": 4.131637003784251,
+      "ratio": 2.3858654159821313,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1542726855541368,
+      "basin_area": 4.131287251489241,
+      "ratio": 2.386970443036837,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1545621764873324,
+      "basin_area": 4.131301799172079,
+      "ratio": 2.385781908320235,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1545167307967263,
+      "basin_area": 4.1316079451729095,
+      "ratio": 2.38614537396254,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1548918841533624,
+      "basin_area": 4.132871621523635,
+      "ratio": 2.3853240742006023,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.154260963881475,
+      "basin_area": 4.1327486252006915,
+      "ratio": 2.3878627688635032,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1545831786271794,
+      "basin_area": 4.132832311786991,
+      "ratio": 2.386577213855168,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1549947613667058,
+      "basin_area": 4.13503537482934,
+      "ratio": 2.3861486718679736,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1543729613271596,
+      "basin_area": 4.13049230535573,
+      "ratio": 2.386095506604155,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1550213501408586,
+      "basin_area": 4.133771924307566,
+      "ratio": 2.3853100170937296,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1545532131387486,
+      "basin_area": 4.132460815915717,
+      "ratio": 2.3864863121520745,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1550341970692515,
+      "basin_area": 4.134614296833234,
+      "ratio": 2.3857421653129713,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1548618463262847,
+      "basin_area": 4.132316833383097,
+      "ratio": 2.385128483214576,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.155019161270965,
+      "basin_area": 4.134785686809943,
+      "ratio": 2.3859032125085853,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1541732946503056,
+      "basin_area": 4.128707128158174,
+      "ratio": 2.3858888305523447,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1545365769542335,
+      "basin_area": 4.130977737083242,
+      "ratio": 2.385700627402314,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1550035179033116,
+      "basin_area": 4.132751487946605,
+      "ratio": 2.384794298018708,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1550516142637868,
+      "basin_area": 4.132594311007388,
+      "ratio": 2.384506447735053,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1552126534492557,
+      "basin_area": 4.133013314328668,
+      "ratio": 2.384082435416799,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1550155770329513,
+      "basin_area": 4.134066873031653,
+      "ratio": 2.385503034205722,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1544051101590567,
+      "basin_area": 4.130663256157496,
+      "ratio": 2.386060835466486,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.154839250139206,
+      "basin_area": 4.13254797604667,
+      "ratio": 2.3853549098999354,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1544614552721215,
+      "basin_area": 4.129581817075833,
+      "ratio": 2.385202967929634,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.154781081909235,
+      "basin_area": 4.132456216363793,
+      "ratio": 2.385541959664293,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1544500209368758,
+      "basin_area": 4.132066412758505,
+      "ratio": 2.3866853863825805,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1544061052157468,
+      "basin_area": 4.129420681079739,
+      "ratio": 2.385338987997566,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1547393279574287,
+      "basin_area": 4.132554822456076,
+      "ratio": 2.3857718090488276,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.154377641513516,
+      "basin_area": 4.130638738470292,
+      "ratio": 2.386160237026769,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1549333794293182,
+      "basin_area": 4.13271621972598,
+      "ratio": 2.3850634251371945,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1548741865769627,
+      "basin_area": 4.134027243340971,
+      "ratio": 2.3860649692551186,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1544826644171424,
+      "basin_area": 4.132454192939324,
+      "ratio": 2.3867741897498487,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1545443913739815,
+      "basin_area": 4.130567038478392,
+      "ratio": 2.3854291820618387,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.154856070484753,
+      "basin_area": 4.131749314139959,
+      "ratio": 2.3848256300120196,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1544139201930868,
+      "basin_area": 4.129737779759405,
+      "ratio": 2.385490334370654,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1550414553825126,
+      "basin_area": 4.134829777028292,
+      "ratio": 2.385836312132132,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1549670728957728,
+      "basin_area": 4.133010970155047,
+      "ratio": 2.385094431631709,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1549680189938931,
+      "basin_area": 4.132107987469463,
+      "ratio": 2.384569048567899,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1540374649664942,
+      "basin_area": 4.130753147715831,
+      "ratio": 2.3876332238742823,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1546133460626338,
+      "basin_area": 4.131888826093022,
+      "ratio": 2.3859074379728678,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1548458418131162,
+      "basin_area": 4.133484623671012,
+      "ratio": 2.385869518291334,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1544859931402047,
+      "basin_area": 4.1309546196606775,
+      "ratio": 2.385894337937606,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1545294739472063,
+      "basin_area": 4.1317037304287245,
+      "ratio": 2.3861477179426385,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1546501172724954,
+      "basin_area": 4.13134101205663,
+      "ratio": 2.3854403205467505,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1544200002193536,
+      "basin_area": 4.1302042753502235,
+      "ratio": 2.385734718560242,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1552905166315044,
+      "basin_area": 4.135134587644324,
+      "ratio": 2.3849845890726082,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.154723444907253,
+      "basin_area": 4.131807771515353,
+      "ratio": 2.3854083690783363,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1541631348041954,
+      "basin_area": 4.130297937459659,
+      "ratio": 2.3868499169930977,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1544800438689213,
+      "basin_area": 4.130607089987973,
+      "ratio": 2.385719130574884,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1546936071883043,
+      "basin_area": 4.1322318564109946,
+      "ratio": 2.385774178682195,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1542262895657094,
+      "basin_area": 4.131703811731595,
+      "ratio": 2.387401788421834,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1546099718874245,
+      "basin_area": 4.132036269008432,
+      "ratio": 2.3860075555951052,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.154585335525227,
+      "basin_area": 4.132521980926873,
+      "ratio": 2.386389680641268,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1549789209961068,
+      "basin_area": 4.131754153616173,
+      "ratio": 2.3843198486031403,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1545284872600823,
+      "basin_area": 4.132235641469226,
+      "ratio": 2.3864588635207387,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1547102224666488,
+      "basin_area": 4.132515576599222,
+      "ratio": 2.3858690994400935,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1551536406735747,
+      "basin_area": 4.133760263143972,
+      "ratio": 2.3847560921275752,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.154680187496477,
+      "basin_area": 4.132868644509726,
+      "ratio": 2.3861979066485337,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1546701044690313,
+      "basin_area": 4.1315251752711895,
+      "ratio": 2.385463155969729,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1550550010114942,
+      "basin_area": 4.133535342973465,
+      "ratio": 2.385033276675286,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1550844040318635,
+      "basin_area": 4.133272360581323,
+      "ratio": 2.3847604274593337,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1547472513016361,
+      "basin_area": 4.133080335591527,
+      "ratio": 2.3860421884454146,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1544555142994182,
+      "basin_area": 4.1308247419967445,
+      "ratio": 2.385947176940724,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1547441749762617,
+      "basin_area": 4.131582393865029,
+      "ratio": 2.3851901011969163,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1546859471513138,
+      "basin_area": 4.13178509835822,
+      "ratio": 2.3855495206094877,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1546540435833903,
+      "basin_area": 4.131989352232555,
+      "ratio": 2.3857974512944926,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1546485336328538,
+      "basin_area": 4.132308364817347,
+      "ratio": 2.386006428768894,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1547522321132304,
+      "basin_area": 4.131525869096254,
+      "ratio": 2.385126777368163,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1547722367306386,
+      "basin_area": 4.131047103544471,
+      "ratio": 2.384765784257495,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1548901528162756,
+      "basin_area": 4.133666087836131,
+      "ratio": 2.3857902027486584,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1543506794192695,
+      "basin_area": 4.130816825053672,
+      "ratio": 2.3863750807923214,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1547583500315992,
+      "basin_area": 4.132059485532182,
+      "ratio": 2.3854068124086427,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1548062941770902,
+      "basin_area": 4.13053870068199,
+      "ratio": 2.3843308888573804,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1547492632193037,
+      "basin_area": 4.133504507096479,
+      "ratio": 2.386278957096429,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1549215464234142,
+      "basin_area": 4.133431448681551,
+      "ratio": 2.3855260049120477,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1549585443106085,
+      "basin_area": 4.1320903491869885,
+      "ratio": 2.3845983819847274,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1548958489609638,
+      "basin_area": 4.133131903350084,
+      "ratio": 2.38545836800204,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.154241240587804,
+      "basin_area": 4.130138887673525,
+      "ratio": 2.3864351390868057,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.155158034895731,
+      "basin_area": 4.132305491684405,
+      "ratio": 2.3838995756119816,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1550065670859295,
+      "basin_area": 4.132834547205757,
+      "ratio": 2.384828964227955,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1551274511872376,
+      "basin_area": 4.1315104039864785,
+      "ratio": 2.383567619629761,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.154876313243202,
+      "basin_area": 4.1335295967255075,
+      "ratio": 2.385770003198054,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.154744924200053,
+      "basin_area": 4.131637706582692,
+      "ratio": 2.3852192714275318,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1546351947813507,
+      "basin_area": 4.130907304437998,
+      "ratio": 2.3852516612624726,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.154485036787753,
+      "basin_area": 4.130362278163309,
+      "ratio": 2.3855572384640267,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.154758621810912,
+      "basin_area": 4.13224648002009,
+      "ratio": 2.385513727619466,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1551576146731488,
+      "basin_area": 4.134385862853936,
+      "ratio": 2.385100992509414,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1552827747791827,
+      "basin_area": 4.134825778727325,
+      "ratio": 2.384837272025237,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1544315837571504,
+      "basin_area": 4.13088104938929,
+      "ratio": 2.386076910239501,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1550703002426699,
+      "basin_area": 4.132854362904108,
+      "ratio": 2.38457795359249,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.154807971428912,
+      "basin_area": 4.132255774002527,
+      "ratio": 2.385317208625986,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1546930912952036,
+      "basin_area": 4.132016028531487,
+      "ratio": 2.385652907462723,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1545620148128324,
+      "basin_area": 4.131594741872075,
+      "ratio": 2.385950062919167,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1548525002771293,
+      "basin_area": 4.1324933338987355,
+      "ratio": 2.3852691524662872,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1546879292598073,
+      "basin_area": 4.132604358751813,
+      "ratio": 2.38601383855023,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1550764078806945,
+      "basin_area": 4.13335348478205,
+      "ratio": 2.3848407274082652,
+      "n": 4,
+      "stable_neighbors": 0
+    },
+    {
+      "root_radius": 1.1549990903879337,
+      "basin_area": 4.133661776486902,
+      "ratio": 2.385338870378871,
+      "n": 4,
+      "stable_neighbors": 0
+    }
+  ]
+}

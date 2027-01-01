@@ -1,0 +1,716 @@
+[
+  {
+    "a": "Mrk335",
+    "za": 0.026,
+    "ref": "1,a,$\\alpha$",
+    "candidates": [
+      {
+        "b": "Mrk335",
+        "zb": 0.02461,
+        "dz": -0.0013899999999999989,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "SDSSJ081441",
+    "za": 0.163,
+    "ref": "3,b,$\\beta$",
+    "candidates": [
+      {
+        "b": "J081441.91+212918.5",
+        "zb": 0.16338,
+        "dz": 0.00037999999999999146,
+        "name_exact": false,
+        "coord_prefix": "081441"
+      }
+    ]
+  },
+  {
+    "a": "PG0026+129",
+    "za": 0.142,
+    "ref": "5,d,$\\gamma$",
+    "candidates": [
+      {
+        "b": "PG0026+129",
+        "zb": 0.14424,
+        "dz": 0.0022400000000000198,
+        "name_exact": true,
+        "coord_prefix": "002612"
+      }
+    ]
+  },
+  {
+    "a": "PG0052+251",
+    "za": 0.155,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "PG0052+251",
+        "zb": 0.15339,
+        "dz": -0.0016100000000000003,
+        "name_exact": true,
+        "coord_prefix": "005225"
+      }
+    ]
+  },
+  {
+    "a": "Mrk590",
+    "za": 0.026,
+    "ref": "5,e,$\\gamma$",
+    "candidates": [
+      {
+        "b": "Mrk590",
+        "zb": 0.02553,
+        "dz": -0.0004699999999999982,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "3C120",
+    "za": 0.033,
+    "ref": "5,f,$\\gamma$",
+    "candidates": [
+      {
+        "b": "3C120",
+        "zb": 0.03279,
+        "dz": -0.00021000000000000185,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "Mrk79",
+    "za": 0.022,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "Mrk79",
+        "zb": 0.02258,
+        "dz": 0.0005800000000000007,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "PG0804+761",
+    "za": 0.1,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "PG0804+761",
+        "zb": 0.10006,
+        "dz": 5.9999999999990616e-05,
+        "name_exact": true,
+        "coord_prefix": "080476"
+      }
+    ]
+  },
+  {
+    "a": "Mrk110",
+    "za": 0.035,
+    "ref": "5,g,$\\gamma$",
+    "candidates": [
+      {
+        "b": "Mrk110",
+        "zb": 0.03584,
+        "dz": 0.0008399999999999935,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "PG0953+414",
+    "za": 0.234,
+    "ref": "5,g,$\\gamma$",
+    "candidates": [
+      {
+        "b": "PG0953+414",
+        "zb": 0.23487,
+        "dz": 0.0008699999999999819,
+        "name_exact": true,
+        "coord_prefix": "095341"
+      }
+    ]
+  },
+  {
+    "a": "NGC3227",
+    "za": 0.004,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "NGC3227",
+        "zb": 0.00483,
+        "dz": 0.00083,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "SBS1116+583A",
+    "za": 0.028,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "SBS1116+583A",
+        "zb": 0.02836,
+        "dz": 0.0003599999999999992,
+        "name_exact": true,
+        "coord_prefix": "111658"
+      }
+    ]
+  },
+  {
+    "a": "NGC3783",
+    "za": 0.01,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "NGC3783",
+        "zb": 0.01079,
+        "dz": 0.000789999999999999,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "Mrk1310",
+    "za": 0.02,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "Mrk1310",
+        "zb": 0.02077,
+        "dz": 0.0007699999999999999,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "NGC4151",
+    "za": 0.003,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "NGC4151",
+        "zb": 0.00415,
+        "dz": 0.00115,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "Mrk202",
+    "za": 0.021,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "Mrk202",
+        "zb": 0.02359,
+        "dz": 0.0025899999999999986,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "Mrk290",
+    "za": 0.03,
+    "ref": "5,g,$\\gamma$",
+    "candidates": [
+      {
+        "b": "Mrk290",
+        "zb": 0.03037,
+        "dz": 0.00037000000000000227,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "3C390.3",
+    "za": 0.056,
+    "ref": "5,f,$\\gamma$",
+    "candidates": [
+      {
+        "b": "3C390.3",
+        "zb": 0.0559,
+        "dz": -0.00010000000000000286,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "NGC6814",
+    "za": 0.005,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "NGC6814",
+        "zb": 0.00451,
+        "dz": -0.00049,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "Mrk509",
+    "za": 0.034,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "Mrk509",
+        "zb": 0.03346,
+        "dz": -0.0005400000000000058,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "NGC7469",
+    "za": 0.016,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "NGC7469",
+        "zb": 0.01503,
+        "dz": -0.0009700000000000004,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "MCG+08-11-011",
+    "za": 0.021,
+    "ref": "9,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "MCG+08-11-011",
+        "zb": 0.02051,
+        "dz": -0.0004900000000000009,
+        "name_exact": true,
+        "coord_prefix": "081101"
+      }
+    ]
+  },
+  {
+    "a": "NGC2617",
+    "za": 0.014,
+    "ref": "9,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "NGC2617",
+        "zb": 0.01517,
+        "dz": 0.0011699999999999992,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "3C382",
+    "za": 0.058,
+    "ref": "9,h,$\\gamma$",
+    "candidates": [
+      {
+        "b": "3C382",
+        "zb": 0.05512,
+        "dz": -0.0028800000000000006,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "PG1229+204",
+    "za": 0.063,
+    "ref": "5,g,$\\gamma$",
+    "candidates": [
+      {
+        "b": "PG1229+204",
+        "zb": 0.06458,
+        "dz": 0.001579999999999998,
+        "name_exact": true,
+        "coord_prefix": "122920"
+      }
+    ]
+  },
+  {
+    "a": "NGC5548",
+    "za": 0.017,
+    "ref": "11,b,$\\alpha$",
+    "candidates": [
+      {
+        "b": "NGC5548",
+        "zb": 0.01788,
+        "dz": 0.0008799999999999988,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "Mrk142",
+    "za": 0.045,
+    "ref": "1,a,$\\alpha$",
+    "candidates": [
+      {
+        "b": "Mrk142",
+        "zb": 0.04521,
+        "dz": 0.00021000000000000185,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "IRASF12397",
+    "za": 0.044,
+    "ref": "1,a,$\\alpha$",
+    "candidates": [
+      {
+        "b": "IRASF12397+3333",
+        "zb": 0.04439,
+        "dz": 0.00039000000000000146,
+        "name_exact": false,
+        "coord_prefix": "123973"
+      }
+    ]
+  },
+  {
+    "a": "SDSSJ080101",
+    "za": 0.14,
+    "ref": "13,b,$\\alpha$",
+    "candidates": [
+      {
+        "b": "J080101.41+184840.7",
+        "zb": 0.14027,
+        "dz": 0.00026999999999999247,
+        "name_exact": false,
+        "coord_prefix": "080101"
+      }
+    ]
+  },
+  {
+    "a": "SDSSJ093922",
+    "za": 0.186,
+    "ref": "13,b,$\\alpha$",
+    "candidates": [
+      {
+        "b": "J093922.89+370943.9",
+        "zb": 0.18688,
+        "dz": 0.0008799999999999919,
+        "name_exact": false,
+        "coord_prefix": "093922"
+      }
+    ]
+  },
+  {
+    "a": "SDSSJ102339",
+    "za": 0.136,
+    "ref": "14,b,$\\alpha$",
+    "candidates": [
+      {
+        "b": "J102339.64+523349.6",
+        "zb": 0.13695,
+        "dz": 0.0009499999999999786,
+        "name_exact": false,
+        "coord_prefix": "102339"
+      }
+    ]
+  },
+  {
+    "a": "SDSSJ074352",
+    "za": 0.252,
+    "ref": "3,b,$\\alpha$",
+    "candidates": [
+      {
+        "b": "J074352.02+271239.5",
+        "zb": 0.25334,
+        "dz": 0.0013400000000000079,
+        "name_exact": false,
+        "coord_prefix": "074352"
+      }
+    ]
+  },
+  {
+    "a": "SDSSJ075101",
+    "za": 0.121,
+    "ref": "3,b,$\\alpha$",
+    "candidates": [
+      {
+        "b": "J075101.42+291419.1",
+        "zb": 0.12141,
+        "dz": 0.0004100000000000076,
+        "name_exact": false,
+        "coord_prefix": "075101"
+      }
+    ]
+  },
+  {
+    "a": "SDSSJ075949",
+    "za": 0.188,
+    "ref": "3,f,$\\alpha$",
+    "candidates": [
+      {
+        "b": "J075949.54+320023.8",
+        "zb": 0.18836,
+        "dz": 0.0003599999999999992,
+        "name_exact": false,
+        "coord_prefix": "075949"
+      }
+    ]
+  },
+  {
+    "a": "SDSSJ083553",
+    "za": 0.205,
+    "ref": "3,b,$\\alpha$",
+    "candidates": [
+      {
+        "b": "J083553.46+055317.1",
+        "zb": 0.2054,
+        "dz": 0.00040000000000001146,
+        "name_exact": false,
+        "coord_prefix": "083553"
+      }
+    ]
+  },
+  {
+    "a": "SDSSJ084533",
+    "za": 0.302,
+    "ref": "3,b,$\\alpha$",
+    "candidates": [
+      {
+        "b": "J084533.28+474934.5",
+        "zb": 0.30251,
+        "dz": 0.0005100000000000104,
+        "name_exact": false,
+        "coord_prefix": "084533"
+      }
+    ]
+  },
+  {
+    "a": "SDSSJ093302",
+    "za": 0.177,
+    "ref": "3,b,$\\alpha$",
+    "candidates": [
+      {
+        "b": "J093302.68+385228.0",
+        "zb": 0.17802,
+        "dz": 0.0010200000000000209,
+        "name_exact": false,
+        "coord_prefix": "093302"
+      }
+    ]
+  },
+  {
+    "a": "SDSSJ101000",
+    "za": 0.256,
+    "ref": "3,b,$\\alpha$",
+    "candidates": [
+      {
+        "b": "J101000.68+300321.5",
+        "zb": 0.25702,
+        "dz": 0.0010200000000000209,
+        "name_exact": false,
+        "coord_prefix": "101000"
+      }
+    ]
+  },
+  {
+    "a": "Ark120",
+    "za": 0.033,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "Ark120",
+        "zb": 0.03274,
+        "dz": -0.0002600000000000033,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "NGC3516",
+    "za": 0.009,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "NGC3516",
+        "zb": 0.00906,
+        "dz": 6.0000000000001025e-05,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "NGC4051",
+    "za": 0.002,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "NGC4051",
+        "zb": 0.00308,
+        "dz": 0.0010799999999999998,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "NGC4593",
+    "za": 0.009,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "NGC4593",
+        "zb": 0.00946,
+        "dz": 0.00046000000000000034,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "NGC4748",
+    "za": 0.015,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "NGC4748",
+        "zb": 0.01575,
+        "dz": 0.0007500000000000007,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "Mrk817",
+    "za": 0.032,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "Mrk817",
+        "zb": 0.0316,
+        "dz": -0.0003999999999999976,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "PG1617+175",
+    "za": 0.112,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "PG1617+175",
+        "zb": 0.11482,
+        "dz": 0.002820000000000003,
+        "name_exact": true,
+        "coord_prefix": "161717"
+      }
+    ]
+  },
+  {
+    "a": "PG2130+099",
+    "za": 0.063,
+    "ref": "5,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "PG2130+099",
+        "zb": 0.06217,
+        "dz": -0.0008299999999999974,
+        "name_exact": true,
+        "coord_prefix": "213009"
+      }
+    ]
+  },
+  {
+    "a": "Mrk1511",
+    "za": 0.034,
+    "ref": "15,b,$\\delta$",
+    "candidates": [
+      {
+        "b": "Mrk1511",
+        "zb": 0.03458,
+        "dz": 0.0005799999999999972,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "UGC06728",
+    "za": 0.007,
+    "ref": "16,b,$\\delta$",
+    "candidates": [
+      {
+        "b": "UGC06728",
+        "zb": 0.00659,
+        "dz": -0.0004099999999999998,
+        "name_exact": true,
+        "coord_prefix": "06728"
+      }
+    ]
+  },
+  {
+    "a": "Mrk374",
+    "za": 0.043,
+    "ref": "17,b,$\\gamma$",
+    "candidates": [
+      {
+        "b": "Mrk374",
+        "zb": 0.04283,
+        "dz": -0.00016999999999999654,
+        "name_exact": true,
+        "coord_prefix": null
+      }
+    ]
+  },
+  {
+    "a": "PG0923+201",
+    "za": 0.192,
+    "ref": "19,$\\alpha$",
+    "candidates": [
+      {
+        "b": "PG0923+201",
+        "zb": 0.19368,
+        "dz": 0.001679999999999987,
+        "name_exact": true,
+        "coord_prefix": "092320"
+      }
+    ]
+  },
+  {
+    "a": "PG1001+291",
+    "za": 0.327,
+    "ref": "19,$\\alpha$",
+    "candidates": [
+      {
+        "b": "PG1001+291",
+        "zb": 0.3301,
+        "dz": 0.0030999999999999917,
+        "name_exact": true,
+        "coord_prefix": "100129"
+      }
+    ]
+  }
+]

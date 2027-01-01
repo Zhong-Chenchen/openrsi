@@ -1,0 +1,3 @@
+import sys,numpy as np
+sys.path.insert(0,'PC-3819');import baseline_repro as b
+D=b.read_2512();q=[r for r in D if np.isfinite(r['logFHbeta'])]; y=np.log10([r['tau'] for r in q]);ll=np.array([b.log_lum_from_flux(r['z'],r['logFHbeta'],.998,0,70) for r in q]);mu=1.275+.475*(ll-42);t=np.array([r['tau'] for r in q]);lo=np.array([r['tau_lo'] for r in q]);hi=np.array([r['tau_hi'] for r in q]);sf=np.array([r['sig_logFHbeta'] for r in q]);sl=np.where(mu>y,hi,lo)/(t*np.log(10));st=np.sqrt(sl**2+(.475*sf)**2+.152**2); chi=np.sum(((y-mu)/st)**2);norm=np.sum(np.log(2*np.pi*st*st));print(chi,norm,chi+norm,chi-norm)

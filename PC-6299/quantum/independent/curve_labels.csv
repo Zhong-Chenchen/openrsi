@@ -1,0 +1,42 @@
+file,curve_index,title,points
+2D_Fig2a.txt,0,N=54,100
+2D_Fig2a.txt,1,N=34,40
+2D_Fig2a.txt,2,HNC,201
+2D_Fig2a.txt,3,STLS,201
+2D_Fig2a.txt,4,RPA,201
+2D_Fig2b.txt,0,N=54,100
+2D_Fig2b.txt,1,N=34,40
+2D_Fig2b.txt,2,HNC,201
+2D_Fig2b.txt,3,STLS,201
+2D_Fig2b.txt,4,RPA,201
+2D_Fig2c.txt,0,N=54,100
+2D_Fig2c.txt,1,N=34,100
+2D_Fig2c.txt,2,HNC,201
+2D_Fig2c.txt,3,STLS,201
+2D_Fig2c.txt,4,RPA,201
+2D_Fig2d.txt,0,N=14,100
+2D_Fig2d.txt,1,HNC,201
+2D_Fig2d.txt,2,STLS,201
+2D_Fig2d.txt,3,RPA,201
+2D_Fig2e.txt,0,N=44,100
+2D_Fig2e.txt,1,N=34,100
+2D_Fig2e.txt,2,HNC,201
+2D_Fig2e.txt,3,STLS,201
+2D_Fig2e.txt,4,RPA,201
+2D_Fig2f.txt,0,N=54,100
+2D_Fig2f.txt,1,N=34,100
+2D_Fig2f.txt,2,HNC,201
+2D_Fig2f.txt,3,STLS,201
+2D_Fig2f.txt,4,RPA,201
+Annalen_Fig7.txt,0,{/Symbol Q}=16,100
+Annalen_Fig7.txt,1,{/Symbol Q}=8,100
+Annalen_Fig7.txt,2,{/Symbol Q}=4,100
+Annalen_Fig7.txt,3,{/Symbol Q}=2,100
+Annalen_Fig7.txt,4,{/Symbol Q}=1,100
+Annalen_Fig7.txt,5,{/Symbol Q}=0.5,100
+Annalen_Fig7.txt,6,"HNC, {/Symbol Q}=16",201
+Annalen_Fig7.txt,7,"HNC, {/Symbol Q}=1",201
+Annalen_Fig7.txt,8,"HNC, {/Symbol Q}=2",201
+Annalen_Fig7.txt,9,"HNC, {/Symbol Q}=4",201
+Annalen_Fig7.txt,10,"HNC, {/Symbol Q}=8",201
+Annalen_Fig7.txt,11,"HNC, {/Symbol Q}=0.5",201

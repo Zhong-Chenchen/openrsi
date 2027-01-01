@@ -1,0 +1,48 @@
+# Pantheon CID to Table D1 host map used by intercept_replay.py.
+# Criterion: IAU J2000 equatorial-to-Galactic rotation applied to Pantheon SN RA/DEC;
+# nearest Table D1 (l,b), with duplicate CIDs sharing a physical host velocity.
+# Distinct host name/coordinates are external to Pantheon+ and must be reviewed.
+CID	D1_host	Vpec_Manticore_km_s	mapping_note
+2011fe	M101	-81	coordinate match
+2006D	M1337	155	coordinate match
+2005W	N0691	147	coordinate match
+2009ig	N1015	29	coordinate match
+2002fk	N1309	-180	coordinate match
+2012fr	N1365	-17	coordinate match
+2001el	N1448	-46	coordinate match
+2021pit	N1448	-46	coordinate match; same host direction
+2005df	N1559	-93	coordinate match
+2005df_ANU	N1559	-93	duplicate survey light curve
+2015F	N2442	166	coordinate match
+2018gv	N2525	25	coordinate match
+2001bg	N2608	-191	coordinate match
+1995al	N3021	-355	coordinate match
+2008fv_comb	N3147	-294	coordinate match
+2021hpr	N3147	-294	coordinate match; same host direction
+1997bq	N3147	-294	coordinate match; same host direction
+2019np	N3254	-430	coordinate match
+1994ae	N3370	-353	coordinate match
+2012ht	N3447	-205	coordinate match
+ASASSN-15so	N3583	-313	coordinate match
+2011by	N3972	-465	coordinate match; N3972/N3982 rounded D1 coordinates
+1998aq	N3982	-453	coordinate match; N3972/N3982 rounded D1 coordinates
+2007sr	N4038	340	coordinate match
+2012cg	N4424	452	coordinate match
+1981B	N4536	646	coordinate match
+1990N	N4639	-414	coordinate match
+1997bp	N4680	207	coordinate match
+1999cp	N5468	28	coordinate match
+2002cr	N5468	28	coordinate match
+2007af	N5584	142	coordinate match
+2013aa	N5643	351	coordinate match
+2017cbv	N5643	351	coordinate match; same host direction
+2009Y	N5728	150	coordinate match
+2017erp	N5861	175	coordinate match
+2005cf	N5917	1	coordinate match
+2013dy	N7250	-375	coordinate match
+2006bh	N7329	79	coordinate match
+1998dh	N7541	-18	coordinate match
+2002dp	N7678	75	coordinate match
+2003du	U9391	-446	coordinate match
+1999dq			D1-excluded distant CIDs; no velocity applied
+2007A			D1-excluded distant CIDs; no velocity applied

@@ -1,0 +1,56 @@
+{
+  "generated_utc": "2027-01-01T09:12:13.450297+00:00",
+  "arithmetic": "mpmath.iv outward-rounded 60 digits; independent SciPy angular quadrature",
+  "g_formula": "(pi/2)*sin(A)^2-A+sin(A)*cos(A)",
+  "G_formula": "pi*cos(A)*cos(B)*cos(C)+2*sin(A)*sin(B)*sin(C)",
+  "G_max_exact": "pi/8+3*sqrt(3)/4",
+  "G_max_interval": [
+    1.6917371873753817,
+    1.6917371873753821
+  ],
+  "C_exact": "(16/27)*(53/48-(pi/8+2/pi)^2)",
+  "C_interval": [
+    0.02647073382535961,
+    0.026470733825359617
+  ],
+  "exact_R_lower_bound": "C*exp(-rho*R^2*G_max), almost every R>0",
+  "rho1_density_mode_bound_interval": [
+    0.01544898132009871,
+    0.015448981320098714
+  ],
+  "unconditional_variance_bound_interval": [
+    0.011183374256724438,
+    0.011183374256724441
+  ],
+  "rho1_radius_bands": [
+    {
+      "epsilon": "0.04",
+      "bound_interval": [
+        0.015422212866796929,
+        0.015422212866796932
+      ]
+    },
+    {
+      "epsilon": "0.08",
+      "bound_interval": [
+        0.015342352170305088,
+        0.015342352170305091
+      ]
+    },
+    {
+      "epsilon": "0.12",
+      "bound_interval": [
+        0.01521079683898561,
+        0.015210796838985614
+      ]
+    }
+  ],
+  "unconditional_singleton_fraction_shape_quadrature": 0.5261607543505886,
+  "at_rho_pi_R2_1_neighbor_count_probabilities_shape_quadrature": [
+    0.6803939957117001,
+    0.27851290530529177,
+    0.03919940971887189,
+    0.0018936892641362197
+  ],
+  "notes": "The singleton fraction and neighbor-count probabilities are floating-point quadrature; variance bounds use interval arithmetic."
+}

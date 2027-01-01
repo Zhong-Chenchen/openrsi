@@ -1,0 +1,8 @@
+Legacy profile_analysis.py failure record preserved for reproducibility.
+
+Command:
+  python3 PC-12792/profile_analysis.py --quick
+
+Observed in results/profile_summary.txt (2027-01-01T19:17Z): local_meanp10, local_meanp15 and local_meanp20 cooling starts remained at F_c=3, tau=3 with Powell/L-BFGS records reporting REL_REDUCTION_OF_F_<=_FACTR*EPSMCH after 24 evaluations; several trial points had objective 1e200. Direct finite differences at the nominal point were nonzero. Reproduction diagnosis: legacy clock_bounds allowed IMB delta in [-0.5,1.5] s while the first IMB event is t=0 and IMB has zero background; delta<0 gives source temporal density zero at an observed IMB mark and invalid rate. The fixed-window replacement sets IMB/KII lower bounds to 0 and Baksan lower bound to 5.247 s, and uses Powell box constraints.
+
+This text records the failed intermediate; it is not used for final fitted numbers.

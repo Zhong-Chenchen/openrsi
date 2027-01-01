@@ -1,0 +1,87 @@
+{
+  "band_summaries": {
+    "11-14": {
+      "n_events_p1": 16,
+      "p1_mean_depth_percent": 6.7631250000000005,
+      "p1_median_depth_percent": 3.585,
+      "p1_p2_mean_depth_percent": 6.284285714285715,
+      "p1_p2_median_depth_percent": 3.04,
+      "p1_p2_n_components": 21,
+      "p1_spearman_class_vs_depth": -0.5298014679347343,
+      "p1_spearman_class_vs_period": -0.023882751826878813
+    },
+    "14-17": {
+      "n_events_p1": 13,
+      "p1_mean_depth_percent": 8.55,
+      "p1_median_depth_percent": 5.08,
+      "p1_p2_mean_depth_percent": 7.541666666666667,
+      "p1_p2_median_depth_percent": 4.43,
+      "p1_p2_n_components": 18,
+      "p1_spearman_class_vs_depth": -0.46703296703296704,
+      "p1_spearman_class_vs_period": 0.013968442383364818
+    },
+    "17-20": {
+      "n_events_p1": 14,
+      "p1_mean_depth_percent": 13.260714285714286,
+      "p1_median_depth_percent": 10.43,
+      "p1_p2_mean_depth_percent": 11.703684210526315,
+      "p1_p2_median_depth_percent": 8.43,
+      "p1_p2_n_components": 19,
+      "p1_spearman_class_vs_depth": -0.6615384615384615,
+      "p1_spearman_class_vs_period": 0.3979585917202717
+    },
+    "8-11": {
+      "n_events_p1": 16,
+      "p1_mean_depth_percent": 4.871875,
+      "p1_median_depth_percent": 2.355,
+      "p1_p2_mean_depth_percent": 4.568095238095238,
+      "p1_p2_median_depth_percent": 2.24,
+      "p1_p2_n_components": 21,
+      "p1_spearman_class_vs_depth": -0.5533481998429447,
+      "p1_spearman_class_vs_period": -0.026607720489542918
+    }
+  },
+  "events_without_qpp_reported": [
+    11
+  ],
+  "exploratory_8_11_p1_goes_m_subclass_vs_depth": {
+    "bootstrap_95_percentile": [
+      -0.8601190476190477,
+      -0.0637510842560444
+    ],
+    "bootstrap_replicates": 10000,
+    "bootstrap_seed": 14241,
+    "leave_one_out_range": [
+      -0.7113497031730924,
+      -0.47899929761404214
+    ],
+    "permutation_p_two_sided": 0.02904970950290497,
+    "permutation_seed": 14240,
+    "permutations": 100000,
+    "spearman_rho": -0.5533481998429447
+  },
+  "interpretation": "Selected measurements; phase, completeness, detectability and measurement errors are not established.",
+  "n_events_total": 18,
+  "n_events_with_any_p1": 17,
+  "paired_8_11_to_17_20_p1": {
+    "decreased": 0,
+    "increased": 13,
+    "median_high_to_low_ratio": 4.075409836065574,
+    "n_events": 13,
+    "sign_test_p_two_sided": 0.000244140625,
+    "tied": 0
+  },
+  "post_hoc_sensitivity_8_11": {
+    "p2_if_available_else_p1_rho": -0.5294550810014728,
+    "remove_three_largest_depths_rho": -0.39614893047412525
+  },
+  "source": {
+    "arxiv": "2610.39866v1",
+    "extracted_pdf_pages": [
+      5,
+      6
+    ],
+    "sha256": "85a67d5ba6ee2952a5052764be8e07c638a55c8c64388ee34e8f9701a36db99b",
+    "url": "https://arxiv.org/pdf/2610.39866v1"
+  }
+}

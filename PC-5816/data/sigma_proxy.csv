@@ -1,0 +1,29 @@
+name,sigma_km_s,sigma_err_km_s,source,measurement_kind,aperture_note,rotation_note
+Mrk1501,97,10,2411.02488 Table 4,sigma_ap_galaxy,galaxy effective-radius aperture,rotation included in aperture-integrated value
+PG0026+129,233,21,2411.02488 Table 4,sigma_ap_galaxy,galaxy effective-radius aperture,rotation included in aperture-integrated value
+Mrk142,85,11,2411.02488 Table 4,sigma_ap_galaxy,galaxy effective-radius aperture,rotation included in aperture-integrated value
+SBS1116+583A,77,10,2411.02488 Table 4,sigma_ap_galaxy,galaxy effective-radius aperture,rotation included in aperture-integrated value
+Arp151,120,10,2411.02488 Table 4,sigma_ap_galaxy,galaxy effective-radius aperture,rotation included in aperture-integrated value
+Mrk1310,82,7,2411.02488 Table 4,sigma_ap_galaxy,galaxy effective-radius aperture,rotation included in aperture-integrated value
+PG1211+143,101,11,2411.02488 Table 4,sigma_ap_galaxy,galaxy effective-radius aperture,rotation included in aperture-integrated value
+NGC5548,163,13,2411.02488 Table 4,sigma_ap_galaxy,galaxy effective-radius aperture,rotation included in aperture-integrated value
+PG1426+015,186,15,2411.02488 Table 4,sigma_ap_galaxy,galaxy effective-radius aperture,rotation included in aperture-integrated value
+PG1617+175,174,20,2411.02488 Table 4,sigma_ap_galaxy,galaxy effective-radius aperture,rotation included in aperture-integrated value
+Zw229-015,83,16,2411.02488 Table 4,sigma_ap_galaxy,galaxy effective-radius aperture,rotation included in aperture-integrated value
+NGC6814,107,9,2411.02488 Table 4,sigma_ap_galaxy,galaxy effective-radius aperture,rotation included in aperture-integrated value
+PG2130+099,173,14,2411.02488 Table 4,sigma_ap_galaxy,galaxy effective-radius aperture,rotation included in aperture-integrated value
+PG1226+023,214,17,2411.02488 Table 4,sigma_ap_galaxy,3C 273 in Table 3 and galaxy effective-radius aperture,rotation included in aperture-integrated value
+Mrk202,78,3,1305.2447 Table 6,sigma_literature,reference 4 heterogeneous aperture,rotation status not homogenized
+NGC4151,97,3,1305.2447 Table 6,sigma_literature,reference 2 heterogeneous aperture,rotation status not homogenized
+NGC4253,93,32,1305.2447 Table 6,sigma_literature,reference 4 heterogeneous aperture,rotation status not homogenized
+NGC4748,105,13,1305.2447 Table 6,sigma_literature,reference 4 heterogeneous aperture,rotation status not homogenized
+PG1229+204,162,32,1305.2447 Table 6,sigma_literature,reference 9 H-band,rotation status not homogenized
+PG1411+442,209,30,1305.2447 Table 6,sigma_literature,reference 7 H-band,rotation status not homogenized
+3C390.3,273,16,1305.2447 Table 6,sigma_literature,optical absorption aperture not homogenized,rotation status not reported
+SDSSJ141324.28+530527.0,191.4167175293,3.6954457760,1502.01034 Table 1,sigma_sdss,RMID 17 warning 0,integrated host spectrum
+SDSSJ141645.58+534446.8,152.0361480713,8.4546394348,1502.01034 Table 1,sigma_sdss,RMID 191 warning 0,integrated host spectrum
+SDSSJ141018.04+532937.5,130.2198028564,8.6739664078,1502.01034 Table 1,sigma_sdss,RMID 229 warning 0,integrated host spectrum
+SDSSJ142038.52+532416.5,66.4256210327,4.5585341454,1502.01034 Table 1,sigma_sdss,RMID 320 warning 1,integrated host spectrum
+SDSSJ142135.90+523138.9,136.4771423340,3.0731465816,1502.01034 Table 1,sigma_sdss,RMID 772 warning 1,integrated host spectrum
+SDSSJ140812.09+535303.3,112.3756484985,1.8670146465,1502.01034 Table 1,sigma_sdss,RMID 776 warning 1,integrated host spectrum
+SDSSJ141645.15+542540.8,164.3259429932,3.6226966381,1502.01034 Table 1,sigma_sdss,RMID 840 warning 0,integrated host spectrum

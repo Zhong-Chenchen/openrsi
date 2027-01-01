@@ -1,0 +1,35 @@
+{
+  "H0_for_MB": 67.36,
+  "calibrator_all_release_zHD": {
+    "MB_at_H0_67_36": -19.22469857287147,
+    "intercept": 24.0173945493102,
+    "n_rows": 77,
+    "sigma": 0.030105691677020034
+  },
+  "calibrator_exclude_2005df_ANU_release_zHD": {
+    "MB_at_H0_67_36": -19.224625763171275,
+    "intercept": 24.017467359010396,
+    "n_rows": 76,
+    "sigma": 0.03011793966979178
+  },
+  "calibrator_first_row_per_host_Manticore": {
+    "MB_at_H0_67_36": -19.29989724337367,
+    "intercept": 23.942195878808,
+    "n_rows": 35,
+    "sigma": 0.032214909983150714
+  },
+  "calibrator_matched_all_Manticore": {
+    "MB_at_H0_67_36": -19.306650570130927,
+    "intercept": 23.935442552050745,
+    "n_rows": 73,
+    "sigma": 0.030290364788520117
+  },
+  "flow_release_zHD": {
+    "MB_at_H0_67_36": -19.436322285603378,
+    "intercept": 23.805770836578294,
+    "n_rows": 277,
+    "sigma": 0.009056401483566196
+  },
+  "limitation": "Separate-rung fixed-parameter GLS; not the paper posterior or the joint covariance contrast.",
+  "omega_m": 0.3153
+}

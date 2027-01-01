@@ -1,0 +1,5530 @@
+{
+  "2112_118": {
+    "success": true,
+    "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+    "n": 118,
+    "nll": 8.995590717200166,
+    "theta": [
+      0.9999999999999665,
+      0.4204730491512141,
+      0.23262051404545914
+    ],
+    "om": 0.9999999999999665,
+    "w": null,
+    "gamma": 0.4204730491512141,
+    "sigma": 0.23262051404545914,
+    "beta": -12.935407423869764,
+    "q0": null
+  },
+  "2512_113_5100": {
+    "success": false,
+    "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+    "n": 113,
+    "nll": -14.244266580037845,
+    "theta": [
+      0.9999999999133202,
+      0.45137722622296095,
+      0.16495192819172455
+    ],
+    "om": 0.9999999999133202,
+    "w": null,
+    "gamma": 0.45137722622296095,
+    "sigma": 0.16495192819172455,
+    "beta": -13.956626294459724,
+    "q0": null
+  },
+  "2512_113_5100_profile": [
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -9.001838960931531,
+      "theta": [
+        0.4253871312148828,
+        0.17591340067002267
+      ],
+      "om": 0.0,
+      "w": null,
+      "gamma": 0.4253871312148828,
+      "sigma": 0.17591340067002267,
+      "beta": -13.115788770080961,
+      "q0": null,
+      "om_fixed": 0.0,
+      "delta2lnL": 10.484861901269038
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -9.176569772727998,
+      "theta": [
+        0.4335830886881944,
+        0.17578984848534163
+      ],
+      "om": 0.01,
+      "w": null,
+      "gamma": 0.4335830886881944,
+      "sigma": 0.17578984848534163,
+      "beta": -13.393700680244363,
+      "q0": null,
+      "om_fixed": 0.01,
+      "delta2lnL": 10.135400277676105
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -9.299518464550776,
+      "theta": [
+        0.4306893039829298,
+        0.1755298473672601
+      ],
+      "om": 0.02,
+      "w": null,
+      "gamma": 0.4306893039829298,
+      "sigma": 0.1755298473672601,
+      "beta": -13.294817370591284,
+      "q0": null,
+      "om_fixed": 0.02,
+      "delta2lnL": 9.88950289403055
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -9.426026970113416,
+      "theta": [
+        0.42847756372735,
+        0.17512196943129119
+      ],
+      "om": 0.03,
+      "w": null,
+      "gamma": 0.42847756372735,
+      "sigma": 0.17512196943129119,
+      "beta": -13.219101337231765,
+      "q0": null,
+      "om_fixed": 0.03,
+      "delta2lnL": 9.63648588290527
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -9.538107789423789,
+      "theta": [
+        0.4272098373757762,
+        0.1747768940935208
+      ],
+      "om": 0.04,
+      "w": null,
+      "gamma": 0.4272098373757762,
+      "sigma": 0.1747768940935208,
+      "beta": -13.175473630155361,
+      "q0": null,
+      "om_fixed": 0.04,
+      "delta2lnL": 9.412324244284523
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -9.644724312310732,
+      "theta": [
+        0.4276414556370923,
+        0.1745433707094628
+      ],
+      "om": 0.05,
+      "w": null,
+      "gamma": 0.4276414556370923,
+      "sigma": 0.1745433707094628,
+      "beta": -13.189594834464806,
+      "q0": null,
+      "om_fixed": 0.05,
+      "delta2lnL": 9.199091198510637
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -9.74853060412147,
+      "theta": [
+        0.4280657192321363,
+        0.174316104621974
+      ],
+      "om": 0.06,
+      "w": null,
+      "gamma": 0.4280657192321363,
+      "sigma": 0.174316104621974,
+      "beta": -13.203471086770367,
+      "q0": null,
+      "om_fixed": 0.06,
+      "delta2lnL": 8.99147861488916
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -9.849674248052184,
+      "theta": [
+        0.4284829698055418,
+        0.17409476036751492
+      ],
+      "om": 0.07,
+      "w": null,
+      "gamma": 0.4284829698055418,
+      "sigma": 0.17409476036751492,
+      "beta": -13.217113812533475,
+      "q0": null,
+      "om_fixed": 0.07,
+      "delta2lnL": 8.789191327027734
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -9.948290221509001,
+      "theta": [
+        0.4288935536290213,
+        0.17387904378325378
+      ],
+      "om": 0.08,
+      "w": null,
+      "gamma": 0.4288935536290213,
+      "sigma": 0.17387904378325378,
+      "beta": -13.230534608995402,
+      "q0": null,
+      "om_fixed": 0.08,
+      "delta2lnL": 8.591959380114098
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -10.044502392616282,
+      "theta": [
+        0.4292977692247089,
+        0.17366866553555954
+      ],
+      "om": 0.09,
+      "w": null,
+      "gamma": 0.4292977692247089,
+      "sigma": 0.17366866553555954,
+      "beta": -13.243743460525282,
+      "q0": null,
+      "om_fixed": 0.09,
+      "delta2lnL": 8.399535037899536
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -10.138424791351436,
+      "theta": [
+        0.42969589051941043,
+        0.1734633642471921
+      ],
+      "om": 0.1,
+      "w": null,
+      "gamma": 0.42969589051941043,
+      "sigma": 0.1734633642471921,
+      "beta": -13.256749527138869,
+      "q0": null,
+      "om_fixed": 0.1,
+      "delta2lnL": 8.211690240429228
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -10.230162696003338,
+      "theta": [
+        0.43008818572564955,
+        0.1732629193512419
+      ],
+      "om": 0.11,
+      "w": null,
+      "gamma": 0.43008818572564955,
+      "sigma": 0.1732629193512419,
+      "beta": -13.269561786619477,
+      "q0": null,
+      "om_fixed": 0.11,
+      "delta2lnL": 8.028214431125424
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -10.31981356716172,
+      "theta": [
+        0.43047487499358067,
+        0.17306709239154636
+      ],
+      "om": 0.12,
+      "w": null,
+      "gamma": 0.43047487499358067,
+      "sigma": 0.17306709239154636,
+      "beta": -13.282187588362081,
+      "q0": null,
+      "om_fixed": 0.12,
+      "delta2lnL": 7.84891268880866
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -10.407467854950303,
+      "theta": [
+        0.4308561878424102,
+        0.17287570056042728
+      ],
+      "om": 0.13,
+      "w": null,
+      "gamma": 0.4308561878424102,
+      "sigma": 0.17287570056042728,
+      "beta": -13.294634612440438,
+      "q0": null,
+      "om_fixed": 0.13,
+      "delta2lnL": 7.6736041132314945
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -10.362533763847924,
+      "theta": [
+        0.43121724458114763,
+        0.17297479671145083
+      ],
+      "om": 0.14,
+      "w": null,
+      "gamma": 0.43121724458114763,
+      "sigma": 0.17297479671145083,
+      "beta": -13.306432386232116,
+      "q0": null,
+      "om_fixed": 0.14,
+      "delta2lnL": 7.763472295436252
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -10.44625619682324,
+      "theta": [
+        0.43158834503864496,
+        0.17279203848083038
+      ],
+      "om": 0.15,
+      "w": null,
+      "gamma": 0.43158834503864496,
+      "sigma": 0.17279203848083038,
+      "beta": -13.318539945787984,
+      "q0": null,
+      "om_fixed": 0.15,
+      "delta2lnL": 7.59602742948562
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -10.52822671400019,
+      "theta": [
+        0.43195466633245383,
+        0.17261314059092525
+      ],
+      "om": 0.16,
+      "w": null,
+      "gamma": 0.43195466633245383,
+      "sigma": 0.17261314059092525,
+      "beta": -13.330488692490222,
+      "q0": null,
+      "om_fixed": 0.16,
+      "delta2lnL": 7.432086395131719
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -10.608513637471162,
+      "theta": [
+        0.4323163515879587,
+        0.17243795694733866
+      ],
+      "om": 0.17,
+      "w": null,
+      "gamma": 0.4323163515879587,
+      "sigma": 0.17243795694733866,
+      "beta": -13.34228339491374,
+      "q0": null,
+      "om_fixed": 0.17,
+      "delta2lnL": 7.271512548189776
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -10.687181029622364,
+      "theta": [
+        0.43267359122727145,
+        0.17226634519169837
+      ],
+      "om": 0.18,
+      "w": null,
+      "gamma": 0.43267359122727145,
+      "sigma": 0.17226634519169837,
+      "beta": -13.353930431855384,
+      "q0": null,
+      "om_fixed": 0.18,
+      "delta2lnL": 7.114177763887373
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -10.76428906195789,
+      "theta": [
+        0.4330265242095994,
+        0.17209816867502487
+      ],
+      "om": 0.19,
+      "w": null,
+      "gamma": 0.4330265242095994,
+      "sigma": 0.17209816867502487,
+      "beta": -13.365434438541476,
+      "q0": null,
+      "om_fixed": 0.19,
+      "delta2lnL": 6.959961699216322
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -10.839894343200754,
+      "theta": [
+        0.4333752813807165,
+        0.17193330535732226
+      ],
+      "om": 0.2,
+      "w": null,
+      "gamma": 0.4333752813807165,
+      "sigma": 0.17193330535732226,
+      "beta": -13.376799779610655,
+      "q0": null,
+      "om_fixed": 0.2,
+      "delta2lnL": 6.808751136730592
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -10.914050212104204,
+      "theta": [
+        0.4337200012305786,
+        0.17177162866046947
+      ],
+      "om": 0.21,
+      "w": null,
+      "gamma": 0.4337200012305786,
+      "sigma": 0.17177162866046947,
+      "beta": -13.38803108159178,
+      "q0": null,
+      "om_fixed": 0.21,
+      "delta2lnL": 6.6604393989236925
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -10.986806999558716,
+      "theta": [
+        0.4340608105441959,
+        0.17161302809383253
+      ],
+      "om": 0.22,
+      "w": null,
+      "gamma": 0.4340608105441959,
+      "sigma": 0.17161302809383253,
+      "beta": -13.399132578187963,
+      "q0": null,
+      "om_fixed": 0.22,
+      "delta2lnL": 6.514925824014668
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -11.058212263892614,
+      "theta": [
+        0.4343978202233034,
+        0.17145739953586484
+      ],
+      "om": 0.23,
+      "w": null,
+      "gamma": 0.4343978202233034,
+      "sigma": 0.17145739953586484,
+      "beta": -13.410107967069978,
+      "q0": null,
+      "om_fixed": 0.23,
+      "delta2lnL": 6.372115295346873
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -11.128311002679588,
+      "theta": [
+        0.4347311366843911,
+        0.1713046420324671
+      ],
+      "om": 0.24,
+      "w": null,
+      "gamma": 0.4347311366843911,
+      "sigma": 0.1713046420324671,
+      "beta": -13.420960796344886,
+      "q0": null,
+      "om_fixed": 0.24,
+      "delta2lnL": 6.231917817772924
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -11.197145843894479,
+      "theta": [
+        0.43506087768395985,
+        0.17115466043667657
+      ],
+      "om": 0.25,
+      "w": null,
+      "gamma": 0.43506087768395985,
+      "sigma": 0.17115466043667657,
+      "beta": -13.431695001997177,
+      "q0": null,
+      "om_fixed": 0.25,
+      "delta2lnL": 6.094248135343143
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -11.26475721885276,
+      "theta": [
+        0.4353871383507709,
+        0.17100736770177746
+      ],
+      "om": 0.26,
+      "w": null,
+      "gamma": 0.4353871383507709,
+      "sigma": 0.17100736770177746,
+      "beta": -13.442313754769334,
+      "q0": null,
+      "om_fixed": 0.26,
+      "delta2lnL": 5.959025385426582
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -11.331183519038138,
+      "theta": [
+        0.43571000724704756,
+        0.17086266998123528
+      ],
+      "om": 0.27,
+      "w": null,
+      "gamma": 0.43571000724704756,
+      "sigma": 0.17086266998123528,
+      "beta": -13.45282000355288,
+      "q0": null,
+      "om_fixed": 0.27,
+      "delta2lnL": 5.8261727850558245
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -11.396461238634947,
+      "theta": [
+        0.4360295829572422,
+        0.17072049109021983
+      ],
+      "om": 0.28,
+      "w": null,
+      "gamma": 0.4360295829572422,
+      "sigma": 0.17072049109021983,
+      "beta": -13.463217041422993,
+      "q0": null,
+      "om_fixed": 0.28,
+      "delta2lnL": 5.695617345862207
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -11.460625104343878,
+      "theta": [
+        0.4363459485396376,
+        0.17058075976346163
+      ],
+      "om": 0.29,
+      "w": null,
+      "gamma": 0.4363459485396376,
+      "sigma": 0.17058075976346163,
+      "beta": -13.473507636627351,
+      "q0": null,
+      "om_fixed": 0.29,
+      "delta2lnL": 5.567289614444345
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -11.523708193859553,
+      "theta": [
+        0.4366591893744161,
+        0.1704433921133853
+      ],
+      "om": 0.3,
+      "w": null,
+      "gamma": 0.4366591893744161,
+      "sigma": 0.1704433921133853,
+      "beta": -13.483694636265357,
+      "q0": null,
+      "om_fixed": 0.3,
+      "delta2lnL": 5.441123435412994
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -11.58574204420321,
+      "theta": [
+        0.43696939509894933,
+        0.17030832131051113
+      ],
+      "om": 0.31,
+      "w": null,
+      "gamma": 0.43696939509894933,
+      "sigma": 0.17030832131051113,
+      "beta": -13.493781035494758,
+      "q0": null,
+      "om_fixed": 0.31,
+      "delta2lnL": 5.317055734725681
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -11.646756750972628,
+      "theta": [
+        0.43727661188394906,
+        0.1701754787085304
+      ],
+      "om": 0.32,
+      "w": null,
+      "gamma": 0.43727661188394906,
+      "sigma": 0.1701754787085304,
+      "beta": -13.50376835516717,
+      "q0": null,
+      "om_fixed": 0.32,
+      "delta2lnL": 5.195026321186845
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -11.706781059424936,
+      "theta": [
+        0.43758094340895737,
+        0.17004480853832118
+      ],
+      "om": 0.33,
+      "w": null,
+      "gamma": 0.43758094340895737,
+      "sigma": 0.17004480853832118,
+      "beta": -13.513660071156748,
+      "q0": null,
+      "om_fixed": 0.33,
+      "delta2lnL": 5.0749777042822295
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -11.765842448211744,
+      "theta": [
+        0.4378824358934238,
+        0.1699162456592538
+      ],
+      "om": 0.34,
+      "w": null,
+      "gamma": 0.4378824358934238,
+      "sigma": 0.1699162456592538,
+      "beta": -13.523457708992717,
+      "q0": null,
+      "om_fixed": 0.34,
+      "delta2lnL": 4.956854926708612
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -11.823967206484436,
+      "theta": [
+        0.43818116912629407,
+        0.16978972309844056
+      ],
+      "om": 0.35000000000000003,
+      "w": null,
+      "gamma": 0.43818116912629407,
+      "sigma": 0.16978972309844056,
+      "beta": -13.533163934630222,
+      "q0": null,
+      "om_fixed": 0.35000000000000003,
+      "delta2lnL": 4.840605410163228
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -11.881180505006249,
+      "theta": [
+        0.4384771952210752,
+        0.1696651994662745
+      ],
+      "om": 0.36,
+      "w": null,
+      "gamma": 0.4384771952210752,
+      "sigma": 0.1696651994662745,
+      "beta": -13.542780478898518,
+      "q0": null,
+      "om_fixed": 0.36,
+      "delta2lnL": 4.726178813119603
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -11.937506461835765,
+      "theta": [
+        0.43877058801578306,
+        0.16954261077409893
+      ],
+      "om": 0.37,
+      "w": null,
+      "gamma": 0.43877058801578306,
+      "sigma": 0.16954261077409893,
+      "beta": -13.552309808279274,
+      "q0": null,
+      "om_fixed": 0.37,
+      "delta2lnL": 4.61352689946057
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -11.992153925512428,
+      "theta": [
+        0.4380992894313937,
+        0.16931702242494273
+      ],
+      "om": 0.38,
+      "w": null,
+      "gamma": 0.4380992894313937,
+      "sigma": 0.16931702242494273,
+      "beta": -13.529087989412568,
+      "q0": null,
+      "om_fixed": 0.38,
+      "delta2lnL": 4.504231972107245
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -12.0397850525153,
+      "theta": [
+        0.4363719144753462,
+        0.16898787593391126
+      ],
+      "om": 0.39,
+      "w": null,
+      "gamma": 0.4363719144753462,
+      "sigma": 0.16898787593391126,
+      "beta": -13.470016338431181,
+      "q0": null,
+      "om_fixed": 0.39,
+      "delta2lnL": 4.408969718101499
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.022515830251393,
+      "theta": [
+        0.43962719122674443,
+        0.16936518314688667
+      ],
+      "om": 0.4,
+      "w": null,
+      "gamma": 0.43962719122674443,
+      "sigma": 0.16936518314688667,
+      "beta": -13.580132181927949,
+      "q0": null,
+      "om_fixed": 0.4,
+      "delta2lnL": 4.443508162629314
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -12.075445666002999,
+      "theta": [
+        0.4399113820058818,
+        0.16924999322745335
+      ],
+      "om": 0.41000000000000003,
+      "w": null,
+      "gamma": 0.4399113820058818,
+      "sigma": 0.16924999322745335,
+      "beta": -13.589357496875717,
+      "q0": null,
+      "om_fixed": 0.41000000000000003,
+      "delta2lnL": 4.337648491126103
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -12.127598714601696,
+      "theta": [
+        0.4401932026793363,
+        0.16913649112896773
+      ],
+      "om": 0.42,
+      "w": null,
+      "gamma": 0.4401932026793363,
+      "sigma": 0.16913649112896773,
+      "beta": -13.598504353358681,
+      "q0": null,
+      "om_fixed": 0.42,
+      "delta2lnL": 4.233342393928709
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.178993829221584,
+      "theta": [
+        0.4404726976585195,
+        0.1690246333543612
+      ],
+      "om": 0.43,
+      "w": null,
+      "gamma": 0.4404726976585195,
+      "sigma": 0.1690246333543612,
+      "beta": -13.607574227011625,
+      "q0": null,
+      "om_fixed": 0.43,
+      "delta2lnL": 4.1305521646889325
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.22964915666488,
+      "theta": [
+        0.44074993171930976,
+        0.16891438147584922
+      ],
+      "om": 0.44,
+      "w": null,
+      "gamma": 0.44074993171930976,
+      "sigma": 0.16891438147584922,
+      "beta": -13.616569285888932,
+      "q0": null,
+      "om_fixed": 0.44,
+      "delta2lnL": 4.02924150980234
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.279582173785464,
+      "theta": [
+        0.44102494140150317,
+        0.16880569419954441
+      ],
+      "om": 0.45,
+      "w": null,
+      "gamma": 0.44102494140150317,
+      "sigma": 0.16880569419954441,
+      "beta": -13.625490740216499,
+      "q0": null,
+      "om_fixed": 0.45,
+      "delta2lnL": 3.929375475561173
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.328809721519303,
+      "theta": [
+        0.4412977689636623,
+        0.16869853619382025
+      ],
+      "om": 0.46,
+      "w": null,
+      "gamma": 0.4412977689636623,
+      "sigma": 0.16869853619382025,
+      "beta": -13.634339995706942,
+      "q0": null,
+      "om_fixed": 0.46,
+      "delta2lnL": 3.8309203800934952
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.377348036706405,
+      "theta": [
+        0.44156845559748825,
+        0.16859287521333416
+      ],
+      "om": 0.47000000000000003,
+      "w": null,
+      "gamma": 0.44156845559748825,
+      "sigma": 0.16859287521333416,
+      "beta": -13.643118422905129,
+      "q0": null,
+      "om_fixed": 0.47000000000000003,
+      "delta2lnL": 3.7338437497192913
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -12.425212781884179,
+      "theta": [
+        0.44183705094821146,
+        0.16848867565347536
+      ],
+      "om": 0.48,
+      "w": null,
+      "gamma": 0.44183705094821146,
+      "sigma": 0.16848867565347536,
+      "beta": -13.651827679402581,
+      "q0": null,
+      "om_fixed": 0.48,
+      "delta2lnL": 3.6381142593637428
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.472419073204831,
+      "theta": [
+        0.44210357870009614,
+        0.16838589588796435
+      ],
+      "om": 0.49,
+      "w": null,
+      "gamma": 0.44210357870009614,
+      "sigma": 0.16838589588796435,
+      "beta": -13.660468541778394,
+      "q0": null,
+      "om_fixed": 0.49,
+      "delta2lnL": 3.5437016767224385
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.518981506622508,
+      "theta": [
+        0.44236808330258864,
+        0.16828451624790827
+      ],
+      "om": 0.5,
+      "w": null,
+      "gamma": 0.44236808330258864,
+      "sigma": 0.16828451624790827,
+      "beta": -13.669042494452714,
+      "q0": null,
+      "om_fixed": 0.5,
+      "delta2lnL": 3.4505768098870853
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.564914182479383,
+      "theta": [
+        0.44263060149293343,
+        0.1681844896350202
+      ],
+      "om": 0.51,
+      "w": null,
+      "gamma": 0.44263060149293343,
+      "sigma": 0.1681844896350202,
+      "beta": -13.677550757363031,
+      "q0": null,
+      "om_fixed": 0.51,
+      "delta2lnL": 3.3587114581733353
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.610230728610588,
+      "theta": [
+        0.4428911803902702,
+        0.16808580511943633
+      ],
+      "om": 0.52,
+      "w": null,
+      "gamma": 0.4428911803902702,
+      "sigma": 0.16808580511943633,
+      "beta": -13.685994907618719,
+      "q0": null,
+      "om_fixed": 0.52,
+      "delta2lnL": 3.268078365910924
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.654944322075142,
+      "theta": [
+        0.44314984040367994,
+        0.16798842043504345
+      ],
+      "om": 0.53,
+      "w": null,
+      "gamma": 0.44314984040367994,
+      "sigma": 0.16798842043504345,
+      "beta": -13.69437561279513,
+      "q0": null,
+      "om_fixed": 0.53,
+      "delta2lnL": 3.1786511789818164
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.699067709612553,
+      "theta": [
+        0.4434066126479631,
+        0.16789231381924838
+      ],
+      "om": 0.54,
+      "w": null,
+      "gamma": 0.4434066126479631,
+      "sigma": 0.16789231381924838,
+      "beta": -13.7026939066993,
+      "q0": null,
+      "om_fixed": 0.54,
+      "delta2lnL": 3.0904044039069944
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.742613226916717,
+      "theta": [
+        0.44366153509763917,
+        0.16779745349242717
+      ],
+      "om": 0.55,
+      "w": null,
+      "gamma": 0.44366153509763917,
+      "sigma": 0.16779745349242717,
+      "beta": -13.710951055102102,
+      "q0": null,
+      "om_fixed": 0.55,
+      "delta2lnL": 3.0033133692986667
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.78559281680821,
+      "theta": [
+        0.4439146484054633,
+        0.1677038176711259
+      ],
+      "om": 0.56,
+      "w": null,
+      "gamma": 0.4439146484054633,
+      "sigma": 0.1677038176711259,
+      "beta": -13.719148416282048,
+      "q0": null,
+      "om_fixed": 0.56,
+      "delta2lnL": 2.917354189515681
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.82801804638315,
+      "theta": [
+        0.44416596553750715,
+        0.16761138121525476
+      ],
+      "om": 0.5700000000000001,
+      "w": null,
+      "gamma": 0.44416596553750715,
+      "sigma": 0.16761138121525476,
+      "beta": -13.727286409290157,
+      "q0": null,
+      "om_fixed": 0.5700000000000001,
+      "delta2lnL": 2.8325037303658007
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.869900123208994,
+      "theta": [
+        0.4444155278706503,
+        0.167520110912277
+      ],
+      "om": 0.58,
+      "w": null,
+      "gamma": 0.4444155278706503,
+      "sigma": 0.167520110912277,
+      "beta": -13.735366416423568,
+      "q0": null,
+      "om_fixed": 0.58,
+      "delta2lnL": 2.7487395767141116
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -12.911249910628186,
+      "theta": [
+        0.44466336611459023,
+        0.1674299973628663
+      ],
+      "om": 0.59,
+      "w": null,
+      "gamma": 0.44466336611459023,
+      "sigma": 0.1674299973628663,
+      "beta": -13.743389461402822,
+      "q0": null,
+      "om_fixed": 0.59,
+      "delta2lnL": 2.6660400018757286
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -12.952077942234158,
+      "theta": [
+        0.44490949978026506,
+        0.16734100245161132
+      ],
+      "om": 0.6,
+      "w": null,
+      "gamma": 0.44490949978026506,
+      "sigma": 0.16734100245161132,
+      "beta": -13.751356184949444,
+      "q0": null,
+      "om_fixed": 0.6,
+      "delta2lnL": 2.584383938663784
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -12.992394435570883,
+      "theta": [
+        0.44515395874238245,
+        0.1672531165926528
+      ],
+      "om": 0.61,
+      "w": null,
+      "gamma": 0.44515395874238245,
+      "sigma": 0.1672531165926528,
+      "beta": -13.759267583206032,
+      "q0": null,
+      "om_fixed": 0.61,
+      "delta2lnL": 2.503750951990334
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.03220930510726,
+      "theta": [
+        0.44539677742576467,
+        0.16716630931874896
+      ],
+      "om": 0.62,
+      "w": null,
+      "gamma": 0.44539677742576467,
+      "sigma": 0.16716630931874896,
+      "beta": -13.767124804451196,
+      "q0": null,
+      "om_fixed": 0.62,
+      "delta2lnL": 2.42412121291758
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -13.071532174532031,
+      "theta": [
+        0.4456379719760979,
+        0.1670805583301944
+      ],
+      "om": 0.63,
+      "w": null,
+      "gamma": 0.4456379719760979,
+      "sigma": 0.1670805583301944,
+      "beta": -13.774928378280999,
+      "q0": null,
+      "om_fixed": 0.63,
+      "delta2lnL": 2.3454754740680386
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.110372388415582,
+      "theta": [
+        0.4458775718298036,
+        0.16699585057805538
+      ],
+      "om": 0.64,
+      "w": null,
+      "gamma": 0.4458775718298036,
+      "sigma": 0.16699585057805538,
+      "beta": -13.7826792865754,
+      "q0": null,
+      "om_fixed": 0.64,
+      "delta2lnL": 2.267795046300936
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.148739023274006,
+      "theta": [
+        0.4461156002136204,
+        0.16691216386848998
+      ],
+      "om": 0.65,
+      "w": null,
+      "gamma": 0.4461156002136204,
+      "sigma": 0.16691216386848998,
+      "beta": -13.790378299792424,
+      "q0": null,
+      "om_fixed": 0.65,
+      "delta2lnL": 2.191061776584089
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.186640898076547,
+      "theta": [
+        0.4463520780549343,
+        0.1668294812562799
+      ],
+      "om": 0.66,
+      "w": null,
+      "gamma": 0.4463520780549343,
+      "sigma": 0.1668294812562799,
+      "beta": -13.798026111360032,
+      "q0": null,
+      "om_fixed": 0.66,
+      "delta2lnL": 2.1152580269790064
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -13.22408658422641,
+      "theta": [
+        0.4465870271800072,
+        0.16674777644709138
+      ],
+      "om": 0.67,
+      "w": null,
+      "gamma": 0.4465870271800072,
+      "sigma": 0.16674777644709138,
+      "beta": -13.805623444359599,
+      "q0": null,
+      "om_fixed": 0.67,
+      "delta2lnL": 2.040366654679282
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.261084415051405,
+      "theta": [
+        0.44682048288974147,
+        0.16666703640932373
+      ],
+      "om": 0.68,
+      "w": null,
+      "gamma": 0.44682048288974147,
+      "sigma": 0.16666703640932373,
+      "beta": -13.813171480774527,
+      "q0": null,
+      "om_fixed": 0.68,
+      "delta2lnL": 1.9663709930292903
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.297642494829097,
+      "theta": [
+        0.44705244786880577,
+        0.16658724434609978
+      ],
+      "om": 0.6900000000000001,
+      "w": null,
+      "gamma": 0.44705244786880577,
+      "sigma": 0.16658724434609978,
+      "beta": -13.82067029622558,
+      "q0": null,
+      "om_fixed": 0.6900000000000001,
+      "delta2lnL": 1.8932548334739074
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.333768707378935,
+      "theta": [
+        0.4472829611430993,
+        0.1665083760477521
+      ],
+      "om": 0.7000000000000001,
+      "w": null,
+      "gamma": 0.4472829611430993,
+      "sigma": 0.1665083760477521,
+      "beta": -13.82812119820615,
+      "q0": null,
+      "om_fixed": 0.7000000000000001,
+      "delta2lnL": 1.8210024083742304
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -13.369470724242609,
+      "theta": [
+        0.44751204331080474,
+        0.16643042922334306
+      ],
+      "om": 0.71,
+      "w": null,
+      "gamma": 0.44751204331080474,
+      "sigma": 0.16643042922334306,
+      "beta": -13.835524872166163,
+      "q0": null,
+      "om_fixed": 0.71,
+      "delta2lnL": 1.749598374646883
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.404756012477511,
+      "theta": [
+        0.4477396906946243,
+        0.1663533675625981
+      ],
+      "om": 0.72,
+      "w": null,
+      "gamma": 0.4477396906946243,
+      "sigma": 0.1663533675625981,
+      "beta": -13.842881176435796,
+      "q0": null,
+      "om_fixed": 0.72,
+      "delta2lnL": 1.6790277981770778
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.439631842088378,
+      "theta": [
+        0.44796595429986885,
+        0.16627719188476434
+      ],
+      "om": 0.73,
+      "w": null,
+      "gamma": 0.44796595429986885,
+      "sigma": 0.16627719188476434,
+      "beta": -13.850191828535971,
+      "q0": null,
+      "om_fixed": 0.73,
+      "delta2lnL": 1.6092761389553445
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -13.474105293112721,
+      "theta": [
+        0.4481908284420217,
+        0.16620187652673746
+      ],
+      "om": 0.74,
+      "w": null,
+      "gamma": 0.4481908284420217,
+      "sigma": 0.16620187652673746,
+      "beta": -13.857456620536587,
+      "q0": null,
+      "om_fixed": 0.74,
+      "delta2lnL": 1.5403292369066577
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -13.508183262384424,
+      "theta": [
+        0.4484143507742752,
+        0.16612741862311323
+      ],
+      "om": 0.75,
+      "w": null,
+      "gamma": 0.4484143507742752,
+      "sigma": 0.16612741862311323,
+      "beta": -13.86467681715593,
+      "q0": null,
+      "om_fixed": 0.75,
+      "delta2lnL": 1.472173298363252
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.54187246998923,
+      "theta": [
+        0.4486365373239508,
+        0.1660537886100793
+      ],
+      "om": 0.76,
+      "w": null,
+      "gamma": 0.4486365373239508,
+      "sigma": 0.1660537886100793,
+      "beta": -13.87185294671749,
+      "q0": null,
+      "om_fixed": 0.76,
+      "delta2lnL": 1.4047948831536416
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -13.5751794654319,
+      "theta": [
+        0.44885739737697034,
+        0.165980982567197
+      ],
+      "om": 0.77,
+      "w": null,
+      "gamma": 0.44885739737697034,
+      "sigma": 0.165980982567197,
+      "beta": -13.878985312310952,
+      "q0": null,
+      "om_fixed": 0.77,
+      "delta2lnL": 1.3381808922683014
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -13.608110633529407,
+      "theta": [
+        0.4490769430976439,
+        0.16590898319812358
+      ],
+      "om": 0.78,
+      "w": null,
+      "gamma": 0.4490769430976439,
+      "sigma": 0.16590898319812358,
+      "beta": -13.886074313229557,
+      "q0": null,
+      "om_fixed": 0.78,
+      "delta2lnL": 1.2723185560732873
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.640672200045492,
+      "theta": [
+        0.44929521286932583,
+        0.16583777169061248
+      ],
+      "om": 0.79,
+      "w": null,
+      "gamma": 0.44929521286932583,
+      "sigma": 0.16583777169061248,
+      "beta": -13.893121237802097,
+      "q0": null,
+      "om_fixed": 0.79,
+      "delta2lnL": 1.2071954230411173
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.672870237079378,
+      "theta": [
+        0.4495122118754659,
+        0.16576734422715367
+      ],
+      "om": 0.8,
+      "w": null,
+      "gamma": 0.4495122118754659,
+      "sigma": 0.16576734422715367,
+      "beta": -13.900126250651864,
+      "q0": null,
+      "om_fixed": 0.8,
+      "delta2lnL": 1.1427993489733446
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -13.704710668223646,
+      "theta": [
+        0.4497279564374167,
+        0.16569768200179635
+      ],
+      "om": 0.81,
+      "w": null,
+      "gamma": 0.4497279564374167,
+      "sigma": 0.16569768200179635,
+      "beta": -13.90708989243384,
+      "q0": null,
+      "om_fixed": 0.81,
+      "delta2lnL": 1.0791184866848091
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.736199273500457,
+      "theta": [
+        0.4499424485886767,
+        0.16562877821345567
+      ],
+      "om": 0.8200000000000001,
+      "w": null,
+      "gamma": 0.4499424485886767,
+      "sigma": 0.16562877821345567,
+      "beta": -13.914012221033305,
+      "q0": null,
+      "om_fixed": 0.8200000000000001,
+      "delta2lnL": 1.0161412761311865
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.767341694090971,
+      "theta": [
+        0.45015573007367365,
+        0.16556061126309046
+      ],
+      "om": 0.8300000000000001,
+      "w": null,
+      "gamma": 0.45015573007367365,
+      "sigma": 0.16556061126309046,
+      "beta": -13.920894639103869,
+      "q0": null,
+      "om_fixed": 0.8300000000000001,
+      "delta2lnL": 0.9538564349501577
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -13.798143436865347,
+      "theta": [
+        0.45036781444990603,
+        0.16549317952214193
+      ],
+      "om": 0.84,
+      "w": null,
+      "gamma": 0.45036781444990603,
+      "sigma": 0.16549317952214193,
+      "beta": -13.927737596214772,
+      "q0": null,
+      "om_fixed": 0.84,
+      "delta2lnL": 0.8922529494014064
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.828609878724862,
+      "theta": [
+        0.45057869342148527,
+        0.16542645907032277
+      ],
+      "om": 0.85,
+      "w": null,
+      "gamma": 0.45057869342148527,
+      "sigma": 0.16542645907032277,
+      "beta": -13.934540798514341,
+      "q0": null,
+      "om_fixed": 0.85,
+      "delta2lnL": 0.8313200656823767
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -13.85874627076787,
+      "theta": [
+        0.4507883946883714,
+        0.16536045513670555
+      ],
+      "om": 0.86,
+      "w": null,
+      "gamma": 0.4507883946883714,
+      "sigma": 0.16536045513670555,
+      "beta": -13.941305176256742,
+      "q0": null,
+      "om_fixed": 0.86,
+      "delta2lnL": 0.7710472815963598
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.888557742282984,
+      "theta": [
+        0.45099694023720804,
+        0.16529514090577807
+      ],
+      "om": 0.87,
+      "w": null,
+      "gamma": 0.45099694023720804,
+      "sigma": 0.16529514090577807,
+      "beta": -13.948031462230023,
+      "q0": null,
+      "om_fixed": 0.87,
+      "delta2lnL": 0.7114243385661325
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -13.918049304583544,
+      "theta": [
+        0.45120433963027334,
+        0.1652305045914108
+      ],
+      "om": 0.88,
+      "w": null,
+      "gamma": 0.45120433963027334,
+      "sigma": 0.1652305045914108,
+      "beta": -13.954719970003215,
+      "q0": null,
+      "om_fixed": 0.88,
+      "delta2lnL": 0.6524412139650124
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -13.947225854687943,
+      "theta": [
+        0.45141059784404214,
+        0.16516655765652472
+      ],
+      "om": 0.89,
+      "w": null,
+      "gamma": 0.45141059784404214,
+      "sigma": 0.16516655765652472,
+      "beta": -13.961370860688953,
+      "q0": null,
+      "om_fixed": 0.89,
+      "delta2lnL": 0.5940881137562144
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -13.976092178853898,
+      "theta": [
+        0.451615735307344,
+        0.16510327056482707
+      ],
+      "om": 0.9,
+      "w": null,
+      "gamma": 0.451615735307344,
+      "sigma": 0.16510327056482707,
+      "beta": -13.967984814396207,
+      "q0": null,
+      "om_fixed": 0.9,
+      "delta2lnL": 0.5363554654243039
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -14.004652955974606,
+      "theta": [
+        0.451819775435373,
+        0.16504063207803107
+      ],
+      "om": 0.91,
+      "w": null,
+      "gamma": 0.451819775435373,
+      "sigma": 0.16504063207803107,
+      "beta": -13.974562614823812,
+      "q0": null,
+      "om_fixed": 0.91,
+      "delta2lnL": 0.47923391118288805
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -14.032912760842171,
+      "theta": [
+        0.452022708121967,
+        0.16497863795400433
+      ],
+      "om": 0.92,
+      "w": null,
+      "gamma": 0.452022708121967,
+      "sigma": 0.16497863795400433,
+      "beta": -13.981103910348065,
+      "q0": null,
+      "om_fixed": 0.92,
+      "delta2lnL": 0.42271430144775834
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -14.060876067285516,
+      "theta": [
+        0.45222457064022076,
+        0.16491728085269272
+      ],
+      "om": 0.93,
+      "w": null,
+      "gamma": 0.45222457064022076,
+      "sigma": 0.16491728085269272,
+      "beta": -13.9876099551755,
+      "q0": null,
+      "om_fixed": 0.93,
+      "delta2lnL": 0.36678768856106814
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -14.088547251187434,
+      "theta": [
+        0.4524253560159565,
+        0.16485654624205343
+      ],
+      "om": 0.9400000000000001,
+      "w": null,
+      "gamma": 0.4524253560159565,
+      "sigma": 0.16485654624205343,
+      "beta": -13.994080502894374,
+      "q0": null,
+      "om_fixed": 0.9400000000000001,
+      "delta2lnL": 0.3114453207572332
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -14.115930593388374,
+      "theta": [
+        0.45262508662489465,
+        0.16479643098934513
+      ],
+      "om": 0.9500000000000001,
+      "w": null,
+      "gamma": 0.45262508662489465,
+      "sigma": 0.16479643098934513,
+      "beta": -14.000516303494113,
+      "q0": null,
+      "om_fixed": 0.9500000000000001,
+      "delta2lnL": 0.25667863635535326
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 113,
+      "nll": -14.143030282480197,
+      "theta": [
+        0.45282377801934004,
+        0.16473691512476
+      ],
+      "om": 0.96,
+      "w": null,
+      "gamma": 0.45282377801934004,
+      "sigma": 0.16473691512476,
+      "beta": -14.006917873737095,
+      "q0": null,
+      "om_fixed": 0.96,
+      "delta2lnL": 0.20247925817170653
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -14.16967640995944,
+      "theta": [
+        0.45257488450690453,
+        0.16475614471053296
+      ],
+      "om": 0.97,
+      "w": null,
+      "gamma": 0.45257488450690453,
+      "sigma": 0.16475614471053296,
+      "beta": -13.998159497461398,
+      "q0": null,
+      "om_fixed": 0.97,
+      "delta2lnL": 0.1491870032132212
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -14.195429943729046,
+      "theta": [
+        0.4521674644485248,
+        0.16480829265605842
+      ],
+      "om": 0.98,
+      "w": null,
+      "gamma": 0.4521674644485248,
+      "sigma": 0.16480829265605842,
+      "beta": -13.984033744949656,
+      "q0": null,
+      "om_fixed": 0.98,
+      "delta2lnL": 0.09767993567400879
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -14.22028782000772,
+      "theta": [
+        0.45176399823043867,
+        0.16486129231139068
+      ],
+      "om": 0.99,
+      "w": null,
+      "gamma": 0.45176399823043867,
+      "sigma": 0.16486129231139068,
+      "beta": -13.97004392491595,
+      "q0": null,
+      "om_fixed": 0.99,
+      "delta2lnL": 0.04796418311666173
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "nll": -14.24426991156605,
+      "theta": [
+        0.4513633234025466,
+        0.16491195160032177
+      ],
+      "om": 1.0,
+      "w": null,
+      "gamma": 0.4513633234025466,
+      "sigma": 0.16491195160032177,
+      "beta": -13.956150226220188,
+      "q0": null,
+      "om_fixed": 1.0,
+      "delta2lnL": 0.0
+    }
+  ],
+  "2512_100_Hb": {
+    "success": false,
+    "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+    "n": 100,
+    "nll": -4.998799356080358,
+    "theta": [
+      0.9999999999957894,
+      0.45710652423772713,
+      0.17798366537286833
+    ],
+    "om": 0.9999999999957894,
+    "w": null,
+    "gamma": 0.45710652423772713,
+    "sigma": 0.17798366537286833,
+    "beta": -13.3660928657523,
+    "q0": null
+  },
+  "2512_100_Hb_profile": [
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -1.0232815139618414,
+      "theta": [
+        0.439691827284301,
+        0.19021149063624426
+      ],
+      "om": 0.0,
+      "w": null,
+      "gamma": 0.439691827284301,
+      "sigma": 0.19021149063624426,
+      "beta": -12.850277134795848,
+      "q0": null,
+      "om_fixed": 0.0,
+      "delta2lnL": 7.94804035896514
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -1.1237824152863503,
+      "theta": [
+        0.44017447821881256,
+        0.1899296340787281
+      ],
+      "om": 0.01,
+      "w": null,
+      "gamma": 0.44017447821881256,
+      "sigma": 0.1899296340787281,
+      "beta": -12.865224247362658,
+      "q0": null,
+      "om_fixed": 0.01,
+      "delta2lnL": 7.747038556316122
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -1.221051628577798,
+      "theta": [
+        0.44064667373804567,
+        0.1896568305343067
+      ],
+      "om": 0.02,
+      "w": null,
+      "gamma": 0.44064667373804567,
+      "sigma": 0.1896568305343067,
+      "beta": -12.879840542844542,
+      "q0": null,
+      "om_fixed": 0.02,
+      "delta2lnL": 7.552500129733227
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -1.3152897571672983,
+      "theta": [
+        0.4411090407061413,
+        0.18939251275530544
+      ],
+      "om": 0.03,
+      "w": null,
+      "gamma": 0.4411090407061413,
+      "sigma": 0.18939251275530544,
+      "beta": -12.894145968135698,
+      "q0": null,
+      "om_fixed": 0.03,
+      "delta2lnL": 7.364023872554226
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -1.406677240093256,
+      "theta": [
+        0.44156214024508733,
+        0.18913615793130742
+      ],
+      "om": 0.04,
+      "w": null,
+      "gamma": 0.44156214024508733,
+      "sigma": 0.18913615793130742,
+      "beta": -12.90815837107052,
+      "q0": null,
+      "om_fixed": 0.04,
+      "delta2lnL": 7.1812489067023115
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -1.495377157751213,
+      "theta": [
+        0.4420064655059701,
+        0.1888873265583862
+      ],
+      "om": 0.05,
+      "w": null,
+      "gamma": 0.4420064655059701,
+      "sigma": 0.1888873265583862,
+      "beta": -12.92189343109426,
+      "q0": null,
+      "om_fixed": 0.05,
+      "delta2lnL": 7.003849071386397
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -1.5815375447556554,
+      "theta": [
+        0.4424424965604673,
+        0.18864557276618554
+      ],
+      "om": 0.06,
+      "w": null,
+      "gamma": 0.4424424965604673,
+      "sigma": 0.18864557276618554,
+      "beta": -12.935366418687536,
+      "q0": null,
+      "om_fixed": 0.06,
+      "delta2lnL": 6.8315282973775115
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -1.665293313260756,
+      "theta": [
+        0.44287062868037597,
+        0.18841053805076072
+      ],
+      "om": 0.07,
+      "w": null,
+      "gamma": 0.44287062868037597,
+      "sigma": 0.18841053805076072,
+      "beta": -12.948589889473899,
+      "q0": null,
+      "om_fixed": 0.07,
+      "delta2lnL": 6.664016760367311
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -1.7467678651147607,
+      "theta": [
+        0.4432912604341731,
+        0.18818186577840862
+      ],
+      "om": 0.08,
+      "w": null,
+      "gamma": 0.4432912604341731,
+      "sigma": 0.18818186577840862,
+      "beta": -12.961576516966288,
+      "q0": null,
+      "om_fixed": 0.08,
+      "delta2lnL": 6.501067656659302
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -1.8213023979464753,
+      "theta": [
+        0.4430077523477054,
+        0.18620803284081505
+      ],
+      "om": 0.09,
+      "w": null,
+      "gamma": 0.4430077523477054,
+      "sigma": 0.18620803284081505,
+      "beta": -12.95160765255559,
+      "q0": null,
+      "om_fixed": 0.09,
+      "delta2lnL": 6.351998590995873
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -1.7872989091973621,
+      "theta": [
+        0.4440827338435177,
+        0.18806590486361185
+      ],
+      "om": 0.1,
+      "w": null,
+      "gamma": 0.4440827338435177,
+      "sigma": 0.18806590486361185,
+      "beta": -12.985998479666176,
+      "q0": null,
+      "om_fixed": 0.1,
+      "delta2lnL": 6.420005568494099
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -1.862388518356091,
+      "theta": [
+        0.444482795288704,
+        0.18785502679113414
+      ],
+      "om": 0.11,
+      "w": null,
+      "gamma": 0.444482795288704,
+      "sigma": 0.18785502679113414,
+      "beta": -12.998336005877377,
+      "q0": null,
+      "om_fixed": 0.11,
+      "delta2lnL": 6.269826350176641
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -1.9356084827932722,
+      "theta": [
+        0.4448766036366051,
+        0.18764935051763318
+      ],
+      "om": 0.12,
+      "w": null,
+      "gamma": 0.4448766036366051,
+      "sigma": 0.18764935051763318,
+      "beta": -13.010476300690346,
+      "q0": null,
+      "om_fixed": 0.12,
+      "delta2lnL": 6.123386421302278
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -2.007041195803302,
+      "theta": [
+        0.4452644311727967,
+        0.1874486402598742
+      ],
+      "om": 0.13,
+      "w": null,
+      "gamma": 0.4452644311727967,
+      "sigma": 0.1874486402598742,
+      "beta": -13.022428016034835,
+      "q0": null,
+      "om_fixed": 0.13,
+      "delta2lnL": 5.980520995282219
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -2.0767632915475667,
+      "theta": [
+        0.4456464986015847,
+        0.18725268246151827
+      ],
+      "om": 0.14,
+      "w": null,
+      "gamma": 0.4456464986015847,
+      "sigma": 0.18725268246151827,
+      "beta": -13.034198147329993,
+      "q0": null,
+      "om_fixed": 0.14,
+      "delta2lnL": 5.8410768037936895
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -2.1448462024890027,
+      "theta": [
+        0.4460230409735337,
+        0.1870612837573773
+      ],
+      "om": 0.15,
+      "w": null,
+      "gamma": 0.4460230409735337,
+      "sigma": 0.1870612837573773,
+      "beta": -13.045794161206567,
+      "q0": null,
+      "om_fixed": 0.15,
+      "delta2lnL": 5.7049109819108175
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -2.2113566481834113,
+      "theta": [
+        0.446394250533595,
+        0.18687424887919857
+      ],
+      "om": 0.16,
+      "w": null,
+      "gamma": 0.446394250533595,
+      "sigma": 0.18687424887919857,
+      "beta": -13.057222147162753,
+      "q0": null,
+      "om_fixed": 0.16,
+      "delta2lnL": 5.571890090522
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -2.2763570656211165,
+      "theta": [
+        0.4467603270613386,
+        0.18669141263845088
+      ],
+      "om": 0.17,
+      "w": null,
+      "gamma": 0.4467603270613386,
+      "sigma": 0.18669141263845088,
+      "beta": -13.06848844637691,
+      "q0": null,
+      "om_fixed": 0.17,
+      "delta2lnL": 5.44188925564659
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -2.3399059895436127,
+      "theta": [
+        0.4471214510540229,
+        0.18651259467016382
+      ],
+      "om": 0.18,
+      "w": null,
+      "gamma": 0.4471214510540229,
+      "sigma": 0.18651259467016382,
+      "beta": -13.079598779868206,
+      "q0": null,
+      "om_fixed": 0.18,
+      "delta2lnL": 5.314791407801597
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -2.4020583897567707,
+      "theta": [
+        0.44747779246210867,
+        0.18633766450920405
+      ],
+      "om": 0.19,
+      "w": null,
+      "gamma": 0.44747779246210867,
+      "sigma": 0.18633766450920405,
+      "beta": -13.09055853846748,
+      "q0": null,
+      "om_fixed": 0.19,
+      "delta2lnL": 5.190486607375282
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -2.4628659713103502,
+      "theta": [
+        0.44782950401836197,
+        0.186166456067678
+      ],
+      "om": 0.2,
+      "w": null,
+      "gamma": 0.44782950401836197,
+      "sigma": 0.186166456067678,
+      "beta": -13.10137255633552,
+      "q0": null,
+      "om_fixed": 0.2,
+      "delta2lnL": 5.068871444268122
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -2.522377442480982,
+      "theta": [
+        0.4481767440891022,
+        0.18599885311104633
+      ],
+      "om": 0.21,
+      "w": null,
+      "gamma": 0.4481767440891022,
+      "sigma": 0.18599885311104633,
+      "beta": -13.112045859172852,
+      "q0": null,
+      "om_fixed": 0.21,
+      "delta2lnL": 4.9498485019268585
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -2.5806387547310266,
+      "theta": [
+        0.4485196583226431,
+        0.18583471357997114
+      ],
+      "om": 0.22,
+      "w": null,
+      "gamma": 0.4485196583226431,
+      "sigma": 0.18583471357997114,
+      "beta": -13.122583061983365,
+      "q0": null,
+      "om_fixed": 0.22,
+      "delta2lnL": 4.83332587742677
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -2.63769331818872,
+      "theta": [
+        0.4488583727133404,
+        0.18567391120520896
+      ],
+      "om": 0.23,
+      "w": null,
+      "gamma": 0.4488583727133404,
+      "sigma": 0.18567391120520896,
+      "beta": -13.132988150342984,
+      "q0": null,
+      "om_fixed": 0.23,
+      "delta2lnL": 4.719216750511383
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -2.6935821956659027,
+      "theta": [
+        0.4491930201607066,
+        0.18551634842183112
+      ],
+      "om": 0.24,
+      "w": null,
+      "gamma": 0.4491930201607066,
+      "sigma": 0.18551634842183112,
+      "beta": -13.143265339057939,
+      "q0": null,
+      "om_fixed": 0.24,
+      "delta2lnL": 4.607438995557017
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -2.748344277801272,
+      "theta": [
+        0.44952371372279665,
+        0.185361914173899
+      ],
+      "om": 0.25,
+      "w": null,
+      "gamma": 0.44952371372279665,
+      "sigma": 0.185361914173899,
+      "beta": -13.153418203383593,
+      "q0": null,
+      "om_fixed": 0.25,
+      "delta2lnL": 4.497914831286279
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -2.8020164415494637,
+      "theta": [
+        0.4498505802725974,
+        0.18521049148326588
+      ],
+      "om": 0.26,
+      "w": null,
+      "gamma": 0.4498505802725974,
+      "sigma": 0.18521049148326588,
+      "beta": -13.163450766008772,
+      "q0": null,
+      "om_fixed": 0.26,
+      "delta2lnL": 4.390570503789895
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -2.854633693933761,
+      "theta": [
+        0.4501737348327737,
+        0.18506199942385548
+      ],
+      "om": 0.27,
+      "w": null,
+      "gamma": 0.4501737348327737,
+      "sigma": 0.18506199942385548,
+      "beta": -13.173366673968852,
+      "q0": null,
+      "om_fixed": 0.27,
+      "delta2lnL": 4.285335999021301
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -2.9062293027203907,
+      "theta": [
+        0.45049324686882364,
+        0.18491633518870443
+      ],
+      "om": 0.28,
+      "w": null,
+      "gamma": 0.45049324686882364,
+      "sigma": 0.18491633518870443,
+      "beta": -13.183168103479211,
+      "q0": null,
+      "om_fixed": 0.28,
+      "delta2lnL": 4.1821447814480415
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -2.956834915453841,
+      "theta": [
+        0.4508092547220836,
+        0.1847734058775715
+      ],
+      "om": 0.29,
+      "w": null,
+      "gamma": 0.4508092547220836,
+      "sigma": 0.1847734058775715,
+      "beta": -13.192859456543635,
+      "q0": null,
+      "om_fixed": 0.29,
+      "delta2lnL": 4.080933555981141
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.006480668112766,
+      "theta": [
+        0.45112182370152276,
+        0.18463314792919802
+      ],
+      "om": 0.3,
+      "w": null,
+      "gamma": 0.45112182370152276,
+      "sigma": 0.18463314792919802,
+      "beta": -13.202442784083582,
+      "q0": null,
+      "om_fixed": 0.3,
+      "delta2lnL": 3.9816420506632912
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -3.0551952844757353,
+      "theta": [
+        0.45143105987142085,
+        0.18449546104746062
+      ],
+      "om": 0.31,
+      "w": null,
+      "gamma": 0.45143105987142085,
+      "sigma": 0.18449546104746062,
+      "beta": -13.211921449141416,
+      "q0": null,
+      "om_fixed": 0.31,
+      "delta2lnL": 3.8842128179373523
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.103006167166888,
+      "theta": [
+        0.45173703330191517,
+        0.1843602796425748
+      ],
+      "om": 0.32,
+      "w": null,
+      "gamma": 0.45173703330191517,
+      "sigma": 0.1843602796425748,
+      "beta": -13.221297659420962,
+      "q0": null,
+      "om_fixed": 0.32,
+      "delta2lnL": 3.788591052555047
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -3.1499394812194144,
+      "theta": [
+        0.4520398471612887,
+        0.18422752750857876
+      ],
+      "om": 0.33,
+      "w": null,
+      "gamma": 0.4520398471612887,
+      "sigma": 0.18422752750857876,
+      "beta": -13.230574690719337,
+      "q0": null,
+      "om_fixed": 0.33,
+      "delta2lnL": 3.694724424449994
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.1960202309047565,
+      "theta": [
+        0.45233956129408825,
+        0.18409713000183597
+      ],
+      "om": 0.34,
+      "w": null,
+      "gamma": 0.45233956129408825,
+      "sigma": 0.18409713000183597,
+      "beta": -13.239754422661557,
+      "q0": null,
+      "om_fixed": 0.34,
+      "delta2lnL": 3.60256292507931
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.2412723304854056,
+      "theta": [
+        0.45263626493905584,
+        0.1839690320753459
+      ],
+      "om": 0.35000000000000003,
+      "w": null,
+      "gamma": 0.45263626493905584,
+      "sigma": 0.1839690320753459,
+      "beta": -13.248839687125834,
+      "q0": null,
+      "om_fixed": 0.35000000000000003,
+      "delta2lnL": 3.5120587259180116
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.285718669471994,
+      "theta": [
+        0.4529300281229481,
+        0.1838431660683499
+      ],
+      "om": 0.36,
+      "w": null,
+      "gamma": 0.4529300281229481,
+      "sigma": 0.1838431660683499,
+      "beta": -13.257832695825256,
+      "q0": null,
+      "om_fixed": 0.36,
+      "delta2lnL": 3.423166047944835
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.3293811729036142,
+      "theta": [
+        0.4532209084030761,
+        0.18371946214576315
+      ],
+      "om": 0.37,
+      "w": null,
+      "gamma": 0.4532209084030761,
+      "sigma": 0.18371946214576315,
+      "beta": -13.266735259170067,
+      "q0": null,
+      "om_fixed": 0.37,
+      "delta2lnL": 3.3358410410815944
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.372280857111899,
+      "theta": [
+        0.4535089796611086,
+        0.18359787634727073
+      ],
+      "om": 0.38,
+      "w": null,
+      "gamma": 0.4535089796611086,
+      "sigma": 0.18359787634727073,
+      "beta": -13.275549718701564,
+      "q0": null,
+      "om_fixed": 0.38,
+      "delta2lnL": 3.2500416726650245
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.4144378813757994,
+      "theta": [
+        0.45379430527898523,
+        0.18347834613330777
+      ],
+      "om": 0.39,
+      "w": null,
+      "gamma": 0.45379430527898523,
+      "sigma": 0.18347834613330777,
+      "beta": -13.284278075960232,
+      "q0": null,
+      "om_fixed": 0.39,
+      "delta2lnL": 3.165727624137224
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.4558715958397284,
+      "theta": [
+        0.4540769482716963,
+        0.18336080963390944
+      ],
+      "om": 0.4,
+      "w": null,
+      "gamma": 0.4540769482716963,
+      "sigma": 0.18336080963390944,
+      "beta": -13.292922321789927,
+      "q0": null,
+      "om_fixed": 0.4,
+      "delta2lnL": 3.082860195209366
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.4966005860163185,
+      "theta": [
+        0.454356966487884,
+        0.18324523071257062
+      ],
+      "om": 0.41000000000000003,
+      "w": null,
+      "gamma": 0.454356966487884,
+      "sigma": 0.18324523071257062,
+      "beta": -13.301484284690583,
+      "q0": null,
+      "om_fixed": 0.41000000000000003,
+      "delta2lnL": 3.001402214856186
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -3.536642714174688,
+      "theta": [
+        0.4546344156509522,
+        0.18313155430935435
+      ],
+      "om": 0.42,
+      "w": null,
+      "gamma": 0.4546344156509522,
+      "sigma": 0.18313155430935435,
+      "beta": -13.309965723143584,
+      "q0": null,
+      "om_fixed": 0.42,
+      "delta2lnL": 2.921317958539447
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.576015157875329,
+      "theta": [
+        0.4549093517471426,
+        0.18301972050532547
+      ],
+      "om": 0.43,
+      "w": null,
+      "gamma": 0.4549093517471426,
+      "sigma": 0.18301972050532547,
+      "beta": -13.318368404397553,
+      "q0": null,
+      "om_fixed": 0.43,
+      "delta2lnL": 2.8425730711381645
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -3.614734445890141,
+      "theta": [
+        0.45518183054537187,
+        0.18290970363245834
+      ],
+      "om": 0.44,
+      "w": null,
+      "gamma": 0.45518183054537187,
+      "sigma": 0.18290970363245834,
+      "beta": -13.326694093957814,
+      "q0": null,
+      "om_fixed": 0.44,
+      "delta2lnL": 2.7651344951085406
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.6528164917244195,
+      "theta": [
+        0.455451889887952,
+        0.18280144330392975
+      ],
+      "om": 0.45,
+      "w": null,
+      "gamma": 0.455451889887952,
+      "sigma": 0.18280144330392975,
+      "beta": -13.334943975517067,
+      "q0": null,
+      "om_fixed": 0.45,
+      "delta2lnL": 2.688970403439984
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.6902766249338894,
+      "theta": [
+        0.4557195898224707,
+        0.18269490305417682
+      ],
+      "om": 0.46,
+      "w": null,
+      "gamma": 0.4557195898224707,
+      "sigma": 0.18269490305417682,
+      "beta": -13.343119952829452,
+      "q0": null,
+      "om_fixed": 0.46,
+      "delta2lnL": 2.614050137021044
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.7271296204129722,
+      "theta": [
+        0.45598497445761704,
+        0.18259004507452278
+      ],
+      "om": 0.47000000000000003,
+      "w": null,
+      "gamma": 0.45598497445761704,
+      "sigma": 0.18259004507452278,
+      "beta": -13.351223416162503,
+      "q0": null,
+      "om_fixed": 0.47000000000000003,
+      "delta2lnL": 2.5403441460628784
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.763389725812609,
+      "theta": [
+        0.45624809163284485,
+        0.18248683017966624
+      ],
+      "om": 0.48,
+      "w": null,
+      "gamma": 0.45624809163284485,
+      "sigma": 0.18248683017966624,
+      "beta": -13.359255876659782,
+      "q0": null,
+      "om_fixed": 0.48,
+      "delta2lnL": 2.4678239352636044
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.7990706872350097,
+      "theta": [
+        0.4565089876576374,
+        0.18238520291961516
+      ],
+      "om": 0.49,
+      "w": null,
+      "gamma": 0.4565089876576374,
+      "sigma": 0.18238520291961516,
+      "beta": -13.367218794720074,
+      "q0": null,
+      "om_fixed": 0.49,
+      "delta2lnL": 2.3964620124188034
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.8341857733337794,
+      "theta": [
+        0.4567677042616131,
+        0.1822851540421227
+      ],
+      "om": 0.5,
+      "w": null,
+      "gamma": 0.4567677042616131,
+      "sigma": 0.1822851540421227,
+      "beta": -13.375113489657922,
+      "q0": null,
+      "om_fixed": 0.5,
+      "delta2lnL": 2.326231840221264
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -3.86874779794156,
+      "theta": [
+        0.4570242722406129,
+        0.18218662945608816
+      ],
+      "om": 0.51,
+      "w": null,
+      "gamma": 0.4570242722406129,
+      "sigma": 0.18218662945608816,
+      "beta": -13.38294092308263,
+      "q0": null,
+      "om_fixed": 0.51,
+      "delta2lnL": 2.257107791005703
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.90276914133253,
+      "theta": [
+        0.45727874264909363,
+        0.18208960025153106
+      ],
+      "om": 0.52,
+      "w": null,
+      "gamma": 0.45727874264909363,
+      "sigma": 0.18208960025153106,
+      "beta": -13.390702713749297,
+      "q0": null,
+      "om_fixed": 0.52,
+      "delta2lnL": 2.189065104223763
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -3.9362617702222664,
+      "theta": [
+        0.45753116001533245,
+        0.1819940359722486
+      ],
+      "om": 0.53,
+      "w": null,
+      "gamma": 0.45753116001533245,
+      "sigma": 0.1819940359722486,
+      "beta": -13.398400270328356,
+      "q0": null,
+      "om_fixed": 0.53,
+      "delta2lnL": 2.12207984644429
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -3.969237256592431,
+      "theta": [
+        0.45778153946724265,
+        0.18189990597978314
+      ],
+      "om": 0.54,
+      "w": null,
+      "gamma": 0.45778153946724265,
+      "sigma": 0.18189990597978314,
+      "beta": -13.406034054029169,
+      "q0": null,
+      "om_fixed": 0.54,
+      "delta2lnL": 2.056128873703961
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.0017067954275225,
+      "theta": [
+        0.4580299418572686,
+        0.18180716401970834
+      ],
+      "om": 0.55,
+      "w": null,
+      "gamma": 0.4580299418572686,
+      "sigma": 0.18180716401970834,
+      "beta": -13.413605998969489,
+      "q0": null,
+      "om_fixed": 0.55,
+      "delta2lnL": 1.9911897960337779
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.033681221437005,
+      "theta": [
+        0.4582763852089143,
+        0.1817157953030838
+      ],
+      "om": 0.56,
+      "w": null,
+      "gamma": 0.4582763852089143,
+      "sigma": 0.1817157953030838,
+      "beta": -13.42111666286078,
+      "q0": null,
+      "om_fixed": 0.56,
+      "delta2lnL": 1.9272409440148124
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.065171024834331,
+      "theta": [
+        0.4585209107667938,
+        0.1816257649084734
+      ],
+      "om": 0.5700000000000001,
+      "w": null,
+      "gamma": 0.4585209107667938,
+      "sigma": 0.1816257649084734,
+      "beta": -13.428567350062405,
+      "q0": null,
+      "om_fixed": 0.5700000000000001,
+      "delta2lnL": 1.8642613372201602
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.096186366240058,
+      "theta": [
+        0.45876356161260423,
+        0.1815370510197514
+      ],
+      "om": 0.58,
+      "w": null,
+      "gamma": 0.45876356161260423,
+      "sigma": 0.1815370510197514,
+      "beta": -13.435959426311376,
+      "q0": null,
+      "om_fixed": 0.58,
+      "delta2lnL": 1.8022306544087066
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -4.1267370907615595,
+      "theta": [
+        0.4590043487245977,
+        0.18144962288226604
+      ],
+      "om": 0.59,
+      "w": null,
+      "gamma": 0.4590043487245977,
+      "sigma": 0.18144962288226604,
+      "beta": -13.44329322162382,
+      "q0": null,
+      "om_fixed": 0.59,
+      "delta2lnL": 1.741129205365704
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.156832741312027,
+      "theta": [
+        0.4592433125221757,
+        0.18136344504501017
+      ],
+      "om": 0.6,
+      "w": null,
+      "gamma": 0.4592433125221757,
+      "sigma": 0.18136344504501017,
+      "beta": -13.45057001507694,
+      "q0": null,
+      "om_fixed": 0.6,
+      "delta2lnL": 1.680937904264768
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.186482571212427,
+      "theta": [
+        0.45948049359148185,
+        0.18127850607194432
+      ],
+      "om": 0.61,
+      "w": null,
+      "gamma": 0.45948049359148185,
+      "sigma": 0.18127850607194432,
+      "beta": -13.457791094623238,
+      "q0": null,
+      "om_fixed": 0.61,
+      "delta2lnL": 1.621638244463968
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.215695556127853,
+      "theta": [
+        0.4597159077031982,
+        0.18119477333467818
+      ],
+      "om": 0.62,
+      "w": null,
+      "gamma": 0.4597159077031982,
+      "sigma": 0.18119477333467818,
+      "beta": -13.464956945889094,
+      "q0": null,
+      "om_fixed": 0.62,
+      "delta2lnL": 1.5632122746331163
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -4.244480405377059,
+      "theta": [
+        0.4599495898027146,
+        0.18111222933516302
+      ],
+      "om": 0.63,
+      "w": null,
+      "gamma": 0.4599495898027146,
+      "sigma": 0.18111222933516302,
+      "beta": -13.472068675022163,
+      "q0": null,
+      "om_fixed": 0.63,
+      "delta2lnL": 1.5056425761347043
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.272845572658485,
+      "theta": [
+        0.46018157360515305,
+        0.18103084157423038
+      ],
+      "om": 0.64,
+      "w": null,
+      "gamma": 0.46018157360515305,
+      "sigma": 0.18103084157423038,
+      "beta": -13.479127346944257,
+      "q0": null,
+      "om_fixed": 0.64,
+      "delta2lnL": 1.4489122415718523
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.300799266226167,
+      "theta": [
+        0.4604118766936323,
+        0.18095059505386366
+      ],
+      "om": 0.65,
+      "w": null,
+      "gamma": 0.4604118766936323,
+      "sigma": 0.18095059505386366,
+      "beta": -13.486133509186844,
+      "q0": null,
+      "om_fixed": 0.65,
+      "delta2lnL": 1.393004854436489
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.328349458553301,
+      "theta": [
+        0.46064052502900316,
+        0.18087146108259208
+      ],
+      "om": 0.66,
+      "w": null,
+      "gamma": 0.46064052502900316,
+      "sigma": 0.18087146108259208,
+      "beta": -13.493087977953945,
+      "q0": null,
+      "om_fixed": 0.66,
+      "delta2lnL": 1.3379044697822202
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.3555038955104335,
+      "theta": [
+        0.4608675563595294,
+        0.18079341745422278
+      ],
+      "om": 0.67,
+      "w": null,
+      "gamma": 0.4608675563595294,
+      "sigma": 0.18079341745422278,
+      "beta": -13.499991950580556,
+      "q0": null,
+      "om_fixed": 0.67,
+      "delta2lnL": 1.283595595867956
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -4.382270105092026,
+      "theta": [
+        0.4610929807369899,
+        0.18071645102629175
+      ],
+      "om": 0.68,
+      "w": null,
+      "gamma": 0.4610929807369899,
+      "sigma": 0.18071645102629175,
+      "beta": -13.50684573316098,
+      "q0": null,
+      "om_fixed": 0.68,
+      "delta2lnL": 1.2300631767047712
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.408655405714449,
+      "theta": [
+        0.46131682645503563,
+        0.18064054065551696
+      ],
+      "om": 0.6900000000000001,
+      "w": null,
+      "gamma": 0.46131682645503563,
+      "sigma": 0.18064054065551696,
+      "beta": -13.513650219090755,
+      "q0": null,
+      "om_fixed": 0.6900000000000001,
+      "delta2lnL": 1.1772925754599246
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -4.434666914115751,
+      "theta": [
+        0.4615391285929312,
+        0.180565666665696
+      ],
+      "om": 0.7000000000000001,
+      "w": null,
+      "gamma": 0.4615391285929312,
+      "sigma": 0.180565666665696,
+      "beta": -13.520406520962265,
+      "q0": null,
+      "om_fixed": 0.7000000000000001,
+      "delta2lnL": 1.1252695586573207
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -4.460311552875088,
+      "theta": [
+        0.4617598995066436,
+        0.18049179893337508
+      ],
+      "om": 0.71,
+      "w": null,
+      "gamma": 0.4617598995066436,
+      "sigma": 0.18049179893337508,
+      "beta": -13.527115017929072,
+      "q0": null,
+      "om_fixed": 0.71,
+      "delta2lnL": 1.0739802811386472
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.4855960575766325,
+      "theta": [
+        0.4619791609873645,
+        0.18041893069857762
+      ],
+      "om": 0.72,
+      "w": null,
+      "gamma": 0.4619791609873645,
+      "sigma": 0.18041893069857762,
+      "beta": -13.533776396582063,
+      "q0": null,
+      "om_fixed": 0.72,
+      "delta2lnL": 1.023411271735558
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.510526983640401,
+      "theta": [
+        0.4621969366494696,
+        0.18034704447798322
+      ],
+      "om": 0.73,
+      "w": null,
+      "gamma": 0.4621969366494696,
+      "sigma": 0.18034704447798322,
+      "beta": -13.540391401175539,
+      "q0": null,
+      "om_fixed": 0.73,
+      "delta2lnL": 0.9735494196080214
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.535110712833437,
+      "theta": [
+        0.4624132544698155,
+        0.1802761150322877
+      ],
+      "om": 0.74,
+      "w": null,
+      "gamma": 0.4624132544698155,
+      "sigma": 0.1802761150322877,
+      "beta": -13.546960915825728,
+      "q0": null,
+      "om_fixed": 0.74,
+      "delta2lnL": 0.9243819612219486
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.559353459484824,
+      "theta": [
+        0.46262813266172104,
+        0.18020612574282166
+      ],
+      "om": 0.75,
+      "w": null,
+      "gamma": 0.46262813266172104,
+      "sigma": 0.18020612574282166,
+      "beta": -13.553485511371807,
+      "q0": null,
+      "om_fixed": 0.75,
+      "delta2lnL": 0.8758964679191745
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -4.583261276418351,
+      "theta": [
+        0.4628415839947713,
+        0.1801370689047533
+      ],
+      "om": 0.76,
+      "w": null,
+      "gamma": 0.4628415839947713,
+      "sigma": 0.1801370689047533,
+      "beta": -13.559965584651525,
+      "q0": null,
+      "om_fixed": 0.76,
+      "delta2lnL": 0.8280808340521215
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -4.606840060617485,
+      "theta": [
+        0.4630536405008445,
+        0.18006892047597484
+      ],
+      "om": 0.77,
+      "w": null,
+      "gamma": 0.4630536405008445,
+      "sigma": 0.18006892047597484,
+      "beta": -13.566402151389982,
+      "q0": null,
+      "om_fixed": 0.77,
+      "delta2lnL": 0.7809232656538523
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.630095558639544,
+      "theta": [
+        0.4632643168750536,
+        0.18000166712911425
+      ],
+      "om": 0.78,
+      "w": null,
+      "gamma": 0.4632643168750536,
+      "sigma": 0.18000166712911425,
+      "beta": -13.572795670250681,
+      "q0": null,
+      "om_fixed": 0.78,
+      "delta2lnL": 0.7344122696097344
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.653033371791239,
+      "theta": [
+        0.46347362999263203,
+        0.17993528674859063
+      ],
+      "om": 0.79,
+      "w": null,
+      "gamma": 0.46347362999263203,
+      "sigma": 0.17993528674859063,
+      "beta": -13.579146669266564,
+      "q0": null,
+      "om_fixed": 0.79,
+      "delta2lnL": 0.6885366433063442
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.675658961078657,
+      "theta": [
+        0.46368159299858275,
+        0.17986977874683208
+      ],
+      "om": 0.8,
+      "w": null,
+      "gamma": 0.46368159299858275,
+      "sigma": 0.17986977874683208,
+      "beta": -13.585455559299627,
+      "q0": null,
+      "om_fixed": 0.8,
+      "delta2lnL": 0.6432854647315089
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.697977651942387,
+      "theta": [
+        0.46388824012874336,
+        0.17980511093358306
+      ],
+      "om": 0.81,
+      "w": null,
+      "gamma": 0.46388824012874336,
+      "sigma": 0.17980511093358306,
+      "beta": -13.591723426944473,
+      "q0": null,
+      "om_fixed": 0.81,
+      "delta2lnL": 0.5986480830040488
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.719994638792037,
+      "theta": [
+        0.4640935691908327,
+        0.17974128353682425
+      ],
+      "om": 0.8200000000000001,
+      "w": null,
+      "gamma": 0.4640935691908327,
+      "sigma": 0.17974128353682425,
+      "beta": -13.597950189422768,
+      "q0": null,
+      "om_fixed": 0.8200000000000001,
+      "delta2lnL": 0.5546141093047492
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.741714989347422,
+      "theta": [
+        0.4642976239223137,
+        0.17967828306563624
+      ],
+      "om": 0.8300000000000001,
+      "w": null,
+      "gamma": 0.4642976239223137,
+      "sigma": 0.17967828306563624,
+      "beta": -13.604137242307544,
+      "q0": null,
+      "om_fixed": 0.8300000000000001,
+      "delta2lnL": 0.5111734081939794
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -4.76314364879734,
+      "theta": [
+        0.46450038986347897,
+        0.17961608052810155
+      ],
+      "om": 0.84,
+      "w": null,
+      "gamma": 0.46450038986347897,
+      "sigma": 0.17961608052810155,
+      "beta": -13.610284104233799,
+      "q0": null,
+      "om_fixed": 0.84,
+      "delta2lnL": 0.46831608929414337
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -4.7842854437861595,
+      "theta": [
+        0.4647019080465199,
+        0.1795546792265535
+      ],
+      "om": 0.85,
+      "w": null,
+      "gamma": 0.4647019080465199,
+      "sigma": 0.1795546792265535,
+      "beta": -13.616392086169586,
+      "q0": null,
+      "om_fixed": 0.85,
+      "delta2lnL": 0.4260324993165039
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.805145086236571,
+      "theta": [
+        0.4649021856772308,
+        0.17949404893769536
+      ],
+      "om": 0.86,
+      "w": null,
+      "gamma": 0.4649021856772308,
+      "sigma": 0.17949404893769536,
+      "beta": -13.622461405063387,
+      "q0": null,
+      "om_fixed": 0.86,
+      "delta2lnL": 0.38431321441568045
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.825727177014506,
+      "theta": [
+        0.4651012418427987,
+        0.1794341919837498
+      ],
+      "om": 0.87,
+      "w": null,
+      "gamma": 0.4651012418427987,
+      "sigma": 0.1794341919837498,
+      "beta": -13.628492665075262,
+      "q0": null,
+      "om_fixed": 0.87,
+      "delta2lnL": 0.34314903285981124
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -4.846036209448199,
+      "theta": [
+        0.46529909119398394,
+        0.17937509770648674
+      ],
+      "om": 0.88,
+      "w": null,
+      "gamma": 0.46529909119398394,
+      "sigma": 0.17937509770648674,
+      "beta": -13.634486325938518,
+      "q0": null,
+      "om_fixed": 0.88,
+      "delta2lnL": 0.30253096799242485
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.866076572703486,
+      "theta": [
+        0.4654957367308199,
+        0.1793167436734185
+      ],
+      "om": 0.89,
+      "w": null,
+      "gamma": 0.4654957367308199,
+      "sigma": 0.1793167436734185,
+      "beta": -13.640442470716282,
+      "q0": null,
+      "om_fixed": 0.89,
+      "delta2lnL": 0.2624502414818508
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.885852555028017,
+      "theta": [
+        0.46569121411935405,
+        0.17925911888904944
+      ],
+      "om": 0.9,
+      "w": null,
+      "gamma": 0.46569121411935405,
+      "sigma": 0.17925911888904944,
+      "beta": -13.646362236483135,
+      "q0": null,
+      "om_fixed": 0.9,
+      "delta2lnL": 0.2228982768327885
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.905368346864619,
+      "theta": [
+        0.46588552521937465,
+        0.17920221196744443
+      ],
+      "om": 0.91,
+      "w": null,
+      "gamma": 0.46588552521937465,
+      "sigma": 0.17920221196744443,
+      "beta": -13.652245671348568,
+      "q0": null,
+      "om_fixed": 0.91,
+      "delta2lnL": 0.18386669315958493
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -4.924233484710546,
+      "theta": [
+        0.4654820846311736,
+        0.17883142018704845
+      ],
+      "om": 0.92,
+      "w": null,
+      "gamma": 0.4654820846311736,
+      "sigma": 0.17883142018704845,
+      "beta": -13.638834182574222,
+      "q0": null,
+      "om_fixed": 0.92,
+      "delta2lnL": 0.14613641746773176
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -4.941176527302556,
+      "theta": [
+        0.4643513339050211,
+        0.17885582211109463
+      ],
+      "om": 0.93,
+      "w": null,
+      "gamma": 0.4643513339050211,
+      "sigma": 0.17885582211109463,
+      "beta": -13.602047988201985,
+      "q0": null,
+      "om_fixed": 0.93,
+      "delta2lnL": 0.11225033228371117
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -4.9557598166504535,
+      "theta": [
+        0.4632663342132509,
+        0.17877426417153633
+      ],
+      "om": 0.9400000000000001,
+      "w": null,
+      "gamma": 0.4632663342132509,
+      "sigma": 0.17877426417153633,
+      "beta": -13.566725076075226,
+      "q0": null,
+      "om_fixed": 0.9400000000000001,
+      "delta2lnL": 0.08308375358791587
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -4.968107967561324,
+      "theta": [
+        0.4622436208359314,
+        0.17853379102283923
+      ],
+      "om": 0.9500000000000001,
+      "w": null,
+      "gamma": 0.4622436208359314,
+      "sigma": 0.17853379102283923,
+      "beta": -13.533390767859988,
+      "q0": null,
+      "om_fixed": 0.9500000000000001,
+      "delta2lnL": 0.058387451766174436
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": -4.978327882327597,
+      "theta": [
+        0.4611788108625965,
+        0.17846718288855717
+      ],
+      "om": 0.96,
+      "w": null,
+      "gamma": 0.4611788108625965,
+      "sigma": 0.17846718288855717,
+      "beta": -13.498726489203765,
+      "q0": null,
+      "om_fixed": 0.96,
+      "delta2lnL": 0.03794762223362902
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.944650433738983,
+      "theta": [
+        0.46700737739562054,
+        0.1790835675858455
+      ],
+      "om": 0.97,
+      "w": null,
+      "gamma": 0.46700737739562054,
+      "sigma": 0.1790835675858455,
+      "beta": -13.686180860858716,
+      "q0": null,
+      "om_fixed": 0.97,
+      "delta2lnL": 0.10530251941085744
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.962428282291395,
+      "theta": [
+        0.4671944995040266,
+        0.17903149356291176
+      ],
+      "om": 0.98,
+      "w": null,
+      "gamma": 0.4671944995040266,
+      "sigma": 0.17903149356291176,
+      "beta": -13.69184110228636,
+      "q0": null,
+      "om_fixed": 0.98,
+      "delta2lnL": 0.06974682230603335
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.979977564542939,
+      "theta": [
+        0.467380584606932,
+        0.1789800523900264
+      ],
+      "om": 0.99,
+      "w": null,
+      "gamma": 0.467380584606932,
+      "sigma": 0.1789800523900264,
+      "beta": -13.697469088696083,
+      "q0": null,
+      "om_fixed": 0.99,
+      "delta2lnL": 0.034648257802944116
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": -4.997301693444411,
+      "theta": [
+        0.4675656078862831,
+        0.17892923962916013
+      ],
+      "om": 1.0,
+      "w": null,
+      "gamma": 0.4675656078862831,
+      "sigma": 0.17892923962916013,
+      "beta": -13.70306401131728,
+      "q0": null,
+      "om_fixed": 1.0,
+      "delta2lnL": 0.0
+    }
+  ],
+  "2512_100_O3": {
+    "success": true,
+    "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+    "n": 100,
+    "nll": 21.823559991873257,
+    "theta": [
+      0.4079978872742476,
+      0.4481947053801768,
+      0.2647070432150218
+    ],
+    "om": 0.4079978872742476,
+    "w": null,
+    "gamma": 0.4481947053801768,
+    "sigma": 0.2647070432150218,
+    "beta": -12.906345103935282,
+    "q0": null
+  },
+  "2512_100_O3_profile": [
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 22.31472141805433,
+      "theta": [
+        0.4380312610404895,
+        0.26594733438665474
+      ],
+      "om": 0.0,
+      "w": null,
+      "gamma": 0.4380312610404895,
+      "sigma": 0.26594733438665474,
+      "beta": -12.60427468532525,
+      "q0": null,
+      "om_fixed": 0.0,
+      "delta2lnL": 0.9823093139466579
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 22.282093019618767,
+      "theta": [
+        0.43841605321024235,
+        0.2658532325581143
+      ],
+      "om": 0.01,
+      "w": null,
+      "gamma": 0.43841605321024235,
+      "sigma": 0.2658532325581143,
+      "beta": -12.61590526746709,
+      "q0": null,
+      "om_fixed": 0.01,
+      "delta2lnL": 0.9170525170755326
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 22.251300577438066,
+      "theta": [
+        0.4387893255734042,
+        0.26576485527687804
+      ],
+      "om": 0.02,
+      "w": null,
+      "gamma": 0.4387893255734042,
+      "sigma": 0.26576485527687804,
+      "beta": -12.627175856704328,
+      "q0": null,
+      "om_fixed": 0.02,
+      "delta2lnL": 0.8554676327141308
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.222227646839823,
+      "theta": [
+        0.4391517671000306,
+        0.26568183367659237
+      ],
+      "om": 0.03,
+      "w": null,
+      "gamma": 0.4391517671000306,
+      "sigma": 0.26568183367659237,
+      "beta": -12.638108108355212,
+      "q0": null,
+      "om_fixed": 0.03,
+      "delta2lnL": 0.7973217715176446
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.194769175163017,
+      "theta": [
+        0.43950398905791876,
+        0.26560382544267114
+      ],
+      "om": 0.04,
+      "w": null,
+      "gamma": 0.43950398905791876,
+      "sigma": 0.26560382544267114,
+      "beta": -12.648721227127501,
+      "q0": null,
+      "om_fixed": 0.04,
+      "delta2lnL": 0.7424048281640339
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 22.168829953495276,
+      "theta": [
+        0.439846543003194,
+        0.2655305407777316
+      ],
+      "om": 0.05,
+      "w": null,
+      "gamma": 0.439846543003194,
+      "sigma": 0.2655305407777316,
+      "beta": -12.659032538807569,
+      "q0": null,
+      "om_fixed": 0.05,
+      "delta2lnL": 0.6905263848285514
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.14432333611737,
+      "theta": [
+        0.44017994312732805,
+        0.26546171122574114
+      ],
+      "om": 0.06,
+      "w": null,
+      "gamma": 0.44017994312732805,
+      "sigma": 0.26546171122574114,
+      "beta": -12.669058197045935,
+      "q0": null,
+      "om_fixed": 0.06,
+      "delta2lnL": 0.6415131500727398
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 22.121170172120348,
+      "theta": [
+        0.44050463864138945,
+        0.26539706819596764
+      ],
+      "om": 0.07,
+      "w": null,
+      "gamma": 0.44050463864138945,
+      "sigma": 0.26539706819596764,
+      "beta": -12.678812301638077,
+      "q0": null,
+      "om_fixed": 0.07,
+      "delta2lnL": 0.5952068220786941
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 22.099297906958704,
+      "theta": [
+        0.44082108396162956,
+        0.265336399133194
+      ],
+      "om": 0.08,
+      "w": null,
+      "gamma": 0.44082108396162956,
+      "sigma": 0.265336399133194,
+      "beta": -12.68830913354844,
+      "q0": null,
+      "om_fixed": 0.08,
+      "delta2lnL": 0.5514622917554064
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.07863982140573,
+      "theta": [
+        0.44112963308788855,
+        0.26527949414401353
+      ],
+      "om": 0.09,
+      "w": null,
+      "gamma": 0.44112963308788855,
+      "sigma": 0.26527949414401353,
+      "beta": -12.697559790169278,
+      "q0": null,
+      "om_fixed": 0.09,
+      "delta2lnL": 0.5101461206494591
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 22.05913438259473,
+      "theta": [
+        0.441430666909579,
+        0.26522614512815124
+      ],
+      "om": 0.1,
+      "w": null,
+      "gamma": 0.441430666909579,
+      "sigma": 0.26522614512815124,
+      "beta": -12.70657623387382,
+      "q0": null,
+      "om_fixed": 0.1,
+      "delta2lnL": 0.47113524302746157
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.040724687227492,
+      "theta": [
+        0.44172452289219144,
+        0.26517619156148203
+      ],
+      "om": 0.11,
+      "w": null,
+      "gamma": 0.44172452289219144,
+      "sigma": 0.26517619156148203,
+      "beta": -12.715369057413856,
+      "q0": null,
+      "om_fixed": 0.11,
+      "delta2lnL": 0.43431585229298264
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 22.023357981144592,
+      "theta": [
+        0.4420114936646354,
+        0.2651294585891707
+      ],
+      "om": 0.12,
+      "w": null,
+      "gamma": 0.4420114936646354,
+      "sigma": 0.2651294585891707,
+      "beta": -12.723947434171691,
+      "q0": null,
+      "om_fixed": 0.12,
+      "delta2lnL": 0.39958244012718325
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 22.00698524259866,
+      "theta": [
+        0.4422918790330796,
+        0.2650857943058612
+      ],
+      "om": 0.13,
+      "w": null,
+      "gamma": 0.4422918790330796,
+      "sigma": 0.2650857943058612,
+      "beta": -12.732320774309814,
+      "q0": null,
+      "om_fixed": 0.13,
+      "delta2lnL": 0.3668369630353183
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.99156081901137,
+      "theta": [
+        0.44256593999384397,
+        0.26504505488633007
+      ],
+      "om": 0.14,
+      "w": null,
+      "gamma": 0.44256593999384397,
+      "sigma": 0.26504505488633007,
+      "beta": -12.740497260504025,
+      "q0": null,
+      "om_fixed": 0.14,
+      "delta2lnL": 0.3359881158607365
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.97704210890654,
+      "theta": [
+        0.4428339342841674,
+        0.26500711353477224
+      ],
+      "om": 0.15,
+      "w": null,
+      "gamma": 0.4428339342841674,
+      "sigma": 0.26500711353477224,
+      "beta": -12.74848497867994,
+      "q0": null,
+      "om_fixed": 0.15,
+      "delta2lnL": 0.30695069565108213
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.96338928221291,
+      "theta": [
+        0.4430960868568955,
+        0.2649718348565676
+      ],
+      "om": 0.16,
+      "w": null,
+      "gamma": 0.4430960868568955,
+      "sigma": 0.2649718348565676,
+      "beta": -12.756290976849167,
+      "q0": null,
+      "om_fixed": 0.16,
+      "delta2lnL": 0.2796450422638159
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.950565033327212,
+      "theta": [
+        0.44335263027615573,
+        0.26493911859010966
+      ],
+      "om": 0.17,
+      "w": null,
+      "gamma": 0.44335263027615573,
+      "sigma": 0.26493911859010966,
+      "beta": -12.763922552236941,
+      "q0": null,
+      "om_fixed": 0.17,
+      "delta2lnL": 0.2539965444924235
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.938534362286113,
+      "theta": [
+        0.4436037660235324,
+        0.2649088320902488
+      ],
+      "om": 0.18,
+      "w": null,
+      "gamma": 0.4436037660235324,
+      "sigma": 0.2649088320902488,
+      "beta": -12.771386015918422,
+      "q0": null,
+      "om_fixed": 0.18,
+      "delta2lnL": 0.2299352024102248
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.927264380165106,
+      "theta": [
+        0.44384967802777114,
+        0.26488088713953656
+      ],
+      "om": 0.19,
+      "w": null,
+      "gamma": 0.44384967802777114,
+      "sigma": 0.26488088713953656,
+      "beta": -12.778687127900753,
+      "q0": null,
+      "om_fixed": 0.19,
+      "delta2lnL": 0.20739523816821048
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.91672413544954,
+      "theta": [
+        0.4440905558668803,
+        0.26485519719934597
+      ],
+      "om": 0.2,
+      "w": null,
+      "gamma": 0.4440905558668803,
+      "sigma": 0.26485519719934597,
+      "beta": -12.785831831728347,
+      "q0": null,
+      "om_fixed": 0.2,
+      "delta2lnL": 0.18631474873708243
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.90688445863753,
+      "theta": [
+        0.4443265872248121,
+        0.2648316471336301
+      ],
+      "om": 0.21,
+      "w": null,
+      "gamma": 0.4443265872248121,
+      "sigma": 0.2648316471336301,
+      "beta": -12.792826012276421,
+      "q0": null,
+      "om_fixed": 0.21,
+      "delta2lnL": 0.1666353951130617
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.89771782274742,
+      "theta": [
+        0.4445578983651615,
+        0.2648101713733383
+      ],
+      "om": 0.22,
+      "w": null,
+      "gamma": 0.4445578983651615,
+      "sigma": 0.2648101713733383,
+      "beta": -12.799673608141548,
+      "q0": null,
+      "om_fixed": 0.22,
+      "delta2lnL": 0.1483021233328401
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.88919821775475,
+      "theta": [
+        0.4447846871510222,
+        0.2647906849395892
+      ],
+      "om": 0.23,
+      "w": null,
+      "gamma": 0.4447846871510222,
+      "sigma": 0.2647906849395892,
+      "beta": -12.806380836080317,
+      "q0": null,
+      "om_fixed": 0.23,
+      "delta2lnL": 0.1312629133474985
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.881301037270422,
+      "theta": [
+        0.4450070768923701,
+        0.2647731001829699
+      ],
+      "om": 0.24,
+      "w": null,
+      "gamma": 0.4450070768923701,
+      "sigma": 0.2647731001829699,
+      "beta": -12.8129515451782,
+      "q0": null,
+      "om_fixed": 0.24,
+      "delta2lnL": 0.11546855237884301
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.874002976009674,
+      "theta": [
+        0.4452251930210418,
+        0.26475735821913127
+      ],
+      "om": 0.25,
+      "w": null,
+      "gamma": 0.4452251930210418,
+      "sigma": 0.26475735821913127,
+      "beta": -12.819389656596876,
+      "q0": null,
+      "om_fixed": 0.25,
+      "delta2lnL": 0.1008724298573469
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.867281936804275,
+      "theta": [
+        0.4454392054110779,
+        0.2647433855637864
+      ],
+      "om": 0.26,
+      "w": null,
+      "gamma": 0.4454392054110779,
+      "sigma": 0.2647433855637864,
+      "beta": -12.825700505778869,
+      "q0": null,
+      "om_fixed": 0.26,
+      "delta2lnL": 0.08743035144654954
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.86111694607876,
+      "theta": [
+        0.4456492077247909,
+        0.2647311112483104
+      ],
+      "om": 0.27,
+      "w": null,
+      "gamma": 0.4456492077247909,
+      "sigma": 0.2647311112483104,
+      "beta": -12.831887007878652,
+      "q0": null,
+      "om_fixed": 0.27,
+      "delta2lnL": 0.07510036999551772
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.855488076854897,
+      "theta": [
+        0.44585533438633146,
+        0.2647204835714482
+      ],
+      "om": 0.28,
+      "w": null,
+      "gamma": 0.44585533438633146,
+      "sigma": 0.2647204835714482,
+      "beta": -12.837953377277206,
+      "q0": null,
+      "om_fixed": 0.28,
+      "delta2lnL": 0.0638426315477929
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.850376378471562,
+      "theta": [
+        0.4460576946570998,
+        0.26471144216774345
+      ],
+      "om": 0.29,
+      "w": null,
+      "gamma": 0.4460576946570998,
+      "sigma": 0.26471144216774345,
+      "beta": -12.843903029922949,
+      "q0": null,
+      "om_fixed": 0.29,
+      "delta2lnL": 0.05361923478112374
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.845763812304803,
+      "theta": [
+        0.44625639607973955,
+        0.26470392148525473
+      ],
+      "om": 0.3,
+      "w": null,
+      "gamma": 0.44625639607973955,
+      "sigma": 0.26470392148525473,
+      "beta": -12.849739328702908,
+      "q0": null,
+      "om_fixed": 0.3,
+      "delta2lnL": 0.044394102447604666
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.841633192870717,
+      "theta": [
+        0.4464515389511998,
+        0.26469787981165566
+      ],
+      "om": 0.31,
+      "w": null,
+      "gamma": 0.4464515389511998,
+      "sigma": 0.26469787981165566,
+      "beta": -12.855465409576727,
+      "q0": null,
+      "om_fixed": 0.31,
+      "delta2lnL": 0.03613286357943224
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.83796813375934,
+      "theta": [
+        0.446643238592986,
+        0.2646932568647437
+      ],
+      "om": 0.32,
+      "w": null,
+      "gamma": 0.446643238592986,
+      "sigma": 0.2646932568647437,
+      "beta": -12.861084886478336,
+      "q0": null,
+      "om_fixed": 0.32,
+      "delta2lnL": 0.028802745356678372
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.834752997921584,
+      "theta": [
+        0.44683156869769,
+        0.264690003937161
+      ],
+      "om": 0.33,
+      "w": null,
+      "gamma": 0.44683156869769,
+      "sigma": 0.264690003937161,
+      "beta": -12.866600052616665,
+      "q0": null,
+      "om_fixed": 0.33,
+      "delta2lnL": 0.022372473681166127
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.831972851881336,
+      "theta": [
+        0.44701663922077056,
+        0.26468808922374054
+      ],
+      "om": 0.34,
+      "w": null,
+      "gamma": 0.44701663922077056,
+      "sigma": 0.26468808922374054,
+      "beta": -12.872014356334398,
+      "q0": null,
+      "om_fixed": 0.34,
+      "delta2lnL": 0.01681218160067033
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.829613423497904,
+      "theta": [
+        0.4471985145821153,
+        0.2646874591920893
+      ],
+      "om": 0.35000000000000003,
+      "w": null,
+      "gamma": 0.4471985145821153,
+      "sigma": 0.2646874591920893,
+      "beta": -12.877329798804698,
+      "q0": null,
+      "om_fixed": 0.35000000000000003,
+      "delta2lnL": 0.012093324833806207
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.827661062943776,
+      "theta": [
+        0.4473772990953948,
+        0.2646880588344778
+      ],
+      "om": 0.36,
+      "w": null,
+      "gamma": 0.4473772990953948,
+      "sigma": 0.2646880588344778,
+      "beta": -12.882549650277456,
+      "q0": null,
+      "om_fixed": 0.36,
+      "delta2lnL": 0.008188603725550081
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.826102706600587,
+      "theta": [
+        0.44755306960949043,
+        0.26468987328478344
+      ],
+      "om": 0.37,
+      "w": null,
+      "gamma": 0.44755306960949043,
+      "sigma": 0.26468987328478344,
+      "beta": -12.88767631209529,
+      "q0": null,
+      "om_fixed": 0.37,
+      "delta2lnL": 0.005071891039172272
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.82492584360928,
+      "theta": [
+        0.44772589411700464,
+        0.2646928434219001
+      ],
+      "om": 0.38,
+      "w": null,
+      "gamma": 0.44772589411700464,
+      "sigma": 0.2646928434219001,
+      "beta": -12.892711902483574,
+      "q0": null,
+      "om_fixed": 0.38,
+      "delta2lnL": 0.002718165056556643
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.824118484836205,
+      "theta": [
+        0.4478958370414847,
+        0.2646969425359438
+      ],
+      "om": 0.39,
+      "w": null,
+      "gamma": 0.4478958370414847,
+      "sigma": 0.2646969425359438,
+      "beta": -12.897658429584261,
+      "q0": null,
+      "om_fixed": 0.39,
+      "delta2lnL": 0.0011034475104096941
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.823669134044433,
+      "theta": [
+        0.4480629923913409,
+        0.26470213268669457
+      ],
+      "om": 0.4,
+      "w": null,
+      "gamma": 0.4480629923913409,
+      "sigma": 0.26470213268669457,
+      "beta": -12.902518841948103,
+      "q0": null,
+      "om_fixed": 0.4,
+      "delta2lnL": 0.0002047459268652574
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.823566761081,
+      "theta": [
+        0.4482274255172348,
+        0.26470837339825204
+      ],
+      "om": 0.41000000000000003,
+      "w": null,
+      "gamma": 0.4482274255172348,
+      "sigma": 0.26470837339825204,
+      "beta": -12.907295178368319,
+      "q0": null,
+      "om_fixed": 0.41000000000000003,
+      "delta2lnL": 0.0
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.82380077690595,
+      "theta": [
+        0.4483891805409393,
+        0.26471564228286715
+      ],
+      "om": 0.42,
+      "w": null,
+      "gamma": 0.4483891805409393,
+      "sigma": 0.26471564228286715,
+      "beta": -12.911988805352117,
+      "q0": null,
+      "om_fixed": 0.42,
+      "delta2lnL": 0.00046803164990194546
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.824361010313574,
+      "theta": [
+        0.448548332957774,
+        0.2647239051781561
+      ],
+      "om": 0.43,
+      "w": null,
+      "gamma": 0.448548332957774,
+      "sigma": 0.2647239051781561,
+      "beta": -12.916602086419948,
+      "q0": null,
+      "om_fixed": 0.43,
+      "delta2lnL": 0.0015884984651464151
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.82523768620416,
+      "theta": [
+        0.44870495077592376,
+        0.2647331252990593
+      ],
+      "om": 0.44,
+      "w": null,
+      "gamma": 0.44870495077592376,
+      "sigma": 0.2647331252990593,
+      "beta": -12.921137147906,
+      "q0": null,
+      "om_fixed": 0.44,
+      "delta2lnL": 0.0033418502463220534
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.82642140528259,
+      "theta": [
+        0.4488590940442466,
+        0.26474328095149924
+      ],
+      "om": 0.45,
+      "w": null,
+      "gamma": 0.4488590940442466,
+      "sigma": 0.26474328095149924,
+      "beta": -12.92559586511111,
+      "q0": null,
+      "om_fixed": 0.45,
+      "delta2lnL": 0.005709288403181745
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.827903125068456,
+      "theta": [
+        0.44901080986660374,
+        0.2647543406712878
+      ],
+      "om": 0.46,
+      "w": null,
+      "gamma": 0.44901080986660374,
+      "sigma": 0.2647543406712878,
+      "beta": -12.92997970227474,
+      "q0": null,
+      "om_fixed": 0.46,
+      "delta2lnL": 0.008672727974911254
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.82967414211698,
+      "theta": [
+        0.4491601459807962,
+        0.2647662782493163
+      ],
+      "om": 0.47000000000000003,
+      "w": null,
+      "gamma": 0.4491601459807962,
+      "sigma": 0.2647662782493163,
+      "beta": -12.93429014494305,
+      "q0": null,
+      "om_fixed": 0.47000000000000003,
+      "delta2lnL": 0.012214762071955931
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.831726075355995,
+      "theta": [
+        0.4493071733354765,
+        0.2647790651191652
+      ],
+      "om": 0.48,
+      "w": null,
+      "gamma": 0.4493071733354765,
+      "sigma": 0.2647790651191652,
+      "beta": -12.93852941659795,
+      "q0": null,
+      "om_fixed": 0.48,
+      "delta2lnL": 0.016318628549989
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.834050850454275,
+      "theta": [
+        0.4494519226067237,
+        0.2647926817355357
+      ],
+      "om": 0.49,
+      "w": null,
+      "gamma": 0.4494519226067237,
+      "sigma": 0.2647926817355357,
+      "beta": -12.942698462709906,
+      "q0": null,
+      "om_fixed": 0.49,
+      "delta2lnL": 0.02096817874654988
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.8366406851439,
+      "theta": [
+        0.4495944579458939,
+        0.2648071033903703
+      ],
+      "om": 0.5,
+      "w": null,
+      "gamma": 0.4495944579458939,
+      "sigma": 0.2648071033903703,
+      "beta": -12.946799292484142,
+      "q0": null,
+      "om_fixed": 0.5,
+      "delta2lnL": 0.026147848125802398
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.839488075426537,
+      "theta": [
+        0.4497348334535125,
+        0.2648223079018697
+      ],
+      "om": 0.51,
+      "w": null,
+      "gamma": 0.4497348334535125,
+      "sigma": 0.2648223079018697,
+      "beta": -12.950833596652002,
+      "q0": null,
+      "om_fixed": 0.51,
+      "delta2lnL": 0.03184262869107357
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.842796532974994,
+      "theta": [
+        0.44901035998440775,
+        0.26480391129491004
+      ],
+      "om": 0.52,
+      "w": null,
+      "gamma": 0.44901035998440775,
+      "sigma": 0.26480391129491004,
+      "beta": -12.927398346628994,
+      "q0": null,
+      "om_fixed": 0.52,
+      "delta2lnL": 0.03845954378798666
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.847876696282963,
+      "theta": [
+        0.44738410189433336,
+        0.26475484754380363
+      ],
+      "om": 0.53,
+      "w": null,
+      "gamma": 0.44738410189433336,
+      "sigma": 0.26475484754380363,
+      "beta": -12.87532312791451,
+      "q0": null,
+      "om_fixed": 0.53,
+      "delta2lnL": 0.04861987040392535
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.854880971867928,
+      "theta": [
+        0.4457905789068892,
+        0.26467031119434814
+      ],
+      "om": 0.54,
+      "w": null,
+      "gamma": 0.4457905789068892,
+      "sigma": 0.26467031119434814,
+      "beta": -12.824290599622657,
+      "q0": null,
+      "om_fixed": 0.54,
+      "delta2lnL": 0.06262842157385506
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.891882145385566,
+      "theta": [
+        0.4502732752889209,
+        0.2650222866535623
+      ],
+      "om": 0.55,
+      "w": null,
+      "gamma": 0.4502732752889209,
+      "sigma": 0.2650222866535623,
+      "beta": -12.966267234196417,
+      "q0": null,
+      "om_fixed": 0.55,
+      "delta2lnL": 0.13663076860913037
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.895906718722266,
+      "theta": [
+        0.4504039126641947,
+        0.265041056522799
+      ],
+      "om": 0.56,
+      "w": null,
+      "gamma": 0.4504039126641947,
+      "sigma": 0.265041056522799,
+      "beta": -12.970002213962475,
+      "q0": null,
+      "om_fixed": 0.56,
+      "delta2lnL": 0.14467991528253066
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.90014842872701,
+      "theta": [
+        0.4505326297284364,
+        0.26506048388220116
+      ],
+      "om": 0.5700000000000001,
+      "w": null,
+      "gamma": 0.4505326297284364,
+      "sigma": 0.26506048388220116,
+      "beta": -12.973678122352384,
+      "q0": null,
+      "om_fixed": 0.5700000000000001,
+      "delta2lnL": 0.15316333529202097
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.904601410920762,
+      "theta": [
+        0.4506594719680251,
+        0.2650805435053911
+      ],
+      "om": 0.58,
+      "w": null,
+      "gamma": 0.4506594719680251,
+      "sigma": 0.2650805435053911,
+      "beta": -12.977296380264775,
+      "q0": null,
+      "om_fixed": 0.58,
+      "delta2lnL": 0.16206929967952277
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.90925999337601,
+      "theta": [
+        0.4507844678753338,
+        0.2651012219018073
+      ],
+      "om": 0.59,
+      "w": null,
+      "gamma": 0.4507844678753338,
+      "sigma": 0.2651012219018073,
+      "beta": -12.980857870169144,
+      "q0": null,
+      "om_fixed": 0.59,
+      "delta2lnL": 0.1713864645900216
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.914118688555654,
+      "theta": [
+        0.4509076753476227,
+        0.26512250870191634
+      ],
+      "om": 0.6,
+      "w": null,
+      "gamma": 0.4509076753476227,
+      "sigma": 0.26512250870191634,
+      "beta": -12.984364408976026,
+      "q0": null,
+      "om_fixed": 0.6,
+      "delta2lnL": 0.18110385494930625
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.919172185585943,
+      "theta": [
+        0.4510291074195981,
+        0.265144381671206
+      ],
+      "om": 0.61,
+      "w": null,
+      "gamma": 0.4510291074195981,
+      "sigma": 0.265144381671206,
+      "beta": -12.987816388637448,
+      "q0": null,
+      "om_fixed": 0.61,
+      "delta2lnL": 0.1912108490098845
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.92441534293335,
+      "theta": [
+        0.45114878713079193,
+        0.26516682364728006
+      ],
+      "om": 0.62,
+      "w": null,
+      "gamma": 0.45114878713079193,
+      "sigma": 0.26516682364728006,
+      "beta": -12.991214519631042,
+      "q0": null,
+      "om_fixed": 0.62,
+      "delta2lnL": 0.2016971637047007
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.9298431814619,
+      "theta": [
+        0.4512667845733102,
+        0.26518981167539596
+      ],
+      "om": 0.63,
+      "w": null,
+      "gamma": 0.4512667845733102,
+      "sigma": 0.26518981167539596,
+      "beta": -12.994561006521927,
+      "q0": null,
+      "om_fixed": 0.63,
+      "delta2lnL": 0.21255284076180203
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.9354508778452,
+      "theta": [
+        0.45138310072162413,
+        0.26521334915623673
+      ],
+      "om": 0.64,
+      "w": null,
+      "gamma": 0.45138310072162413,
+      "sigma": 0.26521334915623673,
+      "beta": -12.997855861312376,
+      "q0": null,
+      "om_fixed": 0.64,
+      "delta2lnL": 0.22376823352839637
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.941233758313174,
+      "theta": [
+        0.45149777787822976,
+        0.2652374122880427
+      ],
+      "om": 0.65,
+      "w": null,
+      "gamma": 0.45149777787822976,
+      "sigma": 0.2652374122880427,
+      "beta": -13.001100406898766,
+      "q0": null,
+      "om_fixed": 0.65,
+      "delta2lnL": 0.235333994464348
+    },
+    {
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "nll": 21.947187292711227,
+      "theta": [
+        0.4516108481051402,
+        0.26526198442788157
+      ],
+      "om": 0.66,
+      "w": null,
+      "gamma": 0.4516108481051402,
+      "sigma": 0.26526198442788157,
+      "beta": -13.004295641855025,
+      "q0": null,
+      "om_fixed": 0.66,
+      "delta2lnL": 0.2472410632604536
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.945185814002453,
+      "theta": [
+        0.45721520264666377,
+        0.26510971147670176
+      ],
+      "om": 0.67,
+      "w": null,
+      "gamma": 0.45721520264666377,
+      "sigma": 0.26510971147670176,
+      "beta": -13.181821009121302,
+      "q0": null,
+      "om_fixed": 0.67,
+      "delta2lnL": 0.24323810584290584
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.9510728226077,
+      "theta": [
+        0.45719584605217145,
+        0.26513849283463686
+      ],
+      "om": 0.68,
+      "w": null,
+      "gamma": 0.45719584605217145,
+      "sigma": 0.26513849283463686,
+      "beta": -13.180810737908665,
+      "q0": null,
+      "om_fixed": 0.68,
+      "delta2lnL": 0.2550121230533975
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.95713489642664,
+      "theta": [
+        0.45717748149991144,
+        0.26516769082962877
+      ],
+      "om": 0.6900000000000001,
+      "w": null,
+      "gamma": 0.45717748149991144,
+      "sigma": 0.26516769082962877,
+      "beta": -13.1798338551191,
+      "q0": null,
+      "om_fixed": 0.6900000000000001,
+      "delta2lnL": 0.26713627069128165
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.963369092428564,
+      "theta": [
+        0.4571565985119469,
+        0.2651542236042595
+      ],
+      "om": 0.7000000000000001,
+      "w": null,
+      "gamma": 0.4571565985119469,
+      "sigma": 0.2651542236042595,
+      "beta": -13.178776106199688,
+      "q0": null,
+      "om_fixed": 0.7000000000000001,
+      "delta2lnL": 0.27960466269512807
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.969765524331713,
+      "theta": [
+        0.4571436508629153,
+        0.2652273581460161
+      ],
+      "om": 0.71,
+      "w": null,
+      "gamma": 0.4571436508629153,
+      "sigma": 0.2652273581460161,
+      "beta": -13.177977690657775,
+      "q0": null,
+      "om_fixed": 0.71,
+      "delta2lnL": 0.2923975265014249
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.976325082886493,
+      "theta": [
+        0.45712814395230783,
+        0.2652577972455684
+      ],
+      "om": 0.72,
+      "w": null,
+      "gamma": 0.45712814395230783,
+      "sigma": 0.2652577972455684,
+      "beta": -13.177097062303583,
+      "q0": null,
+      "om_fixed": 0.72,
+      "delta2lnL": 0.30551664361098574
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.983041704428683,
+      "theta": [
+        0.45711354978636387,
+        0.26528862203080855
+      ],
+      "om": 0.73,
+      "w": null,
+      "gamma": 0.45711354978636387,
+      "sigma": 0.26528862203080855,
+      "beta": -13.176247205619754,
+      "q0": null,
+      "om_fixed": 0.73,
+      "delta2lnL": 0.31894988669536417
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.990348923431707,
+      "theta": [
+        0.4571546107004257,
+        0.2659983432712438
+      ],
+      "om": 0.74,
+      "w": null,
+      "gamma": 0.4571546107004257,
+      "sigma": 0.2659983432712438,
+      "beta": -13.177209471569139,
+      "q0": null,
+      "om_fixed": 0.74,
+      "delta2lnL": 0.3335643247014133
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 21.99692962125032,
+      "theta": [
+        0.45708702601342355,
+        0.26535139968958305
+      ],
+      "om": 0.75,
+      "w": null,
+      "gamma": 0.45708702601342355,
+      "sigma": 0.26535139968958305,
+      "beta": -13.174637375026542,
+      "q0": null,
+      "om_fixed": 0.75,
+      "delta2lnL": 0.3467257203386396
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.00409296881624,
+      "theta": [
+        0.457075059283759,
+        0.2653833203499687
+      ],
+      "om": 0.76,
+      "w": null,
+      "gamma": 0.457075059283759,
+      "sigma": 0.2653833203499687,
+      "beta": -13.173876176055016,
+      "q0": null,
+      "om_fixed": 0.76,
+      "delta2lnL": 0.36105241547048195
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.011397474717956,
+      "theta": [
+        0.45706393395542544,
+        0.26541559851900287
+      ],
+      "om": 0.77,
+      "w": null,
+      "gamma": 0.45706393395542544,
+      "sigma": 0.26541559851900287,
+      "beta": -13.173143393054568,
+      "q0": null,
+      "om_fixed": 0.77,
+      "delta2lnL": 0.3756614272739114
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.018839641286178,
+      "theta": [
+        0.4570525004962859,
+        0.2654342170645262
+      ],
+      "om": 0.78,
+      "w": null,
+      "gamma": 0.4570525004962859,
+      "sigma": 0.2654342170645262,
+      "beta": -13.172401614776913,
+      "q0": null,
+      "om_fixed": 0.78,
+      "delta2lnL": 0.3905457604103546
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.02641533627773,
+      "theta": [
+        0.4570442993906717,
+        0.26548315946625256
+      ],
+      "om": 0.79,
+      "w": null,
+      "gamma": 0.4570442993906717,
+      "sigma": 0.26548315946625256,
+      "beta": -13.171766031686714,
+      "q0": null,
+      "om_fixed": 0.79,
+      "delta2lnL": 0.40569715039345766
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.03412163612886,
+      "theta": [
+        0.4570354317403379,
+        0.26551439395569093
+      ],
+      "om": 0.8,
+      "w": null,
+      "gamma": 0.4570354317403379,
+      "sigma": 0.26551439395569093,
+      "beta": -13.171109775541705,
+      "q0": null,
+      "om_fixed": 0.8,
+      "delta2lnL": 0.4211097500957166
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.04195499462056,
+      "theta": [
+        0.4570275024142495,
+        0.2655479557547808
+      ],
+      "om": 0.81,
+      "w": null,
+      "gamma": 0.4570275024142495,
+      "sigma": 0.2655479557547808,
+      "beta": -13.170485056527554,
+      "q0": null,
+      "om_fixed": 0.81,
+      "delta2lnL": 0.4367764670791203
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.05009789055537,
+      "theta": [
+        0.4570559688113891,
+        0.2660237911886047
+      ],
+      "om": 0.8200000000000001,
+      "w": null,
+      "gamma": 0.4570559688113891,
+      "sigma": 0.2660237911886047,
+      "beta": -13.17104544939247,
+      "q0": null,
+      "om_fixed": 0.8200000000000001,
+      "delta2lnL": 0.45306225894874075
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.05798987190831,
+      "theta": [
+        0.45701391047617745,
+        0.26561599862974883
+      ],
+      "om": 0.8300000000000001,
+      "w": null,
+      "gamma": 0.45701391047617745,
+      "sigma": 0.26561599862974883,
+      "beta": -13.169312360300765,
+      "q0": null,
+      "om_fixed": 0.8300000000000001,
+      "delta2lnL": 0.46884622165461565
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.06618511929161,
+      "theta": [
+        0.45700821362348176,
+        0.26565040478271146
+      ],
+      "om": 0.84,
+      "w": null,
+      "gamma": 0.45700821362348176,
+      "sigma": 0.26565040478271146,
+      "beta": -13.16876325376358,
+      "q0": null,
+      "om_fixed": 0.84,
+      "delta2lnL": 0.4852367164212197
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.074494872145983,
+      "theta": [
+        0.4570032361835824,
+        0.2656851280443039
+      ],
+      "om": 0.85,
+      "w": null,
+      "gamma": 0.4570032361835824,
+      "sigma": 0.2656851280443039,
+      "beta": -13.168238531172149,
+      "q0": null,
+      "om_fixed": 0.85,
+      "delta2lnL": 0.5018562221299661
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.08291621105669,
+      "theta": [
+        0.4569989592117091,
+        0.2657200980174819
+      ],
+      "om": 0.86,
+      "w": null,
+      "gamma": 0.4569989592117091,
+      "sigma": 0.2657200980174819,
+      "beta": -13.167737568785597,
+      "q0": null,
+      "om_fixed": 0.86,
+      "delta2lnL": 0.5186988999513815
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.091446297805874,
+      "theta": [
+        0.45699537108541943,
+        0.2657553311067966
+      ],
+      "om": 0.87,
+      "w": null,
+      "gamma": 0.45699537108541943,
+      "sigma": 0.2657553311067966,
+      "beta": -13.167259981183053,
+      "q0": null,
+      "om_fixed": 0.87,
+      "delta2lnL": 0.5357590734497464
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.100082375308777,
+      "theta": [
+        0.456992594773336,
+        0.2657925086511667
+      ],
+      "om": 0.88,
+      "w": null,
+      "gamma": 0.456992594773336,
+      "sigma": 0.2657925086511667,
+      "beta": -13.166809761228848,
+      "q0": null,
+      "om_fixed": 0.88,
+      "delta2lnL": 0.5530312284555521
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.108821751451863,
+      "theta": [
+        0.4569902091391337,
+        0.2658265623021131
+      ],
+      "om": 0.89,
+      "w": null,
+      "gamma": 0.4569902091391337,
+      "sigma": 0.2658265623021131,
+      "beta": -13.16637320239261,
+      "q0": null,
+      "om_fixed": 0.89,
+      "delta2lnL": 0.5705099807417255
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.117661823570423,
+      "theta": [
+        0.45698860950889264,
+        0.2658625429502137
+      ],
+      "om": 0.9,
+      "w": null,
+      "gamma": 0.45698860950889264,
+      "sigma": 0.2658625429502137,
+      "beta": -13.165963157408154,
+      "q0": null,
+      "om_fixed": 0.9,
+      "delta2lnL": 0.5881901249788442
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.126600048988983,
+      "theta": [
+        0.4569876456412214,
+        0.2658987338568256
+      ],
+      "om": 0.91,
+      "w": null,
+      "gamma": 0.4569876456412214,
+      "sigma": 0.2658987338568256,
+      "beta": -13.165574732039474,
+      "q0": null,
+      "om_fixed": 0.91,
+      "delta2lnL": 0.6060665758159658
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.135633956189764,
+      "theta": [
+        0.45698730954086675,
+        0.2659351785985975
+      ],
+      "om": 0.92,
+      "w": null,
+      "gamma": 0.45698730954086675,
+      "sigma": 0.2659351785985975,
+      "beta": -13.165207659337495,
+      "q0": null,
+      "om_fixed": 0.92,
+      "delta2lnL": 0.6241343902175274
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.14476134171689,
+      "theta": [
+        0.45698641376272986,
+        0.26595727401479485
+      ],
+      "om": 0.93,
+      "w": null,
+      "gamma": 0.45698641376272986,
+      "sigma": 0.26595727401479485,
+      "beta": -13.164823309860298,
+      "q0": null,
+      "om_fixed": 0.93,
+      "delta2lnL": 0.6423891612717796
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.15397925875109,
+      "theta": [
+        0.4569884634155218,
+        0.2660086744394603
+      ],
+      "om": 0.9400000000000001,
+      "w": null,
+      "gamma": 0.4569884634155218,
+      "sigma": 0.2660086744394603,
+      "beta": -13.164535683433177,
+      "q0": null,
+      "om_fixed": 0.9400000000000001,
+      "delta2lnL": 0.6608249953401781
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.16328603356844,
+      "theta": [
+        0.45698993448484526,
+        0.26604576061654406
+      ],
+      "om": 0.9500000000000001,
+      "w": null,
+      "gamma": 0.45698993448484526,
+      "sigma": 0.26604576061654406,
+      "beta": -13.164230151960941,
+      "q0": null,
+      "om_fixed": 0.9500000000000001,
+      "delta2lnL": 0.6794385449748788
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.172679245016784,
+      "theta": [
+        0.4569919845466984,
+        0.2660830348770118
+      ],
+      "om": 0.96,
+      "w": null,
+      "gamma": 0.4569919845466984,
+      "sigma": 0.2660830348770118,
+      "beta": -13.163944360016911,
+      "q0": null,
+      "om_fixed": 0.96,
+      "delta2lnL": 0.6982249678715675
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.182156731864453,
+      "theta": [
+        0.45699460369222733,
+        0.2661205016646429
+      ],
+      "om": 0.97,
+      "w": null,
+      "gamma": 0.45699460369222733,
+      "sigma": 0.2661205016646429,
+      "beta": -13.163677978853313,
+      "q0": null,
+      "om_fixed": 0.97,
+      "delta2lnL": 0.7171799415669042
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.191716389107278,
+      "theta": [
+        0.45699778145309455,
+        0.2661581556565086
+      ],
+      "om": 0.98,
+      "w": null,
+      "gamma": 0.45699778145309455,
+      "sigma": 0.2661581556565086,
+      "beta": -13.163430661610084,
+      "q0": null,
+      "om_fixed": 0.98,
+      "delta2lnL": 0.7362992560525541
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.20135616619633,
+      "theta": [
+        0.45700150815009527,
+        0.2661959985909908
+      ],
+      "om": 0.99,
+      "w": null,
+      "gamma": 0.45700150815009527,
+      "sigma": 0.2661959985909908,
+      "beta": -13.1632020871742,
+      "q0": null,
+      "om_fixed": 0.99,
+      "delta2lnL": 0.7555788102306593
+    },
+    {
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "nll": 22.211074065334593,
+      "theta": [
+        0.4570057724503245,
+        0.26623400897779703
+      ],
+      "om": 1.0,
+      "w": null,
+      "gamma": 0.4570057724503245,
+      "sigma": 0.26623400897779703,
+      "beta": -13.162991880734511,
+      "q0": null,
+      "om_fixed": 1.0,
+      "delta2lnL": 0.7750146085071847
+    }
+  ]
+}

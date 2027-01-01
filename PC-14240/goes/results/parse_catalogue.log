@@ -1,0 +1,41 @@
+{
+  "input": "pinned repository _data/afino_master_record.csv",
+  "html_cross_check": "all rows match date, class, instrument, start, end, waveband, detection, flags and rounded period",
+  "all_rows": 854,
+  "date_first": "20110209",
+  "date_last": "20220525",
+  "instrument": {
+    "GOES": 854
+  },
+  "wavebands": {
+    "1-8A": 854
+  },
+  "detections": {
+    "No": 587,
+    "Yes": 267
+  },
+  "2011_2018_goes_1_8_by_reported_class": {
+    "M": {
+      "No": 490,
+      "Yes": 216
+    },
+    "X": {
+      "Yes": 24,
+      "No": 22
+    }
+  }
+}
+20110209 012301 013458 M1.9 No 11.1 717
+20110213 172801 174659 M6.6 Yes 11.6 1138
+20110214 172001 173158 M2.2 No 10.7 717
+20110215 014401 020558 X2.2 Yes 20.8 1317
+20110216 013200 014558 M1.0 No 15.1 838
+20110216 073500 075458 M1.1 No  1198
+20110216 141900 142858 M1.6 No  598
+20110218 095501 101459 M6.6 Yes 9.2 1198
+20110218 102300 103657 M1.0 No  837
+20110218 125901 130559 M1.4 No  418
+20110218 140001 141458 M1.0 No 15.8 897
+20110218 205602 211359 M1.3 Yes 18.2 1077
+20110224 072301 074158 M3.5 No 16.6 1137
+20110228 123801 130258 M1.1 No 13.0 1497

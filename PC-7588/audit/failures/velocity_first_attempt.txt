@@ -1,0 +1,5 @@
+2027-01-01 UTC, first host-velocity propagation attempt.
+RuntimeWarning: invalid value encountered in log10, because some sampled
+cosmological redshifts were non-positive. The process was interrupted before
+it wrote a result. The revised code uses host-level shared draws and reports
+the fraction of proposals excluded by explicit positive-redshift conditioning.

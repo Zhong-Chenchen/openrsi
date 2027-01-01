@@ -1,0 +1,89 @@
+{
+  "all_left_null_df": 6,
+  "all_left_null_p": 0.005120201758988347,
+  "all_left_null_p_1p7": 0.3801673487516291,
+  "all_left_null_q": 18.48870113287543,
+  "all_left_null_q_1p7": 6.397474440441325,
+  "column_levels": [
+    "H:1S",
+    "H:2S",
+    "H:3S",
+    "H:4S",
+    "H:6S",
+    "H:8S",
+    "H:8D3",
+    "H:8D5",
+    "H:12D3",
+    "H:12D5",
+    "H:4D5",
+    "H:6D5",
+    "H:4P1",
+    "H:4P3",
+    "H:2P1",
+    "H:2P3",
+    "D:1S",
+    "D:2S",
+    "D:4S",
+    "D:8S",
+    "D:8D3",
+    "D:8D5",
+    "D:12D3",
+    "D:12D5",
+    "D:4D5"
+  ],
+  "columns": 25,
+  "complete_left_nullspace_integer_basis": [
+    {
+      "A6": -1,
+      "A7": 1
+    },
+    {
+      "A22": 1,
+      "A9": -1
+    },
+    {
+      "A12": -1,
+      "A23": 1
+    },
+    {
+      "A24": 4,
+      "A25": 8,
+      "A6": 3,
+      "A8": -12
+    },
+    {
+      "A26": -1,
+      "A27": 1
+    },
+    {
+      "A26": -1,
+      "A29": 1
+    }
+  ],
+  "explicit_A8_relation_chi2": 0.8563312335070479,
+  "explicit_A8_relation_coefficients": {
+    "A24": "-1/3",
+    "A25": "-2/3",
+    "A6": "-1/4",
+    "A8": "1"
+  },
+  "explicit_A8_relation_design_residual_kHz": "-8.292083333333333333",
+  "explicit_A8_relation_p": 0.3547674105211882,
+  "explicit_A8_relation_variance_kHz2": "80.294450694444444444",
+  "left_nullity": 6,
+  "numeric_policy": "Fraction/SymPy rationals for design, frequencies and covariance; float only for chi-square tails",
+  "rank": 23,
+  "rows": 29,
+  "six_anomaly_free_lower_bound_df": 4,
+  "six_anomaly_free_lower_bound_interpretation": "minimum marginal GLS residual on the other 23 rows when the six anomaly rows may be changed arbitrarily; this is a conservative no-theory lower bound",
+  "six_anomaly_free_lower_bound_p": 0.03918725410834918,
+  "six_anomaly_free_lower_bound_q": 10.074745326233792,
+  "six_anomaly_rows": [
+    "A12",
+    "A13",
+    "A14",
+    "A15",
+    "A22",
+    "A23"
+  ]
+}

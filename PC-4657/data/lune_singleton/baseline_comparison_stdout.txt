@@ -1,0 +1,85 @@
+{
+  "generated_utc": "2027-01-01T09:13:38.084621+00:00",
+  "source": "data/baseline_M64_v4/basins.csv",
+  "states": 777,
+  "singletons": 425,
+  "pooled_state_fraction": 0.546975546975547,
+  "equal_disorder_mean_fraction": 0.5446230076654254,
+  "infinite_poisson_state_palm_prediction_quadrature": 0.5261607543505886,
+  "sample_results": {
+    "0": {
+      "states": 66,
+      "singletons": 31,
+      "n_simplex_one": 24,
+      "fraction": 0.4696969696969697
+    },
+    "1": {
+      "states": 61,
+      "singletons": 33,
+      "n_simplex_one": 30,
+      "fraction": 0.5409836065573771
+    },
+    "2": {
+      "states": 66,
+      "singletons": 38,
+      "n_simplex_one": 32,
+      "fraction": 0.5757575757575758
+    },
+    "3": {
+      "states": 70,
+      "singletons": 42,
+      "n_simplex_one": 35,
+      "fraction": 0.6
+    },
+    "4": {
+      "states": 67,
+      "singletons": 40,
+      "n_simplex_one": 33,
+      "fraction": 0.5970149253731343
+    },
+    "5": {
+      "states": 63,
+      "singletons": 29,
+      "n_simplex_one": 20,
+      "fraction": 0.4603174603174603
+    },
+    "6": {
+      "states": 70,
+      "singletons": 41,
+      "n_simplex_one": 32,
+      "fraction": 0.5857142857142857
+    },
+    "7": {
+      "states": 59,
+      "singletons": 33,
+      "n_simplex_one": 27,
+      "fraction": 0.559322033898305
+    },
+    "8": {
+      "states": 65,
+      "singletons": 33,
+      "n_simplex_one": 25,
+      "fraction": 0.5076923076923077
+    },
+    "9": {
+      "states": 58,
+      "singletons": 24,
+      "n_simplex_one": 17,
+      "fraction": 0.41379310344827586
+    },
+    "10": {
+      "states": 68,
+      "singletons": 44,
+      "n_simplex_one": 34,
+      "fraction": 0.6470588235294118
+    },
+    "11": {
+      "states": 64,
+      "singletons": 37,
+      "n_simplex_one": 27,
+      "fraction": 0.578125
+    }
+  },
+  "scope": "12 finite periodic samples with exactly 64 iid obstacles each; states in a sample are correlated, so no iid binomial significance claim",
+  "singleton_measurement": "basin area equals summed root area; not n_simplex because periodic clipping splits root pieces"
+}

@@ -1,0 +1,16 @@
+{
+  "source_sha256": "9304f14cc40f02994c3e1f7d34922ad1144c40a4fa40053d379e8716ee8e0443",
+  "source_rows": 854,
+  "selected": 723,
+  "labels": {
+    "No": 488,
+    "Yes": 235
+  },
+  "detected_with_period": 235,
+  "spearman_period_duration": 0.7346403814607747,
+  "spearman_period_class": 0.09194740387806714,
+  "html_scrape_comparison": {
+    "events": 854,
+    "mismatched_keys_or_fields": 0
+  }
+}

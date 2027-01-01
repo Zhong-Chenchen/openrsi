@@ -1,0 +1,15 @@
+{
+  "n": 141,
+  "repetitions": 2000,
+  "seed": 4766602,
+  "threshold": 47,
+  "exceed_count": 157,
+  "fraction": 0.0785,
+  "clopper_pearson_95": [
+    0.06708725791425983,
+    0.09116569620763171
+  ],
+  "mean_max": 42.426,
+  "median_max": 42,
+  "source": "scan_mc_2000.jsonl histogram; same independent C++ draws"
+}

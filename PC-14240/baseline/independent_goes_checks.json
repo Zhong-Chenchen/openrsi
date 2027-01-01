@@ -1,0 +1,233 @@
+{
+  "admitted_by_400_sample_guard": 10,
+  "baseline_response_zero_checked": 216,
+  "detector_settings": 72,
+  "direct_time_domain_checks": [
+    {
+      "grid_levels": 14,
+      "period_seconds": 16.0,
+      "phases": 32,
+      "width_seconds": 0,
+      "window": "full"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 32.0,
+      "phases": 32,
+      "width_seconds": 0,
+      "window": "full"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 64.0,
+      "phases": 32,
+      "width_seconds": 0,
+      "window": "full"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 16.0,
+      "phases": 32,
+      "width_seconds": 30,
+      "window": "full"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 32.0,
+      "phases": 32,
+      "width_seconds": 30,
+      "window": "full"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 64.0,
+      "phases": 32,
+      "width_seconds": 30,
+      "window": "full"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 16.0,
+      "phases": 32,
+      "width_seconds": 122,
+      "window": "full"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 32.0,
+      "phases": 32,
+      "width_seconds": 122,
+      "window": "full"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 64.0,
+      "phases": 32,
+      "width_seconds": 122,
+      "window": "full"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 16.0,
+      "phases": 32,
+      "width_seconds": 0,
+      "window": "peak_400s"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 32.0,
+      "phases": 32,
+      "width_seconds": 0,
+      "window": "peak_400s"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 64.0,
+      "phases": 32,
+      "width_seconds": 0,
+      "window": "peak_400s"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 16.0,
+      "phases": 32,
+      "width_seconds": 30,
+      "window": "peak_400s"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 32.0,
+      "phases": 32,
+      "width_seconds": 30,
+      "window": "peak_400s"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 64.0,
+      "phases": 32,
+      "width_seconds": 30,
+      "window": "peak_400s"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 16.0,
+      "phases": 32,
+      "width_seconds": 122,
+      "window": "peak_400s"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 32.0,
+      "phases": 32,
+      "width_seconds": 122,
+      "window": "peak_400s"
+    },
+    {
+      "grid_levels": 14,
+      "period_seconds": 64.0,
+      "phases": 32,
+      "width_seconds": 122,
+      "window": "peak_400s"
+    }
+  ],
+  "events": 14,
+  "events_with_any_negative_flux_at_each_amplitude": {
+    "0.064": 8,
+    "0.128": 10,
+    "0.256": 13,
+    "0.512": 13
+  },
+  "excluded_from_crop": [
+    {
+      "date": "20110209",
+      "duration_s": 717,
+      "start": "012301"
+    },
+    {
+      "date": "20110214",
+      "duration_s": 717,
+      "start": "172001"
+    },
+    {
+      "date": "20110216",
+      "duration_s": 598,
+      "start": "141900"
+    },
+    {
+      "date": "20110218",
+      "duration_s": 418,
+      "start": "125901"
+    }
+  ],
+  "full_64s_30s_over_no_detrend_m50": {
+    "all_matched_median": 3.0,
+    "all_matched_n": 10,
+    "no_negative_in_any_phase_median": 2.0,
+    "no_negative_in_any_phase_n": 8
+  },
+  "heldout_null_hits": 845,
+  "heldout_null_trials": 73728,
+  "label_counts": {
+    "No": 10,
+    "Yes": 4
+  },
+  "max_back_extrapolation_seconds": 0.8329999999987194,
+  "max_front_extrapolation_seconds": 0.9700000000002547,
+  "max_native_gap_seconds": 2.0500000000029104,
+  "min_early_good": 48,
+  "native_vs_interpolated_scale_ratio_range": [
+    0.9994852455697977,
+    1.0
+  ],
+  "nonphysical_negative_flux_at_first_grid_m50": [
+    {
+      "date": "20110209",
+      "detrend_seconds": 30,
+      "m50": 0.032,
+      "n_negative_phases": 32,
+      "period_seconds": 64.0,
+      "start": "012301",
+      "window": "full"
+    },
+    {
+      "date": "20110214",
+      "detrend_seconds": 30,
+      "m50": 0.032,
+      "n_negative_phases": 32,
+      "period_seconds": 64.0,
+      "start": "172001",
+      "window": "full"
+    },
+    {
+      "date": "20110216",
+      "detrend_seconds": 30,
+      "m50": 0.064,
+      "n_negative_phases": 32,
+      "period_seconds": 64.0,
+      "start": "141900",
+      "window": "full"
+    }
+  ],
+  "real_data_control_exceedances": 16,
+  "response_curves_fall_below_half_after_first_crossing": 0,
+  "response_curves_not_monotone": 28,
+  "reviewed_sha256": {
+    "calibrated_injections.py": "c02ad60d8d619d63595e1e58d93ba7ab4751ab6d40ba0cdf16f7fc3a6006b5a1",
+    "data/g15_xrs_2s_20110209.csv": "ee8f1f8b3ae6646c0fb9a011bf72b74c009a6370b45945200f7e9dfd0546abe9",
+    "data/g15_xrs_2s_20110213.csv": "9bdf37c0269c3a5f5a9b2f655ee9894db4992829cb3abc7ba2e85d2ac5763173",
+    "data/g15_xrs_2s_20110214.csv": "e096ac43e36f2a85ed533b97da6d73595535e1717768af3ef4f74dbf09dc5cee",
+    "data/g15_xrs_2s_20110215.csv": "f6bca5c911112fd33869edffc01e699009d6f757015ea0d8351016f28ba1709d",
+    "data/g15_xrs_2s_20110216.csv": "31db5a747e5d918705d27f05088957d3564de1c52d14c13031fe7aa8cb517261",
+    "data/g15_xrs_2s_20110218.csv": "df633b1cde071eb86def956343061a4b221a08633d7377afc2b2370773cd5598",
+    "data/g15_xrs_2s_20110224.csv": "4606ba8ff7db7cfc532011a647f146b045fdb6b8420e5149a1c4166e4c04b4df",
+    "data/g15_xrs_2s_20110228.csv": "4534ca70ce09f14f422b41991607abe4f7b0da98cf39630a12e5748447014c2d",
+    "inject_goes.py": "587f00f726d852cd97a019ec9239e3659157a27585fd96af1b4041d7017c6d87",
+    "results/afino_catalogue.csv": "83b4f81a41e154c661658fb4cd6508025491946ad2812f2dca9cef720c371804",
+    "results/calibrated_injections.json": "335056b56fe5afd37eb0b1e8d36c89036eaf6d0d1e5d5efe2c0e54fb3ad93ee4",
+    "results/calibrated_summary.json": "461e86a93cdf3750112b9d64b92aca53594c1bc05d57780bd528664870d6cebb",
+    "results/injection_recovery.csv": "c59a86aeb1720e1303a24f754fbca09732c6d926bcdd71aeb0a91c94ddb85b18"
+  },
+  "selected_capable_of_400_seconds": 14,
+  "total_bad_or_nonpositive_in_event_windows": 0,
+  "total_bad_or_nonpositive_in_preflare_windows": 0
+}

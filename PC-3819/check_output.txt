@@ -1,0 +1,159 @@
+PC-3819 local verification transcript
+UTC run date: 2027-01-01
+Working directory for replay: PC-3819 (all writes stayed below this directory)
+
+[checker]
+Problem verification field: expert
+Checker verdict: no checking program for this problem
+
+[environment]
+$ python3 -c 'import numpy,scipy; print(numpy.__version__, scipy.__version__)'
+2.0.1 1.14.1
+
+[syntax]
+$ python3 -m py_compile baseline_repro.py work/incremental.py work/independent_check.py submission/code/replay.py submission/code/prepare_sources.py submission/code/test_prepare_sources.py submission/code/replay_expanded.py submission/code/replay_independent.py
+PASS
+
+[baseline]
+$ python3 baseline_repro.py
+PASS: parsed 2112=118 (low=59, high=59), 2512=113 (all3=100, missing line proxies=13)
+2112 full flat-LCDM: Omega_m=0.999999, beta=1.36069, gamma=0.42048, sigma=0.23264, -2lnL=17.991
+2112 full R_Fe control: Omega_m=0.999999, beta=1.56278, gamma=0.44963, k=-0.27139, sigma=0.20927, -2lnL=-2.974
+2512 F5100 source-faithful: Omega_m=0.999998, beta=1.38971, gamma=0.45339, sigma=0.16453, -2lnL=-28.497
+The H-beta and [O III] literal line-proxy reconciliations were retained as explicit failures in work/debug_*.py and were not promoted.
+
+[crosswalk]
+$ python3 work/coordinate_audit.py
+PASS: 12 alias candidates inspected; 11 coordinate-decoded aliases have 0.00--0.285 arcsec separation; IRAS truncated name unresolved.
+Primary paired intersection used by the decomposition: 39 compact-name + 11 coordinate-validated = 50 rows.
+RM-label near-redshift/flux candidates and undocumented aliases excluded from the primary fit.
+
+[increment]
+$ python3 work/incremental.py
+PASS: common symmetric audit and all six replacement orders completed.
+Old matched Delta2lnL(Omega_m=0.3)=1.5229825085
+New matched Delta2lnL(Omega_m=0.3)=1.3559832449
+Old matched R_Fe-control Delta2lnL(Omega_m=0.3)=0.8111966425
+Lag mean/range=-0.4354538936 [-0.5646203549,-0.3046360458]
+Flux mean/range=+0.0977387457 [+0.0260852464,+0.1710436316]
+Redshift mean/range=+0.1707158844 [+0.1051681480,+0.2354379276]
+Net change=-0.1669992635
+Paired bootstrap B=50 seed=3819: median=-0.0778046738, p05=-0.6408375378, p95=+0.4278158881, successful=50.
+
+[independent replay]
+$ python3 work/independent_check.py
+quadrature_max_relative_error 3.880817126900144e-16
+fit_old_full direct_nll 8.99559071719989 stored_nll 8.995590717199983 absdiff 9.237055564881302e-14
+fit_new_full direct_nll -14.983446972449538 stored_nll -14.983446972449665 absdiff 1.2612133559741778e-13
+decomp_total -0.16699926354742844 sum_means -0.16699926354742842 identity_error -2.7755575615628914e-17
+bootstrap_success 50 seed 3819
+
+[standalone package]
+$ (cd submission/code && python3 replay.py)
+PASS: reads only submission/data relative paths; counts old=118, new=113, validated_pairs=50; output agrees with incremental_summary.json to displayed precision.
+
+[repository hygiene]
+$ git diff --check
+PASS
+$ rg -n -i '(/ho[m]e/|api[_-]?key|secret|token|password|email)' README.md submission issue.md 2>/dev/null
+See final sensitive-pattern scan below; the official Tokens or cost heading is not a secret-pattern match.
+
+Official checker output is the literal required verdict above because PC-3819 is an expert-review problem and has no checking program.
+
+[round13 Grier expansion]
+$ python3 work/rm_id_audit.py
+PASS: requested=18, verified=18, failures=[]; every RMID has a unique Grier Table-1 coordinate match to a 2112 row.
+Largest old/Grier angular separation in this audit is 0.458 arcsec. Grier monitoring context: began 2014 and extended in 2015--2017; 2512 Average Scheme is cross-epoch.
+CDS request https://cdsarc.cds.unistra.fr/ftp/J/ApJ/851/21/table1.dat returned HTTP 404; unavailable HTML, headers and SHA are retained.
+
+[expanded cross-season sensitivity and stratified replay]
+$ python3 submission/code/replay_expanded.py --bootstrap 500 --seed 3819 --output submission/data/replay_expanded_output.json > submission/replay_expanded_output.json
+PASS: one legal JSON object; sample50 raw=500 eligible=500 converged=500; sample68 raw=500 eligible=500 converged=500.
+PASS: every fixed Omega_m=0.3 and 2/3 subfit succeeded and every profile Delta was nonnegative within 1e-7.
+Sampling: each 68-row draw shares its 50 primary-layer indices with the 50-row draw and adds 18 independent Grier-coordinate RM-layer draws.
+Sample50 net p05/median/p95=-0.6963011417,-0.1060201784,+0.4054908794
+Sample50 old-observed R_Fe effect p05/median/p95=-1.2386151609,-0.6911684836,-0.0963687255
+Sample68 net p05/median/p95=-2.0526248190,-0.6534226190,+0.8193356874
+Sample68 old-observed R_Fe effect p05/median/p95=-0.1444833710,+1.4278302253,+2.8400901625
+Paired 68-minus-50 net p05/median/p95=-1.6587404593,-0.5165737546,+0.6877176116
+Paired 68-minus-50 old-observed R_Fe effect p05/median/p95=+0.3596482329,+2.1433419257,+3.4462639529
+No later-table R_Fe fit was fabricated; new_rfe_control.available=false because 2512 has no R_Fe column.
+
+[deletion audit]
+$ python3 work/deletion_analysis.py
+PASS: all-SDSS-RM deletion removes 18 and returns N=50, old 2p Delta2lnL=1.5229825085 and old R_Fe-control=0.8111966425. Each original-reference-group deletion is in work/deletion_analysis.json; group 4 is the SDSS-RM block.
+
+[standalone expanded replay]
+$ python3 submission/code/replay_expanded.py > work/replay_expanded_default.json
+PASS: default stdout is one JSON object; validated_pairs=68, bootstrap.B=0, relative input paths only.
+$ python3 submission/code/replay_expanded.py --bootstrap 5 --output work/replay_expanded_smoke.json
+PASS: smoke path emits one JSON object and executes shared-primary-plus-extra-RM sampling.
+
+[independent Powell]
+$ python3 submission/code/replay_independent.py --replay-output submission/data/replay_expanded_output.json --output submission/data/independent_validation.json
+PASS: transformed Powell/profile-beta checks re-fit both 50/68 main samples and eight extreme eligible bootstrap draws.
+PASS: main-point maximum NLL difference <4e-5; extreme-check maximum NLL difference 1.21e-4; records are in independent_validation.json and replay_expanded_output.json.
+
+[JSON and NaN checks]
+PASS: json.load succeeds for replay_expanded_output.json and independent_validation.json; no NaN or Infinity values; py_compile succeeds.
+
+[final sensitive-pattern scan]
+$ rg -n -i '(/ho[m]e/|/Use[r]s/|AKIA[0-9A-Z]{16}|BEGIN (RSA|OPENSSH|EC)|api[_-]?key|secret|password|email)' README.md submission issue.md audit_sources.md log.md
+No hit. The phrase Tokens or cost is an official issue heading and is not a secret-pattern match.
+[source-builder local-source test]
+$ python3 -B submission/code/prepare_sources.py --offline --source-dir CACHE_A --source-dir CACHE_B --output-dir work/source_build_local
+PASS: 3 pinned inputs accepted; 2112.00052.source SHA a3b70b1f0f722e6f83e5052ab05334e1d9bdd9fc509f0837720f7173c10b285a; 2512.13345.source SHA a22a13a2a205d44a4954dd0bfba7ec4ebce065517984ddcac2b4ab86c32e6ef0; Grier PDF SHA 1fa26d2d91437ad55ea58c64e2a5a348d9ca813271fc9ae106251471f03f7ca5; pdftotext SHA 780c6aa3e2a2ec5d232a64021c1216b9161cbf06d30f4d051372df5788cfb7a7.
+PASS: extracted main.tex SHA bb8675119df49df28394762e011e474e9e27907cd0636badc1004713ced44687 and apssamp.tex SHA 767624eda4d9f05a7405a44b376c6ddb727bd361001ea4e77fcc02494b5e6eb7; build_manifest.json contains only package-relative output paths.
+The test supplied bytes from local cache directories named CACHE_A/CACHE_B; those names are placeholders in this transcript and no parent or user-home path is required by the standalone replay.
+
+[source manifest replay]
+$ python3 -B submission/code/prepare_sources.py --offline --source-dir CACHE_A --source-dir CACHE_B --output-dir work/source_build_local
+PASS: the fixed manifest was parsed without absolute local paths; unavailable CDS 404 remains provenance only and is not used as an analysis input.
+
+[release-file checklist]
+$ git ls-files | rg -i (PDF/source/full-text release patterns)
+PASS: no full source archive, paper PDF or full extracted paper text is tracked; local caches are ignored and rebuilt by submission/code/prepare_sources.py.
+$ python3 -B -m py_compile submission/code/prepare_sources.py
+PASS
+$ git diff --check
+PASS
+[source-builder hash tests]
+$ python3 -B submission/code/test_prepare_sources.py --source-dir CACHE_A --source-dir CACHE_B
+{"bad_hash_rejected": true, "inputs_verified": 3, "unsafe_tar_member_rejected": true}
+PASS: valid source hashes accepted; a one-byte-corrupted Grier PDF was rejected before use; a path-traversal tar member was rejected.
+
+[clean-copy replay]
+$ copy the release tree to a temporary directory; remove source_2112/, source_2512/, source_build/, Grier PDF/TXT and parent-cache paths
+$ PYTHON -B submission/code/replay.py
+PASS: exit 0; old_full=118, new_full=113, validated_pairs=50; all inputs came from submission/data relative files.
+[source-builder --all policy]
+PASS: --all enumerates only the four primary PDF inputs; it excludes 2305.01014 because its manifest record is cached extracted text while the listed abs URL is HTML.
+
+[clean-copy baseline fallback]
+$ remove source_2112/, source_2512/ and work/source_extract/ from a temporary copy
+$ PYTHON -B baseline_repro.py
+PASS: fallback parsed tracked CSV rows 2112=118 (59/59) and 2512=113 (all3=100, missing line proxies=13); no raw source cache was required.
+FINAL_EXIT_STATUS=0
+
+[cross-season subset sensitivity]
+$ python3 -B submission/code/crossseason_subset_sensitivity.py
+PASS: strict-50 effect=-0.711785866; two of 18 single additions flip positive; RM551=+0.486890 and RM392=+0.337409.
+PASS: exhaustive removals 1/2/3 tested 18/153/816 subsets; minima +1.036294, +0.476226 and +0.063499, with zero negative cases.
+PASS: four-removal witness {RM265,RM392,RM551,RM694} gives effect=-0.327303, proving minimum removal count four after the lower-order audit.
+
+$ python3 -B submission/code/crossseason_independent_check.py
+PASS: independent 96-node quadrature refit gives RM551 addition +0.486889999434879 and four-removal witness -0.327302605564477.
+NOTE: three fixed-Omega_m=0.3 L-BFGS-B line-search warnings are retained in the JSON. Their objective values are retained for comparison and are not described as fully converged. The historical transformed-Powell failure is recorded separately in crossseason_powell_failure_history.json as a local optimization failure with gamma approximately 1e-6 and NLL approximately 47.69775.
+
+[repeated-run stability]
+$ run each cross-season command twice and recursively remove runtime_seconds before comparison
+PASS: subset JSON stable fields match exactly across both runs; runtime_seconds values differed only by elapsed time.
+PASS: independent JSON stable fields match exactly across both runs; runtime_seconds values differed only by elapsed time.
+Stable subset fields: base=-0.7117858659608913, full=1.4317081963375076, addition_k1/all_required_fit_success=true, removal_k2/all_required_fit_success=true, removal_k3/all_required_fit_success=true.
+Stable independent fields: RM551 addition=+0.48688999943487943, four-removal witness=-0.3273026055644772, warning_count=3.
+
+SHA-256:
+3e8f1b05e3a42abbf84e05aa5d7cca346b267a213ea32f2b23f595b4181df0b1  submission/code/crossseason_subset_sensitivity.py
+9d46435f83673e9a27ca5454690e86268f59441d21f69733791f41471bcd2d51  submission/data/crossseason_subset_sensitivity.json
+fe1063547def9c578618ee9a34533e1c360b6b0e0f7bca8f7ea47cf25bcead44  submission/code/crossseason_independent_check.py
+e6fa424462e0017184c075e8c5fd67ab6f9faa1eeb13aecada9525a5f82dec94  submission/data/crossseason_independent_check.json

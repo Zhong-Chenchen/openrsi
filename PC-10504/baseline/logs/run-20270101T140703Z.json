@@ -1,0 +1,115 @@
+{
+  "chi2_tail_p_if_chi2_distribution": 1.1768790431291642e-05,
+  "corr_A_max_eigenvalue": 2.9285426510525774,
+  "corr_A_min_eigenvalue": 0.29309999999999997,
+  "corr_A_positive_definite": true,
+  "corr_B_max_eigenvalue": 8.092609624009288,
+  "corr_B_min_eigenvalue": -3.107167194835218e-05,
+  "corr_B_positive_definite": false,
+  "expansion_factor_transition_theory_muonic": 1.7,
+  "input_sha256": {
+    "codata2022.pdf": "b60ec7272ba990a2975277b9d9109d4e6f372874d1872bae5e43e39b6716372f",
+    "codata2022.txt": "3170dde93fd8e884858d104afaad8aae9f8ec986ab2f2e6345bc658c21d4c927"
+  },
+  "limitations": [
+    "Residuals and chi2 are transcription checks of Mohr et al. Sec. XV.A; the full 79-constant nonlinear CODATA model and unrounded covariance are not reconstructed from rounded tables.",
+    "Table XIII lists only r>0.0001; omitted entries are set to zero as specified by the report.",
+    "A26/A27/A29 have no listed correlations in Table XIII, so the GLS check uses zero off-diagonals."
+  ],
+  "n_A": 29,
+  "n_B": 25,
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+  "published_dof": 54,
+  "published_eight_residuals": [
+    3.1,
+    2.5,
+    2.5,
+    3.1,
+    2.7,
+    3.4,
+    -2.3,
+    4.7
+  ],
+  "published_global_reduced_chi2": 2.0296296296296297,
+  "published_initial_global_chi2": 109.6,
+  "published_six_chi2": 50.56999999999999,
+  "published_six_normalized_residuals": {
+    "A12": 3.1,
+    "A13": 2.5,
+    "A14": 2.5,
+    "A15": 3.1,
+    "A22": 2.7,
+    "A23": 3.4
+  },
+  "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+  "same_line_gls": {
+    "A26,A27,A29": {
+      "chi2": 4.805285617508885,
+      "dof": 2,
+      "mean_kHz": 1057832.183553094,
+      "pulls": [
+        1.4908223452977836,
+        1.4240496562172968,
+        -0.7448603418743005
+      ],
+      "u_mean_kHz": 2.981398409423338
+    },
+    "A9,A22": {
+      "chi2": 4.479508400855989,
+      "dof": 1,
+      "mean_kHz": 2922743278666.197,
+      "pulls": [
+        -0.564914279513889,
+        2.0397010216346154
+      ],
+      "u_mean_kHz": 0.6938856157514418
+    }
+  },
+  "same_transition_contrasts": {
+    "A12-A23": {
+      "difference_kHz": 13.2999267578125,
+      "rho": 0.0,
+      "u_kHz": 6.705221845696085,
+      "z": 1.983517781197559
+    },
+    "A26-A27": {
+      "difference_kHz": 17.0,
+      "rho": 0.0,
+      "u_kHz": 21.93171219946131,
+      "z": 0.7751332793988405
+    },
+    "A26-A29": {
+      "difference_kHz": 32.199999999953434,
+      "rho": 0.0,
+      "u_kHz": 20.25438224187546,
+      "z": 1.5897794173835964
+    },
+    "A27-A29": {
+      "difference_kHz": 15.199999999953434,
+      "rho": 0.0,
+      "u_kHz": 9.551963149007642,
+      "z": 1.5912959213554512
+    },
+    "A6-A7": {
+      "difference_kHz": 0.01708984375,
+      "rho": 0.7069,
+      "u_kHz": 0.008092094907995086,
+      "z": 2.1119183529490035
+    },
+    "A9-A22": {
+      "difference_kHz": -5.7099609375,
+      "rho": 0.0,
+      "u_kHz": 2.6978509966267596,
+      "z": -2.1164849150821943
+    }
+  },
+  "six_residuals_after_1p7": {
+    "A12": 1.823529411764706,
+    "A13": 1.4705882352941178,
+    "A14": 1.4705882352941178,
+    "A15": 1.823529411764706,
+    "A22": 1.5882352941176472,
+    "A23": 2.0
+  },
+  "timestamp_utc": "2027-01-01T14:07:06.138149+00:00"
+}

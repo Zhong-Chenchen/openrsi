@@ -1,0 +1,210 @@
+{
+  "1999dq_to_1999cp_angular_separation_deg": 163.1027385758556,
+  "VPECERR_value_counts": {
+    "250": 1701
+  },
+  "counts": {
+    "SH0ES_hubble_flow": {
+      "max_excess_mag2": -0.006142489999999999,
+      "rows": 277,
+      "vpec_column_squared_exceeds_full_diagonal": 0
+    },
+    "all_calibrators": {
+      "max_excess_mag2": 2.20624492,
+      "rows": 77,
+      "vpec_column_squared_exceeds_full_diagonal": 61
+    },
+    "matched_35_hosts": {
+      "max_excess_mag2": 2.20624492,
+      "rows": 73,
+      "vpec_column_squared_exceeds_full_diagonal": 61
+    }
+  },
+  "dimension": 1701,
+  "examples": {
+    "1999cp": [
+      {
+        "DEC_deg": -5.4469,
+        "IDSURVEY": "57",
+        "RA_deg": 211.63,
+        "VPECERR_km_s": 250.0,
+        "data_row_1based": 100,
+        "file_line_1based": 101,
+        "full_cov_diag": 0.02000169,
+        "plot_diag_squared": 0.07162153488400001,
+        "stat_cov_diag": 0.01840825,
+        "vpec_mag_err": 0.1967,
+        "vpec_mag_err_squared": 0.038690890000000006,
+        "zCMB": 0.00998
+      },
+      {
+        "DEC_deg": -5.4469,
+        "IDSURVEY": "50",
+        "RA_deg": 211.63,
+        "VPECERR_km_s": 250.0,
+        "data_row_1based": 101,
+        "file_line_1based": 102,
+        "full_cov_diag": 0.01818705,
+        "plot_diag_squared": 0.06359878734400001,
+        "stat_cov_diag": 0.01720002,
+        "vpec_mag_err": 0.1967,
+        "vpec_mag_err_squared": 0.038690890000000006,
+        "zCMB": 0.00998
+      }
+    ],
+    "1999dq": [
+      {
+        "DEC_deg": 20.9751,
+        "IDSURVEY": "57",
+        "RA_deg": 38.4987,
+        "VPECERR_km_s": 250.0,
+        "data_row_1based": 148,
+        "file_line_1based": 149,
+        "full_cov_diag": 0.03867349,
+        "plot_diag_squared": 0.07409284,
+        "stat_cov_diag": 0.03756926,
+        "vpec_mag_err": 0.1416,
+        "vpec_mag_err_squared": 0.020050560000000002,
+        "zCMB": 0.01334
+      },
+      {
+        "DEC_deg": 20.9751,
+        "IDSURVEY": "62",
+        "RA_deg": 38.4987,
+        "VPECERR_km_s": 250.0,
+        "data_row_1based": 149,
+        "file_line_1based": 150,
+        "full_cov_diag": 0.03527022,
+        "plot_diag_squared": 0.067706121616,
+        "stat_cov_diag": 0.03458603,
+        "vpec_mag_err": 0.1416,
+        "vpec_mag_err_squared": 0.020050560000000002,
+        "zCMB": 0.01334
+      }
+    ],
+    "2002cr": [
+      {
+        "DEC_deg": -5.4394,
+        "IDSURVEY": "57",
+        "RA_deg": 211.657,
+        "VPECERR_km_s": 250.0,
+        "data_row_1based": 102,
+        "file_line_1based": 103,
+        "full_cov_diag": 0.01858572,
+        "plot_diag_squared": 0.062727707025,
+        "stat_cov_diag": 0.01843042,
+        "vpec_mag_err": 0.1967,
+        "vpec_mag_err_squared": 0.038690890000000006,
+        "zCMB": 0.00998
+      },
+      {
+        "DEC_deg": -5.4394,
+        "IDSURVEY": "63",
+        "RA_deg": 211.657,
+        "VPECERR_km_s": 250.0,
+        "data_row_1based": 103,
+        "file_line_1based": 104,
+        "full_cov_diag": 0.01805516,
+        "plot_diag_squared": 0.06423740940099999,
+        "stat_cov_diag": 0.01797042,
+        "vpec_mag_err": 0.1967,
+        "vpec_mag_err_squared": 0.038690890000000006,
+        "zCMB": 0.00998
+      }
+    ],
+    "2009cz": [
+      {
+        "DEC_deg": 29.7353,
+        "IDSURVEY": "56",
+        "RA_deg": 138.75,
+        "VPECERR_km_s": 250.0,
+        "data_row_1based": 342,
+        "file_line_1based": 343,
+        "full_cov_diag": 0.03522214,
+        "plot_diag_squared": 0.06701315916100001,
+        "stat_cov_diag": 0.03179089,
+        "vpec_mag_err": 0.0797,
+        "vpec_mag_err_squared": 0.006352089999999999,
+        "zCMB": 0.02315
+      },
+      {
+        "DEC_deg": 29.7353,
+        "IDSURVEY": "5",
+        "RA_deg": 138.75,
+        "VPECERR_km_s": 250.0,
+        "data_row_1based": 343,
+        "file_line_1based": 344,
+        "full_cov_diag": 0.01507059,
+        "plot_diag_squared": 0.028387869168999998,
+        "stat_cov_diag": 0.01331716,
+        "vpec_mag_err": 0.0797,
+        "vpec_mag_err_squared": 0.006352089999999999,
+        "zCMB": 0.02315
+      }
+    ],
+    "2011fe": [
+      {
+        "DEC_deg": 54.2737,
+        "IDSURVEY": "51",
+        "RA_deg": 210.774,
+        "VPECERR_km_s": 250.0,
+        "data_row_1based": 1,
+        "file_line_1based": 2,
+        "full_cov_diag": 0.03177108,
+        "plot_diag_squared": 2.2988927641,
+        "stat_cov_diag": 0.03079947,
+        "vpec_mag_err": 1.496,
+        "vpec_mag_err_squared": 2.238016,
+        "zCMB": 0.00122
+      },
+      {
+        "DEC_deg": 54.2737,
+        "IDSURVEY": "56",
+        "RA_deg": 210.774,
+        "VPECERR_km_s": 250.0,
+        "data_row_1based": 2,
+        "file_line_1based": 3,
+        "full_cov_diag": 0.03456656,
+        "plot_diag_squared": 2.3019868729,
+        "stat_cov_diag": 0.03110062,
+        "vpec_mag_err": 1.496,
+        "vpec_mag_err_squared": 2.238016,
+        "zCMB": 0.00122
+      }
+    ]
+  },
+  "pairs": {
+    "1999cp/2002cr": {
+      "data_rows_1based": [
+        100,
+        102
+      ],
+      "full_cov": 0.01114426,
+      "stat_cov": 0.01095859,
+      "vpec_mag_err_product": 0.038690890000000006
+    },
+    "2009cz 56/5": {
+      "data_rows_1based": [
+        342,
+        343
+      ],
+      "full_cov": 0.00487081,
+      "stat_cov": 0.00461379,
+      "vpec_mag_err_product": 0.006352089999999999
+    },
+    "2011fe 51/56": {
+      "data_rows_1based": [
+        1,
+        2
+      ],
+      "full_cov": 0.00575443,
+      "stat_cov": 0.00551919,
+      "vpec_mag_err_product": 2.238016
+    }
+  },
+  "sha256": {
+    "Pantheon+SH0ES.dat": "1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8",
+    "Pantheon+SH0ES_STAT+SYS.cov": "abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc",
+    "Pantheon+SH0ES_STATONLY.cov": "9f177129a332735d3637affd20054080d5260815f3ca0809120c05b2c902297f"
+  }
+}

@@ -1,0 +1,256 @@
+Clean regeneration of 19 saved trajectories from commit e3b8c7e569c7b5c189d418c1f5d8fca2667a60e4
+Independent review of all numerical arrays and physical parameters.
+The first comparator rejected the early no-triad pilot. This run checks its original schema.
+Interpreter with OPENBLAS_NUM_THREADS=1, OMP_NUM_THREADS=1 and MKL_NUM_THREADS=1.
+Comparator SHA256 8f9fc7d2313af739c3fe354bb9edef7e5cd1dc3bf4de7624097db903bd9b31a6
+
+$ python -B dns/compare_runs.py dns/runs/abc-k3-n24-t80.npz rebuilt/abc-k3-n24-t80.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/abc-k4-n24-dt002-t20.npz rebuilt/abc-k4-n24-dt002-t20.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/abc-k4-n24-t80.npz rebuilt/abc-k4-n24-t80.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/abc-k4-n24-t80to200.npz rebuilt/abc-k4-n24-t80to200.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/abc-k4-n32-t80.npz rebuilt/abc-k4-n32-t80.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/abc-k4-n40-fixed-t80.npz rebuilt/abc-k4-n40-fixed-t80.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/abc-k5-n30-t80.npz rebuilt/abc-k5-n30-t80.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/cba-k3-n24-t80.npz rebuilt/cba-k3-n24-t80.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/cba-k4-n24-t80.npz rebuilt/cba-k4-n24-t80.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/cba-k4-n24-t80to200.npz rebuilt/cba-k4-n24-t80to200.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/cba-k4-n32-t80.npz rebuilt/cba-k4-n32-t80.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/cba-k4-n40-fixed-t80.npz rebuilt/cba-k4-n40-fixed-t80.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/cba-k5-n30-t80.npz rebuilt/cba-k5-n30-t80.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/cba-mixedphase-k4-n24-t80.npz rebuilt/cba-mixedphase-k4-n24-t80.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/pilot-abc.npz rebuilt/pilot-abc.npz --rtol 0 --atol 0
+Parameters match, triads enabled: False
+duk max_abs_difference 0
+final_state max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/pilot-n32-embedded.npz rebuilt/pilot-n32-embedded.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/pilot-n40-integer.npz rebuilt/pilot-n40-integer.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/pilot-shift.npz rebuilt/pilot-shift.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+
+$ python -B dns/compare_runs.py dns/runs/pilot-triad.npz rebuilt/pilot-triad.npz --rtol 0 --atol 0
+Parameters match, triads enabled: True
+duk max_abs_difference 0
+final_state max_abs_difference 0
+groups max_abs_difference 0
+measures max_abs_difference 0
+nonlinear max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+time max_abs_difference 0
+uk max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS
+Rejected negative control: dropped groups
+ValueError: unexpected or missing fields ['groups']
+Rejected negative control: changed seed
+ValueError: simulation parameter mismatch
+Rejected negative control: changed final state
+AssertionError: array mismatch final_state
+PASS 19 runs, 168 arrays and 3 negative controls.

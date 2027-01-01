@@ -1,0 +1,89 @@
+{
+  "schema": "pc3819-powell-failure-history/1",
+  "status": "historical_failed_attempt",
+  "correction": "The fixed-Omega=0.3 two-parameter Powell fit for RM551 fell to gamma\u22481e-6 and NLL\u224847.69775. The failure is a local optimization failure, not a logit inability to reach Omega_m=1.",
+  "record": {
+    "addition_max_single": {
+      "slsqp_effect": 0.4868899994347622,
+      "powell_boundary_effect": -85.82231134816968,
+      "abs_effect_difference": 86.30920134760444,
+      "powell_base_om1": {
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "nll": 3.281948267759929,
+        "om": 1.0,
+        "gamma": 0.43393912216306413,
+        "k": 0.0,
+        "sigma": 0.22334713354918623
+      },
+      "powell_base_om03": {
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "nll": 47.69774652068872,
+        "om": 0.3,
+        "gamma": 1.0000002699478982e-06,
+        "k": 0.0,
+        "sigma": 0.301323317464003
+      },
+      "powell_rfe_om1": {
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "nll": -9.082670669469369,
+        "om": 1.0,
+        "gamma": 0.4835037202431475,
+        "k": -0.4487215343278349,
+        "sigma": 0.15236512482046327
+      },
+      "powell_rfe_om03": {
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "nll": -7.578028090625416,
+        "om": 0.3,
+        "gamma": 0.46732168701377474,
+        "k": -0.4579054841360619,
+        "sigma": 0.16028660040991155
+      }
+    },
+    "removal_four_witness": {
+      "slsqp_effect": -0.3273026055645549,
+      "powell_boundary_effect": -0.32730260556446966,
+      "abs_effect_difference": 8.526512829121202e-14,
+      "powell_base_om1": {
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "nll": -0.8294159802523517,
+        "om": 1.0,
+        "gamma": 0.43669970315304013,
+        "k": 0.0,
+        "sigma": 0.20283839746062818
+      },
+      "powell_base_om03": {
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "nll": 0.6200504572672416,
+        "om": 0.3,
+        "gamma": 0.42236117838934595,
+        "k": 0.0,
+        "sigma": 0.2093399432838467
+      },
+      "powell_rfe_om1": {
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "nll": -17.624119941605354,
+        "om": 1.0,
+        "gamma": 0.48280546125545165,
+        "k": -0.45767954276180495,
+        "sigma": 0.13366728835552788
+      },
+      "powell_rfe_om03": {
+        "success": true,
+        "message": "Optimization terminated successfully.",
+        "nll": -16.338304806867995,
+        "om": 0.3,
+        "gamma": 0.47055433879961556,
+        "k": -0.4711568527455047,
+        "sigma": 0.13880201648039278
+      }
+    }
+  }
+}

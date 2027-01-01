@@ -1,0 +1,162 @@
+{
+  "IMB_C6_zero_shifts": {
+    "added_count": 0.20394398208300646,
+    "added_first_moment_MeV": 3.714010797835004,
+    "expected_count_no_deadtime": 6.434140850321903,
+    "expected_count_with_imb_0p86": 5.533361131276837,
+    "expected_mean_positron_energy_MeV": 30.117651473579123,
+    "zero_MeV": 16.68010905698454
+  },
+  "background_means": {
+    "BUST": {
+      "13s": 0.4485,
+      "6s": 0.20700000000000002,
+      "7s": 0.24150000000000002
+    },
+    "IMB": {
+      "13s": 0.0,
+      "6s": 0.0,
+      "7s": 0.0
+    },
+    "Kam-II": {
+      "13s": 2.431,
+      "6s": 1.1219999999999999,
+      "7s": 1.309
+    },
+    "LSD": {
+      "13s": 0.156,
+      "6s": 0.07200000000000001,
+      "7s": 0.084
+    }
+  },
+  "clock_uncertainties_seconds": {
+    "BUST_minus": 54.0,
+    "BUST_plus": 2.0,
+    "IMB": 0.05,
+    "Kam-II": 60.0,
+    "LSD": 0.002
+  },
+  "event_times_seconds": {
+    "BUST": [
+      -5.247,
+      0.0,
+      0.435,
+      1.71,
+      7.687,
+      9.099
+    ],
+    "IMB": [
+      0.0,
+      0.412,
+      0.65,
+      1.141,
+      1.562,
+      2.684,
+      5.01,
+      5.582
+    ],
+    "Kam-II": [
+      0.0,
+      0.107,
+      0.303,
+      0.324,
+      0.507,
+      0.686,
+      1.541,
+      1.728,
+      1.915,
+      9.219,
+      10.433,
+      12.439,
+      17.641,
+      20.257,
+      21.355,
+      23.814
+    ]
+  },
+  "expected_counts_no_deadtime": {
+    "BUST": 1.5210702350087169,
+    "IMB": 6.230196868238896,
+    "Kam-II": 13.959994458064914,
+    "LSD": 0.9619043556385576
+  },
+  "expected_counts_with_imb_0p86": {
+    "BUST": 1.5210702350087169,
+    "IMB": 5.357969306685451,
+    "Kam-II": 13.959994458064914,
+    "LSD": 0.9619043556385576
+  },
+  "expected_mean_positron_energy_MeV": {
+    "BUST": 20.487105601041634,
+    "IMB": 30.50741491541419,
+    "Kam-II": 20.02060554752692,
+    "LSD": 19.14649433364026
+  },
+  "first_event_utc_seconds": {
+    "BUST": 27371.818,
+    "IMB": 27341.374,
+    "Kam-II": 27335.0
+  },
+  "imb_atmospheric_muon_expected_in_5.6s": 15.12,
+  "imb_atmospheric_muon_observed": 15,
+  "imb_burst_trigger_deadtime_fraction": 0.14375000000000002,
+  "kam_ii_gaps_seconds": [
+    0.107,
+    0.196,
+    0.02100000000000002,
+    0.183,
+    0.17900000000000005,
+    0.8549999999999999,
+    0.18700000000000006,
+    0.18700000000000006,
+    7.303999999999999,
+    1.2140000000000004,
+    2.0060000000000002,
+    5.201999999999998,
+    2.616000000000003,
+    1.097999999999999,
+    2.4589999999999996
+  ],
+  "late_background_poisson": {
+    "BUST_atleast2_from_7_to_13s": 0.018685282465001674,
+    "BUST_atleast2_in_13s": 0.07500917623477787,
+    "BUST_exactly2_from_7_to_13s": 0.017418539491158718,
+    "BUST_exactly2_in_13s": 0.0642264361165785,
+    "Kam-II_atleast3_background_in_3.220s_late_window": 0.02332721777719826,
+    "Kam-II_exactly3_background_in_3.220s_late_window": 0.01992668726791545,
+    "Kam-II_zero_background_in_7.304s_gap": 0.2551642049715229
+  },
+  "late_event_counts": {
+    "BUST_7.0s_to_13.0s_count": 2,
+    "Kam-II_9s_to_13s_count": 3
+  },
+  "lsd_zero_probability_fiducial_13s": 0.38216441560222686,
+  "lsd_zero_probability_if_fluence_scaled_to_8_imb_events": 0.29079080514854383,
+  "metadata": {
+    "T_MeV": 4.0,
+    "distance_kpc": 50.0,
+    "fluence_cm2": 8725000000.0,
+    "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+    "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+    "quadrature": "scipy.integrate.quad, Ee=[m_e,200] MeV, epsrel=2e-10",
+    "reference": "2308.01403",
+    "utc": "2027-01-01T13:35:37.421579+00:00"
+  },
+  "nominal_first_event_delta_vs_IMB_seconds": {
+    "BUST": 30.443999999999505,
+    "IMB": 0.0,
+    "Kam-II": -6.373999999999796
+  },
+  "table_V_expected_counts_target": {
+    "BUST": 1.52,
+    "IMB": 6.4,
+    "Kam-II": 14.0,
+    "LSD": 0.96
+  },
+  "table_V_expected_mean_positron_energy_target": {
+    "BUST": 20.5,
+    "IMB": 30.1,
+    "Kam-II": 20.0,
+    "LSD": 19.2
+  }
+}

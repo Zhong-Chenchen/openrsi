@@ -1,0 +1,35 @@
+source,observable,Wi,window,slope,se_or_range,interpretation
+Fig3 vector,velocity,80,kx=2..8,-4.640,0.046,low-Wi deviation
+Fig3 vector,velocity,85,kx=2..8,-4.247,0.065,low-Wi deviation
+Fig3 vector,velocity,90,kx=2..8,-4.209,0.047,scaling-window fit
+Fig3 vector,velocity,95,kx=2..8,-4.205,0.035,scaling-window fit
+Fig3 vector,velocity,100,kx=2..8,-4.248,0.040,scaling-window fit
+Fig3 vector,velocity,120,kx=2..8,-4.207,0.027,scaling-window fit
+Fig3 vector,velocity,150,kx=2..8,-4.140,0.044,scaling-window fit
+Fig3 vector,trace(c),80,kx=2..8,-3.451,0.057,low-Wi deviation
+Fig3 vector,trace(c),85,kx=2..8,-3.044,0.061,low-Wi deviation
+Fig3 vector,trace(c),90,kx=2..8,-2.543,0.016,scaling-window fit
+Fig3 vector,trace(c),95,kx=2..8,-2.474,0.010,scaling-window fit
+Fig3 vector,trace(c),100,kx=2..8,-2.483,0.013,scaling-window fit
+Fig3 vector,trace(c),120,kx=2..8,-2.146,0.031,scaling-window fit
+Fig3 vector,trace(c),150,kx=2..8,-2.183,0.004,scaling-window fit
+FigS2 ensemble,velocity,120,kx=2..8,-3.945,0.025,ensemble average
+FigS2 instantaneous 1,velocity,120,kx=2..8,-5.334,0.049,representative instantaneous
+FigS2 instantaneous 2,velocity,120,kx=2..8,-3.849,0.113,representative instantaneous
+FigS2 ensemble,trace(c),120,kx=2..8,-2.145,0.031,ensemble average
+FigS2 instantaneous 1,trace(c),120,kx=2..8,-0.335,0.235,representative instantaneous
+FigS2 instantaneous 2,trace(c),120,kx=2..8,-2.131,0.195,representative instantaneous
+FigS1 compensated,velocity,80,kx=2..8,-0.640,0.045,compensated residual; raw=-4.640
+FigS1 compensated,velocity,85,kx=2..8,-0.247,0.065,compensated residual; raw=-4.247
+FigS1 compensated,velocity,90,kx=2..8,-0.208,0.047,compensated residual; raw=-4.208
+FigS1 compensated,velocity,95,kx=2..8,-0.205,0.035,compensated residual; raw=-4.205
+FigS1 compensated,velocity,100,kx=2..8,-0.248,0.040,compensated residual; raw=-4.248
+FigS1 compensated,velocity,120,kx=2..8,-0.208,0.027,compensated residual; raw=-4.208
+FigS1 compensated,velocity,150,kx=2..8,-0.140,0.043,compensated residual; raw=-4.140
+FigS1 compensated,trace(c),80,kx=2..8,-1.151,0.057,compensated residual; raw=-3.451
+FigS1 compensated,trace(c),85,kx=2..8,-0.744,0.061,compensated residual; raw=-3.044
+FigS1 compensated,trace(c),90,kx=2..8,-0.242,0.016,compensated residual; raw=-2.542
+FigS1 compensated,trace(c),95,kx=2..8,-0.173,0.010,compensated residual; raw=-2.473
+FigS1 compensated,trace(c),100,kx=2..8,-0.184,0.013,compensated residual; raw=-2.484
+FigS1 compensated,trace(c),120,kx=2..8,0.155,0.030,compensated residual; raw=-2.145
+FigS1 compensated,trace(c),150,kx=2..8,0.117,0.005,compensated residual; raw=-2.183

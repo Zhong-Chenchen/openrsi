@@ -1,0 +1,206 @@
+{
+  "layers": [
+    {
+      "seed": 20270101,
+      "n3": 66,
+      "n5": 66,
+      "area3": 64.0,
+      "area5": 63.99999999999998,
+      "max_area_diff": 4.440892098500626e-16,
+      "l1": 1.7486012637846216e-15
+    },
+    {
+      "seed": 20270102,
+      "n3": 61,
+      "n5": 61,
+      "area3": 64.00000000000001,
+      "area5": 63.99999999999999,
+      "max_area_diff": 1.7763568394002505e-15,
+      "l1": 3.7539416020138106e-15
+    },
+    {
+      "seed": 20270103,
+      "n3": 66,
+      "n5": 66,
+      "area3": 64.00000000000001,
+      "area5": 63.99999999999998,
+      "max_area_diff": 4.440892098500626e-16,
+      "l1": 2.7269853042355408e-15
+    },
+    {
+      "seed": 20270104,
+      "n3": 70,
+      "n5": 70,
+      "area3": 63.999999999999986,
+      "area5": 64.0,
+      "max_area_diff": 4.440892098500626e-16,
+      "l1": 2.9976021664879227e-15
+    },
+    {
+      "seed": 20270105,
+      "n3": 67,
+      "n5": 67,
+      "area3": 64.0,
+      "area5": 64.00000000000001,
+      "max_area_diff": 1.7763568394002505e-15,
+      "l1": 4.836409051023338e-15
+    },
+    {
+      "seed": 20270106,
+      "n3": 63,
+      "n5": 63,
+      "area3": 64.00000000000001,
+      "area5": 63.99999999999998,
+      "max_area_diff": 4.440892098500626e-16,
+      "l1": 2.4702462297909733e-15
+    },
+    {
+      "seed": 20270107,
+      "n3": 70,
+      "n5": 70,
+      "area3": 63.99999999999999,
+      "area5": 64.0,
+      "max_area_diff": 8.881784197001252e-16,
+      "l1": 2.831068712794149e-15
+    },
+    {
+      "seed": 20270108,
+      "n3": 59,
+      "n5": 59,
+      "area3": 64.0,
+      "area5": 64.00000000000001,
+      "max_area_diff": 4.440892098500626e-16,
+      "l1": 1.0894063429134349e-15
+    },
+    {
+      "seed": 20270109,
+      "n3": 65,
+      "n5": 65,
+      "area3": 63.99999999999999,
+      "area5": 64.0,
+      "max_area_diff": 1.7763568394002505e-15,
+      "l1": 3.4486302702418925e-15
+    },
+    {
+      "seed": 20270110,
+      "n3": 58,
+      "n5": 58,
+      "area3": 63.99999999999999,
+      "area5": 64.0,
+      "max_area_diff": 8.881784197001252e-16,
+      "l1": 3.677613769070831e-15
+    },
+    {
+      "seed": 20270111,
+      "n3": 68,
+      "n5": 68,
+      "area3": 64.0,
+      "area5": 64.00000000000001,
+      "max_area_diff": 8.881784197001252e-16,
+      "l1": 3.219646771412954e-15
+    },
+    {
+      "seed": 20270112,
+      "n3": 64,
+      "n5": 64,
+      "area3": 64.00000000000003,
+      "area5": 64.0,
+      "max_area_diff": 4.440892098500626e-16,
+      "l1": 2.0834028946481453e-15
+    }
+  ],
+  "simplex_assignment": {
+    "clipped_triangles": 163,
+    "centroid_vs_index_mismatches": 0,
+    "area_sum": 64.0,
+    "box_area": 64.0
+  },
+  "motif": {
+    "h08_ratio": 2.385640646055102,
+    "h12_ratio": 1.0,
+    "delta_log": 0.8694677029679917
+  },
+  "lp": [
+    {
+      "n": 1,
+      "mode": "coupled",
+      "radius": 1.076779160434236,
+      "iterations": 9,
+      "min_gap": -2.220446049250313e-16,
+      "contacts": 3,
+      "pair_contacts": 0,
+      "rank": 2,
+      "lp_failures": 0,
+      "converged": true
+    },
+    {
+      "n": 1,
+      "mode": "no_pair",
+      "radius": 1.076779160434236,
+      "iterations": 9,
+      "min_gap": -2.220446049250313e-16,
+      "contacts": 3,
+      "pair_contacts": 0,
+      "rank": 2,
+      "lp_failures": 0,
+      "converged": true
+    },
+    {
+      "n": 2,
+      "mode": "coupled",
+      "radius": 0.7452737696816213,
+      "iterations": 7,
+      "min_gap": -2.220446049250313e-16,
+      "contacts": 5,
+      "pair_contacts": 1,
+      "rank": 4,
+      "lp_failures": 0,
+      "converged": true
+    },
+    {
+      "n": 2,
+      "mode": "no_pair",
+      "radius": 1.0767791678184788,
+      "iterations": 8,
+      "min_gap": -3.190370923000785e-08,
+      "contacts": 6,
+      "pair_contacts": 0,
+      "rank": 4,
+      "lp_failures": 0,
+      "converged": true
+    },
+    {
+      "n": 4,
+      "mode": "coupled",
+      "radius": 0.6468391021400492,
+      "iterations": 7,
+      "min_gap": 0.0,
+      "contacts": 9,
+      "pair_contacts": 6,
+      "rank": 8,
+      "lp_failures": 0,
+      "converged": true
+    },
+    {
+      "n": 4,
+      "mode": "no_pair",
+      "radius": 0.6813048941709453,
+      "iterations": 5,
+      "min_gap": 4.440892098500626e-16,
+      "contacts": 5,
+      "pair_contacts": 0,
+      "rank": 4,
+      "lp_failures": 0,
+      "converged": true
+    }
+  ],
+  "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+  "numpy": "2.0.1",
+  "scipy": "1.14.1",
+  "summary": {
+    "max_layer_area_diff": 1.7763568394002505e-15,
+    "max_layer_l1": 4.836409051023338e-15,
+    "layer_area_max_error": 2.842170943040401e-14
+  }
+}

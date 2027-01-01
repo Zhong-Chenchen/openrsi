@@ -1,0 +1,13 @@
+profile marked NHPP analysis
+runtime_s=26.703
+local_meanp10: logL_c=-116.172938 F_c=5.13714 tau=2.66194 logL_p=-110.888200 dTS=10.56948 Fp=80.00000 t0=23.3038 w=4.6328
+local_meanp12: logL_c=-116.172938 F_c=5.13715 tau=2.66194 logL_p=-111.588711 dTS=9.16845 Fp=9.46432 t0=19.6821 w=10.0000
+local_meanp15: logL_c=-116.172938 F_c=5.13714 tau=2.66195 logL_p=-112.958020 dTS=6.42984 Fp=0.24978 t0=11.6406 w=0.1500
+local_meanp20: logL_c=-116.172938 F_c=5.13715 tau=2.66194 logL_p=-113.646801 dTS=5.05227 Fp=0.18376 t0=11.4702 w=0.1500
+local_upper_limit: pulse_UL={'t0_8_w1': 3.3192818613258726, 't0_10_w1': 2.9142050141130516, 't0_12_w2': 6.161067605284164}
+wide_meanp10: logL_c=-116.169433 F_c=5.54370 tau=2.71994 logL_p=-109.907349 dTS=12.52417 Fp=80.00000 t0=17.8470 w=9.2690
+wide_meanp12: logL_c=-116.169433 F_c=5.54370 tau=2.71994 logL_p=-111.768999 dTS=8.80087 Fp=80.00000 t0=22.9872 w=4.1460
+wide_meanp15: logL_c=-116.169433 F_c=6.70813 tau=2.71995 logL_p=-110.197183 dTS=11.94450 Fp=80.00000 t0=6.5027 w=0.1500
+wide_meanp20: logL_c=-116.169433 F_c=7.49591 tau=2.71994 logL_p=-113.646801 dTS=5.04526 Fp=0.18376 t0=11.4702 w=0.1500
+wide_upper_limit: pulse_UL={'t0_8_w1': 3.316597626364276, 't0_10_w1': 2.9125179917676465, 't0_12_w2': 6.158571592542151}
+bootstrap={"reps": 8, "observed_max_TS_local_grid": 10.569476722232565, "p_global_ge_observed": 0.0}

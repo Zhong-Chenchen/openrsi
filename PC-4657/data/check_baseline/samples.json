@@ -1,0 +1,31 @@
+[
+  {
+    "sample": 0,
+    "seed": 20270101,
+    "n_states": 27,
+    "n_stable": 27,
+    "n_simplex": 91,
+    "area_sum": 32.0,
+    "area_error": -2.220446049250313e-16,
+    "mean_radius_state": 0.7947625927468918,
+    "mean_radius_volume": 0.9681082255370758,
+    "mean_phi_state": 1.1089281441709244,
+    "mean_phi_volume": 1.5137953025883735,
+    "start_l1_error": 0.03332809100611321,
+    "start_max_abs_error": 0.0048099419794833675,
+    "starts": 20000
+  },
+  {
+    "sample": 1,
+    "seed": 20270102,
+    "n_states": 27,
+    "n_stable": 27,
+    "n_simplex": 87,
+    "area_sum": 32.00000000000001,
+    "area_error": 0.0,
+    "mean_radius_state": 0.7967738322849135,
+    "mean_radius_volume": 1.0555417362836554,
+    "mean_phi_state": 1.1766069435707875,
+    "mean_phi_volume": 1.8500401471965011
+  }
+]

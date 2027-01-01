@@ -1,0 +1,62 @@
+{
+  "verified_inputs": [
+    {
+      "name": "2D_Fig2a.txt",
+      "bytes": 17111,
+      "sha256": "78e2d5196d2ff21543c9d06a1ba755a657040669388a9bc1e7309e9737c11288"
+    },
+    {
+      "name": "2D_Fig2b.txt",
+      "bytes": 16772,
+      "sha256": "4780882824997d901f20ae6951b9a873a9911e518c453203a9b8b47afce438b6"
+    },
+    {
+      "name": "2D_Fig2c.txt",
+      "bytes": 18870,
+      "sha256": "3bbddeb7a3e5d12d269f6922e368ab316495da90e48224f9f241c8f882753631"
+    },
+    {
+      "name": "2D_Fig2d.txt",
+      "bytes": 15360,
+      "sha256": "ef2b75242f531a623c307f497e0eba40294a517eb54dce7093ba7130e55a96f9"
+    },
+    {
+      "name": "2D_Fig2e.txt",
+      "bytes": 18960,
+      "sha256": "d7befa4c42654d19414d6ccd0d85665bb00f1e5d672a8c671ef01bbc989eca5a"
+    },
+    {
+      "name": "2D_Fig2f.txt",
+      "bytes": 19087,
+      "sha256": "519baba2f5d0c33c20779cd43c7ffdf81f1fcec7a474dc92245fcd0aae7896f2"
+    },
+    {
+      "name": "Annalen_Fig7.txt",
+      "bytes": 46472,
+      "sha256": "6d3b3f0e1dfe3348a6208de766681f2800054698a1c7b9a2dc930197fbc225dd"
+    }
+  ],
+  "baseline_rows_checked": 39,
+  "baseline_rows_passed": 39,
+  "fig7_pimc_title_order": [
+    "{/Symbol Q}=16",
+    "{/Symbol Q}=8",
+    "{/Symbol Q}=4",
+    "{/Symbol Q}=2",
+    "{/Symbol Q}=1",
+    "{/Symbol Q}=0.5"
+  ],
+  "fig7_hnc_title_order": [
+    "HNC, {/Symbol Q}=16",
+    "HNC, {/Symbol Q}=1",
+    "HNC, {/Symbol Q}=2",
+    "HNC, {/Symbol Q}=4",
+    "HNC, {/Symbol Q}=8",
+    "HNC, {/Symbol Q}=0.5"
+  ],
+  "notes": [
+    "Tabulated bands are interpolated endpointwise; no covariance is assumed.",
+    "PCHIP is a sensitivity check, not an interpolation-error bound.",
+    "Classical Gamma=rs/Theta and q*a=sqrt(2)*(q/qF) for an unpolarized 2DEG."
+  ]
+}

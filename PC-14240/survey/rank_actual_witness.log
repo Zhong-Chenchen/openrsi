@@ -1,0 +1,96 @@
+{
+  "recorded_rank_witnesses_checked": 256,
+  "gamma_2_depth_maxima": {
+    "modulation_depth_percent/8-11/any_P1": "-29/269",
+    "modulation_depth_percent/8-11/all_listed": "-1/19",
+    "modulation_depth_percent/11-14/any_P1": "-20/247",
+    "modulation_depth_percent/11-14/all_listed": "-13/293",
+    "modulation_depth_percent/14-17/any_P1": "55/247",
+    "modulation_depth_percent/14-17/all_listed": "37/135",
+    "modulation_depth_percent/17-20/any_P1": "9/113",
+    "modulation_depth_percent/17-20/all_listed": "7/45"
+  },
+  "threshold_root_sign_and_gamma2_witness": {
+    "8-11/17": {
+      "nearest_allowed_gamma": "52/19",
+      "witness_tau": "-17/125623",
+      "witness_polynomial": [
+        13,
+        1,
+        -41
+      ],
+      "recorded_polynomial": [
+        13,
+        1,
+        -41
+      ],
+      "polynomials_match": true,
+      "root_bracket": [
+        "27378620367/10000000000",
+        "1711163773/625000000"
+      ],
+      "gamma_2_witness_tau": "-29/269"
+    },
+    "8-11/18": {
+      "nearest_allowed_gamma": "83/35",
+      "witness_tau": "-38/480417",
+      "witness_polynomial": [
+        18,
+        3,
+        -38
+      ],
+      "recorded_polynomial": [
+        18,
+        3,
+        -38
+      ],
+      "polynomials_match": true,
+      "root_bracket": [
+        "23720207663/10000000000",
+        "1482512979/625000000"
+      ],
+      "gamma_2_witness_tau": "-1/19"
+    },
+    "11-14/17": {
+      "nearest_allowed_gamma": "18/7",
+      "witness_tau": "2/17829",
+      "witness_polynomial": [
+        15,
+        0,
+        -37
+      ],
+      "recorded_polynomial": [
+        15,
+        0,
+        -37
+      ],
+      "polynomials_match": true,
+      "root_bracket": [
+        "25705625319/10000000000",
+        "642640633/250000000"
+      ],
+      "gamma_2_witness_tau": "-20/247"
+    },
+    "11-14/18": {
+      "nearest_allowed_gamma": "58/25",
+      "witness_tau": "10/216669",
+      "witness_polynomial": [
+        15,
+        9,
+        -38
+      ],
+      "recorded_polynomial": [
+        15,
+        9,
+        -38
+      ],
+      "polynomials_match": true,
+      "root_bracket": [
+        "5799176871/2500000000",
+        "4639341497/2000000000"
+      ],
+      "gamma_2_witness_tau": "-13/293"
+    }
+  },
+  "limitations": "Witness verification alone does not prove global optimality; see exhaustive small cases and separate proof audit."
+}

@@ -1,0 +1,1708 @@
+{
+  "baseline_fit_bootstrap": {
+    "Ha_5100": {
+      "beta": {
+        "hi": 1.6346944124117113,
+        "lo": 1.5225400986192437,
+        "median": 1.5812259542768894
+      },
+      "gamma": {
+        "hi": 0.591764756022484,
+        "lo": 0.4855319352418313,
+        "median": 0.5359529108984576
+      },
+      "sigma_int": {
+        "hi": 0.335188425866305,
+        "lo": 0.24867078995191122,
+        "median": 0.2896934623727785
+      }
+    },
+    "Ha_Ha": {
+      "beta": {
+        "hi": 2.3895119284403354,
+        "lo": 2.229539192646975,
+        "median": 2.310187001593817
+      },
+      "gamma": {
+        "hi": 0.6254039490518026,
+        "lo": 0.5096036213402476,
+        "median": 0.5681318948798406
+      },
+      "sigma_int": {
+        "hi": 0.3107849433850871,
+        "lo": 0.22830652715435537,
+        "median": 0.26872921553314666
+      }
+    },
+    "Hb_5100": {
+      "beta": {
+        "hi": 1.4368567957976697,
+        "lo": 1.3274290688792314,
+        "median": 1.3836743005689118
+      },
+      "gamma": {
+        "hi": 0.6329989223110702,
+        "lo": 0.5181635808838998,
+        "median": 0.5713545108053432
+      },
+      "sigma_int": {
+        "hi": 0.32731065823724836,
+        "lo": 0.22400367189111364,
+        "median": 0.27351523219468077
+      }
+    },
+    "Hb_Ha": {
+      "beta": {
+        "hi": 2.244884892289839,
+        "lo": 2.055493914834479,
+        "median": 2.154363764388114
+      },
+      "gamma": {
+        "hi": 0.6592678538122116,
+        "lo": 0.5528416621272094,
+        "median": 0.6028449668292528
+      },
+      "sigma_int": {
+        "hi": 0.3048382988467603,
+        "lo": 0.20388624077968934,
+        "median": 0.25346832142669884
+      }
+    }
+  },
+  "bootstrap_repetitions": 2000,
+  "cosmology_baseline": {
+    "H0": 70.0,
+    "Om": 0.3
+  },
+  "fits": {
+    "Ha_5100": {
+      "beta": 1.5614706407202554,
+      "gamma": 0.5148491989803117,
+      "nll": 9.741229556591739,
+      "sigma_int": 0.2692353410470174,
+      "success": true
+    },
+    "Ha_Ha": {
+      "beta": 2.3569337768661174,
+      "gamma": 0.5839300840465658,
+      "nll": 6.210568789056827,
+      "sigma_int": 0.24225204999175753,
+      "success": true
+    },
+    "Hb_5100": {
+      "beta": 1.3944545625450095,
+      "gamma": 0.5727092387438504,
+      "nll": 10.066022882399727,
+      "sigma_int": 0.24926374208412358,
+      "success": true
+    },
+    "Hb_Ha": {
+      "beta": 2.15970442037826,
+      "gamma": 0.6048860386270525,
+      "nll": 6.7908356464429005,
+      "sigma_int": 0.22607364811293051,
+      "success": true
+    }
+  },
+  "fwl_details": {
+    "Ha_5100": {
+      "identity_check_vs_lstsq": -2.7755575615628914e-17,
+      "rows": [
+        {
+          "denominator_term": 0.6980581163474762,
+          "influence": 0.025728863473221914,
+          "name": "Mrk1501",
+          "numerator_term": 0.11958676189986515
+        },
+        {
+          "denominator_term": 0.18894167643073734,
+          "influence": 0.00765021523988964,
+          "name": "PG0026+129",
+          "numerator_term": 0.038505023324267265
+        },
+        {
+          "denominator_term": 0.6522420872344369,
+          "influence": -0.07315019574969461,
+          "name": "Mrk142",
+          "numerator_term": -0.757387830103751
+        },
+        {
+          "denominator_term": 0.16748130491717972,
+          "influence": -0.0047640017052495475,
+          "name": "SBS1116+583A",
+          "numerator_term": -0.0691122942974052
+        },
+        {
+          "denominator_term": 0.22201362216900625,
+          "influence": -0.002865514791019438,
+          "name": "Arp151",
+          "numerator_term": -0.06076683859226893
+        },
+        {
+          "denominator_term": 0.14367151996364108,
+          "influence": -0.006554713695499591,
+          "name": "Mrk1310",
+          "numerator_term": -0.08135696079100327
+        },
+        {
+          "denominator_term": 0.02430222383728181,
+          "influence": -0.0012821887081204924,
+          "name": "NGC4151",
+          "numerator_term": -0.015312716723605511
+        },
+        {
+          "denominator_term": 1.2355625239156947,
+          "influence": 0.01915672273335844,
+          "name": "PG1211+143",
+          "numerator_term": -0.02426481204808381
+        },
+        {
+          "denominator_term": 0.2610113432819747,
+          "influence": 0.0297524765910883,
+          "name": "Mrk202",
+          "numerator_term": 0.22474693477004745
+        },
+        {
+          "denominator_term": 0.05750429616005809,
+          "influence": 0.01222153509987528,
+          "name": "NGC4253",
+          "numerator_term": 0.10018896084085824
+        },
+        {
+          "denominator_term": 0.0633745655812587,
+          "influence": -9.674310568849827e-05,
+          "name": "PG1226+023",
+          "numerator_term": -0.010896519171949068
+        },
+        {
+          "denominator_term": 0.036948485718697965,
+          "influence": -0.0028387683184810833,
+          "name": "PG1229+204",
+          "numerator_term": -0.03123418448939862
+        },
+        {
+          "denominator_term": 4.321033999573261e-06,
+          "influence": 2.3750978187546803e-05,
+          "name": "NGC4748",
+          "numerator_term": 0.0002117093263489219
+        },
+        {
+          "denominator_term": 0.0009386932671873172,
+          "influence": -0.0009831053106105485,
+          "name": "SDSSJ140812.09+535303.3",
+          "numerator_term": -0.008940009523628204
+        },
+        {
+          "denominator_term": 0.0019325927970936928,
+          "influence": 8.552744450560884e-05,
+          "name": "SDSSJ141018.04+532937.5",
+          "numerator_term": 0.00045892475148768343
+        },
+        {
+          "denominator_term": 0.1787128450573189,
+          "influence": 0.0015640209742938253,
+          "name": "PG1411+442",
+          "numerator_term": -0.014301717396671867
+        },
+        {
+          "denominator_term": 0.3778586440071906,
+          "influence": 0.0006932596088605568,
+          "name": "SDSSJ141324.28+530527.0",
+          "numerator_term": -0.05361077170906583
+        },
+        {
+          "denominator_term": 0.4547552420955994,
+          "influence": 0.02396008921330745,
+          "name": "SDSSJ141645.15+542540.8",
+          "numerator_term": 0.14228125738149372
+        },
+        {
+          "denominator_term": 0.09455579992104618,
+          "influence": 0.007160414931178531,
+          "name": "SDSSJ141645.58+534446.8",
+          "numerator_term": 0.049065072661857674
+        },
+        {
+          "denominator_term": 0.5131521791560234,
+          "influence": 0.016442093502316436,
+          "name": "NGC5548",
+          "numerator_term": 0.06580802970082286
+        },
+        {
+          "denominator_term": 1.502525062062324,
+          "influence": 0.024592037723150047,
+          "name": "SDSSJ142038.52+532416.5",
+          "numerator_term": -0.017916266916229898
+        },
+        {
+          "denominator_term": 0.040635682684232455,
+          "influence": 0.01080040779434181,
+          "name": "SDSSJ142135.90+523138.9",
+          "numerator_term": 0.09015060824781816
+        },
+        {
+          "denominator_term": 0.020835573500594402,
+          "influence": 0.0015890603263205233,
+          "name": "PG1426+015",
+          "numerator_term": 0.010912175160335843
+        },
+        {
+          "denominator_term": 0.018141284356607116,
+          "influence": -0.001655278292650251,
+          "name": "PG1617+175",
+          "numerator_term": -0.017673874085871052
+        },
+        {
+          "denominator_term": 1.5796703705803692,
+          "influence": -0.05079907353710745,
+          "name": "3C390.3",
+          "numerator_term": -0.7043129437732248
+        },
+        {
+          "denominator_term": 0.116204679253599,
+          "influence": -0.003488237980310229,
+          "name": "Zw229-015",
+          "numerator_term": -0.04958732593042269
+        },
+        {
+          "denominator_term": 0.26310953606931486,
+          "influence": -0.023534904372829145,
+          "name": "NGC6814",
+          "numerator_term": -0.25210796610672725
+        },
+        {
+          "denominator_term": 0.02836284455368512,
+          "influence": -0.009407750066635003,
+          "name": "PG2130+099",
+          "numerator_term": -0.08861835196381296
+        }
+      ],
+      "slope": -0.15828736921356867
+    },
+    "Ha_Ha": {
+      "identity_check_vs_lstsq": 2.7755575615628914e-17,
+      "rows": [
+        {
+          "denominator_term": 0.5232742570875755,
+          "influence": 0.004838840991254405,
+          "name": "Mrk1501",
+          "numerator_term": -0.021507485045690035
+        },
+        {
+          "denominator_term": 0.1065585903188428,
+          "influence": 0.002007264018442967,
+          "name": "PG0026+129",
+          "numerator_term": 0.005328677610644385
+        },
+        {
+          "denominator_term": 0.8257999299539936,
+          "influence": -0.06582939858251058,
+          "name": "Mrk142",
+          "numerator_term": -0.7318991202876847
+        },
+        {
+          "denominator_term": 0.13364755235779455,
+          "influence": -0.004725306235744777,
+          "name": "SBS1116+583A",
+          "numerator_term": -0.06212696634187613
+        },
+        {
+          "denominator_term": 0.41524986829729277,
+          "influence": 0.00838227597229701,
+          "name": "Arp151",
+          "numerator_term": 0.026086956628003602
+        },
+        {
+          "denominator_term": 0.13018739013112235,
+          "influence": -0.005496656888018496,
+          "name": "Mrk1310",
+          "numerator_term": -0.0690089352259236
+        },
+        {
+          "denominator_term": 5.6623942815283056e-05,
+          "influence": -0.00020101740073770648,
+          "name": "NGC4151",
+          "numerator_term": -0.0019170562166882117
+        },
+        {
+          "denominator_term": 1.2508299102250129,
+          "influence": 0.008419014532184816,
+          "name": "PG1211+143",
+          "numerator_term": -0.08131589152656198
+        },
+        {
+          "denominator_term": 0.39943139958079,
+          "influence": 0.04813172704664927,
+          "name": "Mrk202",
+          "numerator_term": 0.4057642034436355
+        },
+        {
+          "denominator_term": 0.03593133872180345,
+          "influence": 0.008253904469529588,
+          "name": "NGC4253",
+          "numerator_term": 0.07378223553586562
+        },
+        {
+          "denominator_term": 0.10494356157995609,
+          "influence": -0.0008486095477815222,
+          "name": "PG1226+023",
+          "numerator_term": -0.02159512022535296
+        },
+        {
+          "denominator_term": 0.044665806505605705,
+          "influence": -0.0019021939715893252,
+          "name": "PG1229+204",
+          "numerator_term": -0.023831545562934275
+        },
+        {
+          "denominator_term": 0.006995287827995549,
+          "influence": 0.001600273220188756,
+          "name": "NGC4748",
+          "numerator_term": 0.014301229583195981
+        },
+        {
+          "denominator_term": 0.014313138102744177,
+          "influence": -0.001743620983017151,
+          "name": "SDSSJ140812.09+535303.3",
+          "numerator_term": -0.01841091609598451
+        },
+        {
+          "denominator_term": 0.00014783007741259286,
+          "influence": 8.440671758503957e-05,
+          "name": "SDSSJ141018.04+532937.5",
+          "numerator_term": 0.0007828378179082438
+        },
+        {
+          "denominator_term": 0.1911601293515351,
+          "influence": 0.00421340062865712,
+          "name": "PG1411+442",
+          "numerator_term": 0.015378195406440823
+        },
+        {
+          "denominator_term": 0.2668931355599241,
+          "influence": -0.007214356182620942,
+          "name": "SDSSJ141324.28+530527.0",
+          "numerator_term": -0.10295667215925515
+        },
+        {
+          "denominator_term": 0.38943627617334203,
+          "influence": 0.01366601238590398,
+          "name": "SDSSJ141645.15+542540.8",
+          "numerator_term": 0.07961357287876505
+        },
+        {
+          "denominator_term": 0.023075735013871345,
+          "influence": -0.0003461927597327307,
+          "name": "SDSSJ141645.58+534446.8",
+          "numerator_term": -0.0062647064010351436
+        },
+        {
+          "denominator_term": 0.6790336276155028,
+          "influence": 0.027366455860884528,
+          "name": "NGC5548",
+          "numerator_term": 0.17242894383428817
+        },
+        {
+          "denominator_term": 1.6271560618976342,
+          "influence": 0.02975326833762986,
+          "name": "SDSSJ142038.52+532416.5",
+          "numerator_term": 0.0728399803595675
+        },
+        {
+          "denominator_term": 0.011563551713778378,
+          "influence": 0.0037424122196528724,
+          "name": "SDSSJ142135.90+523138.9",
+          "numerator_term": 0.03406339983345427
+        },
+        {
+          "denominator_term": 0.01369916342641376,
+          "influence": 0.0013521970427746363,
+          "name": "PG1426+015",
+          "numerator_term": 0.011079900550618667
+        },
+        {
+          "denominator_term": 0.019107196990148744,
+          "influence": -0.0009523359395089817,
+          "name": "PG1617+175",
+          "numerator_term": -0.011511573765476266
+        },
+        {
+          "denominator_term": 1.7827812464525408,
+          "influence": -0.03720180618644592,
+          "name": "3C390.3",
+          "numerator_term": -0.5833314509864695
+        },
+        {
+          "denominator_term": 0.08209004468796167,
+          "influence": -0.003950095713788463,
+          "name": "Zw229-015",
+          "numerator_term": -0.048113545987370825
+        },
+        {
+          "denominator_term": 0.38914967353274127,
+          "influence": -0.0228504327826149,
+          "name": "NGC6814",
+          "numerator_term": -0.2672718636924867
+        },
+        {
+          "denominator_term": 0.03326438288910329,
+          "influence": -0.008549430269523352,
+          "name": "PG2130+099",
+          "numerator_term": -0.08551296729689288
+        }
+      ],
+      "slope": -0.1289545888260325
+    },
+    "Hb_5100": {
+      "identity_check_vs_lstsq": 2.7755575615628914e-17,
+      "rows": [
+        {
+          "denominator_term": 0.6980581163474762,
+          "influence": -0.02798536386984652,
+          "name": "Mrk1501",
+          "numerator_term": -0.34871025826668184
+        },
+        {
+          "denominator_term": 0.18894167643073734,
+          "influence": 0.002270925140259785,
+          "name": "PG0026+129",
+          "numerator_term": -0.0063397107152878525
+        },
+        {
+          "denominator_term": 0.6522420872344369,
+          "influence": -0.055784552653264,
+          "name": "Mrk142",
+          "numerator_term": -0.5908430173556639
+        },
+        {
+          "denominator_term": 0.16748130491717972,
+          "influence": -0.0025665044868111897,
+          "name": "SBS1116+583A",
+          "numerator_term": -0.04657178635852946
+        },
+        {
+          "denominator_term": 0.22201362216900625,
+          "influence": -0.003626266001112088,
+          "name": "Arp151",
+          "numerator_term": -0.06373970131271064
+        },
+        {
+          "denominator_term": 0.14367151996364108,
+          "influence": 0.0015951566838066649,
+          "name": "Mrk1310",
+          "numerator_term": -0.005998077917336527
+        },
+        {
+          "denominator_term": 0.02430222383728181,
+          "influence": 0.0018456404689594006,
+          "name": "NGC4151",
+          "numerator_term": 0.013077177877321685
+        },
+        {
+          "denominator_term": 1.2355625239156947,
+          "influence": 0.0280486249801435,
+          "name": "PG1211+143",
+          "numerator_term": 0.07656690810359129
+        },
+        {
+          "denominator_term": 0.2610113432819747,
+          "influence": -0.0033943780576493193,
+          "name": "Mrk202",
+          "numerator_term": -0.06716610299460184
+        },
+        {
+          "denominator_term": 0.05750429616005809,
+          "influence": 0.0031234195888669367,
+          "name": "NGC4253",
+          "numerator_term": 0.019821057436341407
+        },
+        {
+          "denominator_term": 0.0633745655812587,
+          "influence": -0.0019906848169725243,
+          "name": "PG1226+023",
+          "numerator_term": -0.026739773712151943
+        },
+        {
+          "denominator_term": 0.036948485718697965,
+          "influence": -0.000633975724475695,
+          "name": "PG1229+204",
+          "numerator_term": -0.010880378851569915
+        },
+        {
+          "denominator_term": 4.321033999573261e-06,
+          "influence": -7.892111582327726e-06,
+          "name": "NGC4748",
+          "numerator_term": -7.118468297278693e-05
+        },
+        {
+          "denominator_term": 0.0009386932671873172,
+          "influence": 0.00020433632630699377,
+          "name": "SDSSJ140812.09+535303.3",
+          "numerator_term": 0.0016948900218034541
+        },
+        {
+          "denominator_term": 0.0019325927970936928,
+          "influence": 4.2754109678659314e-05,
+          "name": "SDSSJ141018.04+532937.5",
+          "numerator_term": 0.00010976482927269507
+        },
+        {
+          "denominator_term": 0.1787128450573189,
+          "influence": -0.008750796202119914,
+          "name": "PG1411+442",
+          "numerator_term": -0.10345890438230643
+        },
+        {
+          "denominator_term": 0.3778586440071906,
+          "influence": 0.007554304243619731,
+          "name": "SDSSJ141324.28+530527.0",
+          "numerator_term": 0.014262954395389337
+        },
+        {
+          "denominator_term": 0.4547552420955994,
+          "influence": 0.017384021854315732,
+          "name": "SDSSJ141645.15+542540.8",
+          "numerator_term": 0.09132012752483631
+        },
+        {
+          "denominator_term": 0.09455579992104618,
+          "influence": 0.008699329737480698,
+          "name": "SDSSJ141645.58+534446.8",
+          "numerator_term": 0.06445809799786366
+        },
+        {
+          "denominator_term": 0.5131521791560234,
+          "influence": 0.028753133326801725,
+          "name": "NGC5548",
+          "numerator_term": 0.18475244929257784
+        },
+        {
+          "denominator_term": 1.502525062062324,
+          "influence": 0.07112626676858276,
+          "name": "SDSSJ142038.52+532416.5",
+          "numerator_term": 0.42413784381124714
+        },
+        {
+          "denominator_term": 0.040635682684232455,
+          "influence": 0.024826769644912528,
+          "name": "SDSSJ142135.90+523138.9",
+          "numerator_term": 0.21628249229702362
+        },
+        {
+          "denominator_term": 0.020835573500594402,
+          "influence": -0.002572995722930575,
+          "name": "PG1426+015",
+          "numerator_term": -0.025947587110546174
+        },
+        {
+          "denominator_term": 0.018141284356607116,
+          "influence": -0.0018300099324778116,
+          "name": "PG1617+175",
+          "numerator_term": -0.018923441102208362
+        },
+        {
+          "denominator_term": 1.5796703705803692,
+          "influence": -0.044428459550139354,
+          "name": "3C390.3",
+          "numerator_term": -0.6200913421161468
+        },
+        {
+          "denominator_term": 0.116204679253599,
+          "influence": 0.0027333346089477824,
+          "name": "Zw229-015",
+          "numerator_term": 0.00805388460178601
+        },
+        {
+          "denominator_term": 0.26310953606931486,
+          "influence": -0.03386616626090221,
+          "name": "NGC6814",
+          "numerator_term": -0.3399562054084428
+        },
+        {
+          "denominator_term": 0.02836284455368512,
+          "influence": -0.010769972092399382,
+          "name": "PG2130+099",
+          "numerator_term": -0.10031071870728343
+        }
+      ],
+      "slope": -0.14103545308399687
+    },
+    "Hb_Ha": {
+      "identity_check_vs_lstsq": -6.938893903907228e-17,
+      "rows": [
+        {
+          "denominator_term": 0.5232742570875755,
+          "influence": -0.04043766864354905,
+          "name": "Mrk1501",
+          "numerator_term": -0.44184105639596005
+        },
+        {
+          "denominator_term": 0.1065585903188428,
+          "influence": -0.002049409763087148,
+          "name": "PG0026+129",
+          "numerator_term": -0.03121315423737827
+        },
+        {
+          "denominator_term": 0.8257999299539936,
+          "influence": -0.04622307376951765,
+          "name": "Mrk142",
+          "numerator_term": -0.5301435724226824
+        },
+        {
+          "denominator_term": 0.13364755235779455,
+          "influence": -0.0028792928183521043,
+          "name": "SBS1116+583A",
+          "numerator_term": -0.0420826390730891
+        },
+        {
+          "denominator_term": 0.41524986829729277,
+          "influence": 0.00851462753864876,
+          "name": "Arp151",
+          "numerator_term": 0.03513181553383415
+        },
+        {
+          "denominator_term": 0.13018739013112235,
+          "influence": 0.001899152873370862,
+          "name": "Mrk1310",
+          "numerator_term": 0.0036960235087569707
+        },
+        {
+          "denominator_term": 5.6623942815283056e-05,
+          "influence": -7.174578026191142e-05,
+          "name": "NGC4151",
+          "numerator_term": -0.0006878566853938148
+        },
+        {
+          "denominator_term": 1.2508299102250129,
+          "influence": 0.0159292775777889,
+          "name": "PG1211+143",
+          "numerator_term": 0.01349258795898658
+        },
+        {
+          "denominator_term": 0.39943139958079,
+          "influence": 0.010931134012869628,
+          "name": "Mrk202",
+          "numerator_term": 0.05983290658288297
+        },
+        {
+          "denominator_term": 0.03593133872180345,
+          "influence": 0.0014264432687008193,
+          "name": "NGC4253",
+          "numerator_term": 0.009592176135716316
+        },
+        {
+          "denominator_term": 0.10494356157995609,
+          "influence": -0.003288084992155224,
+          "name": "PG1226+023",
+          "numerator_term": -0.0428031396420781
+        },
+        {
+          "denominator_term": 0.044665806505605705,
+          "influence": 0.0004959941017256438,
+          "name": "PG1229+204",
+          "numerator_term": -0.00021004921476979976
+        },
+        {
+          "denominator_term": 0.006995287827995549,
+          "influence": 0.0004617362304822321,
+          "name": "NGC4748",
+          "numerator_term": 0.003615811482903295
+        },
+        {
+          "denominator_term": 0.014313138102744177,
+          "influence": 0.0028059143359213893,
+          "name": "SDSSJ140812.09+535303.3",
+          "numerator_term": 0.02508010747687192
+        },
+        {
+          "denominator_term": 0.00014783007741259286,
+          "influence": 0.00010570294332741833,
+          "name": "SDSSJ141018.04+532937.5",
+          "numerator_term": 0.0009879337475118335
+        },
+        {
+          "denominator_term": 0.1911601293515351,
+          "influence": -0.0054958608183962405,
+          "name": "PG1411+442",
+          "numerator_term": -0.07327913208444616
+        },
+        {
+          "denominator_term": 0.2668931355599241,
+          "influence": -0.0024661026942404845,
+          "name": "SDSSJ141324.28+530527.0",
+          "numerator_term": -0.052840935208693804
+        },
+        {
+          "denominator_term": 0.38943627617334203,
+          "influence": 0.0072820459320897995,
+          "name": "SDSSJ141645.15+542540.8",
+          "numerator_term": 0.026266426076385622
+        },
+        {
+          "denominator_term": 0.023075735013871345,
+          "influence": 2.542908970917085e-05,
+          "name": "SDSSJ141645.58+534446.8",
+          "numerator_term": -0.0023013795114467613
+        },
+        {
+          "denominator_term": 0.6790336276155028,
+          "influence": 0.04164747842935721,
+          "name": "NGC5548",
+          "numerator_term": 0.3208393555035107
+        },
+        {
+          "denominator_term": 1.6271560618976342,
+          "influence": 0.07610967359107705,
+          "name": "SDSSJ142038.52+532416.5",
+          "numerator_term": 0.5437615061567403
+        },
+        {
+          "denominator_term": 0.011563551713778378,
+          "influence": 0.010625852690527885,
+          "name": "SDSSJ142135.90+523138.9",
+          "numerator_term": 0.09967599074761865
+        },
+        {
+          "denominator_term": 0.01369916342641376,
+          "influence": -0.0017942434065094256,
+          "name": "PG1426+015",
+          "numerator_term": -0.01855576704077866
+        },
+        {
+          "denominator_term": 0.019107196990148744,
+          "influence": -0.0010431741288181662,
+          "name": "PG1617+175",
+          "numerator_term": -0.012016246645903183
+        },
+        {
+          "denominator_term": 1.7827812464525408,
+          "influence": -0.029238525066390797,
+          "name": "3C390.3",
+          "numerator_term": -0.474243057584633
+        },
+        {
+          "denominator_term": 0.08209004468796167,
+          "influence": 0.0009032630324597045,
+          "name": "Zw229-015",
+          "numerator_term": -0.0004649993755347563
+        },
+        {
+          "denominator_term": 0.38914967353274127,
+          "influence": -0.034358345856053865,
+          "name": "NGC6814",
+          "numerator_term": -0.3693041466561207
+        },
+        {
+          "denominator_term": 0.03326438288910329,
+          "influence": -0.009818197910724366,
+          "name": "PG2130+099",
+          "numerator_term": -0.09694299221007233
+        }
+      ],
+      "slope": -0.11020091537140388
+    }
+  },
+  "independent_sigma_slopes": {
+    "Ha_5100": {
+      "bootstrap": {
+        "fixed_source_measurement_pressure": {
+          "hi": -0.03251340245706082,
+          "lo": -0.17557404719703562,
+          "median": -0.10609705234402482,
+          "n_failed": 0,
+          "n_requested": 2000,
+          "n_success": 2000,
+          "pairing": "all matched identities retained; one shared draw per object per repetition",
+          "seed": 6020
+        },
+        "historical_fixed_independent_noise": "see results/history_analysis_0a665ca.json (revision 0a665ca)",
+        "paired_source_measurement_bootstrap": {
+          "hi": 0.026723559839762007,
+          "lo": -0.22692160137021153,
+          "median": -0.10373777678704305,
+          "n_failed": 0,
+          "n_requested": 2000,
+          "n_success": 2000,
+          "pairing": "one measurement vector per original object, then identity resampling",
+          "seed": 6019
+        },
+        "source_only_identity_bootstrap": {
+          "hi": -0.029983815979231793,
+          "lo": -0.2644187073446308,
+          "median": -0.14331005695952487,
+          "n_failed": 0,
+          "n_requested": 2000,
+          "n_success": 2000,
+          "seed": 6018
+        }
+      },
+      "fwl_exact_identity": "slope = Cov(resid(lambda|1,x), resid(delta|1,x))/Var(resid(lambda|1,x))",
+      "lambda_sigma_range": [
+        -2.440467003563405,
+        0.49144360645436924
+      ],
+      "leave_one_out": {
+        "dominant_sources": [
+          {
+            "delta_from_full": 0.0820671690921161,
+            "name": "Mrk142",
+            "slope": -0.07622020012145271
+          },
+          {
+            "delta_from_full": 0.06513513018660157,
+            "name": "3C390.3",
+            "slope": -0.09315223902696725
+          },
+          {
+            "delta_from_full": -0.032992925344256296,
+            "name": "Mrk202",
+            "slope": -0.1912802945578251
+          }
+        ],
+        "full_slope": -0.1582873692135688,
+        "max": -0.07622020012145271,
+        "median": -0.15834435720808898,
+        "min": -0.1912802945578251,
+        "rows": [
+          {
+            "delta_from_full": 0.0820671690921161,
+            "name": "Mrk142",
+            "slope": -0.07622020012145271
+          },
+          {
+            "delta_from_full": 0.06513513018660157,
+            "name": "3C390.3",
+            "slope": -0.09315223902696725
+          },
+          {
+            "delta_from_full": -0.032992925344256296,
+            "name": "Mrk202",
+            "slope": -0.1912802945578251
+          },
+          {
+            "delta_from_full": -0.03091404716877677,
+            "name": "SDSSJ142038.52+532416.5",
+            "slope": -0.18920141638234558
+          },
+          {
+            "delta_from_full": -0.029433270054540273,
+            "name": "Mrk1501",
+            "slope": -0.18772063926810909
+          },
+          {
+            "delta_from_full": 0.028691573550054333,
+            "name": "NGC6814",
+            "slope": -0.12959579566351448
+          },
+          {
+            "delta_from_full": -0.026387196624531012,
+            "name": "SDSSJ141645.15+542540.8",
+            "slope": -0.18467456583809982
+          },
+          {
+            "delta_from_full": -0.025052816650358217,
+            "name": "PG1211+143",
+            "slope": -0.18334018586392703
+          },
+          {
+            "delta_from_full": -0.018316302906536963,
+            "name": "NGC5548",
+            "slope": -0.17660367212010578
+          },
+          {
+            "delta_from_full": -0.013080768791544406,
+            "name": "NGC4253",
+            "slope": -0.17136813800511322
+          },
+          {
+            "delta_from_full": -0.011265377122511272,
+            "name": "SDSSJ142135.90+523138.9",
+            "slope": -0.16955274633608008
+          },
+          {
+            "delta_from_full": 0.01006340818388915,
+            "name": "PG2130+099",
+            "slope": -0.14822396102967966
+          },
+          {
+            "delta_from_full": -0.008882004353932632,
+            "name": "PG0026+129",
+            "slope": -0.16716937356750144
+          },
+          {
+            "delta_from_full": -0.007508646771760608,
+            "name": "SDSSJ141645.58+534446.8",
+            "slope": -0.16579601598532942
+          },
+          {
+            "delta_from_full": 0.007203020201098476,
+            "name": "Mrk1310",
+            "slope": -0.15108434901247034
+          },
+          {
+            "delta_from_full": 0.005341925959148813,
+            "name": "SBS1116+583A",
+            "slope": -0.15294544325442
+          },
+          {
+            "delta_from_full": 0.003829588918400295,
+            "name": "Zw229-015",
+            "slope": -0.15445778029516852
+          },
+          {
+            "delta_from_full": 0.0032402496389984103,
+            "name": "Arp151",
+            "slope": -0.1550471195745704
+          },
+          {
+            "delta_from_full": 0.0029893939285097204,
+            "name": "PG1229+204",
+            "slope": -0.1552979752850591
+          },
+          {
+            "delta_from_full": 0.0017798396651250714,
+            "name": "PG1617+175",
+            "slope": -0.15650752954844374
+          },
+          {
+            "delta_from_full": -0.0017451713799927215,
+            "name": "PG1426+015",
+            "slope": -0.16003254059356153
+          },
+          {
+            "delta_from_full": -0.0017355653975133223,
+            "name": "PG1411+442",
+            "slope": -0.16002293461108213
+          },
+          {
+            "delta_from_full": 0.0013670853115643478,
+            "name": "NGC4151",
+            "slope": -0.15692028390200446
+          },
+          {
+            "delta_from_full": 0.001028287454750948,
+            "name": "SDSSJ140812.09+535303.3",
+            "slope": -0.15725908175881786
+          },
+          {
+            "delta_from_full": -0.0007554627155517135,
+            "name": "SDSSJ141324.28+530527.0",
+            "slope": -0.15904283192912053
+          },
+          {
+            "delta_from_full": 0.00013445790435898108,
+            "name": "PG1226+023",
+            "slope": -0.15815291130920983
+          },
+          {
+            "delta_from_full": -8.871893724152202e-05,
+            "name": "SDSSJ141018.04+532937.5",
+            "slope": -0.15837608815081033
+          },
+          {
+            "delta_from_full": -2.5257051798815988e-05,
+            "name": "NGC4748",
+            "slope": -0.15831262626536763
+          }
+        ]
+      },
+      "mass_calibration": {
+        "alpha": 8.53,
+        "beta": 4.53,
+        "intrinsic_scatter": 0.34
+      },
+      "n": 28,
+      "point_estimate": -0.15828736921356867,
+      "spearman_no_control": {
+        "p_two_sided": 0.7991320319423116,
+        "rho": 0.050355774493705534
+      }
+    },
+    "Ha_Ha": {
+      "bootstrap": {
+        "fixed_source_measurement_pressure": {
+          "hi": -0.017234043539876537,
+          "lo": -0.1502694488060218,
+          "median": -0.08369257683897427,
+          "n_failed": 0,
+          "n_requested": 2000,
+          "n_success": 2000,
+          "pairing": "all matched identities retained; one shared draw per object per repetition",
+          "seed": 6019
+        },
+        "historical_fixed_independent_noise": "see results/history_analysis_0a665ca.json (revision 0a665ca)",
+        "paired_source_measurement_bootstrap": {
+          "hi": 0.025701316571629197,
+          "lo": -0.20598269780319867,
+          "median": -0.08738547196094928,
+          "n_failed": 0,
+          "n_requested": 2000,
+          "n_success": 2000,
+          "pairing": "one measurement vector per original object, then identity resampling",
+          "seed": 6018
+        },
+        "source_only_identity_bootstrap": {
+          "hi": -0.016784198422910675,
+          "lo": -0.23344749688087224,
+          "median": -0.12104221503390203,
+          "n_failed": 0,
+          "n_requested": 2000,
+          "n_success": 2000,
+          "seed": 6017
+        }
+      },
+      "fwl_exact_identity": "slope = Cov(resid(lambda|1,x), resid(delta|1,x))/Var(resid(lambda|1,x))",
+      "lambda_sigma_range": [
+        -2.440467003563405,
+        0.49144360645436924
+      ],
+      "leave_one_out": {
+        "dominant_sources": [
+          {
+            "delta_from_full": 0.07524518948701911,
+            "name": "Mrk142",
+            "slope": -0.05370939933901354
+          },
+          {
+            "delta_from_full": -0.0560288678061821,
+            "name": "Mrk202",
+            "slope": -0.18498345663221474
+          },
+          {
+            "delta_from_full": 0.048977860337897416,
+            "name": "3C390.3",
+            "slope": -0.07997672848813522
+          }
+        ],
+        "full_slope": -0.12895458882603264,
+        "max": -0.05370939933901354,
+        "median": -0.12889323930802105,
+        "min": -0.18498345663221474,
+        "rows": [
+          {
+            "delta_from_full": 0.07524518948701911,
+            "name": "Mrk142",
+            "slope": -0.05370939933901354
+          },
+          {
+            "delta_from_full": -0.0560288678061821,
+            "name": "Mrk202",
+            "slope": -0.18498345663221474
+          },
+          {
+            "delta_from_full": 0.048977860337897416,
+            "name": "3C390.3",
+            "slope": -0.07997672848813522
+          },
+          {
+            "delta_from_full": -0.03765325557115079,
+            "name": "SDSSJ142038.52+532416.5",
+            "slope": -0.16660784439718343
+          },
+          {
+            "delta_from_full": -0.030740430641578304,
+            "name": "NGC5548",
+            "slope": -0.15969501946761094
+          },
+          {
+            "delta_from_full": 0.027551026505600026,
+            "name": "NGC6814",
+            "slope": -0.10140356232043261
+          },
+          {
+            "delta_from_full": -0.01497016699371534,
+            "name": "SDSSJ141645.15+542540.8",
+            "slope": -0.14392475581974798
+          },
+          {
+            "delta_from_full": -0.01100390732985665,
+            "name": "PG1211+143",
+            "slope": -0.1399584961558893
+          },
+          {
+            "delta_from_full": -0.009388844193179952,
+            "name": "Arp151",
+            "slope": -0.1383434330192126
+          },
+          {
+            "delta_from_full": 0.009204181984949475,
+            "name": "PG2130+099",
+            "slope": -0.11975040684108317
+          },
+          {
+            "delta_from_full": -0.008769525798639877,
+            "name": "NGC4253",
+            "slope": -0.13772411462467252
+          },
+          {
+            "delta_from_full": 0.007710589600939552,
+            "name": "SDSSJ141324.28+530527.0",
+            "slope": -0.12124399922509309
+          },
+          {
+            "delta_from_full": 0.006033319894217376,
+            "name": "Mrk1310",
+            "slope": -0.12292126893181526
+          },
+          {
+            "delta_from_full": -0.005496855162130554,
+            "name": "Mrk1501",
+            "slope": -0.1344514439881632
+          },
+          {
+            "delta_from_full": 0.005253396496399207,
+            "name": "SBS1116+583A",
+            "slope": -0.12370119232963343
+          },
+          {
+            "delta_from_full": -0.004720991531212332,
+            "name": "PG1411+442",
+            "slope": -0.13367558035724497
+          },
+          {
+            "delta_from_full": 0.004291321077800725,
+            "name": "Zw229-015",
+            "slope": -0.12466326774823192
+          },
+          {
+            "delta_from_full": -0.003911013565939675,
+            "name": "SDSSJ142135.90+523138.9",
+            "slope": -0.13286560239197232
+          },
+          {
+            "delta_from_full": -0.0022565794035531717,
+            "name": "PG0026+129",
+            "slope": -0.1312111682295858
+          },
+          {
+            "delta_from_full": 0.0020115328960348955,
+            "name": "PG1229+204",
+            "slope": -0.12694305592999774
+          },
+          {
+            "delta_from_full": 0.0018475786178370202,
+            "name": "SDSSJ140812.09+535303.3",
+            "slope": -0.12710701020819562
+          },
+          {
+            "delta_from_full": -0.0016883220973124835,
+            "name": "NGC4748",
+            "slope": -0.13064291092334512
+          },
+          {
+            "delta_from_full": -0.001484265691248876,
+            "name": "PG1426+015",
+            "slope": -0.13043885451728152
+          },
+          {
+            "delta_from_full": 0.0011788169895589062,
+            "name": "PG1226+023",
+            "slope": -0.12777577183647373
+          },
+          {
+            "delta_from_full": 0.0010292063715376665,
+            "name": "PG1617+175",
+            "slope": -0.12792538245449497
+          },
+          {
+            "delta_from_full": 0.00036146228684141857,
+            "name": "SDSSJ141645.58+534446.8",
+            "slope": -0.12859312653919122
+          },
+          {
+            "delta_from_full": 0.00021033624942468077,
+            "name": "NGC4151",
+            "slope": -0.12874425257660796
+          },
+          {
+            "delta_from_full": -8.763721340149244e-05,
+            "name": "SDSSJ141018.04+532937.5",
+            "slope": -0.12904222603943413
+          }
+        ]
+      },
+      "mass_calibration": {
+        "alpha": 8.53,
+        "beta": 4.53,
+        "intrinsic_scatter": 0.34
+      },
+      "n": 28,
+      "point_estimate": -0.1289545888260325,
+      "spearman_no_control": {
+        "p_two_sided": 0.855191494848375,
+        "rho": 0.0361247947454844
+      }
+    },
+    "Hb_5100": {
+      "bootstrap": {
+        "fixed_source_measurement_pressure": {
+          "hi": -0.008893657831905292,
+          "lo": -0.17976272441479038,
+          "median": -0.09629007120153618,
+          "n_failed": 0,
+          "n_requested": 2000,
+          "n_success": 2000,
+          "pairing": "all matched identities retained; one shared draw per object per repetition",
+          "seed": 6022
+        },
+        "historical_fixed_independent_noise": "see results/history_analysis_0a665ca.json (revision 0a665ca)",
+        "paired_source_measurement_bootstrap": {
+          "hi": 0.04423299071414356,
+          "lo": -0.24902721646647125,
+          "median": -0.10379932515419452,
+          "n_failed": 0,
+          "n_requested": 2000,
+          "n_success": 2000,
+          "pairing": "one measurement vector per original object, then identity resampling",
+          "seed": 6021
+        },
+        "source_only_identity_bootstrap": {
+          "hi": -0.006575867506732218,
+          "lo": -0.26776933586838636,
+          "median": -0.13596058139287703,
+          "n_failed": 0,
+          "n_requested": 2000,
+          "n_success": 2000,
+          "seed": 6020
+        }
+      },
+      "fwl_exact_identity": "slope = Cov(resid(lambda|1,x), resid(delta|1,x))/Var(resid(lambda|1,x))",
+      "lambda_sigma_range": [
+        -2.440467003563405,
+        0.49144360645436924
+      ],
+      "leave_one_out": {
+        "dominant_sources": [
+          {
+            "delta_from_full": -0.08941108461919367,
+            "name": "SDSSJ142038.52+532416.5",
+            "slope": -0.23044653770319073
+          },
+          {
+            "delta_from_full": 0.06258466253444823,
+            "name": "Mrk142",
+            "slope": -0.07845079054954883
+          },
+          {
+            "delta_from_full": 0.05696665894260061,
+            "name": "3C390.3",
+            "slope": -0.08406879414139645
+          }
+        ],
+        "full_slope": -0.14103545308399706,
+        "max": -0.07845079054954883,
+        "median": -0.14105343155348143,
+        "min": -0.23044653770319073,
+        "rows": [
+          {
+            "delta_from_full": -0.08941108461919367,
+            "name": "SDSSJ142038.52+532416.5",
+            "slope": -0.23044653770319073
+          },
+          {
+            "delta_from_full": 0.06258466253444823,
+            "name": "Mrk142",
+            "slope": -0.07845079054954883
+          },
+          {
+            "delta_from_full": 0.05696665894260061,
+            "name": "3C390.3",
+            "slope": -0.08406879414139645
+          },
+          {
+            "delta_from_full": 0.04128649025890384,
+            "name": "NGC6814",
+            "slope": -0.09974896282509323
+          },
+          {
+            "delta_from_full": -0.0366814861134131,
+            "name": "PG1211+143",
+            "slope": -0.17771693919741016
+          },
+          {
+            "delta_from_full": -0.03203065956604295,
+            "name": "NGC5548",
+            "slope": -0.17306611265004002
+          },
+          {
+            "delta_from_full": 0.032014658292740236,
+            "name": "Mrk1501",
+            "slope": -0.10902079479125683
+          },
+          {
+            "delta_from_full": -0.025895589139715375,
+            "name": "SDSSJ142135.90+523138.9",
+            "slope": -0.16693104222371244
+          },
+          {
+            "delta_from_full": -0.019144987262409846,
+            "name": "SDSSJ141645.15+542540.8",
+            "slope": -0.1601804403464069
+          },
+          {
+            "delta_from_full": 0.011520568098348338,
+            "name": "PG2130+099",
+            "slope": -0.12951488498564873
+          },
+          {
+            "delta_from_full": 0.009710598092169564,
+            "name": "PG1411+442",
+            "slope": -0.1313248549918275
+          },
+          {
+            "delta_from_full": -0.009122403488852682,
+            "name": "SDSSJ141645.58+534446.8",
+            "slope": -0.15015785657284975
+          },
+          {
+            "delta_from_full": -0.008232118422950463,
+            "name": "SDSSJ141324.28+530527.0",
+            "slope": -0.14926757150694753
+          },
+          {
+            "delta_from_full": 0.004100487332272806,
+            "name": "Arp151",
+            "slope": -0.13693496575172426
+          },
+          {
+            "delta_from_full": 0.003764071925351886,
+            "name": "Mrk202",
+            "slope": -0.13727138115864518
+          },
+          {
+            "delta_from_full": -0.003343011262256751,
+            "name": "NGC4253",
+            "slope": -0.14437846434625382
+          },
+          {
+            "delta_from_full": -0.0030008124410638437,
+            "name": "Zw229-015",
+            "slope": -0.1440362655250609
+          },
+          {
+            "delta_from_full": 0.0028778488738283037,
+            "name": "SBS1116+583A",
+            "slope": -0.13815760421016876
+          },
+          {
+            "delta_from_full": 0.00282576968421297,
+            "name": "PG1426+015",
+            "slope": -0.1382096833997841
+          },
+          {
+            "delta_from_full": 0.0027667429820903144,
+            "name": "PG1226+023",
+            "slope": -0.13826871010190675
+          },
+          {
+            "delta_from_full": -0.00263657509635426,
+            "name": "PG0026+129",
+            "slope": -0.14367202818035132
+          },
+          {
+            "delta_from_full": -0.001967844483080544,
+            "name": "NGC4151",
+            "slope": -0.1430032975670776
+          },
+          {
+            "delta_from_full": 0.0019677200382914595,
+            "name": "PG1617+175",
+            "slope": -0.1390677330457056
+          },
+          {
+            "delta_from_full": -0.0017529287091922752,
+            "name": "Mrk1310",
+            "slope": -0.14278838179318934
+          },
+          {
+            "delta_from_full": 0.0006676146021610541,
+            "name": "PG1229+204",
+            "slope": -0.140367838481836
+          },
+          {
+            "delta_from_full": -0.00021372733787888842,
+            "name": "SDSSJ140812.09+535303.3",
+            "slope": -0.14124918042187595
+          },
+          {
+            "delta_from_full": -4.434949734938298e-05,
+            "name": "SDSSJ141018.04+532937.5",
+            "slope": -0.14107980258134645
+          },
+          {
+            "delta_from_full": 8.392558380615478e-06,
+            "name": "NGC4748",
+            "slope": -0.14102706052561645
+          }
+        ]
+      },
+      "mass_calibration": {
+        "alpha": 8.53,
+        "beta": 4.53,
+        "intrinsic_scatter": 0.34
+      },
+      "n": 28,
+      "point_estimate": -0.14103545308399687,
+      "spearman_no_control": {
+        "p_two_sided": 0.567824409870983,
+        "rho": 0.11275314723590585
+      }
+    },
+    "Hb_Ha": {
+      "bootstrap": {
+        "fixed_source_measurement_pressure": {
+          "hi": -0.006162397858961566,
+          "lo": -0.1507931081879264,
+          "median": -0.07832744886588537,
+          "n_failed": 0,
+          "n_requested": 2000,
+          "n_success": 2000,
+          "pairing": "all matched identities retained; one shared draw per object per repetition",
+          "seed": 6021
+        },
+        "historical_fixed_independent_noise": "see results/history_analysis_0a665ca.json (revision 0a665ca)",
+        "paired_source_measurement_bootstrap": {
+          "hi": 0.05849400856581461,
+          "lo": -0.20034453338325392,
+          "median": -0.07216882813414435,
+          "n_failed": 0,
+          "n_requested": 2000,
+          "n_success": 2000,
+          "pairing": "one measurement vector per original object, then identity resampling",
+          "seed": 6020
+        },
+        "source_only_identity_bootstrap": {
+          "hi": 0.018771673465035686,
+          "lo": -0.23531292496280118,
+          "median": -0.10902873253080211,
+          "n_failed": 0,
+          "n_requested": 2000,
+          "n_success": 2000,
+          "seed": 6019
+        }
+      },
+      "fwl_exact_identity": "slope = Cov(resid(lambda|1,x), resid(delta|1,x))/Var(resid(lambda|1,x))",
+      "lambda_sigma_range": [
+        -2.440467003563405,
+        0.49144360645436924
+      ],
+      "leave_one_out": {
+        "dominant_sources": [
+          {
+            "delta_from_full": -0.09631805684813649,
+            "name": "SDSSJ142038.52+532416.5",
+            "slope": -0.2065189722195405
+          },
+          {
+            "delta_from_full": 0.052834508887399455,
+            "name": "Mrk142",
+            "slope": -0.057366406484004547
+          },
+          {
+            "delta_from_full": -0.0467821419244934,
+            "name": "NGC5548",
+            "slope": -0.1569830572958974
+          }
+        ],
+        "full_slope": -0.110200915371404,
+        "max": -0.057366406484004547,
+        "median": -0.110269064971283,
+        "min": -0.2065189722195405,
+        "rows": [
+          {
+            "delta_from_full": -0.09631805684813649,
+            "name": "SDSSJ142038.52+532416.5",
+            "slope": -0.2065189722195405
+          },
+          {
+            "delta_from_full": 0.052834508887399455,
+            "name": "Mrk142",
+            "slope": -0.057366406484004547
+          },
+          {
+            "delta_from_full": -0.0467821419244934,
+            "name": "NGC5548",
+            "slope": -0.1569830572958974
+          },
+          {
+            "delta_from_full": 0.045936621606198394,
+            "name": "Mrk1501",
+            "slope": -0.06426429376520561
+          },
+          {
+            "delta_from_full": 0.04142624808790979,
+            "name": "NGC6814",
+            "slope": -0.06877466728349421
+          },
+          {
+            "delta_from_full": 0.03849384059501795,
+            "name": "3C390.3",
+            "slope": -0.07170707477638605
+          },
+          {
+            "delta_from_full": -0.02082004890566036,
+            "name": "PG1211+143",
+            "slope": -0.13102096427706436
+          },
+          {
+            "delta_from_full": -0.012724643393434432,
+            "name": "Mrk202",
+            "slope": -0.12292555876483843
+          },
+          {
+            "delta_from_full": -0.011104563469543693,
+            "name": "SDSSJ142135.90+523138.9",
+            "slope": -0.1213054788409477
+          },
+          {
+            "delta_from_full": 0.010570117245905702,
+            "name": "PG2130+099",
+            "slope": -0.0996307981254983
+          },
+          {
+            "delta_from_full": -0.009537088922810286,
+            "name": "Arp151",
+            "slope": -0.11973800429421429
+          },
+          {
+            "delta_from_full": -0.007976975329814104,
+            "name": "SDSSJ141645.15+542540.8",
+            "slope": -0.1181778907012181
+          },
+          {
+            "delta_from_full": 0.006157950469723006,
+            "name": "PG1411+442",
+            "slope": -0.104042964901681
+          },
+          {
+            "delta_from_full": 0.004567531041807557,
+            "name": "PG1226+023",
+            "slope": -0.10563338432959644
+          },
+          {
+            "delta_from_full": 0.0032010765121669033,
+            "name": "SBS1116+583A",
+            "slope": -0.1069998388592371
+          },
+          {
+            "delta_from_full": -0.0029732076988199935,
+            "name": "SDSSJ140812.09+535303.3",
+            "slope": -0.113174123070224
+          },
+          {
+            "delta_from_full": 0.002635731492557289,
+            "name": "SDSSJ141324.28+530527.0",
+            "slope": -0.10756518387884671
+          },
+          {
+            "delta_from_full": 0.00230395992671191,
+            "name": "PG0026+129",
+            "slope": -0.10789695544469209
+          },
+          {
+            "delta_from_full": -0.002084575596858651,
+            "name": "Mrk1310",
+            "slope": -0.11228549096826265
+          },
+          {
+            "delta_from_full": 0.001969486580570154,
+            "name": "PG1426+015",
+            "slope": -0.10823142879083385
+          },
+          {
+            "delta_from_full": -0.0015155531653349985,
+            "name": "NGC4253",
+            "slope": -0.111716468536739
+          },
+          {
+            "delta_from_full": 0.00112737681679477,
+            "name": "PG1617+175",
+            "slope": -0.10907353855460923
+          },
+          {
+            "delta_from_full": -0.0009812905739124966,
+            "name": "Zw229-015",
+            "slope": -0.1111822059453165
+          },
+          {
+            "delta_from_full": -0.0005245040551920543,
+            "name": "PG1229+204",
+            "slope": -0.11072541942659606
+          },
+          {
+            "delta_from_full": -0.00048714149010192775,
+            "name": "NGC4748",
+            "slope": -0.11068805686150593
+          },
+          {
+            "delta_from_full": -0.0001097485089646133,
+            "name": "SDSSJ141018.04+532937.5",
+            "slope": -0.11031066388036861
+          },
+          {
+            "delta_from_full": 7.507180113242029e-05,
+            "name": "NGC4151",
+            "slope": -0.11012584357027158
+          },
+          {
+            "delta_from_full": -2.6550690793394893e-05,
+            "name": "SDSSJ141645.58+534446.8",
+            "slope": -0.1102274660621974
+          }
+        ]
+      },
+      "mass_calibration": {
+        "alpha": 8.53,
+        "beta": 4.53,
+        "intrinsic_scatter": 0.34
+      },
+      "n": 28,
+      "point_estimate": -0.11020091537140388,
+      "spearman_no_control": {
+        "p_two_sided": 0.48923181434896235,
+        "rho": 0.13628899835796388
+      }
+    }
+  },
+  "n_all": 41,
+  "n_sigma_intersection": 28,
+  "notes": [
+    "Current slopes distinguish source-only identity bootstrap, paired source+measurement bootstrap, and fixed-source pressure test. The old fixed-source independent-noise experiment is preserved in history_analysis_0a665ca.json.",
+    "FWL is used for every controlled slope. No-control Spearman is reported separately and is not used as a p-value for the controlled slope.",
+    "Lag errors use the upper/lower sign branch in the radius-luminosity likelihood; paired draws use one branch draw per object and line per repetition.",
+    "The sigma calibration and audited name match are fixed before resampling; no missing sigma is imputed."
+  ],
+  "published_original_correlations": {
+    "Ha_5100": {
+      "p": 0.26,
+      "rho": -0.18
+    },
+    "Ha_Ha": {
+      "p": 0.55,
+      "rho": -0.1
+    },
+    "Hb_5100": {
+      "p": 0.011,
+      "rho": -0.39
+    },
+    "Hb_Ha": {
+      "p": 0.073,
+      "rho": -0.28
+    }
+  },
+  "seed": 5816,
+  "sensitivity_point_slopes": {
+    "cal_8.32_5.64": [
+      -0.06967115814563322,
+      -0.07922357932789585,
+      -0.035595584938300534,
+      -0.04562929325082898
+    ],
+    "cal_8.53_4.53": [
+      -0.08644729080718994,
+      -0.09863597956055908,
+      -0.04507002594449012,
+      -0.05680998100103214
+    ]
+  }
+}

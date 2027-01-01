@@ -1,0 +1,42 @@
+{
+  "coverage": {
+    "clopper_pearson_95": [
+      0.8943461454812877,
+      0.9814324132173309
+    ],
+    "covered": 114,
+    "fraction": 0.95,
+    "reps": 120
+  },
+  "estimate": {
+    "mean": 7.938666608088772,
+    "mean_interval_width": 9.27713797181422,
+    "sd": 2.564021076226708
+  },
+  "fixed_shape_truth": {
+    "alpha": 2.3,
+    "amp": 8.0,
+    "clock_offsets_s": {
+      "baksan": 5.3,
+      "imb": 0.25,
+      "kamiokande": 0.3
+    },
+    "mean_nu_MeV": 15.0,
+    "tau_s": 3.5
+  },
+  "metadata": {
+    "numpy": "2.0.1",
+    "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+    "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+    "reps": 120,
+    "seed": 20270101,
+    "utc": "2027-01-01T11:39:27Z",
+    "window_integral": true
+  },
+  "response_per_amp": {
+    "baksan": 0.11094131843908196,
+    "imb": 0.5907756853571577,
+    "kamiokande": 1.0
+  },
+  "runtime_s": 6.5643157958984375
+}

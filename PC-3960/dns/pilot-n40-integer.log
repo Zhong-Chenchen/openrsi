@@ -1,0 +1,6 @@
+start_utc 2027-01-01T08:11:32.212387+00:00
+parameters {"amp": 0.32, "dt": 0.04, "energy": 0.6, "force": "ABC", "initial_grid": 24, "kf": 4, "n": 40, "nu": 0.025, "output": "dns/runs/pilot-n40-integer.npz", "phase_axis": null, "relative_phase": null, "restart": null, "seed": 3960, "shift": [0.0, 0.0, 0.0], "source_sign_every": 5, "steps": 2, "stride": 1, "triads": true}
+step=0 t=0 E=0.6 inject=-0.00365078 diss=0.67348 E_low=0.0717178 wall_s=0.29
+step=2 t=0.08 E=0.549011 inject=0.0186566 diss=0.62178 E_low=0.0696736 wall_s=0.67
+finish_utc 2027-01-01T08:11:32.952649+00:00
+output dns/runs/pilot-n40-integer.npz seconds 0.74

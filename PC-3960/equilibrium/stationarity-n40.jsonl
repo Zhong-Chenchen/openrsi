@@ -1,0 +1,2 @@
+{"D_minus_boundary_over_D": 0.808921139982568, "D_quadrature": 3.211768324578366e-05, "boundary_over_D": 0.19107886001743207, "boundary_term": 6.137010301005319e-06, "file": "abc-k4-n40-fixed-t80.npz", "interval": [40.0, 80.0]}
+{"D_minus_boundary_over_D": 1.0131655141388147, "D_quadrature": 4.317023085960272e-05, "boundary_over_D": -0.01316551413881466, "boundary_term": -5.683582847579925e-07, "file": "cba-k4-n40-fixed-t80.npz", "interval": [40.0, 80.0]}

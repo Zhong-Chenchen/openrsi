@@ -1,0 +1,27 @@
+{
+  "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+  "numpy": "2.0.1",
+  "scipy": "1.14.1",
+  "M": 9,
+  "rho": 1.0,
+  "L": 3.0,
+  "samples": 1,
+  "starts": 20,
+  "n": [
+    2
+  ],
+  "seed0": 20270201,
+  "r_mode": 0.5641895835477563,
+  "eps": [
+    0.04,
+    0.08,
+    0.12
+  ],
+  "key_decimals": 4,
+  "rank_tol": 1e-06,
+  "min_increment": 2e-08,
+  "terminal_tol": 5e-08,
+  "gap_tol": 5e-08,
+  "elapsed_s": 1.1952571868896484
+}

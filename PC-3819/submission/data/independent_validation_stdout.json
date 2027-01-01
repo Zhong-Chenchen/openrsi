@@ -1,0 +1,3039 @@
+{
+  "optimizer": "Powell transformed profile-beta parameterization: logit(Omega_m), log(gamma), log(sigma), atanh(k/10)",
+  "main": {
+    "50": {
+      "old_2p": {
+        "powell": {
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "nll": 1.545036612965947,
+          "om": 0.9999938558253751,
+          "gamma": 0.4358039202492544,
+          "k": 0.0,
+          "sigma": 0.21251576337161432,
+          "delta2lnL_om03": 1.5229716552308687,
+          "delta2lnL_om23": 0.6448949670536028
+        },
+        "slsqp": {
+          "n": 50,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "attempts": [
+            {
+              "success": true,
+              "message": "Optimization terminated successfully",
+              "fun": 1.5450311863519963,
+              "nit": 8
+            },
+            {
+              "success": true,
+              "message": "Optimization terminated successfully",
+              "fun": 1.5450311863521615,
+              "nit": 6
+            }
+          ],
+          "om": 0.9999999999999997,
+          "beta": 1.3911788247391357,
+          "gamma": 0.4358040283649156,
+          "k": 0.0,
+          "sigma": 0.21251573241471844,
+          "nll": 1.5450311863519963,
+          "neg2loglike": 3.0900623727039926,
+          "om_boundary_upper": true,
+          "om_boundary_lower": false,
+          "k_boundary": false,
+          "sigma_floor": false,
+          "delta2lnL_om03": 1.5229825084587745,
+          "delta2lnL_om23": 0.644905820281517,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "fixed_om03": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "attempts": [
+              {
+                "success": true,
+                "message": "Optimization terminated successfully",
+                "fun": 2.3065224405813836,
+                "nit": 8
+              }
+            ],
+            "om": 0.3,
+            "beta": 1.3720912400366063,
+            "gamma": 0.421770900897085,
+            "k": 0.21705580888708279,
+            "sigma": 0.21705580888708279,
+            "nll": 2.3065224405813836,
+            "neg2loglike": 4.613044881162767,
+            "om_boundary_upper": false,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false
+          },
+          "fixed_om23": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "attempts": [
+              {
+                "success": true,
+                "message": "Optimization terminated successfully",
+                "fun": 1.8674840964927548,
+                "nit": 6
+              }
+            ],
+            "om": 0.6666666666666666,
+            "beta": 1.3825437303546073,
+            "gamma": 0.4296170167641913,
+            "k": 0.21443579886198394,
+            "sigma": 0.21443579886198394,
+            "nll": 1.8674840964927548,
+            "neg2loglike": 3.7349681929855096,
+            "om_boundary_upper": false,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false
+          }
+        },
+        "comparison": {
+          "om": {
+            "powell": 0.9999938558253751,
+            "slsqp": 0.9999999999999997,
+            "absdiff": 6.144174624522769e-06
+          },
+          "gamma": {
+            "powell": 0.4358039202492544,
+            "slsqp": 0.4358040283649156,
+            "absdiff": 1.0811566120150218e-07
+          },
+          "k": {
+            "powell": 0.0,
+            "slsqp": 0.0,
+            "absdiff": 0.0
+          },
+          "sigma": {
+            "powell": 0.21251576337161432,
+            "slsqp": 0.21251573241471844,
+            "absdiff": 3.095689588006323e-08
+          },
+          "nll": {
+            "powell": 1.545036612965947,
+            "slsqp": 1.5450311863519963,
+            "absdiff": 5.426613950643144e-06
+          },
+          "delta2lnL_om03": {
+            "powell": 1.5229716552308687,
+            "slsqp": 1.5229825084587745,
+            "absdiff": 1.085322790572718e-05
+          },
+          "delta2lnL_om23": {
+            "powell": 0.6448949670536028,
+            "slsqp": 0.644905820281517,
+            "absdiff": 1.0853227914164876e-05
+          }
+        }
+      },
+      "new_2p": {
+        "powell": {
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "nll": -2.8435735298221263,
+          "om": 0.9999938558253691,
+          "gamma": 0.4234993362549524,
+          "k": 0.0,
+          "sigma": 0.1770914624574763,
+          "delta2lnL_om03": 1.3559734266823096,
+          "delta2lnL_om23": 0.5790744808703776
+        },
+        "slsqp": {
+          "n": 50,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "attempts": [
+            {
+              "success": true,
+              "message": "Optimization terminated successfully",
+              "fun": -2.843578438936716,
+              "nit": 9
+            },
+            {
+              "success": true,
+              "message": "Optimization terminated successfully",
+              "fun": -2.8435784389367,
+              "nit": 8
+            }
+          ],
+          "om": 1.0,
+          "beta": 1.3773270061364085,
+          "gamma": 0.4234994491744708,
+          "k": 0.0,
+          "sigma": 0.1770914359163999,
+          "nll": -2.843578438936716,
+          "neg2loglike": -5.687156877873432,
+          "om_boundary_upper": true,
+          "om_boundary_lower": false,
+          "k_boundary": false,
+          "sigma_floor": false,
+          "delta2lnL_om03": 1.3559832449114948,
+          "delta2lnL_om23": 0.5790842990995682,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "fixed_om03": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "attempts": [
+              {
+                "success": true,
+                "message": "Optimization terminated successfully",
+                "fun": -2.1655868164809684,
+                "nit": 7
+              }
+            ],
+            "om": 0.3,
+            "beta": 1.3576435081597844,
+            "gamma": 0.40895554954337227,
+            "k": 0.18069943678412556,
+            "sigma": 0.18069943678412556,
+            "nll": -2.1655868164809684,
+            "neg2loglike": -4.331173632961937,
+            "om_boundary_upper": false,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false
+          },
+          "fixed_om23": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "attempts": [
+              {
+                "success": true,
+                "message": "Optimization terminated successfully",
+                "fun": -2.5540362893869317,
+                "nit": 7
+              }
+            ],
+            "om": 0.6666666666666666,
+            "beta": 1.3684271816006044,
+            "gamma": 0.4170759079641216,
+            "k": 0.17863406966375955,
+            "sigma": 0.17863406966375955,
+            "nll": -2.5540362893869317,
+            "neg2loglike": -5.1080725787738634,
+            "om_boundary_upper": false,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false
+          }
+        },
+        "comparison": {
+          "om": {
+            "powell": 0.9999938558253691,
+            "slsqp": 1.0,
+            "absdiff": 6.14417463085104e-06
+          },
+          "gamma": {
+            "powell": 0.4234993362549524,
+            "slsqp": 0.4234994491744708,
+            "absdiff": 1.129195184024212e-07
+          },
+          "k": {
+            "powell": 0.0,
+            "slsqp": 0.0,
+            "absdiff": 0.0
+          },
+          "sigma": {
+            "powell": 0.1770914624574763,
+            "slsqp": 0.1770914359163999,
+            "absdiff": 2.6541076419972498e-08
+          },
+          "nll": {
+            "powell": -2.8435735298221263,
+            "slsqp": -2.843578438936716,
+            "absdiff": 4.9091145895019395e-06
+          },
+          "delta2lnL_om03": {
+            "powell": 1.3559734266823096,
+            "slsqp": 1.3559832449114948,
+            "absdiff": 9.818229185221128e-06
+          },
+          "delta2lnL_om23": {
+            "powell": 0.5790744808703776,
+            "slsqp": 0.5790842990995682,
+            "absdiff": 9.818229190550198e-06
+          }
+        }
+      },
+      "old_rfe": {
+        "powell": {
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "nll": -13.687581143613784,
+          "om": 0.9999938558245449,
+          "gamma": 0.48906958115900323,
+          "k": -0.4620869994748258,
+          "sigma": 0.13047646745532837,
+          "delta2lnL_om03": 0.8111920416332268,
+          "delta2lnL_om23": 0.3037865830049107
+        },
+        "slsqp": {
+          "n": 50,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "attempts": [
+            {
+              "success": true,
+              "message": "Optimization terminated successfully",
+              "fun": -13.687583444047288,
+              "nit": 12
+            },
+            {
+              "success": true,
+              "message": "Optimization terminated successfully",
+              "fun": -13.687583444047087,
+              "nit": 11
+            }
+          ],
+          "om": 0.9999999999999999,
+          "beta": 1.71603841330347,
+          "gamma": 0.48906968858120337,
+          "k": -0.46208690968955146,
+          "sigma": 0.13047645066088795,
+          "nll": -13.687583444047288,
+          "neg2loglike": -27.375166888094576,
+          "om_boundary_upper": true,
+          "om_boundary_lower": false,
+          "k_boundary": false,
+          "sigma_floor": false,
+          "delta2lnL_om03": 0.8111966424978831,
+          "delta2lnL_om23": 0.30379118386960613,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "fixed_om03": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "attempts": [
+              {
+                "success": true,
+                "message": "Optimization terminated successfully",
+                "fun": -13.281985122798346,
+                "nit": 12
+              }
+            ],
+            "om": 0.3,
+            "beta": 1.7037806098236312,
+            "gamma": 0.47599250258502823,
+            "k": -0.4738201484528822,
+            "sigma": 0.1330454662589537,
+            "nll": -13.281985122798346,
+            "neg2loglike": -26.563970245596693,
+            "om_boundary_upper": false,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false
+          },
+          "fixed_om23": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "attempts": [
+              {
+                "success": true,
+                "message": "Optimization terminated successfully",
+                "fun": -13.535687852112485,
+                "nit": 12
+              }
+            ],
+            "om": 0.6666666666666666,
+            "beta": 1.7104179070801362,
+            "gamma": 0.4833259862716503,
+            "k": -0.4672733720140485,
+            "sigma": 0.13147839660497368,
+            "nll": -13.535687852112485,
+            "neg2loglike": -27.07137570422497,
+            "om_boundary_upper": false,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false
+          }
+        },
+        "comparison": {
+          "om": {
+            "powell": 0.9999938558245449,
+            "slsqp": 0.9999999999999999,
+            "absdiff": 6.1441754549695915e-06
+          },
+          "gamma": {
+            "powell": 0.48906958115900323,
+            "slsqp": 0.48906968858120337,
+            "absdiff": 1.0742220013515436e-07
+          },
+          "k": {
+            "powell": -0.4620869994748258,
+            "slsqp": -0.46208690968955146,
+            "absdiff": 8.978527432645933e-08
+          },
+          "sigma": {
+            "powell": 0.13047646745532837,
+            "slsqp": 0.13047645066088795,
+            "absdiff": 1.6794440421685763e-08
+          },
+          "nll": {
+            "powell": -13.687581143613784,
+            "slsqp": -13.687583444047288,
+            "absdiff": 2.3004335041321156e-06
+          },
+          "delta2lnL_om03": {
+            "powell": 0.8111920416332268,
+            "slsqp": 0.8111966424978831,
+            "absdiff": 4.600864656367776e-06
+          },
+          "delta2lnL_om23": {
+            "powell": 0.3037865830049107,
+            "slsqp": 0.30379118386960613,
+            "absdiff": 4.600864695447626e-06
+          }
+        }
+      }
+    },
+    "68": {
+      "old_2p": {
+        "powell": {
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "nll": 2.331963934349184,
+          "om": 0.9999938558253787,
+          "gamma": 0.4267983292315627,
+          "k": 0.0,
+          "sigma": 0.21543903075728837,
+          "delta2lnL_om03": 5.0795922335252435,
+          "delta2lnL_om23": 1.9934768372416203
+        },
+        "slsqp": {
+          "n": 68,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "attempts": [
+            {
+              "success": true,
+              "message": "Optimization terminated successfully",
+              "fun": 2.3319479471039593,
+              "nit": 8
+            },
+            {
+              "success": true,
+              "message": "Optimization terminated successfully",
+              "fun": 2.331947947103901,
+              "nit": 7
+            }
+          ],
+          "om": 1.0,
+          "beta": 1.3525301037801638,
+          "gamma": 0.42679846476747557,
+          "k": 0.0,
+          "sigma": 0.21543896346304817,
+          "nll": 2.331947947103901,
+          "neg2loglike": 4.663895894207802,
+          "om_boundary_upper": true,
+          "om_boundary_lower": false,
+          "k_boundary": false,
+          "sigma_floor": false,
+          "delta2lnL_om03": 5.079624208016143,
+          "delta2lnL_om23": 1.9935088117322026,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "fixed_om03": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "attempts": [
+              {
+                "success": true,
+                "message": "Optimization terminated successfully",
+                "fun": 4.8717600511119725,
+                "nit": 7
+              }
+            ],
+            "om": 0.3,
+            "beta": 1.3196610648846092,
+            "gamma": 0.40690696754700134,
+            "k": 0.22626731711785622,
+            "sigma": 0.22626731711785622,
+            "nll": 4.8717600511119725,
+            "neg2loglike": 9.743520102223945,
+            "om_boundary_upper": false,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false
+          },
+          "fixed_om23": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "attempts": [
+              {
+                "success": true,
+                "message": "Optimization terminated successfully",
+                "fun": 3.3287023529700024,
+                "nit": 8
+              }
+            ],
+            "om": 0.6666666666666666,
+            "beta": 1.3383042852076705,
+            "gamma": 0.4187129964259618,
+            "k": 0.21964784795220685,
+            "sigma": 0.21964784795220685,
+            "nll": 3.3287023529700024,
+            "neg2loglike": 6.657404705940005,
+            "om_boundary_upper": false,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false
+          }
+        },
+        "comparison": {
+          "om": {
+            "powell": 0.9999938558253787,
+            "slsqp": 1.0,
+            "absdiff": 6.144174621303122e-06
+          },
+          "gamma": {
+            "powell": 0.4267983292315627,
+            "slsqp": 0.42679846476747557,
+            "absdiff": 1.3553591288184563e-07
+          },
+          "k": {
+            "powell": 0.0,
+            "slsqp": 0.0,
+            "absdiff": 0.0
+          },
+          "sigma": {
+            "powell": 0.21543903075728837,
+            "slsqp": 0.21543896346304817,
+            "absdiff": 6.729424020801567e-08
+          },
+          "nll": {
+            "powell": 2.331963934349184,
+            "slsqp": 2.331947947103901,
+            "absdiff": 1.5987245282733653e-05
+          },
+          "delta2lnL_om03": {
+            "powell": 5.0795922335252435,
+            "slsqp": 5.079624208016143,
+            "absdiff": 3.197449089942239e-05
+          },
+          "delta2lnL_om23": {
+            "powell": 1.9934768372416203,
+            "slsqp": 1.9935088117322026,
+            "absdiff": 3.1974490582342696e-05
+          }
+        }
+      },
+      "new_2p": {
+        "powell": {
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "nll": -6.168991724647298,
+          "om": 0.99999385582537,
+          "gamma": 0.4169063710501297,
+          "k": 0.0,
+          "sigma": 0.1650094624698172,
+          "delta2lnL_om03": 4.4106890951884585,
+          "delta2lnL_om23": 1.6935338703497145
+        },
+        "slsqp": {
+          "n": 68,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "attempts": [
+            {
+              "success": true,
+              "message": "Optimization terminated successfully",
+              "fun": -6.169005096688046,
+              "nit": 8
+            },
+            {
+              "success": true,
+              "message": "Optimization terminated successfully",
+              "fun": -6.169005096688037,
+              "nit": 8
+            }
+          ],
+          "om": 0.9999999999999893,
+          "beta": 1.3571233026490168,
+          "gamma": 0.41690649492593185,
+          "k": 0.0,
+          "sigma": 0.1650094151960759,
+          "nll": -6.169005096688046,
+          "neg2loglike": -12.338010193376093,
+          "om_boundary_upper": true,
+          "om_boundary_lower": false,
+          "k_boundary": false,
+          "sigma_floor": false,
+          "delta2lnL_om03": 4.410715839270335,
+          "delta2lnL_om23": 1.6935606144312239,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "fixed_om03": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "attempts": [
+              {
+                "success": true,
+                "message": "Optimization terminated successfully",
+                "fun": -3.963647177052879,
+                "nit": 7
+              }
+            ],
+            "om": 0.3,
+            "beta": 1.3257498004944122,
+            "gamma": 0.39853212270269656,
+            "k": 0.17270000602903518,
+            "sigma": 0.17270000602903518,
+            "nll": -3.963647177052879,
+            "neg2loglike": -7.927294354105758,
+            "om_boundary_upper": false,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false
+          },
+          "fixed_om23": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "attempts": [
+              {
+                "success": true,
+                "message": "Optimization terminated successfully",
+                "fun": -5.322224789472434,
+                "nit": 9
+              }
+            ],
+            "om": 0.6666666666666666,
+            "beta": 1.3435111609570507,
+            "gamma": 0.40935482093303593,
+            "k": 0.167971230044762,
+            "sigma": 0.167971230044762,
+            "nll": -5.322224789472434,
+            "neg2loglike": -10.644449578944869,
+            "om_boundary_upper": false,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false
+          }
+        },
+        "comparison": {
+          "om": {
+            "powell": 0.99999385582537,
+            "slsqp": 0.9999999999999893,
+            "absdiff": 6.144174619304721e-06
+          },
+          "gamma": {
+            "powell": 0.4169063710501297,
+            "slsqp": 0.41690649492593185,
+            "absdiff": 1.2387580217154692e-07
+          },
+          "k": {
+            "powell": 0.0,
+            "slsqp": 0.0,
+            "absdiff": 0.0
+          },
+          "sigma": {
+            "powell": 0.1650094624698172,
+            "slsqp": 0.1650094151960759,
+            "absdiff": 4.7273741310416284e-08
+          },
+          "nll": {
+            "powell": -6.168991724647298,
+            "slsqp": -6.169005096688046,
+            "absdiff": 1.3372040748471647e-05
+          },
+          "delta2lnL_om03": {
+            "powell": 4.4106890951884585,
+            "slsqp": 4.410715839270335,
+            "absdiff": 2.674408187619548e-05
+          },
+          "delta2lnL_om23": {
+            "powell": 1.6935338703497145,
+            "slsqp": 1.6935606144312239,
+            "absdiff": 2.6744081509377793e-05
+          }
+        }
+      },
+      "old_rfe": {
+        "powell": {
+          "success": true,
+          "message": "Optimization terminated successfully.",
+          "nll": -10.219055023877996,
+          "om": 0.9999938558253212,
+          "gamma": 0.46755228056382764,
+          "k": -0.429875968817465,
+          "sigma": 0.1602630502983927,
+          "delta2lnL_om03": 6.511294815967927,
+          "delta2lnL_om23": 2.4366605132933685
+        },
+        "slsqp": {
+          "n": 68,
+          "success": true,
+          "message": "Optimization terminated successfully",
+          "attempts": [
+            {
+              "success": true,
+              "message": "Optimization terminated successfully",
+              "fun": -10.219073818070903,
+              "nit": 10
+            },
+            {
+              "success": true,
+              "message": "Optimization terminated successfully",
+              "fun": -10.2190738180709,
+              "nit": 12
+            }
+          ],
+          "om": 0.9999999999999998,
+          "beta": 1.6574158126387464,
+          "gamma": 0.4675524054446668,
+          "k": -0.42987590062223763,
+          "sigma": 0.160262984417656,
+          "nll": -10.219073818070903,
+          "neg2loglike": -20.438147636141807,
+          "om_boundary_upper": true,
+          "om_boundary_lower": false,
+          "k_boundary": false,
+          "sigma_floor": false,
+          "delta2lnL_om03": 6.5113324043536505,
+          "delta2lnL_om23": 2.4366981016795677,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "fixed_om03": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "attempts": [
+              {
+                "success": true,
+                "message": "Optimization terminated successfully",
+                "fun": -6.963407615894078,
+                "nit": 10
+              }
+            ],
+            "om": 0.3,
+            "beta": 1.6261243141754194,
+            "gamma": 0.44779715147717103,
+            "k": -0.43549468324081075,
+            "sigma": 0.17268309159687395,
+            "nll": -6.963407615894078,
+            "neg2loglike": -13.926815231788156,
+            "om_boundary_upper": false,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false
+          },
+          "fixed_om23": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "attempts": [
+              {
+                "success": true,
+                "message": "Optimization terminated successfully",
+                "fun": -9.00072476723112,
+                "nit": 11
+              }
+            ],
+            "om": 0.6666666666666666,
+            "beta": 1.644509524823076,
+            "gamma": 0.4597610551225099,
+            "k": -0.43314597425580914,
+            "sigma": 0.16480139761148668,
+            "nll": -9.00072476723112,
+            "neg2loglike": -18.00144953446224,
+            "om_boundary_upper": false,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false
+          }
+        },
+        "comparison": {
+          "om": {
+            "powell": 0.9999938558253212,
+            "slsqp": 0.9999999999999998,
+            "absdiff": 6.14417467859063e-06
+          },
+          "gamma": {
+            "powell": 0.46755228056382764,
+            "slsqp": 0.4675524054446668,
+            "absdiff": 1.2488083916961656e-07
+          },
+          "k": {
+            "powell": -0.429875968817465,
+            "slsqp": -0.42987590062223763,
+            "absdiff": 6.819522735401762e-08
+          },
+          "sigma": {
+            "powell": 0.1602630502983927,
+            "slsqp": 0.160262984417656,
+            "absdiff": 6.588073669933081e-08
+          },
+          "nll": {
+            "powell": -10.219055023877996,
+            "slsqp": -10.219073818070903,
+            "absdiff": 1.8794192907733986e-05
+          },
+          "delta2lnL_om03": {
+            "powell": 6.511294815967927,
+            "slsqp": 6.5113324043536505,
+            "absdiff": 3.758838572309742e-05
+          },
+          "delta2lnL_om23": {
+            "powell": 2.4366605132933685,
+            "slsqp": 2.4366981016795677,
+            "absdiff": 3.758838619916105e-05
+          }
+        }
+      }
+    }
+  },
+  "anomalies": {
+    "50": [
+      {
+        "label": "min_net_change_2p",
+        "replicate": 387,
+        "indices": [
+          42,
+          7,
+          45,
+          47,
+          39,
+          43,
+          1,
+          48,
+          28,
+          49,
+          49,
+          2,
+          1,
+          9,
+          9,
+          37,
+          7,
+          15,
+          17,
+          48,
+          42,
+          18,
+          11,
+          44,
+          28,
+          39,
+          20,
+          7,
+          43,
+          46,
+          6,
+          34,
+          22,
+          37,
+          1,
+          34,
+          36,
+          17,
+          18,
+          44,
+          19,
+          6,
+          2,
+          5,
+          38,
+          3,
+          19,
+          16,
+          24,
+          18
+        ],
+        "stored": {
+          "net_change_2p": -1.1889720890596003,
+          "old_rfe_effect": -0.31461567359962217
+        },
+        "old_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -4.067563877311298,
+            "om": 0.9999938558252326,
+            "gamma": 0.41932973655105205,
+            "k": 0.0,
+            "sigma": 0.17351002113156855,
+            "delta2lnL_om03": 1.5859134397535817,
+            "delta2lnL_om23": 0.6709989343438298
+          },
+          "slsqp": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 0.9999999999999999,
+            "beta": 1.3671785782812935,
+            "gamma": 0.4193298336509338,
+            "k": 0.0,
+            "sigma": 0.17350998918298202,
+            "nll": -4.067569511039265,
+            "neg2loglike": -8.13513902207853,
+            "delta2lnL_om03": 1.585924707209518,
+            "delta2lnL_om23": 0.6710102017997661,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558252326,
+              "slsqp": 0.9999999999999999,
+              "absdiff": 6.14417476729745e-06
+            },
+            "gamma": {
+              "powell": 0.41932973655105205,
+              "slsqp": 0.4193298336509338,
+              "absdiff": 9.709988174622097e-08
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.17351002113156855,
+              "slsqp": 0.17350998918298202,
+              "absdiff": 3.194858652633137e-08
+            },
+            "nll": {
+              "powell": -4.067563877311298,
+              "slsqp": -4.067569511039265,
+              "absdiff": 5.633727966802837e-06
+            },
+            "delta2lnL_om03": {
+              "powell": 1.5859134397535817,
+              "slsqp": 1.585924707209518,
+              "absdiff": 1.126745593627021e-05
+            },
+            "delta2lnL_om23": {
+              "powell": 0.6709989343438298,
+              "slsqp": 0.6710102017997661,
+              "absdiff": 1.126745593627021e-05
+            }
+          }
+        },
+        "new_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -13.400843764893484,
+            "om": 0.9999938558247299,
+            "gamma": 0.42093175687514756,
+            "k": 0.0,
+            "sigma": 0.08664173582993277,
+            "delta2lnL_om03": 0.3969503413841622,
+            "delta2lnL_om23": 0.149651339610255
+          },
+          "slsqp": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 1.0,
+            "beta": 1.3041042271363308,
+            "gamma": 0.42093186097379753,
+            "k": 0.0,
+            "sigma": 0.08664173319126386,
+            "nll": -13.400844903276127,
+            "neg2loglike": -26.801689806552254,
+            "delta2lnL_om03": 0.39695261814991767,
+            "delta2lnL_om23": 0.14965361637554864,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558247299,
+              "slsqp": 1.0,
+              "absdiff": 6.144175270117458e-06
+            },
+            "gamma": {
+              "powell": 0.42093175687514756,
+              "slsqp": 0.42093186097379753,
+              "absdiff": 1.0409864997784624e-07
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.08664173582993277,
+              "slsqp": 0.08664173319126386,
+              "absdiff": 2.638668908372388e-09
+            },
+            "nll": {
+              "powell": -13.400843764893484,
+              "slsqp": -13.400844903276127,
+              "absdiff": 1.138382643262048e-06
+            },
+            "delta2lnL_om03": {
+              "powell": 0.3969503413841622,
+              "slsqp": 0.39695261814991767,
+              "absdiff": 2.2767657554823018e-06
+            },
+            "delta2lnL_om23": {
+              "powell": 0.149651339610255,
+              "slsqp": 0.14965361637554864,
+              "absdiff": 2.2767652936295235e-06
+            }
+          }
+        },
+        "old_rfe": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -19.281767482133205,
+            "om": 0.9999938558252344,
+            "gamma": 0.4923204929704706,
+            "k": -0.4822065302222322,
+            "sigma": 0.08623619455813342,
+            "delta2lnL_om03": 1.2713011634088431,
+            "delta2lnL_om23": 0.4996267024308594
+          },
+          "slsqp": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 1.0,
+            "beta": 1.7312117053227967,
+            "gamma": 0.49232059289522645,
+            "k": -0.4822064488575979,
+            "sigma": 0.08623616981466303,
+            "nll": -19.28177141723389,
+            "neg2loglike": -38.56354283446778,
+            "delta2lnL_om03": 1.2713090336098958,
+            "delta2lnL_om23": 0.49963457263222466,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558252344,
+              "slsqp": 1.0,
+              "absdiff": 6.1441747656321155e-06
+            },
+            "gamma": {
+              "powell": 0.4923204929704706,
+              "slsqp": 0.49232059289522645,
+              "absdiff": 9.992475585862692e-08
+            },
+            "k": {
+              "powell": -0.4822065302222322,
+              "slsqp": -0.4822064488575979,
+              "absdiff": 8.136463430785668e-08
+            },
+            "sigma": {
+              "powell": 0.08623619455813342,
+              "slsqp": 0.08623616981466303,
+              "absdiff": 2.4743470383725708e-08
+            },
+            "nll": {
+              "powell": -19.281767482133205,
+              "slsqp": -19.28177141723389,
+              "absdiff": 3.935100686192072e-06
+            },
+            "delta2lnL_om03": {
+              "powell": 1.2713011634088431,
+              "slsqp": 1.2713090336098958,
+              "absdiff": 7.870201052639914e-06
+            },
+            "delta2lnL_om23": {
+              "powell": 0.4996267024308594,
+              "slsqp": 0.49963457263222466,
+              "absdiff": 7.870201365278717e-06
+            }
+          }
+        }
+      },
+      {
+        "label": "max_net_change_2p",
+        "replicate": 436,
+        "indices": [
+          12,
+          6,
+          14,
+          19,
+          8,
+          16,
+          37,
+          16,
+          39,
+          21,
+          45,
+          27,
+          16,
+          12,
+          14,
+          1,
+          23,
+          27,
+          19,
+          22,
+          15,
+          37,
+          29,
+          17,
+          19,
+          29,
+          45,
+          5,
+          45,
+          18,
+          27,
+          0,
+          41,
+          38,
+          10,
+          44,
+          9,
+          41,
+          41,
+          37,
+          43,
+          20,
+          37,
+          1,
+          5,
+          12,
+          11,
+          0,
+          45,
+          40
+        ],
+        "stored": {
+          "net_change_2p": 1.3159108739093348,
+          "old_rfe_effect": -1.1260236717881043
+        },
+        "old_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -7.384426946366663,
+            "om": 0.9999938558248809,
+            "gamma": 0.4546710122100723,
+            "k": 0.0,
+            "sigma": 0.16452969469156087,
+            "delta2lnL_om03": 1.1291544985782345,
+            "delta2lnL_om23": 0.48254540554076186
+          },
+          "slsqp": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 0.9999999999999999,
+            "beta": 1.383779235451463,
+            "gamma": 0.45467110043377934,
+            "k": 0.0,
+            "sigma": 0.1645296666170597,
+            "nll": -7.384431022061659,
+            "neg2loglike": -14.768862044123319,
+            "delta2lnL_om03": 1.1291626499682366,
+            "delta2lnL_om23": 0.4825535569307675,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558248809,
+              "slsqp": 0.9999999999999999,
+              "absdiff": 6.144175119016104e-06
+            },
+            "gamma": {
+              "powell": 0.4546710122100723,
+              "slsqp": 0.45467110043377934,
+              "absdiff": 8.822370706207394e-08
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.16452969469156087,
+              "slsqp": 0.1645296666170597,
+              "absdiff": 2.80745011682626e-08
+            },
+            "nll": {
+              "powell": -7.384426946366663,
+              "slsqp": -7.384431022061659,
+              "absdiff": 4.0756949966080924e-06
+            },
+            "delta2lnL_om03": {
+              "powell": 1.1291544985782345,
+              "slsqp": 1.1291626499682366,
+              "absdiff": 8.151390002097969e-06
+            },
+            "delta2lnL_om23": {
+              "powell": 0.48254540554076186,
+              "slsqp": 0.4825535569307675,
+              "absdiff": 8.151390005650683e-06
+            }
+          }
+        },
+        "new_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -12.948194402636666,
+            "om": 0.9999938558253361,
+            "gamma": 0.4301459424662212,
+            "k": 0.0,
+            "sigma": 0.10497703591440777,
+            "delta2lnL_om03": 2.4450544976742066,
+            "delta2lnL_om23": 1.08913072747497
+          },
+          "slsqp": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 0.9999999999999981,
+            "beta": 1.361609467739952,
+            "gamma": 0.4301460451632609,
+            "k": 0.0,
+            "sigma": 0.10497698772138353,
+            "nll": -12.948203915738343,
+            "neg2loglike": -25.896407831476687,
+            "delta2lnL_om03": 2.4450735238775714,
+            "delta2lnL_om23": 1.0891497536792158,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558253361,
+              "slsqp": 0.9999999999999981,
+              "absdiff": 6.144174662048307e-06
+            },
+            "gamma": {
+              "powell": 0.4301459424662212,
+              "slsqp": 0.4301460451632609,
+              "absdiff": 1.026970397055571e-07
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.10497703591440777,
+              "slsqp": 0.10497698772138353,
+              "absdiff": 4.819302423797467e-08
+            },
+            "nll": {
+              "powell": -12.948194402636666,
+              "slsqp": -12.948203915738343,
+              "absdiff": 9.5131016770722e-06
+            },
+            "delta2lnL_om03": {
+              "powell": 2.4450544976742066,
+              "slsqp": 2.4450735238775714,
+              "absdiff": 1.902620336480254e-05
+            },
+            "delta2lnL_om23": {
+              "powell": 1.08913072747497,
+              "slsqp": 1.0891497536792158,
+              "absdiff": 1.9026204245875533e-05
+            }
+          }
+        },
+        "old_rfe": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -17.96626274321637,
+            "om": 0.4037388489618279,
+            "gamma": 0.46925084096217096,
+            "k": -0.37060579626617013,
+            "sigma": 0.11049666365393566,
+            "delta2lnL_om03": 0.003138978186591146,
+            "delta2lnL_om23": 0.01684784885354418
+          },
+          "slsqp": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 0.4037390017663876,
+            "beta": 1.611077226101946,
+            "gamma": 0.4692508428265786,
+            "k": -0.37060579547563105,
+            "sigma": 0.11049666107504198,
+            "nll": -17.966262743216223,
+            "neg2loglike": -35.932525486432446,
+            "delta2lnL_om03": 0.0031389781801323124,
+            "delta2lnL_om23": 0.01684784884891144,
+            "om_boundary_upper": false,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.4037388489618279,
+              "slsqp": 0.4037390017663876,
+              "absdiff": 1.528045597276595e-07
+            },
+            "gamma": {
+              "powell": 0.46925084096217096,
+              "slsqp": 0.4692508428265786,
+              "absdiff": 1.8644076282825495e-09
+            },
+            "k": {
+              "powell": -0.37060579626617013,
+              "slsqp": -0.37060579547563105,
+              "absdiff": 7.905390786433486e-10
+            },
+            "sigma": {
+              "powell": 0.11049666365393566,
+              "slsqp": 0.11049666107504198,
+              "absdiff": 2.578893681937089e-09
+            },
+            "nll": {
+              "powell": -17.96626274321637,
+              "slsqp": -17.966262743216223,
+              "absdiff": 1.4566126083082054e-13
+            },
+            "delta2lnL_om03": {
+              "powell": 0.003138978186591146,
+              "slsqp": 0.0031389781801323124,
+              "absdiff": 6.458833468059311e-12
+            },
+            "delta2lnL_om23": {
+              "powell": 0.01684784885354418,
+              "slsqp": 0.01684784884891144,
+              "absdiff": 4.632738637155853e-12
+            }
+          }
+        }
+      },
+      {
+        "label": "min_old_rfe_effect",
+        "replicate": 401,
+        "indices": [
+          34,
+          6,
+          49,
+          35,
+          32,
+          32,
+          7,
+          12,
+          49,
+          7,
+          46,
+          25,
+          41,
+          43,
+          20,
+          23,
+          4,
+          16,
+          5,
+          21,
+          15,
+          14,
+          18,
+          17,
+          28,
+          2,
+          6,
+          27,
+          12,
+          18,
+          23,
+          41,
+          34,
+          2,
+          15,
+          49,
+          23,
+          27,
+          5,
+          2,
+          24,
+          47,
+          47,
+          14,
+          48,
+          4,
+          6,
+          25,
+          4,
+          1
+        ],
+        "stored": {
+          "net_change_2p": -0.2508940243196438,
+          "old_rfe_effect": -1.8517007329431046
+        },
+        "old_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -4.511826128715844,
+            "om": 0.9999938558253518,
+            "gamma": 0.4405067744579539,
+            "k": 0.0,
+            "sigma": 0.1689960520729207,
+            "delta2lnL_om03": 1.8516879725325044,
+            "delta2lnL_om23": 134.03320178782482
+          },
+          "slsqp": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 0.9999999999999911,
+            "beta": 1.3689552096589206,
+            "gamma": 0.4405068990582949,
+            "k": 0.0,
+            "sigma": 0.16899601375053802,
+            "nll": -4.511832785561945,
+            "neg2loglike": -9.02366557112389,
+            "delta2lnL_om03": 1.8517012862247064,
+            "delta2lnL_om23": 0.7886941697870977,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558253518,
+              "slsqp": 0.9999999999999911,
+              "absdiff": 6.144174639288735e-06
+            },
+            "gamma": {
+              "powell": 0.4405067744579539,
+              "slsqp": 0.4405068990582949,
+              "absdiff": 1.246003409893781e-07
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.1689960520729207,
+              "slsqp": 0.16899601375053802,
+              "absdiff": 3.832238268386412e-08
+            },
+            "nll": {
+              "powell": -4.511826128715844,
+              "slsqp": -4.511832785561945,
+              "absdiff": 6.656846101016356e-06
+            },
+            "delta2lnL_om03": {
+              "powell": 1.8516879725325044,
+              "slsqp": 1.8517012862247064,
+              "absdiff": 1.3313692202032712e-05
+            },
+            "delta2lnL_om23": {
+              "powell": 134.03320178782482,
+              "slsqp": 0.7886941697870977,
+              "absdiff": 133.24450761803772
+            }
+          }
+        },
+        "new_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -4.803633428574696,
+            "om": 0.9999938558253225,
+            "gamma": 0.4581517891034116,
+            "k": 0.0,
+            "sigma": 0.15596345497299907,
+            "delta2lnL_om03": 1.600795432574074,
+            "delta2lnL_om23": 0.6920730524121996
+          },
+          "slsqp": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 0.9999999999999927,
+            "beta": 1.3872403754950673,
+            "gamma": 0.4581519309821456,
+            "k": 0.0,
+            "sigma": 0.1559634209187469,
+            "nll": -4.803639343240182,
+            "neg2loglike": -9.607278686480363,
+            "delta2lnL_om03": 1.6008072619050626,
+            "delta2lnL_om23": 0.6920848817431775,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558253225,
+              "slsqp": 0.9999999999999927,
+              "absdiff": 6.144174670152935e-06
+            },
+            "gamma": {
+              "powell": 0.4581517891034116,
+              "slsqp": 0.4581519309821456,
+              "absdiff": 1.4187873403903595e-07
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.15596345497299907,
+              "slsqp": 0.1559634209187469,
+              "absdiff": 3.405425216818081e-08
+            },
+            "nll": {
+              "powell": -4.803633428574696,
+              "slsqp": -4.803639343240182,
+              "absdiff": 5.9146654853847735e-06
+            },
+            "delta2lnL_om03": {
+              "powell": 1.600795432574074,
+              "slsqp": 1.6008072619050626,
+              "absdiff": 1.1829330988533115e-05
+            },
+            "delta2lnL_om23": {
+              "powell": 0.6920730524121996,
+              "slsqp": 0.6920848817431775,
+              "absdiff": 1.1829330977874974e-05
+            }
+          }
+        },
+        "old_rfe": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -27.136306477383876,
+            "om": 0.3006913711507823,
+            "gamma": 0.4871737196028262,
+            "k": -0.4889379560029349,
+            "sigma": 0.021121700208156152,
+            "delta2lnL_om03": 5.532869735702661e-07,
+            "delta2lnL_om23": 0.12283765271273239
+          },
+          "slsqp": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 0.30069151716072395,
+            "beta": 1.6690072074825824,
+            "gamma": 0.48717372346661647,
+            "k": -0.48893795270746754,
+            "sigma": 0.02112170127209162,
+            "nll": -27.136306477383748,
+            "neg2loglike": -54.272612954767496,
+            "delta2lnL_om03": 5.532816018671838e-07,
+            "delta2lnL_om23": 0.12283765271251923,
+            "om_boundary_upper": false,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.3006913711507823,
+              "slsqp": 0.30069151716072395,
+              "absdiff": 1.4600994163727066e-07
+            },
+            "gamma": {
+              "powell": 0.4871737196028262,
+              "slsqp": 0.48717372346661647,
+              "absdiff": 3.863790287716995e-09
+            },
+            "k": {
+              "powell": -0.4889379560029349,
+              "slsqp": -0.48893795270746754,
+              "absdiff": 3.2954673434559822e-09
+            },
+            "sigma": {
+              "powell": 0.021121700208156152,
+              "slsqp": 0.02112170127209162,
+              "absdiff": 1.0639354675046064e-09
+            },
+            "nll": {
+              "powell": -27.136306477383876,
+              "slsqp": -27.136306477383748,
+              "absdiff": 1.2789769243681803e-13
+            },
+            "delta2lnL_om03": {
+              "powell": 5.532869735702661e-07,
+              "slsqp": 5.532816018671838e-07,
+              "absdiff": 5.3717030823463574e-12
+            },
+            "delta2lnL_om23": {
+              "powell": 0.12283765271273239,
+              "slsqp": 0.12283765271251923,
+              "absdiff": 2.1316282072803006e-13
+            }
+          }
+        }
+      },
+      {
+        "label": "max_old_rfe_effect",
+        "replicate": 418,
+        "indices": [
+          43,
+          28,
+          47,
+          28,
+          2,
+          39,
+          36,
+          35,
+          4,
+          12,
+          7,
+          24,
+          17,
+          35,
+          21,
+          32,
+          6,
+          47,
+          27,
+          48,
+          28,
+          3,
+          36,
+          38,
+          6,
+          7,
+          33,
+          7,
+          37,
+          25,
+          7,
+          49,
+          20,
+          0,
+          1,
+          9,
+          47,
+          3,
+          17,
+          23,
+          16,
+          9,
+          13,
+          28,
+          39,
+          1,
+          45,
+          12,
+          6,
+          3
+        ],
+        "stored": {
+          "net_change_2p": -1.1025518020928136,
+          "old_rfe_effect": 0.6114597128016936
+        },
+        "old_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": 0.8640368861624865,
+            "om": 0.9999938558252424,
+            "gamma": 0.4741135842166061,
+            "k": 0.0,
+            "sigma": 0.20672889390573154,
+            "delta2lnL_om03": 2.037786241168607,
+            "delta2lnL_om23": 0.8473915339132412
+          },
+          "slsqp": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 1.0,
+            "beta": 1.388762732670605,
+            "gamma": 0.4741136988663889,
+            "k": 0.0,
+            "sigma": 0.20672885497516777,
+            "nll": 0.8640298548475331,
+            "neg2loglike": 1.7280597096950663,
+            "delta2lnL_om03": 2.0378003037985155,
+            "delta2lnL_om23": 0.8474055965431564,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558252424,
+              "slsqp": 1.0,
+              "absdiff": 6.14417475763851e-06
+            },
+            "gamma": {
+              "powell": 0.4741135842166061,
+              "slsqp": 0.4741136988663889,
+              "absdiff": 1.146497827786419e-07
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.20672889390573154,
+              "slsqp": 0.20672885497516777,
+              "absdiff": 3.8930563772687776e-08
+            },
+            "nll": {
+              "powell": 0.8640368861624865,
+              "slsqp": 0.8640298548475331,
+              "absdiff": 7.03131495338738e-06
+            },
+            "delta2lnL_om03": {
+              "powell": 2.037786241168607,
+              "slsqp": 2.0378003037985155,
+              "absdiff": 1.4062629908551116e-05
+            },
+            "delta2lnL_om23": {
+              "powell": 0.8473915339132412,
+              "slsqp": 0.8474055965431564,
+              "absdiff": 1.4062629915212455e-05
+            }
+          }
+        },
+        "new_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -0.2102587814960689,
+            "om": 0.9999938558253221,
+            "gamma": 0.4359126563497097,
+            "k": 0.0,
+            "sigma": 0.19000014476497656,
+            "delta2lnL_om03": 0.935242096845009,
+            "delta2lnL_om23": 0.386780132593063
+          },
+          "slsqp": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 1.0,
+            "beta": 1.3115074983027035,
+            "gamma": 0.43591277000925366,
+            "k": 0.0,
+            "sigma": 0.1900001266328204,
+            "nll": -0.21026198392635737,
+            "neg2loglike": -0.42052396785271473,
+            "delta2lnL_om03": 0.935248501705702,
+            "delta2lnL_om23": 0.38678653745364844,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558253221,
+              "slsqp": 1.0,
+              "absdiff": 6.1441746779244966e-06
+            },
+            "gamma": {
+              "powell": 0.4359126563497097,
+              "slsqp": 0.43591277000925366,
+              "absdiff": 1.136595439432675e-07
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.19000014476497656,
+              "slsqp": 0.1900001266328204,
+              "absdiff": 1.8132156165417967e-08
+            },
+            "nll": {
+              "powell": -0.2102587814960689,
+              "slsqp": -0.21026198392635737,
+              "absdiff": 3.2024302884514633e-06
+            },
+            "delta2lnL_om03": {
+              "powell": 0.935242096845009,
+              "slsqp": 0.935248501705702,
+              "absdiff": 6.404860692921233e-06
+            },
+            "delta2lnL_om23": {
+              "powell": 0.386780132593063,
+              "slsqp": 0.38678653745364844,
+              "absdiff": 6.404860585451644e-06
+            }
+          }
+        },
+        "old_rfe": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -19.13229685546867,
+            "om": 0.9999938558253316,
+            "gamma": 0.5084347923995592,
+            "k": -0.5683418020217519,
+            "sigma": 0.07382789230576922,
+            "delta2lnL_om03": 2.649242608269553,
+            "delta2lnL_om23": 1.0741444296971423
+          },
+          "slsqp": {
+            "n": 50,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 1.0,
+            "beta": 1.769437601871271,
+            "gamma": 0.5084348991634424,
+            "k": -0.5683417644138377,
+            "sigma": 0.07382783475642242,
+            "nll": -19.13230555964493,
+            "neg2loglike": -38.26461111928986,
+            "delta2lnL_om03": 2.649260016600209,
+            "delta2lnL_om23": 1.0741618380453062,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558253316,
+              "slsqp": 1.0,
+              "absdiff": 6.1441746683765786e-06
+            },
+            "gamma": {
+              "powell": 0.5084347923995592,
+              "slsqp": 0.5084348991634424,
+              "absdiff": 1.0676388317865104e-07
+            },
+            "k": {
+              "powell": -0.5683418020217519,
+              "slsqp": -0.5683417644138377,
+              "absdiff": 3.760791422724452e-08
+            },
+            "sigma": {
+              "powell": 0.07382789230576922,
+              "slsqp": 0.07382783475642242,
+              "absdiff": 5.7549346801910595e-08
+            },
+            "nll": {
+              "powell": -19.13229685546867,
+              "slsqp": -19.13230555964493,
+              "absdiff": 8.704176259755059e-06
+            },
+            "delta2lnL_om03": {
+              "powell": 2.649242608269553,
+              "slsqp": 2.649260016600209,
+              "absdiff": 1.7408330656110138e-05
+            },
+            "delta2lnL_om23": {
+              "powell": 1.0741444296971423,
+              "slsqp": 1.0741618380453062,
+              "absdiff": 1.7408348163883147e-05
+            }
+          }
+        }
+      }
+    ],
+    "68": [
+      {
+        "label": "min_net_change_2p",
+        "replicate": 418,
+        "indices": [
+          43,
+          28,
+          47,
+          28,
+          2,
+          39,
+          36,
+          35,
+          4,
+          12,
+          7,
+          24,
+          17,
+          35,
+          21,
+          32,
+          6,
+          47,
+          27,
+          48,
+          28,
+          3,
+          36,
+          38,
+          6,
+          7,
+          33,
+          7,
+          37,
+          25,
+          7,
+          49,
+          20,
+          0,
+          1,
+          9,
+          47,
+          3,
+          17,
+          23,
+          16,
+          9,
+          13,
+          28,
+          39,
+          1,
+          45,
+          12,
+          6,
+          3,
+          50,
+          66,
+          58,
+          66,
+          55,
+          54,
+          51,
+          54,
+          53,
+          54,
+          61,
+          51,
+          58,
+          53,
+          67,
+          62,
+          62,
+          65
+        ],
+        "stored": {
+          "net_change_2p": -4.229841051707223,
+          "old_rfe_effect": 4.184870165470008
+        },
+        "old_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": 2.03322736675853,
+            "om": 0.9999938558253716,
+            "gamma": 0.47848660994196096,
+            "k": 0.0,
+            "sigma": 0.21089198662766429,
+            "delta2lnL_om03": 7.512769080737642,
+            "delta2lnL_om23": 3.0265244431762266
+          },
+          "slsqp": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 1.0,
+            "beta": 1.3299828645229594,
+            "gamma": 0.4784867685589909,
+            "k": 0.0,
+            "sigma": 0.21089188463881783,
+            "nll": 2.033202668397675,
+            "neg2loglike": 4.06640533679535,
+            "delta2lnL_om03": 7.512818477459364,
+            "delta2lnL_om23": 3.0265738398988766,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558253716,
+              "slsqp": 1.0,
+              "absdiff": 6.14417462840855e-06
+            },
+            "gamma": {
+              "powell": 0.47848660994196096,
+              "slsqp": 0.4784867685589909,
+              "absdiff": 1.5861702995501048e-07
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.21089198662766429,
+              "slsqp": 0.21089188463881783,
+              "absdiff": 1.0198884645151729e-07
+            },
+            "nll": {
+              "powell": 2.03322736675853,
+              "slsqp": 2.033202668397675,
+              "absdiff": 2.4698360854724655e-05
+            },
+            "delta2lnL_om03": {
+              "powell": 7.512769080737642,
+              "slsqp": 7.512818477459364,
+              "absdiff": 4.939672172188381e-05
+            },
+            "delta2lnL_om23": {
+              "powell": 3.0265244431762266,
+              "slsqp": 3.0265738398988766,
+              "absdiff": 4.9396722650030256e-05
+            }
+          }
+        },
+        "new_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -4.963004131851513,
+            "om": 0.9999938558253798,
+            "gamma": 0.43563900082673435,
+            "k": 0.0,
+            "sigma": 0.16858093538058969,
+            "delta2lnL_om03": 3.282958776995482,
+            "delta2lnL_om23": 1.2175175880067144
+          },
+          "slsqp": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 1.0,
+            "beta": 1.2963652787707443,
+            "gamma": 0.4356391367657722,
+            "k": 0.0,
+            "sigma": 0.16858090984793858,
+            "nll": -4.963013456229839,
+            "neg2loglike": -9.926026912459678,
+            "delta2lnL_om03": 3.282977425752141,
+            "delta2lnL_om23": 1.217536236763383,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558253798,
+              "slsqp": 1.0,
+              "absdiff": 6.144174620192899e-06
+            },
+            "gamma": {
+              "powell": 0.43563900082673435,
+              "slsqp": 0.4356391367657722,
+              "absdiff": 1.359390378596892e-07
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.16858093538058969,
+              "slsqp": 0.16858090984793858,
+              "absdiff": 2.5532651104498427e-08
+            },
+            "nll": {
+              "powell": -4.963004131851513,
+              "slsqp": -4.963013456229839,
+              "absdiff": 9.324378326347471e-06
+            },
+            "delta2lnL_om03": {
+              "powell": 3.282958776995482,
+              "slsqp": 3.282977425752141,
+              "absdiff": 1.864875665891219e-05
+            },
+            "delta2lnL_om23": {
+              "powell": 1.2175175880067144,
+              "slsqp": 1.217536236763383,
+              "absdiff": 1.8648756668682154e-05
+            }
+          }
+        },
+        "old_rfe": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -14.193721700248616,
+            "om": 0.999993855825368,
+            "gamma": 0.5050476549507299,
+            "k": -0.5268247532272784,
+            "sigma": 0.11869254378116442,
+            "delta2lnL_om03": 11.697613621943066,
+            "delta2lnL_om23": 4.663645907363936
+          },
+          "slsqp": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 1.0,
+            "beta": 1.6966513287051381,
+            "gamma": 0.5050477932211154,
+            "k": -0.5268247470658274,
+            "sigma": 0.11869238842650655,
+            "nll": -14.19375921074358,
+            "neg2loglike": -28.38751842148716,
+            "delta2lnL_om03": 11.697688642929371,
+            "delta2lnL_om23": 4.663720928352994,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.999993855825368,
+              "slsqp": 1.0,
+              "absdiff": 6.144174631961263e-06
+            },
+            "gamma": {
+              "powell": 0.5050476549507299,
+              "slsqp": 0.5050477932211154,
+              "absdiff": 1.382703854746481e-07
+            },
+            "k": {
+              "powell": -0.5268247532272784,
+              "slsqp": -0.5268247470658274,
+              "absdiff": 6.161451016062358e-09
+            },
+            "sigma": {
+              "powell": 0.11869254378116442,
+              "slsqp": 0.11869238842650655,
+              "absdiff": 1.55354657874196e-07
+            },
+            "nll": {
+              "powell": -14.193721700248616,
+              "slsqp": -14.19375921074358,
+              "absdiff": 3.751049496436565e-05
+            },
+            "delta2lnL_om03": {
+              "powell": 11.697613621943066,
+              "slsqp": 11.697688642929371,
+              "absdiff": 7.502098630496334e-05
+            },
+            "delta2lnL_om23": {
+              "powell": 4.663645907363936,
+              "slsqp": 4.663720928352994,
+              "absdiff": 7.502098905831645e-05
+            }
+          }
+        }
+      },
+      {
+        "label": "max_net_change_2p",
+        "replicate": 200,
+        "indices": [
+          46,
+          22,
+          18,
+          3,
+          10,
+          27,
+          40,
+          37,
+          48,
+          3,
+          4,
+          16,
+          15,
+          23,
+          16,
+          48,
+          19,
+          16,
+          5,
+          14,
+          0,
+          18,
+          4,
+          21,
+          8,
+          20,
+          4,
+          43,
+          16,
+          14,
+          24,
+          10,
+          26,
+          19,
+          17,
+          45,
+          6,
+          27,
+          3,
+          5,
+          4,
+          39,
+          4,
+          22,
+          39,
+          46,
+          17,
+          37,
+          38,
+          12,
+          51,
+          52,
+          56,
+          50,
+          58,
+          53,
+          51,
+          65,
+          57,
+          55,
+          61,
+          67,
+          59,
+          63,
+          62,
+          61,
+          53,
+          59
+        ],
+        "stored": {
+          "net_change_2p": 2.5345907612637717,
+          "old_rfe_effect": 1.3630271451185951
+        },
+        "old_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -6.51765744934401,
+            "om": 0.9999938558253281,
+            "gamma": 0.34012657718547556,
+            "k": 0.0,
+            "sigma": 0.17915653580213597,
+            "delta2lnL_om03": 6.210911285927477,
+            "delta2lnL_om23": 2.5342918925052444
+          },
+          "slsqp": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 1.0,
+            "beta": 1.2728690635120727,
+            "gamma": 0.3401267630158909,
+            "k": 0.0,
+            "sigma": 0.17915645036636438,
+            "nll": -6.517678401089217,
+            "neg2loglike": -13.035356802178434,
+            "delta2lnL_om03": 6.2109531894179,
+            "delta2lnL_om23": 2.5343337959956695,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558253281,
+              "slsqp": 1.0,
+              "absdiff": 6.144174671929292e-06
+            },
+            "gamma": {
+              "powell": 0.34012657718547556,
+              "slsqp": 0.3401267630158909,
+              "absdiff": 1.8583041533348776e-07
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.17915653580213597,
+              "slsqp": 0.17915645036636438,
+              "absdiff": 8.543577159625393e-08
+            },
+            "nll": {
+              "powell": -6.51765744934401,
+              "slsqp": -6.517678401089217,
+              "absdiff": 2.095174520722054e-05
+            },
+            "delta2lnL_om03": {
+              "powell": 6.210911285927477,
+              "slsqp": 6.2109531894179,
+              "absdiff": 4.1903490423322864e-05
+            },
+            "delta2lnL_om23": {
+              "powell": 2.5342918925052444,
+              "slsqp": 2.5343337959956695,
+              "absdiff": 4.190349042509922e-05
+            }
+          }
+        },
+        "new_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -22.554976114476222,
+            "om": 0.99999385582537,
+            "gamma": 0.37542704667765536,
+            "k": 0.0,
+            "sigma": 0.09796705929399797,
+            "delta2lnL_om03": 8.745484956779428,
+            "delta2lnL_om23": 3.5660467681206143
+          },
+          "slsqp": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 1.0,
+            "beta": 1.340994965877606,
+            "gamma": 0.37542722757456615,
+            "k": 0.0,
+            "sigma": 0.09796696425492694,
+            "nll": -22.555005611427323,
+            "neg2loglike": -45.110011222854645,
+            "delta2lnL_om03": 8.745543950681672,
+            "delta2lnL_om23": 3.566105762022822,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.99999385582537,
+              "slsqp": 1.0,
+              "absdiff": 6.144174629962862e-06
+            },
+            "gamma": {
+              "powell": 0.37542704667765536,
+              "slsqp": 0.37542722757456615,
+              "absdiff": 1.8089691078415626e-07
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.09796705929399797,
+              "slsqp": 0.09796696425492694,
+              "absdiff": 9.50390710297011e-08
+            },
+            "nll": {
+              "powell": -22.554976114476222,
+              "slsqp": -22.555005611427323,
+              "absdiff": 2.949695110032735e-05
+            },
+            "delta2lnL_om03": {
+              "powell": 8.745484956779428,
+              "slsqp": 8.745543950681672,
+              "absdiff": 5.8993902243287266e-05
+            },
+            "delta2lnL_om23": {
+              "powell": 3.5660467681206143,
+              "slsqp": 3.566105762022822,
+              "absdiff": 5.899390220776013e-05
+            }
+          }
+        },
+        "old_rfe": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -11.468510525163992,
+            "om": 0.9999938558253794,
+            "gamma": 0.3814148197016502,
+            "k": -0.2690000952823759,
+            "sigma": 0.1589940633712238,
+            "delta2lnL_om03": 7.573931032085383,
+            "delta2lnL_om23": 3.030018057544428
+          },
+          "slsqp": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 0.9999999999999913,
+            "beta": 1.4627037599955215,
+            "gamma": 0.3814150141714058,
+            "k": -0.269000082327953,
+            "sigma": 0.15899396853771167,
+            "nll": -11.468535176389544,
+            "neg2loglike": -22.937070352779088,
+            "delta2lnL_om03": 7.573980334536495,
+            "delta2lnL_om23": 3.0300673599958756,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558253794,
+              "slsqp": 0.9999999999999913,
+              "absdiff": 6.144174611977249e-06
+            },
+            "gamma": {
+              "powell": 0.3814148197016502,
+              "slsqp": 0.3814150141714058,
+              "absdiff": 1.9446975557668722e-07
+            },
+            "k": {
+              "powell": -0.2690000952823759,
+              "slsqp": -0.269000082327953,
+              "absdiff": 1.2954422867750282e-08
+            },
+            "sigma": {
+              "powell": 0.1589940633712238,
+              "slsqp": 0.15899396853771167,
+              "absdiff": 9.483351212646873e-08
+            },
+            "nll": {
+              "powell": -11.468510525163992,
+              "slsqp": -11.468535176389544,
+              "absdiff": 2.465122555150856e-05
+            },
+            "delta2lnL_om03": {
+              "powell": 7.573931032085383,
+              "slsqp": 7.573980334536495,
+              "absdiff": 4.9302451111898904e-05
+            },
+            "delta2lnL_om23": {
+              "powell": 3.030018057544428,
+              "slsqp": 3.0300673599958756,
+              "absdiff": 4.9302451447630347e-05
+            }
+          }
+        }
+      },
+      {
+        "label": "min_old_rfe_effect",
+        "replicate": 73,
+        "indices": [
+          4,
+          11,
+          25,
+          12,
+          17,
+          19,
+          21,
+          8,
+          27,
+          46,
+          28,
+          24,
+          33,
+          14,
+          27,
+          18,
+          38,
+          24,
+          4,
+          21,
+          19,
+          46,
+          34,
+          45,
+          42,
+          38,
+          29,
+          26,
+          10,
+          10,
+          24,
+          8,
+          36,
+          5,
+          18,
+          12,
+          28,
+          17,
+          9,
+          23,
+          37,
+          8,
+          41,
+          6,
+          42,
+          37,
+          28,
+          44,
+          22,
+          10,
+          64,
+          63,
+          57,
+          54,
+          63,
+          57,
+          51,
+          64,
+          54,
+          58,
+          66,
+          56,
+          57,
+          50,
+          52,
+          66,
+          64,
+          58
+        ],
+        "stored": {
+          "net_change_2p": -0.44425131982403343,
+          "old_rfe_effect": -1.5242411040406978
+        },
+        "old_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -10.525530949595385,
+            "om": 0.9999938558253245,
+            "gamma": 0.44757161904541737,
+            "k": 0.0,
+            "sigma": 0.16791752544969304,
+            "delta2lnL_om03": 2.010260825021156,
+            "delta2lnL_om23": 0.684365990195257
+          },
+          "slsqp": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 0.9999999999999997,
+            "beta": 1.3553429312741614,
+            "gamma": 0.4475717357492663,
+            "k": 0.0,
+            "sigma": 0.1679175067062289,
+            "nll": -10.525535718796114,
+            "neg2loglike": -21.051071437592228,
+            "delta2lnL_om03": 2.010270363422805,
+            "delta2lnL_om23": 0.6843755285967283,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558253245,
+              "slsqp": 0.9999999999999997,
+              "absdiff": 6.144174675148939e-06
+            },
+            "gamma": {
+              "powell": 0.44757161904541737,
+              "slsqp": 0.4475717357492663,
+              "absdiff": 1.1670384891804275e-07
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.16791752544969304,
+              "slsqp": 0.1679175067062289,
+              "absdiff": 1.874346414187933e-08
+            },
+            "nll": {
+              "powell": -10.525530949595385,
+              "slsqp": -10.525535718796114,
+              "absdiff": 4.769200728560463e-06
+            },
+            "delta2lnL_om03": {
+              "powell": 2.010260825021156,
+              "slsqp": 2.010270363422805,
+              "absdiff": 9.538401648967465e-06
+            },
+            "delta2lnL_om23": {
+              "powell": 0.684365990195257,
+              "slsqp": 0.6843755285967283,
+              "absdiff": 9.538401471331781e-06
+            }
+          }
+        },
+        "new_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -23.965321205380505,
+            "om": 0.9999938558253638,
+            "gamma": 0.3799896071219647,
+            "k": 0.0,
+            "sigma": 0.09964234623605506,
+            "delta2lnL_om03": 1.5660132604252865,
+            "delta2lnL_om23": 0.47476075204804147
+          },
+          "slsqp": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 1.0,
+            "beta": 1.3303162835362712,
+            "gamma": 0.3799897308308933,
+            "k": 0.0,
+            "sigma": 0.0996423292826656,
+            "nll": -23.965324096967212,
+            "neg2loglike": -47.930648193934424,
+            "delta2lnL_om03": 1.5660190435987715,
+            "delta2lnL_om23": 0.47476653522149803,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558253638,
+              "slsqp": 1.0,
+              "absdiff": 6.144174636180111e-06
+            },
+            "gamma": {
+              "powell": 0.3799896071219647,
+              "slsqp": 0.3799897308308933,
+              "absdiff": 1.2370892860102956e-07
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.09964234623605506,
+              "slsqp": 0.0996423292826656,
+              "absdiff": 1.695338945617575e-08
+            },
+            "nll": {
+              "powell": -23.965321205380505,
+              "slsqp": -23.965324096967212,
+              "absdiff": 2.8915867069656542e-06
+            },
+            "delta2lnL_om03": {
+              "powell": 1.5660132604252865,
+              "slsqp": 1.5660190435987715,
+              "absdiff": 5.783173484985582e-06
+            },
+            "delta2lnL_om23": {
+              "powell": 0.47476075204804147,
+              "slsqp": 0.47476653522149803,
+              "absdiff": 5.783173456563873e-06
+            }
+          }
+        },
+        "old_rfe": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -22.401166652782855,
+            "om": 0.7034818006339969,
+            "gamma": 0.45711895253319546,
+            "k": -0.36509357206499404,
+            "sigma": 0.12908998143495912,
+            "delta2lnL_om03": 0.4860292593823843,
+            "delta2lnL_om23": 0.003027520716905485
+          },
+          "slsqp": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 0.7034819533923147,
+            "beta": 1.6009058336970723,
+            "gamma": 0.4571189540293214,
+            "k": -0.365093562969309,
+            "sigma": 0.1290899844228212,
+            "nll": -22.4011666527827,
+            "neg2loglike": -44.8023333055654,
+            "delta2lnL_om03": 0.48602925938210717,
+            "delta2lnL_om23": 0.0030275207160812556,
+            "om_boundary_upper": false,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.7034818006339969,
+              "slsqp": 0.7034819533923147,
+              "absdiff": 1.5275831777294968e-07
+            },
+            "gamma": {
+              "powell": 0.45711895253319546,
+              "slsqp": 0.4571189540293214,
+              "absdiff": 1.4961259453549758e-09
+            },
+            "k": {
+              "powell": -0.36509357206499404,
+              "slsqp": -0.365093562969309,
+              "absdiff": 9.095685038484902e-09
+            },
+            "sigma": {
+              "powell": 0.12908998143495912,
+              "slsqp": 0.1290899844228212,
+              "absdiff": 2.9878620966261593e-09
+            },
+            "nll": {
+              "powell": -22.401166652782855,
+              "slsqp": -22.4011666527827,
+              "absdiff": 1.5631940186722204e-13
+            },
+            "delta2lnL_om03": {
+              "powell": 0.4860292593823843,
+              "slsqp": 0.48602925938210717,
+              "absdiff": 2.7711166694643907e-13
+            },
+            "delta2lnL_om23": {
+              "powell": 0.003027520716905485,
+              "slsqp": 0.0030275207160812556,
+              "absdiff": 8.242295734817162e-13
+            }
+          }
+        }
+      },
+      {
+        "label": "max_old_rfe_effect",
+        "replicate": 322,
+        "indices": [
+          3,
+          12,
+          22,
+          16,
+          20,
+          33,
+          28,
+          41,
+          9,
+          1,
+          1,
+          17,
+          4,
+          1,
+          19,
+          4,
+          13,
+          7,
+          16,
+          17,
+          48,
+          18,
+          7,
+          1,
+          39,
+          47,
+          33,
+          46,
+          34,
+          43,
+          33,
+          26,
+          9,
+          44,
+          29,
+          10,
+          45,
+          15,
+          32,
+          45,
+          5,
+          28,
+          7,
+          19,
+          33,
+          40,
+          8,
+          4,
+          8,
+          9,
+          54,
+          62,
+          62,
+          61,
+          54,
+          62,
+          56,
+          59,
+          66,
+          59,
+          52,
+          63,
+          55,
+          56,
+          61,
+          64,
+          59,
+          55
+        ],
+        "stored": {
+          "net_change_2p": -1.4194696731958736,
+          "old_rfe_effect": 4.291705690275698
+        },
+        "old_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": 5.8169566824258165,
+            "om": 0.9999938558253902,
+            "gamma": 0.3453526756214192,
+            "k": 0.0,
+            "sigma": 0.23155670016225574,
+            "delta2lnL_om03": 4.896381174866853,
+            "delta2lnL_om23": 1.9595347487902917
+          },
+          "slsqp": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 1.0,
+            "beta": 1.3066624206267994,
+            "gamma": 0.3453528412711675,
+            "k": 0.0,
+            "sigma": 0.23155662997793755,
+            "nll": 5.816940693322007,
+            "neg2loglike": 11.633881386644013,
+            "delta2lnL_om03": 4.8964131530744766,
+            "delta2lnL_om23": 1.959566726997915,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558253902,
+              "slsqp": 1.0,
+              "absdiff": 6.144174609756803e-06
+            },
+            "gamma": {
+              "powell": 0.3453526756214192,
+              "slsqp": 0.3453528412711675,
+              "absdiff": 1.6564974830712842e-07
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.23155670016225574,
+              "slsqp": 0.23155662997793755,
+              "absdiff": 7.018431819050264e-08
+            },
+            "nll": {
+              "powell": 5.8169566824258165,
+              "slsqp": 5.816940693322007,
+              "absdiff": 1.598910380984364e-05
+            },
+            "delta2lnL_om03": {
+              "powell": 4.896381174866853,
+              "slsqp": 4.8964131530744766,
+              "absdiff": 3.1978207623239996e-05
+            },
+            "delta2lnL_om23": {
+              "powell": 1.9595347487902917,
+              "slsqp": 1.959566726997915,
+              "absdiff": 3.1978207623239996e-05
+            }
+          }
+        },
+        "new_2p": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -6.1276527574699795,
+            "om": 0.9999938558253807,
+            "gamma": 0.342057836123659,
+            "k": 0.0,
+            "sigma": 0.17758598456048558,
+            "delta2lnL_om03": 3.476922731355753,
+            "delta2lnL_om23": 1.319682555607006
+          },
+          "slsqp": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 0.9999999999999925,
+            "beta": 1.2849131107522196,
+            "gamma": 0.3420579708372894,
+            "k": 0.0,
+            "sigma": 0.1775859522013286,
+            "nll": -6.127663131731357,
+            "neg2loglike": -12.255326263462713,
+            "delta2lnL_om03": 3.476943479878603,
+            "delta2lnL_om23": 1.3197033041298063,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.9999938558253807,
+              "slsqp": 0.9999999999999925,
+              "absdiff": 6.144174611755204e-06
+            },
+            "gamma": {
+              "powell": 0.342057836123659,
+              "slsqp": 0.3420579708372894,
+              "absdiff": 1.347136304175045e-07
+            },
+            "k": {
+              "powell": 0.0,
+              "slsqp": 0.0,
+              "absdiff": 0.0
+            },
+            "sigma": {
+              "powell": 0.17758598456048558,
+              "slsqp": 0.1775859522013286,
+              "absdiff": 3.23591569650894e-08
+            },
+            "nll": {
+              "powell": -6.1276527574699795,
+              "slsqp": -6.127663131731357,
+              "absdiff": 1.0374261377066318e-05
+            },
+            "delta2lnL_om03": {
+              "powell": 3.476922731355753,
+              "slsqp": 3.476943479878603,
+              "absdiff": 2.0748522850055906e-05
+            },
+            "delta2lnL_om23": {
+              "powell": 1.319682555607006,
+              "slsqp": 1.3197033041298063,
+              "absdiff": 2.0748522800317915e-05
+            }
+          }
+        },
+        "old_rfe": {
+          "powell": {
+            "success": true,
+            "message": "Optimization terminated successfully.",
+            "nll": -8.811850996825113,
+            "om": 0.999993855825374,
+            "gamma": 0.4396537622028507,
+            "k": -0.4971551471685149,
+            "sigma": 0.159545515764407,
+            "delta2lnL_om03": 9.188060309225506,
+            "delta2lnL_om23": 3.629665386085236
+          },
+          "slsqp": {
+            "n": 68,
+            "success": true,
+            "message": "Optimization terminated successfully",
+            "om": 1.0,
+            "beta": 1.6484599031272495,
+            "gamma": 0.43965394137364827,
+            "k": -0.49715512054268235,
+            "sigma": 0.1595454046278759,
+            "nll": -8.811880263887401,
+            "neg2loglike": -17.623760527774802,
+            "delta2lnL_om03": 9.188118843350175,
+            "delta2lnL_om23": 3.629723920209834,
+            "om_boundary_upper": true,
+            "om_boundary_lower": false,
+            "k_boundary": false,
+            "sigma_floor": false,
+            "fixed_om03_success": true,
+            "fixed_om23_success": true
+          },
+          "comparison": {
+            "om": {
+              "powell": 0.999993855825374,
+              "slsqp": 1.0,
+              "absdiff": 6.144174625966059e-06
+            },
+            "gamma": {
+              "powell": 0.4396537622028507,
+              "slsqp": 0.43965394137364827,
+              "absdiff": 1.7917079758733578e-07
+            },
+            "k": {
+              "powell": -0.4971551471685149,
+              "slsqp": -0.49715512054268235,
+              "absdiff": 2.6625832538762495e-08
+            },
+            "sigma": {
+              "powell": 0.159545515764407,
+              "slsqp": 0.1595454046278759,
+              "absdiff": 1.1113653111682886e-07
+            },
+            "nll": {
+              "powell": -8.811850996825113,
+              "slsqp": -8.811880263887401,
+              "absdiff": 2.926706228834064e-05
+            },
+            "delta2lnL_om03": {
+              "powell": 9.188060309225506,
+              "slsqp": 9.188118843350175,
+              "absdiff": 5.8534124669051835e-05
+            },
+            "delta2lnL_om23": {
+              "powell": 3.629665386085236,
+              "slsqp": 3.629723920209834,
+              "absdiff": 5.853412459799756e-05
+            }
+          }
+        }
+      }
+    ]
+  }
+}

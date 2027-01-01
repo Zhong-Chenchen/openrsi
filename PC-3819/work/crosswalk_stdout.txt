@@ -1,0 +1,78 @@
+{
+  "n2112": 118,
+  "n2512": 113,
+  "matched": 70,
+  "unmatched": 43,
+  "ambiguous": 0,
+  "unused2112": 48
+}
+3C120                  <-> 3C120                    exact-name             dz=0.00021 dF=0.026
+3C382                  <-> 3C382                    exact-name             dz=0.00288 dF=0.174
+3C390.3                <-> 3C390.3                  exact-name             dz=0.00010 dF=0.615
+Ark120                 <-> Ark120                   exact-name             dz=0.00026 dF=0.075
+IRASF12397             <-> IRASF12397+3333          IRAS-prefix            dz=0.00039 dF=0.035
+SDSSJ074352            <-> J074352.02+271239.5      coordinate-prefix      dz=0.00134 dF=0.035
+SDSSJ075101            <-> J075101.42+291419.1      coordinate-prefix      dz=0.00041 dF=0.035
+SDSSJ075949            <-> J075949.54+320023.8      coordinate-prefix      dz=0.00036 dF=0.046
+SDSSJ080101            <-> J080101.41+184840.7      coordinate-prefix      dz=0.00027 dF=0.036
+SDSSJ081441            <-> J081441.91+212918.5      coordinate-prefix      dz=0.00038 dF=0.016
+SDSSJ083553            <-> J083553.46+055317.1      coordinate-prefix      dz=0.00040 dF=0.035
+SDSSJ084533            <-> J084533.28+474934.5      coordinate-prefix      dz=0.00051 dF=0.046
+SDSSJ093302            <-> J093302.68+385228.0      coordinate-prefix      dz=0.00102 dF=0.035
+SDSSJ093922            <-> J093922.89+370943.9      coordinate-prefix      dz=0.00088 dF=0.035
+SDSSJ101000            <-> J101000.68+300321.5      coordinate-prefix      dz=0.00102 dF=0.035
+SDSSJ102339            <-> J102339.64+523349.6      coordinate-prefix      dz=0.00095 dF=0.036
+MCG+08-11-011          <-> MCG+08-11-011            exact-name             dz=0.00049 dF=0.026
+Mrk110                 <-> Mrk110                   exact-name             dz=0.00084 dF=0.034
+Mrk1310                <-> Mrk1310                  exact-name             dz=0.00077 dF=0.035
+Mrk142                 <-> Mrk142                   exact-name             dz=0.00021 dF=0.056
+Mrk1511                <-> Mrk1511                  exact-name             dz=0.00058 dF=0.096
+Mrk202                 <-> Mrk202                   exact-name             dz=0.00259 dF=0.035
+Mrk290                 <-> Mrk290                   exact-name             dz=0.00037 dF=0.036
+Mrk335                 <-> Mrk335                   exact-name             dz=0.00139 dF=0.075
+Mrk374                 <-> Mrk374                   exact-name             dz=0.00017 dF=0.004
+Mrk509                 <-> Mrk509                   exact-name             dz=0.00054 dF=0.036
+Mrk590                 <-> Mrk590                   exact-name             dz=0.00047 dF=0.056
+Mrk79                  <-> Mrk79                    exact-name             dz=0.00058 dF=0.015
+Mrk817                 <-> Mrk817                   exact-name             dz=0.00040 dF=0.025
+NGC2617                <-> NGC2617                  exact-name             dz=0.00117 dF=0.036
+NGC3227                <-> NGC3227                  exact-name             dz=0.00083 dF=0.024
+NGC3516                <-> NGC3516                  exact-name             dz=0.00006 dF=0.126
+NGC3783                <-> NGC3783                  exact-name             dz=0.00079 dF=0.014
+NGC4051                <-> NGC4051                  exact-name             dz=0.00108 dF=0.146
+NGC4151                <-> NGC4151                  exact-name             dz=0.00115 dF=0.145
+NGC4593                <-> NGC4593                  exact-name             dz=0.00046 dF=0.235
+NGC4748                <-> NGC4748                  exact-name             dz=0.00075 dF=0.045
+NGC5548                <-> NGC5548                  exact-name             dz=0.00088 dF=0.075
+NGC6814                <-> NGC6814                  exact-name             dz=0.00049 dF=0.045
+NGC7469                <-> NGC7469                  exact-name             dz=0.00097 dF=0.045
+PG0026+129             <-> PG0026+129               exact-name             dz=0.00224 dF=0.046
+PG0804+761             <-> PG0804+761               exact-name             dz=0.00006 dF=0.004
+PG0923+201             <-> PG0923+201               exact-name             dz=0.00168 dF=0.037
+PG0953+414             <-> PG0953+414               exact-name             dz=0.00087 dF=0.036
+PG1001+291             <-> PG1001+291               exact-name             dz=0.00310 dF=0.017
+3C273                  <-> PG1226+023               documented-alias       dz=0.00149 dF=0.015
+PG1229+204             <-> PG1229+204               exact-name             dz=0.00158 dF=0.035
+PG1617+175             <-> PG1617+175               exact-name             dz=0.00282 dF=0.045
+PG2130+099             <-> PG2130+099               exact-name             dz=0.00083 dF=0.025
+SDSSJ141324*           <-> RM017                    RM-z+flux              dz=0.00057 dF=0.030
+SDSSJ141645.58*        <-> RM191                    RM-z+flux              dz=0.00006 dF=0.035
+SDSSJ141018*           <-> RM229                    RM-z+flux              dz=0.00008 dF=0.030
+SDSSJ142023*           <-> RM265                    RM-z+flux              dz=0.00170 dF=0.028
+SDSSJ141112*           <-> RM267                    RM-z+flux              dz=0.00070 dF=0.029
+SDSSJ141625*           <-> RM272                    RM-z+flux              dz=0.00003 dF=0.039
+SDSSJ142010*           <-> RM301                    RM-z+flux              dz=0.00046 dF=0.034
+SDSSJ142038*           <-> RM320                    RM-z+flux              dz=0.00007 dF=0.034
+SDSSJ142043*           <-> RM377                    RM-z+flux              dz=0.00001 dF=0.036
+SDSSJ142112*           <-> RM392                    RM-z+flux              dz=0.00010 dF=0.030
+SDSSJ141712*           <-> RM519                    RM-z+flux              dz=0.00021 dF=0.034
+SDSSJ141147*           <-> RM551                    RM-z+flux              dz=0.00079 dF=0.030
+SDSSJ141706*           <-> RM694                    RM-z+flux              dz=0.00077 dF=0.032
+SDSSJ140759*           <-> RM775                    RM-z+flux              dz=0.00093 dF=0.032
+SDSSJ140812*           <-> RM776                    RM-z+flux              dz=0.00055 dF=0.040
+SDSSJ141923*           <-> RM779                    RM-z+flux              dz=0.00081 dF=0.037
+SDSSJ141729*           <-> RM790                    RM-z+flux              dz=0.00054 dF=0.037
+SDSSJ141645.15*        <-> RM840                    RM-z+flux              dz=0.00030 dF=0.038
+SBS1116+583A           <-> SBS1116+583A             exact-name             dz=0.00036 dF=0.045
+UGC06728               <-> UGC06728                 exact-name             dz=0.00041 dF=0.005
+PG0052+251             <-> PG0052+251               exact-name             dz=0.00161 dF=0.036

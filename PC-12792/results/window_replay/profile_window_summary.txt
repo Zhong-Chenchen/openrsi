@@ -1,0 +1,7 @@
+fixed-window profile analysis
+runtime_s=6.798
+windows={'imb': (0.0, 5.582), 'kamiokande': (0.0, 13.0), 'baksan': (-5.247, 13.0)}
+cooling logL=-116.79196076 F_c=9.637443 tau=2.691291 delta={'imb': 2.2005230644209104, 'kamiokande': 3.737434340833957, 'baksan': 6.778112130523101}
+pulse logL=-112.95357191 dTS=7.676778 dAIC=-1.676778 F_p=17.256073 t0=8.773364 sigma=2.948323
+coverage={"coverage_95pct": 1.0, "failures": [], "mean_hat": 7.857454972868025, "mean_interval_width": 4.8915143442819735, "replicates": 30, "sd_hat": 0.8192124443803804, "seed": 20270101, "shape": {"alpha": 2.3, "delta": {"baksan": 5.547, "imb": 0.25, "kamiokande": 0.3}, "fc": 8.0, "mean": 15.0, "tau": 3.5}, "true_fc": 8.0, "valid_intervals": 30}
+failures=[]

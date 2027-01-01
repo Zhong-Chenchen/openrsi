@@ -1,0 +1,874 @@
+[checker verdict]
+no checking program for this problem
+
+[python3 deterministic replay]
+
+{
+  "out": "submission/results.json",
+  "runtime_seconds": 34.16228413581848,
+  "sets": [
+    [
+      "Riley-Strigari central published axes (64)",
+      64,
+      20,
+      25
+    ],
+    [
+      "galstreams v1.2 all enabled unique names (141)",
+      141,
+      32,
+      46
+    ],
+    [
+      "all enabled excluding explicit disk/warp names",
+      138,
+      29,
+      43
+    ],
+    [
+      "earliest discovery <=2020 (baseline-era)",
+      62,
+      14,
+      23
+    ],
+    [
+      "earliest discovery >=2021 (new-discovery holdout)",
+      79,
+      18,
+      32
+    ],
+    [
+      "strict InfoFlags distance+PM+RV (111)",
+      55,
+      9,
+      23
+    ],
+    [
+      "non-disk earliest<=2020 merged sensitivity",
+      59,
+      12,
+      22
+    ],
+    [
+      "non-disk all merged sensitivity",
+      134,
+      26,
+      42
+    ]
+  ],
+  "baseline_sum_p": 18.979,
+  "current_stress_sum_p": 33.511
+}
+
+[compatibility replay4766.py]
+
+{
+  "revision": "pre-final",
+  "deterministic_results": true,
+  "independent_scan": [
+    25,
+    46
+  ],
+  "astropy_geometry": [
+    25,
+    47
+  ],
+  "cxx_reps": 2000,
+  "conditional_replay": true
+}
+
+[independent exact scan]
+
+{
+  "baseline": {
+    "n": 64,
+    "max_count": 25,
+    "candidate_count": 2948,
+    "witness_l_deg": 317.6765085598146,
+    "witness_b_deg": 38.468167287194724
+  },
+  "current": {
+    "n": 141,
+    "max_count": 46,
+    "candidate_count": 14669,
+    "witness_l_deg": 130.35999144045672,
+    "witness_b_deg": -52.44680731871038
+  }
+}
+
+[C++ isotropic all-direction calibration]
+
+{"n":64,"reps":2000,"seed":4766601,"min":18,"max":32,"mean":22.2355,"ge25":223,"ge46":0,"histogram":{"18":1,"19":79,"20":231,"21":459,"22":434,"23":350,"24":223,"25":122,"26":59,"27":27,"28":10,"29":3,"31":1,"32":1}}
+{"n":141,"reps":2000,"seed":4766602,"min":36,"max":55,"mean":42.426,"ge25":2000,"ge46":265,"histogram":{"36":1,"37":11,"38":66,"39":174,"40":249,"41":330,"42":276,"43":271,"44":208,"45":149,"46":108,"47":70,"48":41,"49":24,"50":13,"51":4,"52":1,"53":2,"54":1,"55":1}}
+
+[C++ calibration exact intervals]
+
+{
+  "method": "single-thread C++ exact pairwise boundary scan; independent with-replacement isotropic axes",
+  "groups": [
+    {
+      "n": 64,
+      "repetitions": 2000,
+      "seed": 4766601,
+      "threshold": 25,
+      "exceed_count": 223,
+      "fraction": 0.1115,
+      "clopper_pearson_95": [
+        0.09803279523007397,
+        0.1261175737394264
+      ],
+      "mean_max": 22.2355,
+      "median_max": 22,
+      "histogram": {
+        "18": 1,
+        "19": 79,
+        "20": 231,
+        "21": 459,
+        "22": 434,
+        "23": 350,
+        "24": 223,
+        "25": 122,
+        "26": 59,
+        "27": 27,
+        "28": 10,
+        "29": 3,
+        "31": 1,
+        "32": 1
+      }
+    },
+    {
+      "n": 141,
+      "repetitions": 2000,
+      "seed": 4766602,
+      "threshold": 46,
+      "exceed_count": 265,
+      "fraction": 0.1325,
+      "clopper_pearson_95": [
+        0.1179383631511911,
+        0.14814803187518794
+      ],
+      "mean_max": 42.426,
+      "median_max": 42,
+      "histogram": {
+        "36": 1,
+        "37": 11,
+        "38": 66,
+        "39": 174,
+        "40": 249,
+        "41": 330,
+        "42": 276,
+        "43": 271,
+        "44": 208,
+        "45": 149,
+        "46": 108,
+        "47": 70,
+        "48": 41,
+        "49": 24,
+        "50": 13,
+        "51": 4,
+        "52": 1,
+        "53": 2,
+        "54": 1,
+        "55": 1
+      }
+    }
+  ],
+  "additional_thresholds": [
+    {
+      "n": 141,
+      "threshold": 47,
+      "exceed_count": 157,
+      "fraction": 0.0785,
+      "clopper_pearson_95": [
+        0.06708725791426617,
+        0.09116569620763082
+      ],
+      "note": "Astropy-geometry corrected observed scan maximum"
+    }
+  ]
+}
+
+
+[Astropy coordinate audit command log]
+
+# UTC command log (generated 2027-01-01)
+2027-01-01T14:35:07Z python3 importlib.util.find_spec(astropy), gala, numpy, scipy; system astropy/gala/numpy/scipy unavailable
+2027-01-01T14:35:07Z swift Python environment importlib.util.find_spec(astropy), gala, numpy, scipy; swift astropy/gala unavailable, numpy/scipy available
+2027-01-01T14:38:37Z wrote submission/verification/astropy_coordinate_audit.py
+2027-01-01T14:39:20Z python3 submission/verification/astropy_coordinate_audit.py --galstreams-root work_galstreams/galstreams-6a304c05bea7f774390a11082ea127719e99b70a/galstreams
+2027-01-01T14:40:45Z wrote astropy_coordinate_audit.md and ran python3 -m py_compile
+
+[Astropy coordinate audit output]
+
+{
+  "generated_utc": "2027-01-01T14:40:38.952029+00:00",
+  "astropy_environment": {
+    "system_astropy_importable": false,
+    "swift_astropy_importable": false,
+    "public_reference": "https://docs.astropy.org/en/stable/coordinates/galactocentric.html",
+    "latest_v4_parameters": {
+      "galcen_distance_kpc": 8.122,
+      "z_sun_kpc": 0.0208,
+      "roll_deg": 0.0,
+      "x_axis": "from projected Sun to Galactic center"
+    }
+  },
+  "geometry": {
+    "simplified": "x=-R+d*g_x,y=d*g_y,z=zsun+d*g_z",
+    "astropy": "theta=asin(zsun/R); x=cos(theta)*d*g_x+sin(theta)*d*g_z-R*cos(theta); y=d*g_y; z=-sin(theta)*d*g_x+cos(theta)*d*g_z+R*sin(theta)"
+  },
+  "baseline": {
+    "n": 64,
+    "median_error_deg": 0.10650902572236709,
+    "max_error_deg": 16.34382394171445,
+    "n_gt_1deg": 2,
+    "anomalies": [
+      [
+        "Corvus",
+        16.34382394171445
+      ],
+      [
+        "20.0-1",
+        4.4065694111945195
+      ],
+      [
+        "Pal 5",
+        0.17761870326197646
+      ],
+      [
+        "Ravi",
+        0.16069756492961831
+      ],
+      [
+        "Ylgr",
+        0.15512568950821287
+      ],
+      [
+        "Pegasus",
+        0.15448109126079226
+      ],
+      [
+        "PS1-C",
+        0.15074735898412792
+      ],
+      [
+        "Indus",
+        0.14839784764524339
+      ],
+      [
+        "Magellanic",
+        0.1456776931879937
+      ],
+      [
+        "Hermus",
+        0.14535087069435615
+      ]
+    ],
+    "simplified_stats": {
+      "n": 64,
+      "fixed_count": 20,
+      "scan_max": 25
+    },
+    "astropy_stats": {
+      "n": 64,
+      "fixed_count": 20,
+      "scan_max": 25
+    }
+  },
+  "current": {
+    "n": 141,
+    "median_error_deg": 0.09270973237352814,
+    "max_error_deg": 0.6375298758621691,
+    "n_gt_1deg": 0,
+    "anomalies": [
+      [
+        "NGC1261a",
+        0.6375298758621691
+      ],
+      [
+        "C-4",
+        0.6249389818319111
+      ],
+      [
+        "New-26",
+        0.5942954473133814
+      ],
+      [
+        "M2",
+        0.27736693034168797
+      ],
+      [
+        "New-17",
+        0.2731826548424267
+      ],
+      [
+        "NGC7492",
+        0.23956435261833317
+      ],
+      [
+        "NGC6362",
+        0.22199754451131654
+      ],
+      [
+        "TucanaIII",
+        0.19952550895193055
+      ],
+      [
+        "Hrid",
+        0.1958304026890513
+      ],
+      [
+        "New-14",
+        0.19139993910767283
+      ]
+    ],
+    "simplified_stats": {
+      "n": 141,
+      "fixed_count": 32,
+      "scan_max": 46
+    },
+    "astropy_stats": {
+      "n": 141,
+      "fixed_count": 32,
+      "scan_max": 47
+    }
+  },
+  "R_z_sensitivity": {
+    "R8.1_z0.027": {
+      "baseline": {
+        "n": 64,
+        "fixed_count": 20,
+        "scan_max": 25
+      },
+      "current": {
+        "n": 141,
+        "fixed_count": 32,
+        "scan_max": 47
+      }
+    },
+    "R8.122_z0.0208": {
+      "baseline": {
+        "n": 64,
+        "fixed_count": 20,
+        "scan_max": 25
+      },
+      "current": {
+        "n": 141,
+        "fixed_count": 32,
+        "scan_max": 47
+      }
+    },
+    "R8.5_z0.0": {
+      "baseline": {
+        "n": 64,
+        "fixed_count": 21,
+        "scan_max": 25
+      },
+      "current": {
+        "n": 141,
+        "fixed_count": 33,
+        "scan_max": 47
+      }
+    }
+  },
+  "sagittarius": {
+    "method": "fixed Law (2010) pole (273.8,-14.5) from Riley-Strigari Section 3.1; no two-point cross product"
+  },
+  "galstreams_track_audit": {
+    "available": true,
+    "n_compared": 141,
+    "median_heliocentric_midpole_vs_summary_deg": 0.13311978853868453,
+    "max_deg": 42.74921222070724,
+    "n_gt_5deg": 14,
+    "anomalies": [
+      [
+        "NGC1261",
+        5.217047426573342
+      ],
+      [
+        "OmegaCen-Fimbulthul",
+        5.67132868582981
+      ],
+      [
+        "Aquarius",
+        5.738668400849103
+      ],
+      [
+        "NGC6362",
+        7.271417789916562
+      ],
+      [
+        "New-19",
+        9.653005113304165
+      ],
+      [
+        "AAU-AliqaUma",
+        10.904791051659293
+      ],
+      [
+        "New-27",
+        10.96921826793054
+      ],
+      [
+        "New-20",
+        12.761664500971364
+      ],
+      [
+        "New-15",
+        13.28089336655283
+      ],
+      [
+        "Cetus-Palca",
+        14.294910107142433
+      ],
+      [
+        "New-21",
+        21.044394904251284
+      ],
+      [
+        "New-24",
+        22.71680888013275
+      ],
+      [
+        "C-9",
+        27.312302172897883
+      ],
+      [
+        "New-9",
+        42.74921222070724
+      ]
+    ]
+  }
+}
+
+[Astropy corrected threshold 47]
+
+{
+  "n": 141,
+  "repetitions": 2000,
+  "seed": 4766602,
+  "threshold": 47,
+  "exceed_count": 157,
+  "fraction": 0.0785,
+  "clopper_pearson_95": [
+    0.06708725791425983,
+    0.09116569620763171
+  ],
+  "mean_max": 42.426,
+  "median_max": 42,
+  "source": "scan_mc_2000.jsonl histogram; same independent C++ draws"
+}
+
+
+[latitude-preserving conditional rotation]
+
+{
+  "n": 141,
+  "repetitions": 2000,
+  "seed": 4766603,
+  "kept_quantity": "projective absolute pole latitude |b|; longitude randomized iid U(0,2pi)",
+  "observed_fixed_count": 32,
+  "conditional_expected_count": 35.089433279429976,
+  "poisson_binomial_exact_tail_ge_observed": 0.7938496114342094,
+  "mc_exceed_count": 1576,
+  "mc_exceed_fraction": 0.788,
+  "mc_clopper_pearson_95": [
+    0.7694213550999098,
+    0.8057303781485508
+  ],
+  "count_min": 19,
+  "count_max": 50,
+  "count_mean": 34.9735,
+  "count_median": 35,
+  "count_histogram": {
+    "19": 1,
+    "21": 1,
+    "22": 1,
+    "23": 5,
+    "24": 8,
+    "25": 10,
+    "26": 20,
+    "27": 34,
+    "28": 54,
+    "29": 62,
+    "30": 97,
+    "31": 131,
+    "32": 166,
+    "33": 143,
+    "34": 169,
+    "35": 194,
+    "36": 188,
+    "37": 170,
+    "38": 141,
+    "39": 130,
+    "40": 76,
+    "41": 63,
+    "42": 49,
+    "43": 28,
+    "44": 26,
+    "45": 13,
+    "46": 8,
+    "47": 7,
+    "48": 1,
+    "49": 3,
+    "50": 1
+  }
+}
+
+[independent bound check]
+
+{"python": "3.10.12", "calculation": "inclusion-exclusion of marked cap events"}
+{"small_exact_enumeration": "PASS", "n_range": [1, 7], "k_range": "1 through n", "individual_outcome_symbols": 5}
+{"n": 64, "k": 19, "intersection_numerators": [22804165650265287973945899010695429995765505, 153279862938952469628275219946256484008310, 3068507259130239474772117175317415520], "denominator": 542101086242752217003726400434970855712890625, "bound_fraction": "13590532086097253128638469228872939170537421/108420217248550443400745280086994171142578125", "bound_decimal": 0.125350533608887}
+{"n": 64, "k": 20, "intersection_numerators": [12009479380868169861282747103395047358996225, 23850171676047240424585712513445611026550, 7805282626627222620120462588636000], "denominator": 542101086242752217003726400434970855712890625, "bound_fraction": "1438275505415266019568068271710610713301801/21684043449710088680149056017398834228515625", "bound_decimal": 0.06632875038970167}
+{"n": 64, "k": 21, "intersection_numerators": [5937468354332290922909724155538582125813505, 2914842140883836597006900043296339349590, 2032639400339532301089117945600], "denominator": 542101086242752217003726400434970855712890625, "bound_fraction": "3560732107315250779667698259757389295467469/108420217248550443400745280086994171142578125", "bound_decimal": 0.032841956949342464}
+{"n": 64, "k": 22, "intersection_numerators": [2756891149956354336142902611423290813193985, 276055371483340147014648553391614489430, 0], "denominator": 542101086242752217003726400434970855712890625, "bound_fraction": "1653969056750922597597532777721939519222733/108420217248550443400745280086994171142578125", "bound_decimal": 0.015255171947859528}
+{"n": 64, "k": 23, "intersection_numerators": [1202745470545385322154569356912409830891265, 19938175516369039471800949990647552470, 0], "denominator": 542101086242752217003726400434970855712890625, "bound_fraction": "721635319421921371869058533577451510003277/108420217248550443400745280086994171142578125", "bound_decimal": 0.006655911025962914}
+{"n": 64, "k": 24, "intersection_numerators": [493244182118638598377286784200920686796545, 1076919078180147219503678901037693910, 0], "denominator": 542101086242752217003726400434970855712890625, "bound_fraction": "295945863119736250938040368313211789461581/108420217248550443400745280086994171142578125", "bound_decimal": 0.0027296187983214264}
+{"n": 64, "k": 25, "intersection_numerators": [190228006853048851764072352105388864839425, 42442274310494256815609078058374150, 0], "denominator": 542101086242752217003726400434970855712890625, "bound_fraction": "22827355729292944952377864379557296775833/21684043449710088680149056017398834228515625", "bound_decimal": 0.001052725972544486}
+{"n": 64, "k": 26, "intersection_numerators": [69021536746812953118786579267176136056577, 1182186642287610650942892500058374, 0], "denominator": 542101086242752217003726400434970855712890625, "bound_fraction": "207064606693878932493527784972850907994609/542101086242752217003726400434970855712890625", "bound_decimal": 0.000381966780640531}
+{"n": 64, "k": 27, "intersection_numerators": [23569110456974491126804414452846362763009, 22298649813599503875679114534022, 0], "denominator": 542101086242752217003726400434970855712890625, "bound_fraction": "70707331304027523939614731731501744686961/542101086242752217003726400434970855712890625", "bound_decimal": 0.00013043200447003875}
+{"n": 64, "k": 28, "intersection_numerators": [7576590095735032277773652758915516604161, 268242577473706602922190930566, 0], "denominator": 542101086242752217003726400434970855712890625, "bound_fraction": "4545954057280073820179967693595995404157/108420217248550443400745280086994171142578125", "bound_decimal": 4.192902553274355e-05}
+{"n": 64, "k": 29, "intersection_numerators": [2293346762111282479433133270741933498113, 1881403460735708332533033798, 0], "denominator": 542101086242752217003726400434970855712890625, "bound_fraction": "1376008057265640645583438537445640278589/108420217248550443400745280086994171142578125", "bound_decimal": 1.2691434237870775e-05}
+{"n": 64, "k": 30, "intersection_numerators": [653719520641842886844696188205304258305, 6635611435796843316266310, 0], "denominator": 542101086242752217003726400434970855712890625, "bound_fraction": "392231712385101750739956234817192795197/108420217248550443400745280086994171142578125", "bound_decimal": 3.6176990079804127e-06}
+{"n": 64, "k": 31, "intersection_numerators": [175494908546589672339735372465454063361, 8801982680817508238406, 0], "denominator": 542101086242752217003726400434970855712890625, "bound_fraction": "105296945127953798122651614988767494973/108420217248550443400745280086994171142578125", "bound_decimal": 9.711928992594008e-07}
+{"n": 64, "k": 32, "intersection_numerators": [44368805230149274814181600407753203457, 1832624140942590534, 0], "denominator": 542101086242752217003726400434970855712890625, "bound_fraction": "133106415690447824437046928800431838769/542101086242752217003726400434970855712890625", "bound_decimal": 2.4553799848104886e-07}
+{"monte_carlo": {"seed": 47662027, "repetitions": 100000, "hits": 12555, "p": 0.12555, "se": 0.0010477938609287612, "difference_in_mc_standard_errors": 0.19036797079167672}}
+
+[orthogonal scan bound]
+
+{"n": 64, "threshold": 19, "fixed": "4560833130053057594789179802139085999153101/108420217248550443400745280086994171142578125", "probability": 0.04206626075649221}
+{"threshold": 19, "fixed": 0.04206626075649221, "global_lower_bound": 0.125350533608887, "exact_bound": "13590532086097253128638469228872939170537421/108420217248550443400745280086994171142578125"}
+{"threshold": 20, "fixed": 0.022153579259736697, "global_lower_bound": 0.06632875038970167, "exact_bound": "1438275505415266019568068271710610713301801/21684043449710088680149056017398834228515625"}
+{"threshold": 21, "fixed": 0.010952695917811719, "global_lower_bound": 0.032841956949342464, "exact_bound": "3560732107315250779667698259757389295467469/108420217248550443400745280086994171142578125"}
+{"threshold": 22, "fixed": 0.005085566548231969, "global_lower_bound": 0.015255171947859528, "exact_bound": "1653969056750922597597532777721939519222733/108420217248550443400745280086994171142578125"}
+
+[non-iid counterexample]
+
+{"axes": 64, "threshold": 0.8, "tolerance": 2e-12, "candidate_count": 2956, "maximum_including_tolerance": 16, "strict_interior_count_at_witness": 14, "witness_axis": [0.8046630440031358, 0.002526631720837086, -0.5937263694226111], "probability_of_S_at_least_19_under_deterministic_nonidentical_axes": 0}
+
+[rebuild archive command]
+
+{
+  "generated_utc": "2027-01-01T14:59:05.874034+00:00",
+  "archives": {
+    "galstreams": {
+      "source": "local:../research/submission-refresh/round12/sources/galstreams.zip",
+      "sha256": "1a6ffc0afb0451f9d38fbc16ce16de4cbe516bca6094992946b0af2800b4243b"
+    },
+    "riley_source": {
+      "source": "local:../research/submission-refresh/round12/sources/2001.11564.source",
+      "sha256": "c04a82e667a7753d4f875efea50d99eded452ad64b4b64971bbec263e683bcc4"
+    }
+  },
+  "galstreams": {
+    "master_rows": 217,
+    "on_rows": 141,
+    "unique_on_names": 141,
+    "master_member": "archive-member:galstreams-6a304c05bea7f774390a11082ea127719e99b70a/galstreams/lib/master_log.txt"
+  },
+  "baseline": {
+    "n_anchor_pairs": 63,
+    "n_with_sagittarius": 64,
+    "source_main_sha256": "6f6899c48e3b7ac7983cf61940833d27a1578ebbf3ed760866034730d3d3d236",
+    "source_table_files": [
+      "streamprops-full1.tex",
+      "streamprops-full2.tex"
+    ]
+  },
+  "output_rows": {
+    "baseline": 64,
+    "current": 141
+  },
+  "raw_archives_copied": false
+}
+
+[rebuild field comparison]
+
+{
+  "baseline_streams.csv": {
+    "tracked_rows": 64,
+    "rebuilt_rows": 64,
+    "field_differences": []
+  },
+  "current_catalog.csv": {
+    "tracked_rows": 141,
+    "rebuilt_rows": 141,
+    "field_differences": []
+  }
+}
+
+
+[rebuild SHA failure record]
+
+SHA256 mismatch for local:work/bad_archive.bin: expected 1a6ffc0afb0451f9d38fbc16ce16de4cbe516bca6094992946b0af2800b4243b, got 2f05d4b689d270cafb02285f35f44866f7dc8a2d368a3f9d1124373eeab31fb1
+
+2027-01-01T15:34:34+00:00  Coordinator corrected fixed-pole replay (prior transcript above)
+{
+  "generated_utc": "2027-01-01T15:33:09.184407+00:00",
+  "astropy_environment": {
+    "system_astropy_importable": false,
+    "swift_astropy_importable": false,
+    "public_reference": "https://docs.astropy.org/en/stable/coordinates/galactocentric.html",
+    "latest_v4_parameters": {
+      "galcen_distance_kpc": 8.122,
+      "z_sun_kpc": 0.0208,
+      "roll_deg": 0.0,
+      "x_axis": "from projected Sun to Galactic center"
+    }
+  },
+  "geometry": {
+    "simplified": "x=-R+d*g_x,y=d*g_y,z=zsun+d*g_z",
+    "astropy": "theta=asin(zsun/R); x=cos(theta)*d*g_x+sin(theta)*d*g_z-R*cos(theta); y=d*g_y; z=-sin(theta)*d*g_x+cos(theta)*d*g_z+R*sin(theta)"
+  },
+  "baseline": {
+    "n": 64,
+    "median_error_deg": 0.10650902572236709,
+    "max_error_deg": 16.34382394171445,
+    "n_gt_1deg": 2,
+    "anomalies": [
+      [
+        "Corvus",
+        16.34382394171445
+      ],
+      [
+        "20.0-1",
+        4.4065694111945195
+      ],
+      [
+        "Pal 5",
+        0.17761870326197646
+      ],
+      [
+        "Ravi",
+        0.16069756492961831
+      ],
+      [
+        "Ylgr",
+        0.15512568950821287
+      ],
+      [
+        "Pegasus",
+        0.15448109126079226
+      ],
+      [
+        "PS1-C",
+        0.15074735898412792
+      ],
+      [
+        "Indus",
+        0.14839784764524339
+      ],
+      [
+        "Magellanic",
+        0.1456776931879937
+      ],
+      [
+        "Hermus",
+        0.14535087069435615
+      ]
+    ],
+    "simplified_stats": {
+      "n": 64,
+      "fixed_count": 20,
+      "scan_max": 25
+    },
+    "astropy_stats": {
+      "n": 64,
+      "fixed_count": 20,
+      "scan_max": 25
+    }
+  },
+  "current": {
+    "n": 141,
+    "median_error_deg": 0.09270973237352814,
+    "max_error_deg": 0.6375298758621691,
+    "n_gt_1deg": 0,
+    "anomalies": [
+      [
+        "NGC1261a",
+        0.6375298758621691
+      ],
+      [
+        "C-4",
+        0.6249389818319111
+      ],
+      [
+        "New-26",
+        0.5942954473133814
+      ],
+      [
+        "M2",
+        0.27736693034168797
+      ],
+      [
+        "New-17",
+        0.2731826548424267
+      ],
+      [
+        "NGC7492",
+        0.23956435261833317
+      ],
+      [
+        "NGC6362",
+        0.22199754451131654
+      ],
+      [
+        "TucanaIII",
+        0.19952550895193055
+      ],
+      [
+        "Hrid",
+        0.1958304026890513
+      ],
+      [
+        "New-14",
+        0.19139993910767283
+      ]
+    ],
+    "simplified_stats": {
+      "n": 141,
+      "fixed_count": 32,
+      "scan_max": 46
+    },
+    "astropy_stats": {
+      "n": 141,
+      "fixed_count": 32,
+      "scan_max": 47
+    }
+  },
+  "R_z_sensitivity": {
+    "R8.1_z0.027": {
+      "baseline": {
+        "n": 64,
+        "fixed_count": 20,
+        "scan_max": 25
+      },
+      "current": {
+        "n": 141,
+        "fixed_count": 32,
+        "scan_max": 47
+      }
+    },
+    "R8.122_z0.0208": {
+      "baseline": {
+        "n": 64,
+        "fixed_count": 20,
+        "scan_max": 25
+      },
+      "current": {
+        "n": 141,
+        "fixed_count": 32,
+        "scan_max": 47
+      }
+    },
+    "R8.5_z0.0": {
+      "baseline": {
+        "n": 64,
+        "fixed_count": 21,
+        "scan_max": 25
+      },
+      "current": {
+        "n": 141,
+        "fixed_count": 33,
+        "scan_max": 47
+      }
+    }
+  },
+  "sagittarius": {
+    "method": "fixed Law (2010) pole (273.8,-14.5) from Riley-Strigari Section 3.1; no two-point cross product",
+    "endpoint_alternative_current_only": {
+      "simp": {
+        "n": 141,
+        "fixed_count": 32,
+        "scan_max": 46,
+        "distance_from_law_deg": 2.0093978970172457
+      },
+      "ast": {
+        "n": 141,
+        "fixed_count": 32,
+        "scan_max": 47,
+        "distance_from_law_deg": 2.0105011762750022
+      }
+    }
+  },
+  "galstreams_track_audit": {
+    "available": true,
+    "n_compared": 141,
+    "median_heliocentric_midpole_vs_summary_deg": 0.13311978853868453,
+    "max_deg": 42.74921222070724,
+    "n_gt_5deg": 14,
+    "anomalies": [
+      [
+        "NGC1261",
+        5.217047426573342
+      ],
+      [
+        "OmegaCen-Fimbulthul",
+        5.67132868582981
+      ],
+      [
+        "Aquarius",
+        5.738668400849103
+      ],
+      [
+        "NGC6362",
+        7.271417789916562
+      ],
+      [
+        "New-19",
+        9.653005113304165
+      ],
+      [
+        "AAU-AliqaUma",
+        10.904791051659293
+      ],
+      [
+        "New-27",
+        10.96921826793054
+      ],
+      [
+        "New-20",
+        12.761664500971364
+      ],
+      [
+        "New-15",
+        13.28089336655283
+      ],
+      [
+        "Cetus-Palca",
+        14.294910107142433
+      ],
+      [
+        "New-21",
+        21.044394904251284
+      ],
+      [
+        "New-24",
+        22.71680888013275
+      ],
+      [
+        "C-9",
+        27.312302172897883
+      ],
+      [
+        "New-9",
+        42.74921222070724
+      ]
+    ]
+  }
+}
+
+[2027-01-01 UTC representative-choice replay, Python 3.10.12]
+$ python3 -B submission/verification/representative_sensitivity.py > submission/verification/representative_sensitivity.json
+SHA256 4acda5868f13fb8875b5e2bb12dc87b270d0cae0e8d3e4f729030c65ebdfd05f  submission/verification/representative_sensitivity.json
+$ python3 -B submission/verification/check_representatives.py
+PASS stored and fresh reports, 12 choices per geometry, unmerged and three-mean controls
+simplified {"hits": [29, 29], "isotropic_tail": [0.34988566515302877, 0.34988566515302877], "latitude_tail": [0.8616657404905821, 0.8731909730435832]}
+rotated {"hits": [29, 29], "isotropic_tail": [0.34988566515302877, 0.34988566515302877], "latitude_tail": [0.8623866120907905, 0.8738563389944114]}
+
+[temporary standalone copies]
+PASS 141-name conditional tail and seeded 2000-draw output byte-for-byte
+PASS stored and fresh reports, 12 choices per geometry, unmerged and three-mean controls
+PASS deliberate +0.01 perturbation rejected at conditional tail
+PASS five Python sources

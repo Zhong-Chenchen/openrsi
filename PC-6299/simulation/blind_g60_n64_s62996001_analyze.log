@@ -1,0 +1,8 @@
+Gamma=60 N=64 seeds=1 blocks=6
+E/N=-1.08649933 +/- 0.00038 (block SEM)
+corrected Uth/NkT=1.194865 +/- 0.023407 (block SEM); doubled-block SEM=0.016376; seed SEM=nan
+chain means=1.194865
+seed 1: first half=1.214272; second half=1.175458; acceptance=0.5128; max absolute total-energy drift=1.19e-12
+max S-density vs direct-pair identity error=9.33e-15
+max histogram vs direct J0 disk-pair error=0.0052131
+disk-truncated isotropic S(k) minus measured vector S(k): range [-0.32772, 0.26590]; includes missing tail and finite-cell anisotropy

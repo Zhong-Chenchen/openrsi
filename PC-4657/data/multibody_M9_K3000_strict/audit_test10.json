@@ -1,0 +1,89 @@
+{
+  "input": "data/multibody_M9_K3000_strict/terminal_records.npz",
+  "records_replayed": 10,
+  "records_available": 12000,
+  "terminal_tol": 5e-08,
+  "strict_trust": 0.35,
+  "stop_reason_counts": {
+    "increment_below_tolerance": 10
+  },
+  "stored_strict_fraction": 1.0,
+  "independent_success_fraction": 1.0,
+  "independent_within_tol_fraction": 1.0,
+  "independent_increment_max": -0.0,
+  "groups": [
+    {
+      "group": [
+        0,
+        2,
+        "coupled"
+      ],
+      "n": 10,
+      "n_strict": 10,
+      "n_unique_positions": 10,
+      "n_unique_positions_strict": 10,
+      "radius_mean": 0.7321334545569836,
+      "increment_max": -0.0,
+      "increment_p95": -0.0,
+      "independent_success_fraction": 1.0,
+      "within_tol_fraction": 1.0,
+      "strict_var_log_state": 1.9721522630525295e-31,
+      "strict_var_log_volume": 0.0
+    }
+  ],
+  "bands": [
+    {
+      "eps": 0.04,
+      "starts": 1,
+      "unique_states": 1,
+      "singleton_fraction": 1.0,
+      "var_log_state_all": 0.0,
+      "var_log_volume_all": 0.0,
+      "strict_starts": 1,
+      "strict_unique_states": 1,
+      "strict_singleton_fraction": 1.0,
+      "var_log_state_strict": 0.0,
+      "var_log_volume_strict": 0.0,
+      "strict_within_tol_fraction": 1.0,
+      "terminal_increment_max": -0.0
+    },
+    {
+      "eps": 0.08,
+      "starts": 1,
+      "unique_states": 1,
+      "singleton_fraction": 1.0,
+      "var_log_state_all": 0.0,
+      "var_log_volume_all": 0.0,
+      "strict_starts": 1,
+      "strict_unique_states": 1,
+      "strict_singleton_fraction": 1.0,
+      "var_log_state_strict": 0.0,
+      "var_log_volume_strict": 0.0,
+      "strict_within_tol_fraction": 1.0,
+      "terminal_increment_max": -0.0
+    },
+    {
+      "eps": 0.12,
+      "starts": 2,
+      "unique_states": 2,
+      "singleton_fraction": 1.0,
+      "var_log_state_all": 0.0,
+      "var_log_volume_all": 0.0,
+      "strict_starts": 2,
+      "strict_unique_states": 2,
+      "strict_singleton_fraction": 1.0,
+      "var_log_state_strict": 0.0,
+      "var_log_volume_strict": 0.0,
+      "strict_within_tol_fraction": 1.0,
+      "terminal_increment_max": -0.0
+    }
+  ],
+  "paired": [],
+  "paired_summary": {
+    "n_pairs": 0,
+    "both_within_tol_fraction": NaN,
+    "either_failed_fraction": NaN,
+    "radius_delta_mean": NaN,
+    "radius_delta_sd": NaN
+  }
+}

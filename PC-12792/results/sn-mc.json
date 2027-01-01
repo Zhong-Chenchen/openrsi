@@ -1,0 +1,17 @@
+{
+  "seed": 127920101,
+  "replicates": 2000000,
+  "batch_size": 50000,
+  "discrete_min_product": {
+    "hits": 15177,
+    "probability": 0.0075885,
+    "expected": 0.0074901052221109325,
+    "z": 1.613896447355618
+  },
+  "continuous_min_product": {
+    "hits": 13128,
+    "probability": 0.006564,
+    "expected": 0.0065089960723121116,
+    "z": 0.9673190174690777
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "generated_utc": "2027-01-01T13:57:29.037011+00:00",
+  "arithmetic": "mpmath.iv outward-rounded, 60 decimal digits",
+  "shape_integrals": {
+    "I1": "3*pi/8",
+    "I2": "3*pi^2/64+3/4",
+    "I3": "53*pi/128"
+  },
+  "mean_area_unit": [
+    1.0293188540663052,
+    1.0293188540663056
+  ],
+  "variance_area_unit": [
+    0.044669363330294344,
+    0.04466936333029436
+  ],
+  "X_max_squared": "27/16",
+  "C_exact": "(16/27)*(53/48-(pi/8+2/pi)^2)",
+  "C_interval": [
+    0.02647073382535961,
+    0.026470733825359617
+  ],
+  "C_claim": ">0.02647",
+  "exact_radius_bound": "C*exp(-rho*pi*R^2), for almost every R>0",
+  "rho_1_density_mode_r": [
+    0.5641895835477562,
+    0.5641895835477564
+  ],
+  "rho_1_density_mode_bound": [
+    0.00973803876707129,
+    0.009738038767071293
+  ],
+  "rho_1_radius_mode_bound": [
+    0.005906419077698948,
+    0.00590641907769895
+  ],
+  "unconditional_bound": [
+    0.006617683456339903,
+    0.006617683456339904
+  ],
+  "rho_1_radius_bands": [
+    {
+      "epsilon": "0.04",
+      "E_exp_minus_Z": [
+        0.36726193434756726,
+        0.3672619343475674
+      ],
+      "variance_bound": [
+        0.00972169290830115,
+        0.009721692908301154
+      ],
+      "rounded_down_claim": "0.00972"
+    },
+    {
+      "epsilon": "0.08",
+      "E_exp_minus_Z": [
+        0.3653968020919034,
+        0.3653968020919035
+      ],
+      "variance_bound": [
+        0.00967232148881238,
+        0.009672321488812384
+      ],
+      "rounded_down_claim": "0.00967"
+    },
+    {
+      "epsilon": "0.12",
+      "E_exp_minus_Z": [
+        0.36225219141261983,
+        0.36225219141261994
+      ],
+      "variance_bound": [
+        0.009589081336536682,
+        0.009589081336536685
+      ],
+      "rounded_down_claim": "0.00958"
+    }
+  ],
+  "qualification": "state-intensity Palm law of stable Delaunay triangles; not volume-weighted"
+}

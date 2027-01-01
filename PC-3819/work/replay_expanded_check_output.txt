@@ -1,0 +1,33 @@
+PC-3819 expanded replay validation transcript
+UTC run date: 2027-01-01
+
+[syntax]
+python3 -m py_compile submission/code/replay_expanded.py submission/code/replay_independent.py
+PASS
+
+[default single JSON]
+python3 submission/code/replay_expanded.py > /tmp/replay_expanded_default.json
+PASS: one JSON object; retained keys old_full,new_full,old_matched,new_matched,decomposition; new_rfe_control.available=false
+
+[full stratified bootstrap]
+python3 submission/code/replay_expanded.py --bootstrap 500 --output submission/data/replay_expanded_output.json > submission/replay_expanded_output.json
+PASS: sample50 raw=500 eligible=500 converged=500; sample68 raw=500 eligible=500 converged=500; all fixed Omega=.3/.667 constraints succeeded; all profile likelihood penalties nonnegative within 1e-7.
+Sampling: sample68 shares each sample50 primary index draw and adds 18 independent Grier-coordinate RM-layer draws.
+
+[intervals]
+sample50 net p05/median/p95 = -0.6963011417, -0.1060201784, +0.4054908794
+sample50 old-RFe effect p05/median/p95 = -1.2386151609, -0.6911684836, -0.0963687255
+sample68 net p05/median/p95 = -2.0526248190, -0.6534226190, +0.8193356874
+sample68 old-RFe effect p05/median/p95 = -0.1444833710, +1.4278302253, +2.8400901625
+paired 68-minus-50 net p05/median/p95 = -1.6587404593, -0.5165737546, +0.6877176116
+paired 68-minus-50 old-RFe effect p05/median/p95 = +0.3596482329, +2.1433419257, +3.4462639529
+
+[independent Powell]
+python3 submission/code/replay_independent.py --replay-output submission/data/replay_expanded_output.json --output submission/data/independent_validation.json
+PASS: independent bounded Powell/profile-beta main-point checks for 50 and 68; extreme eligible bootstrap checks retained in independent_validation.json.
+
+[JSON and NaN checks]
+PASS: json.load succeeds for replay_expanded_output.json and independent_validation.json; no null, NaN or Infinity values; py_compile succeeds.
+
+[Powell local-minimum correction]
+The independent checker was rerun with generic and SLSQP-hint Powell starts. Main-point maximum NLL difference is <4e-5; the eight extreme eligible bootstrap checks have maximum NLL difference 1.21e-4.

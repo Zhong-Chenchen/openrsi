@@ -1,0 +1,788 @@
+{
+  "pair_comparisons": {
+    "16s_400s_over_full_no_detrend": {
+      "n": 6,
+      "median_ratio": 3.0,
+      "increased": 6,
+      "equal": 0,
+      "decreased": 0,
+      "pairs": [
+        {
+          "date": "20110216",
+          "start": "013200",
+          "label": "No",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.0005,
+          "ratio": 2.0
+        },
+        {
+          "date": "20110216",
+          "start": "073500",
+          "label": "No",
+          "numerator_m50": 0.0005,
+          "denominator_m50": 0.00025,
+          "ratio": 2.0
+        },
+        {
+          "date": "20110218",
+          "start": "095501",
+          "label": "Yes",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.000125,
+          "ratio": 8.0
+        },
+        {
+          "date": "20110218",
+          "start": "102300",
+          "label": "No",
+          "numerator_m50": 0.004,
+          "denominator_m50": 0.001,
+          "ratio": 4.0
+        },
+        {
+          "date": "20110218",
+          "start": "140001",
+          "label": "No",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.0005,
+          "ratio": 2.0
+        },
+        {
+          "date": "20110228",
+          "start": "123801",
+          "label": "No",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.00025,
+          "ratio": 4.0
+        }
+      ]
+    },
+    "16s_30s_over_raw_full": {
+      "n": 8,
+      "median_ratio": 1.0,
+      "increased": 0,
+      "equal": 6,
+      "decreased": 2,
+      "pairs": [
+        {
+          "date": "20110213",
+          "start": "172801",
+          "label": "Yes",
+          "numerator_m50": 0.000125,
+          "denominator_m50": 0.00025,
+          "ratio": 0.5
+        },
+        {
+          "date": "20110214",
+          "start": "172001",
+          "label": "No",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.001,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110216",
+          "start": "013200",
+          "label": "No",
+          "numerator_m50": 0.0005,
+          "denominator_m50": 0.0005,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110216",
+          "start": "073500",
+          "label": "No",
+          "numerator_m50": 0.00025,
+          "denominator_m50": 0.00025,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "095501",
+          "label": "Yes",
+          "numerator_m50": 0.000125,
+          "denominator_m50": 0.000125,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "102300",
+          "label": "No",
+          "numerator_m50": 0.0005,
+          "denominator_m50": 0.001,
+          "ratio": 0.5
+        },
+        {
+          "date": "20110218",
+          "start": "140001",
+          "label": "No",
+          "numerator_m50": 0.0005,
+          "denominator_m50": 0.0005,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110228",
+          "start": "123801",
+          "label": "No",
+          "numerator_m50": 0.00025,
+          "denominator_m50": 0.00025,
+          "ratio": 1.0
+        }
+      ]
+    },
+    "16s_122s_over_raw_full": {
+      "n": 11,
+      "median_ratio": 1.0,
+      "increased": 0,
+      "equal": 11,
+      "decreased": 0,
+      "pairs": [
+        {
+          "date": "20110209",
+          "start": "012301",
+          "label": "No",
+          "numerator_m50": 0.0005,
+          "denominator_m50": 0.0005,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110213",
+          "start": "172801",
+          "label": "Yes",
+          "numerator_m50": 0.00025,
+          "denominator_m50": 0.00025,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110214",
+          "start": "172001",
+          "label": "No",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.001,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110216",
+          "start": "013200",
+          "label": "No",
+          "numerator_m50": 0.0005,
+          "denominator_m50": 0.0005,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110216",
+          "start": "073500",
+          "label": "No",
+          "numerator_m50": 0.00025,
+          "denominator_m50": 0.00025,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110216",
+          "start": "141900",
+          "label": "No",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.001,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "095501",
+          "label": "Yes",
+          "numerator_m50": 0.000125,
+          "denominator_m50": 0.000125,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "102300",
+          "label": "No",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.001,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "125901",
+          "label": "No",
+          "numerator_m50": 0.002,
+          "denominator_m50": 0.002,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "140001",
+          "label": "No",
+          "numerator_m50": 0.0005,
+          "denominator_m50": 0.0005,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110228",
+          "start": "123801",
+          "label": "No",
+          "numerator_m50": 0.00025,
+          "denominator_m50": 0.00025,
+          "ratio": 1.0
+        }
+      ]
+    },
+    "32s_400s_over_full_no_detrend": {
+      "n": 9,
+      "median_ratio": 2.0,
+      "increased": 6,
+      "equal": 3,
+      "decreased": 0,
+      "pairs": [
+        {
+          "date": "20110213",
+          "start": "172801",
+          "label": "Yes",
+          "numerator_m50": 0.002,
+          "denominator_m50": 0.002,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110215",
+          "start": "014401",
+          "label": "Yes",
+          "numerator_m50": 0.002,
+          "denominator_m50": 0.001,
+          "ratio": 2.0
+        },
+        {
+          "date": "20110216",
+          "start": "013200",
+          "label": "No",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.001,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110216",
+          "start": "073500",
+          "label": "No",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.001,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "102300",
+          "label": "No",
+          "numerator_m50": 0.016,
+          "denominator_m50": 0.002,
+          "ratio": 8.0
+        },
+        {
+          "date": "20110218",
+          "start": "140001",
+          "label": "No",
+          "numerator_m50": 0.004,
+          "denominator_m50": 0.002,
+          "ratio": 2.0
+        },
+        {
+          "date": "20110218",
+          "start": "205602",
+          "label": "Yes",
+          "numerator_m50": 0.004,
+          "denominator_m50": 0.001,
+          "ratio": 4.0
+        },
+        {
+          "date": "20110224",
+          "start": "072301",
+          "label": "No",
+          "numerator_m50": 0.00025,
+          "denominator_m50": 0.000125,
+          "ratio": 2.0
+        },
+        {
+          "date": "20110228",
+          "start": "123801",
+          "label": "No",
+          "numerator_m50": 0.002,
+          "denominator_m50": 0.0005,
+          "ratio": 4.0
+        }
+      ]
+    },
+    "32s_30s_over_raw_full": {
+      "n": 13,
+      "median_ratio": 1.0,
+      "increased": 1,
+      "equal": 11,
+      "decreased": 1,
+      "pairs": [
+        {
+          "date": "20110209",
+          "start": "012301",
+          "label": "No",
+          "numerator_m50": 0.004,
+          "denominator_m50": 0.004,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110213",
+          "start": "172801",
+          "label": "Yes",
+          "numerator_m50": 0.002,
+          "denominator_m50": 0.002,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110214",
+          "start": "172001",
+          "label": "No",
+          "numerator_m50": 0.004,
+          "denominator_m50": 0.004,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110215",
+          "start": "014401",
+          "label": "Yes",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.001,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110216",
+          "start": "013200",
+          "label": "No",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.001,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110216",
+          "start": "073500",
+          "label": "No",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.001,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110216",
+          "start": "141900",
+          "label": "No",
+          "numerator_m50": 0.008,
+          "denominator_m50": 0.008,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "102300",
+          "label": "No",
+          "numerator_m50": 0.002,
+          "denominator_m50": 0.002,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "125901",
+          "label": "No",
+          "numerator_m50": 0.004,
+          "denominator_m50": 0.008,
+          "ratio": 0.5
+        },
+        {
+          "date": "20110218",
+          "start": "140001",
+          "label": "No",
+          "numerator_m50": 0.002,
+          "denominator_m50": 0.002,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "205602",
+          "label": "Yes",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.001,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110224",
+          "start": "072301",
+          "label": "No",
+          "numerator_m50": 0.0005,
+          "denominator_m50": 0.000125,
+          "ratio": 4.0
+        },
+        {
+          "date": "20110228",
+          "start": "123801",
+          "label": "No",
+          "numerator_m50": 0.0005,
+          "denominator_m50": 0.0005,
+          "ratio": 1.0
+        }
+      ]
+    },
+    "32s_122s_over_raw_full": {
+      "n": 13,
+      "median_ratio": 1.0,
+      "increased": 0,
+      "equal": 13,
+      "decreased": 0,
+      "pairs": [
+        {
+          "date": "20110209",
+          "start": "012301",
+          "label": "No",
+          "numerator_m50": 0.004,
+          "denominator_m50": 0.004,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110213",
+          "start": "172801",
+          "label": "Yes",
+          "numerator_m50": 0.002,
+          "denominator_m50": 0.002,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110214",
+          "start": "172001",
+          "label": "No",
+          "numerator_m50": 0.004,
+          "denominator_m50": 0.004,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110215",
+          "start": "014401",
+          "label": "Yes",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.001,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110216",
+          "start": "013200",
+          "label": "No",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.001,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110216",
+          "start": "073500",
+          "label": "No",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.001,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110216",
+          "start": "141900",
+          "label": "No",
+          "numerator_m50": 0.008,
+          "denominator_m50": 0.008,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "102300",
+          "label": "No",
+          "numerator_m50": 0.002,
+          "denominator_m50": 0.002,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "125901",
+          "label": "No",
+          "numerator_m50": 0.008,
+          "denominator_m50": 0.008,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "140001",
+          "label": "No",
+          "numerator_m50": 0.002,
+          "denominator_m50": 0.002,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "205602",
+          "label": "Yes",
+          "numerator_m50": 0.001,
+          "denominator_m50": 0.001,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110224",
+          "start": "072301",
+          "label": "No",
+          "numerator_m50": 0.000125,
+          "denominator_m50": 0.000125,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110228",
+          "start": "123801",
+          "label": "No",
+          "numerator_m50": 0.0005,
+          "denominator_m50": 0.0005,
+          "ratio": 1.0
+        }
+      ]
+    },
+    "64s_400s_over_full_no_detrend": {
+      "n": 4,
+      "median_ratio": 2.0,
+      "increased": 3,
+      "equal": 1,
+      "decreased": 0,
+      "pairs": [
+        {
+          "date": "20110213",
+          "start": "172801",
+          "label": "Yes",
+          "numerator_m50": 0.004,
+          "denominator_m50": 0.002,
+          "ratio": 2.0
+        },
+        {
+          "date": "20110215",
+          "start": "014401",
+          "label": "Yes",
+          "numerator_m50": 0.008,
+          "denominator_m50": 0.002,
+          "ratio": 4.0
+        },
+        {
+          "date": "20110216",
+          "start": "073500",
+          "label": "No",
+          "numerator_m50": 0.002,
+          "denominator_m50": 0.002,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110228",
+          "start": "123801",
+          "label": "No",
+          "numerator_m50": 0.004,
+          "denominator_m50": 0.002,
+          "ratio": 2.0
+        }
+      ]
+    },
+    "64s_30s_over_raw_full": {
+      "n": 10,
+      "median_ratio": 3.0,
+      "increased": 10,
+      "equal": 0,
+      "decreased": 0,
+      "pairs": [
+        {
+          "date": "20110213",
+          "start": "172801",
+          "label": "Yes",
+          "numerator_m50": 0.008,
+          "denominator_m50": 0.002,
+          "ratio": 4.0
+        },
+        {
+          "date": "20110214",
+          "start": "172001",
+          "label": "No",
+          "numerator_m50": 0.032,
+          "denominator_m50": 0.004,
+          "ratio": 8.0
+        },
+        {
+          "date": "20110215",
+          "start": "014401",
+          "label": "Yes",
+          "numerator_m50": 0.004,
+          "denominator_m50": 0.002,
+          "ratio": 2.0
+        },
+        {
+          "date": "20110216",
+          "start": "073500",
+          "label": "No",
+          "numerator_m50": 0.004,
+          "denominator_m50": 0.002,
+          "ratio": 2.0
+        },
+        {
+          "date": "20110216",
+          "start": "141900",
+          "label": "No",
+          "numerator_m50": 0.064,
+          "denominator_m50": 0.016,
+          "ratio": 4.0
+        },
+        {
+          "date": "20110218",
+          "start": "095501",
+          "label": "Yes",
+          "numerator_m50": 0.004,
+          "denominator_m50": 0.0005,
+          "ratio": 8.0
+        },
+        {
+          "date": "20110218",
+          "start": "125901",
+          "label": "No",
+          "numerator_m50": 0.032,
+          "denominator_m50": 0.016,
+          "ratio": 2.0
+        },
+        {
+          "date": "20110218",
+          "start": "140001",
+          "label": "No",
+          "numerator_m50": 0.008,
+          "denominator_m50": 0.004,
+          "ratio": 2.0
+        },
+        {
+          "date": "20110218",
+          "start": "205602",
+          "label": "Yes",
+          "numerator_m50": 0.008,
+          "denominator_m50": 0.004,
+          "ratio": 2.0
+        },
+        {
+          "date": "20110228",
+          "start": "123801",
+          "label": "No",
+          "numerator_m50": 0.008,
+          "denominator_m50": 0.002,
+          "ratio": 4.0
+        }
+      ]
+    },
+    "64s_122s_over_raw_full": {
+      "n": 9,
+      "median_ratio": 1.0,
+      "increased": 0,
+      "equal": 8,
+      "decreased": 1,
+      "pairs": [
+        {
+          "date": "20110213",
+          "start": "172801",
+          "label": "Yes",
+          "numerator_m50": 0.002,
+          "denominator_m50": 0.002,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110215",
+          "start": "014401",
+          "label": "Yes",
+          "numerator_m50": 0.002,
+          "denominator_m50": 0.002,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110216",
+          "start": "073500",
+          "label": "No",
+          "numerator_m50": 0.002,
+          "denominator_m50": 0.002,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110216",
+          "start": "141900",
+          "label": "No",
+          "numerator_m50": 0.016,
+          "denominator_m50": 0.016,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "095501",
+          "label": "Yes",
+          "numerator_m50": 0.0005,
+          "denominator_m50": 0.0005,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "125901",
+          "label": "No",
+          "numerator_m50": 0.008,
+          "denominator_m50": 0.016,
+          "ratio": 0.5
+        },
+        {
+          "date": "20110218",
+          "start": "140001",
+          "label": "No",
+          "numerator_m50": 0.004,
+          "denominator_m50": 0.004,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110218",
+          "start": "205602",
+          "label": "Yes",
+          "numerator_m50": 0.004,
+          "denominator_m50": 0.004,
+          "ratio": 1.0
+        },
+        {
+          "date": "20110228",
+          "start": "123801",
+          "label": "No",
+          "numerator_m50": 0.002,
+          "denominator_m50": 0.002,
+          "ratio": 1.0
+        }
+      ]
+    }
+  },
+  "off_target_real_data_diagnostics": {
+    "full_0": {
+      "settings": 14,
+      "exceeding": 3,
+      "distinct_dates": 8,
+      "dates_with_any_exceedance": 3
+    },
+    "full_30": {
+      "settings": 14,
+      "exceeding": 4,
+      "distinct_dates": 8,
+      "dates_with_any_exceedance": 4
+    },
+    "full_122": {
+      "settings": 14,
+      "exceeding": 2,
+      "distinct_dates": 8,
+      "dates_with_any_exceedance": 2
+    },
+    "peak_400s_0": {
+      "settings": 10,
+      "exceeding": 2,
+      "distinct_dates": 6,
+      "dates_with_any_exceedance": 2
+    },
+    "peak_400s_30": {
+      "settings": 10,
+      "exceeding": 3,
+      "distinct_dates": 6,
+      "dates_with_any_exceedance": 3
+    },
+    "peak_400s_122": {
+      "settings": 10,
+      "exceeding": 2,
+      "distinct_dates": 6,
+      "dates_with_any_exceedance": 2
+    }
+  },
+  "warning": "Paired responses refer to one finite amplitude grid and 32 phases, not population completeness. Exclude pre-existing target peaks. Off-target peaks may be real; overlapping windows/controls are not independent."
+}

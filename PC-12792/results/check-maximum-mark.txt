@@ -1,0 +1,5 @@
+seed 127920127 mixtures 512 counts summed 1..100
+max |Poisson sum - recurrence| 1.1102230246251565e-16
+max envelope violation 0.0
+full-overlap IMB check assumes the very same fluence and live exposure
+PASS finite independent checks; no global-coverage claim

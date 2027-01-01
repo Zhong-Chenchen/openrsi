@@ -1,0 +1,12 @@
+numpy=2.0.1 grid=64 kf=20 A=B=C=F0=1 domain=[0,2pi)^3
+cyclic_ABC E=1.5 h_over_k_u2=1 Eplus=1.5 Eminus=1.775152240763e-29 beltrami_rel=1.3782393322958e-13 div_rms=0
+ support: [(-20, 0, 0), (0, -20, 0), (0, 0, -20), (0, 0, 20), (0, 20, 0), (20, 0, 0)]
+cyclic_CBA E=1.5 h_over_k_u2=-2.384514658371e-19 Eplus=0.75 Eminus=0.75 beltrami_rel=28.284271247462 div_rms=0
+ support: [(-20, 0, 0), (0, -20, 0), (0, 0, -20), (0, 0, 20), (0, 20, 0), (20, 0, 0)]
+printed_ABC E=1.5 h_over_k_u2=0.66666666666667 Eplus=1.25 Eminus=0.25 beltrami_rel=16.329931618555 div_rms=0
+ support: [(-20, 0, 0), (0, -20, 0), (0, 0, -20), (0, 0, 20), (0, 20, 0), (20, 0, 0)]
+printed_CBA E=2 h_over_k_u2=-3.3758962423897e-18 Eplus=1 Eminus=1 beltrami_rel=28.284271247462 div_rms=0
+ support: [(-20, 0, 0), (0, -20, 0), (0, 0, -20), (0, 0, 20), (0, 20, 0), (20, 0, 0)]
+exact ordered FF sum counts by |q|^2: [(0, 6), (800, 24), (1600, 6)]
+nonzero FF outputs 0 < |q| < kf: 0
+ALL CHECKS PASS

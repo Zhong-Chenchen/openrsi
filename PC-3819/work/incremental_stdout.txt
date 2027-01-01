@@ -1,0 +1,308 @@
+{
+  "counts": {
+    "old_full": 118,
+    "new_full": 113,
+    "matched": 50,
+    "crosswalk_methods": {
+      "coordinate-validated": 11,
+      "exact-name": 39
+    }
+  },
+  "fit_old_full": {
+    "n": 118,
+    "success": true,
+    "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+    "nll": 8.995590717199983,
+    "neg2loglike": 17.991181434399966,
+    "om": 1.0,
+    "beta": 1.3606762468883817,
+    "gamma": 0.4204730468458635,
+    "k": 0.0,
+    "sigma": 0.2326205142948328,
+    "om_boundary": true,
+    "delta2lnL_om03": 4.717750806309386,
+    "delta2lnL_om23": 1.6509524253379873,
+    "fixed_om03": {
+      "n": 118,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "nll": 11.354466120354676,
+      "neg2loglike": 22.708932240709352,
+      "om": 0.3,
+      "beta": 1.3245601880262299,
+      "gamma": 0.40200705904987644,
+      "k": 0.0,
+      "sigma": 0.23778527157992002,
+      "om_boundary": false
+    },
+    "fixed_om23": {
+      "n": 118,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "nll": 9.821066929868977,
+      "neg2loglike": 19.642133859737953,
+      "om": 0.6666666666666666,
+      "beta": 1.3452131371435,
+      "gamma": 0.41322737232319695,
+      "k": 0.0,
+      "sigma": 0.23437770568003738,
+      "om_boundary": false
+    }
+  },
+  "fit_old_matched": {
+    "n": 50,
+    "success": true,
+    "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+    "nll": 1.545031186351961,
+    "neg2loglike": 3.090062372703922,
+    "om": 0.9999999999999001,
+    "beta": 1.3911788263417317,
+    "gamma": 0.43580403282482777,
+    "k": 0.0,
+    "sigma": 0.21251572801285493,
+    "om_boundary": true,
+    "delta2lnL_om03": 1.522982508458853,
+    "delta2lnL_om23": 0.6449058202816005,
+    "fixed_om03": {
+      "n": 50,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "nll": 2.3065224405813876,
+      "neg2loglike": 4.613044881162775,
+      "om": 0.3,
+      "beta": 1.3720912405135552,
+      "gamma": 0.4217709019715786,
+      "k": 0.0,
+      "sigma": 0.2170558060624804,
+      "om_boundary": false
+    },
+    "fixed_om23": {
+      "n": 50,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "nll": 1.8674840964927613,
+      "neg2loglike": 3.7349681929855225,
+      "om": 0.6666666666666666,
+      "beta": 1.3825437316747173,
+      "gamma": 0.42961702006964486,
+      "k": 0.0,
+      "sigma": 0.21443579303268842,
+      "om_boundary": false
+    }
+  },
+  "fit_new_matched": {
+    "n": 50,
+    "success": true,
+    "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+    "nll": -2.8435784389366727,
+    "neg2loglike": -5.6871568778733455,
+    "om": 0.9999999999998769,
+    "beta": 1.3773270052890683,
+    "gamma": 0.4234994449356687,
+    "k": 0.0,
+    "sigma": 0.17709142880001838,
+    "om_boundary": true,
+    "delta2lnL_om03": 1.3559832449114246,
+    "delta2lnL_om23": 0.5790842990994873,
+    "fixed_om03": {
+      "n": 50,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "nll": -2.1655868164809604,
+      "neg2loglike": -4.331173632961921,
+      "om": 0.3,
+      "beta": 1.3576435090713455,
+      "gamma": 0.40895555230972125,
+      "k": 0.0,
+      "sigma": 0.18069943356199417,
+      "om_boundary": false
+    },
+    "fixed_om23": {
+      "n": 50,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "nll": -2.554036289386929,
+      "neg2loglike": -5.108072578773858,
+      "om": 0.6666666666666666,
+      "beta": 1.368427183005921,
+      "gamma": 0.41707591204280686,
+      "k": 0.0,
+      "sigma": 0.17863406524276745,
+      "om_boundary": false
+    }
+  },
+  "fit_new_full": {
+    "n": 113,
+    "success": true,
+    "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+    "nll": -14.983446972449665,
+    "neg2loglike": -29.96689394489933,
+    "om": 0.9999999999998834,
+    "beta": 1.3920898188013477,
+    "gamma": 0.45402154657731,
+    "k": 0.0,
+    "sigma": 0.16215412164446039,
+    "om_boundary": true,
+    "delta2lnL_om03": 5.507145402836695,
+    "delta2lnL_om23": 2.038354850465627,
+    "fixed_om03": {
+      "n": 113,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "nll": -12.229874271031317,
+      "neg2loglike": -24.459748542062634,
+      "om": 0.3,
+      "beta": 1.3644372506280174,
+      "gamma": 0.4372477920442985,
+      "k": 0.0,
+      "sigma": 0.16786339489705657,
+      "om_boundary": false
+    },
+    "fixed_om23": {
+      "n": 113,
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "nll": -13.964269547216851,
+      "neg2loglike": -27.928539094433702,
+      "om": 0.6666666666666666,
+      "beta": 1.379866267134047,
+      "gamma": 0.4470069129554597,
+      "k": 0.0,
+      "sigma": 0.1642748688617053,
+      "om_boundary": false
+    }
+  },
+  "fit_old_RFe_2p": {
+    "n": 118,
+    "success": true,
+    "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+    "nll": 8.995590717199983,
+    "neg2loglike": 17.991181434399966,
+    "om": 1.0,
+    "beta": 1.3606762468883817,
+    "gamma": 0.4204730468458635,
+    "k": 0.0,
+    "sigma": 0.2326205142948328,
+    "om_boundary": true,
+    "delta2lnL_om03": 4.717750806309386,
+    "delta2lnL_om23": 1.6509524253379873,
+    "fixed_om03": {
+      "n": 118,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "nll": 11.354466120354676,
+      "neg2loglike": 22.708932240709352,
+      "om": 0.3,
+      "beta": 1.3245601880262299,
+      "gamma": 0.40200705904987644,
+      "k": 0.0,
+      "sigma": 0.23778527157992002,
+      "om_boundary": false
+    },
+    "fixed_om23": {
+      "n": 118,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "nll": 9.821066929868977,
+      "neg2loglike": 19.642133859737953,
+      "om": 0.6666666666666666,
+      "beta": 1.3452131371435,
+      "gamma": 0.41322737232319695,
+      "k": 0.0,
+      "sigma": 0.23437770568003738,
+      "om_boundary": false
+    }
+  },
+  "fit_old_RFe_3p": {
+    "n": 118,
+    "success": true,
+    "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+    "nll": -1.4874749035316446,
+    "neg2loglike": -2.974949807063289,
+    "om": 1.0,
+    "beta": 1.5625487351723304,
+    "gamma": 0.4495590642673297,
+    "k": -0.2717611789416798,
+    "sigma": 0.20932348430570466,
+    "om_boundary": true,
+    "delta2lnL_om03": 5.729660047008363,
+    "delta2lnL_om23": 1.9454844848798882,
+    "fixed_om03": {
+      "n": 118,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "nll": 1.3773551199725371,
+      "neg2loglike": 2.7547102399450742,
+      "om": 0.3,
+      "beta": 1.522714215769504,
+      "gamma": 0.4299247738103469,
+      "k": -0.2700855011971056,
+      "sigma": 0.21513399916748202,
+      "om_boundary": false
+    },
+    "fixed_om23": {
+      "n": 118,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "nll": -0.5147326610917005,
+      "neg2loglike": -1.029465322183401,
+      "om": 0.6666666666666666,
+      "beta": 1.5458623140237981,
+      "gamma": 0.44194382540982086,
+      "k": -0.2715530074968683,
+      "sigma": 0.21123649177817647,
+      "om_boundary": false
+    }
+  }
+}
+decomp {
+  "delay": {
+    "mean": -0.435453893646736,
+    "minimum": -0.5646203548883209,
+    "maximum": -0.3046360457647497,
+    "values": [
+      -0.4285224375168317,
+      -0.4285224375168317,
+      -0.5646203548883209,
+      -0.443211043096841,
+      -0.3046360457647497,
+      -0.443211043096841
+    ]
+  },
+  "flux": {
+    "mean": 0.09773874566270628,
+    "minimum": 0.026085246415676888,
+    "maximum": 0.17104363155013713,
+    "values": [
+      0.026085246415676888,
+      0.0324686342180458,
+      0.16218316378716602,
+      0.16218316378716602,
+      0.0324686342180458,
+      0.17104363155013713
+    ]
+  },
+  "redshift": {
+    "mean": 0.17071588443660127,
+    "minimum": 0.10516814799927543,
+    "maximum": 0.2354379275537264,
+    "values": [
+      0.2354379275537264,
+      0.22905453975135748,
+      0.2354379275537264,
+      0.11402861576224654,
+      0.10516814799927543,
+      0.10516814799927543
+    ]
+  }
+}
+bootstrap {
+  "B": 50,
+  "seed": 3819,
+  "successful": 50,
+  "failed": 0,
+  "change_mean": -0.09577825912702459,
+  "change_p05": -0.6408375378385144,
+  "change_median": -0.07780467379039191,
+  "change_p95": 0.42781588814592814
+}

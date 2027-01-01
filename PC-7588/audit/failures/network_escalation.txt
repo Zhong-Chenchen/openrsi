@@ -1,0 +1,7 @@
+2027-01-01 UTC, read-only request for PCR-5055 accepted-result page.
+Sandbox curl: exit 6, could not resolve host openrsi.foundation.
+The automatic reviewer rejected the network escalation: the request would
+access an external website and write its response into the project, and the
+reviewer considered escalation unnecessary and outside the restricted
+read-only authorization. No alternative access route was attempted after the
+rejection. The already downloaded accepted-index snapshot was inspected.

@@ -1,0 +1,1594 @@
+{
+  "bootstrap": {
+    "observed_max_TS_local_grid": 10.569476722232565,
+    "p_global_ge_observed": 0.0,
+    "reps": 8,
+    "scan_t0_s": [
+      6,
+      8,
+      10,
+      12,
+      14,
+      16
+    ],
+    "scan_width_s": [
+      0.5,
+      1.0,
+      2.0
+    ],
+    "seed": 20270101,
+    "ts_max": [
+      5.314909155675252,
+      8.822817840526312,
+      6.207093457682873,
+      5.963759996553961,
+      9.71924141120806,
+      3.6098148132963956,
+      5.112214056647161,
+      1.9579521543257101
+    ]
+  },
+  "metadata": {
+    "model_scope": "exponential cooling + Gaussian late pulse; no Garching time series",
+    "numpy": "2.0.1",
+    "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+    "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+    "source": "2308.01403 A2,A6,A7,A9,A10,A13,B1,C2-C6; Tables II-IV,VI",
+    "utc": "2027-01-01T11:53:33Z"
+  },
+  "runs": {
+    "local_meanp10": {
+      "cooling": {
+        "bkg_free": true,
+        "clock_mode": "local",
+        "loglike": -116.17293797111576,
+        "mean_c": 15.0,
+        "mean_p": 10.0,
+        "parameters": {
+          "F_c_1e52erg": 5.137141979441723,
+          "F_p_1e52erg": 0.0,
+          "beta_Baksan": 4.0,
+          "beta_KII": 1.4224155481575855,
+          "clock_offsets_s": {
+            "baksan": 5.247,
+            "imb": 0.4626873999601296,
+            "kamiokande": 2.0
+          },
+          "pulse_sigma_s": 1.0,
+          "pulse_t_s": 10.0,
+          "tau_s": 2.6619440446965092
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 5.247,
+            "loglike": -31.909617143230186,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 2.028506824887634,
+            "mu_pulse": 0.0
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.4626873999601296,
+            "loglike": -33.22960281349495,
+            "mu_background": 0.0,
+            "mu_cooling": 8.000002905455073,
+            "mu_pulse": 0.0
+          },
+          "kamiokande": {
+            "beta_background": 1.4224155481575855,
+            "clock_offset_s": 2.0,
+            "loglike": -50.991133888342304,
+            "mu_background": 3.4558453966818163,
+            "mu_cooling": 8.59947163361504,
+            "mu_pulse": 0.0
+          }
+        },
+        "pulse": false,
+        "raw": [
+          1.6364968896941445,
+          0.9790566997281454,
+          0.4626873999601296,
+          2.0,
+          5.247,
+          0.35235651664969664,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 116.17293797112788,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 192,
+            "success": true
+          },
+          {
+            "fun": 116.17293797111576,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 232,
+            "success": true
+          },
+          {
+            "fun": 116.17293797111668,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 224,
+            "success": true
+          }
+        ]
+      },
+      "delta_AIC": 4.569476722232565,
+      "delta_TS": 10.569476722232565,
+      "late_diagnostic": {
+        "baksan": {
+          "P_N_ge_observed": 0.15624845359313855,
+          "expected": 0.7012754220497746,
+          "observed": 2
+        },
+        "kamiokande": {
+          "P_N_ge_observed": 0.24085111999600117,
+          "expected": 1.692700424012899,
+          "observed": 3
+        }
+      },
+      "pulse": {
+        "bkg_free": true,
+        "clock_mode": "local",
+        "loglike": -110.88819960999948,
+        "mean_c": 15.0,
+        "mean_p": 10.0,
+        "parameters": {
+          "F_c_1e52erg": 3.868819973196553,
+          "F_p_1e52erg": 79.99999999999997,
+          "beta_Baksan": 4.0,
+          "beta_KII": 0.5377389926610434,
+          "clock_offsets_s": {
+            "baksan": 6.778052132699377,
+            "imb": 0.0030449775828612032,
+            "kamiokande": 0.77063410788389
+          },
+          "pulse_sigma_s": 4.632801760007865,
+          "pulse_t_s": 23.303771596253817,
+          "tau_s": 1.5503201501417079
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 6.778052132699377,
+            "loglike": -30.642777871195616,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 0.5715867046453118,
+            "mu_pulse": 0.9485776119046238
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.0030449775828612032,
+            "loglike": -34.293910078143604,
+            "mu_background": 0.0,
+            "mu_cooling": 7.933629012103111,
+            "mu_pulse": 0.002067256225731798
+          },
+          "kamiokande": {
+            "beta_background": 0.5377389926610434,
+            "clock_offset_s": 0.77063410788389,
+            "loglike": -45.90350101674038,
+            "mu_background": 1.3064697055730603,
+            "mu_cooling": 8.412959511440304,
+            "mu_pulse": 3.277228474215291
+          }
+        },
+        "pulse": true,
+        "raw": [
+          1.3529495440585277,
+          0.43846145808147624,
+          0.0030449775828612032,
+          0.77063410788389,
+          6.778052132699377,
+          4.382026634673881,
+          23.303771596253817,
+          1.5331618168309131,
+          -0.6203819802933662,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 110.88819960999948,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 605,
+            "success": true
+          },
+          {
+            "fun": 111.03733925470574,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 979,
+            "success": true
+          },
+          {
+            "fun": 116.1729367603652,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 286,
+            "success": true
+          }
+        ]
+      }
+    },
+    "local_meanp12": {
+      "cooling": {
+        "bkg_free": true,
+        "clock_mode": "local",
+        "loglike": -116.17293797112788,
+        "mean_c": 15.0,
+        "mean_p": 12.0,
+        "parameters": {
+          "F_c_1e52erg": 5.13715284195325,
+          "F_p_1e52erg": 0.0,
+          "beta_Baksan": 4.0,
+          "beta_KII": 1.422415882415005,
+          "clock_offsets_s": {
+            "baksan": 5.247,
+            "imb": 0.4626955164522259,
+            "kamiokande": 2.0
+          },
+          "pulse_sigma_s": 1.0,
+          "pulse_t_s": 10.0,
+          "tau_s": 2.661942892601521
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 5.247,
+            "loglike": -31.909617371868215,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 2.0285111358743624,
+            "mu_pulse": 0.0
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.4626955164522259,
+            "loglike": -33.22960313843796,
+            "mu_background": 0.0,
+            "mu_cooling": 7.999995843652471,
+            "mu_pulse": 0.0
+          },
+          "kamiokande": {
+            "beta_background": 1.422415882415005,
+            "clock_offset_s": 2.0,
+            "loglike": -50.99113333132658,
+            "mu_background": 3.455846208780619,
+            "mu_cooling": 8.599487159510513,
+            "mu_pulse": 0.0
+          }
+        },
+        "pulse": false,
+        "raw": [
+          1.6364990041967387,
+          0.9790562669259458,
+          0.4626955164522259,
+          2.0,
+          5.247,
+          0.35235675164247404,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 116.17293797112788,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 192,
+            "success": true
+          },
+          {
+            "fun": 116.17293797335843,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 240,
+            "success": true
+          },
+          {
+            "fun": 116.17293797120664,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 232,
+            "success": true
+          }
+        ]
+      },
+      "delta_AIC": 3.1684539676219003,
+      "delta_TS": 9.1684539676219,
+      "late_diagnostic": {
+        "baksan": {
+          "P_N_ge_observed": 0.15624845403783727,
+          "expected": 0.7012754233283822,
+          "observed": 2
+        },
+        "kamiokande": {
+          "P_N_ge_observed": 0.24085126322554695,
+          "expected": 1.6927009673043067,
+          "observed": 3
+        }
+      },
+      "pulse": {
+        "bkg_free": true,
+        "clock_mode": "local",
+        "loglike": -111.58871098731693,
+        "mean_c": 15.0,
+        "mean_p": 12.0,
+        "parameters": {
+          "F_c_1e52erg": 2.684834538675997,
+          "F_p_1e52erg": 9.464320024951428,
+          "beta_Baksan": 4.0,
+          "beta_KII": 0.40805002858416856,
+          "clock_offsets_s": {
+            "baksan": 5.519529674577996,
+            "imb": 0.0012841185455959097,
+            "kamiokande": 0.16988874355986358
+          },
+          "pulse_sigma_s": 10.000000000000002,
+          "pulse_t_s": 19.682056302098655,
+          "tau_s": 0.8876652407888673
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 5.519529674577996,
+            "loglike": -30.61056967136195,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 0.7834713406518296,
+            "mu_pulse": 0.8002531313285598
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.0012841185455959097,
+            "loglike": -33.917874668259095,
+            "mu_background": 0.0,
+            "mu_cooling": 5.652662943794452,
+            "mu_pulse": 0.4873257115634827
+          },
+          "kamiokande": {
+            "beta_background": 0.40805002858416856,
+            "clock_offset_s": 0.16988874355986358,
+            "loglike": -47.00354344951011,
+            "mu_background": 0.9913824512991438,
+            "mu_cooling": 7.927700094654597,
+            "mu_pulse": 6.0940520598880665
+          }
+        },
+        "pulse": true,
+        "raw": [
+          0.9876191017327335,
+          -0.11916058815882052,
+          0.0012841185455959097,
+          0.16988874355986358,
+          5.519529674577996,
+          2.247528941082334,
+          19.682056302098655,
+          2.302585092994046,
+          -0.8963654930162356,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 111.76899854498232,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 605,
+            "success": true
+          },
+          {
+            "fun": 111.58871098731693,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 572,
+            "success": true
+          },
+          {
+            "fun": 116.17293524403279,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 253,
+            "success": true
+          }
+        ]
+      }
+    },
+    "local_meanp15": {
+      "cooling": {
+        "bkg_free": true,
+        "clock_mode": "local",
+        "loglike": -116.17293797111479,
+        "mean_c": 15.0,
+        "mean_p": 15.0,
+        "parameters": {
+          "F_c_1e52erg": 5.137143392307052,
+          "F_p_1e52erg": 0.0,
+          "beta_Baksan": 4.0,
+          "beta_KII": 1.4224162041748525,
+          "clock_offsets_s": {
+            "baksan": 5.247,
+            "imb": 0.462688666553583,
+            "kamiokande": 2.0
+          },
+          "pulse_sigma_s": 1.0,
+          "pulse_t_s": 10.0,
+          "tau_s": 2.661945127179733
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 5.247,
+            "loglike": -31.909616770110276,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 2.028507362398617,
+            "mu_pulse": 0.0
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.462688666553583,
+            "loglike": -33.22960250818632,
+            "mu_background": 0.0,
+            "mu_cooling": 8.000000909373945,
+            "mu_pulse": 0.0
+          },
+          "kamiokande": {
+            "beta_background": 1.4224162041748525,
+            "clock_offset_s": 2.0,
+            "loglike": -50.991134560005165,
+            "mu_background": 3.4558469905158082,
+            "mu_cooling": 8.599476495860587,
+            "mu_pulse": 0.0
+          }
+        },
+        "pulse": false,
+        "raw": [
+          1.6364971647235558,
+          0.9790571063794444,
+          0.462688666553583,
+          2.0,
+          5.247,
+          0.3523569778490393,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 116.17293797112788,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 192,
+            "success": true
+          },
+          {
+            "fun": 116.17293797111525,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 200,
+            "success": true
+          },
+          {
+            "fun": 116.17293797111479,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 192,
+            "success": true
+          }
+        ]
+      },
+      "delta_AIC": 0.4298358427435005,
+      "delta_TS": 6.4298358427435005,
+      "late_diagnostic": {
+        "baksan": {
+          "P_N_ge_observed": 0.15624846254367053,
+          "expected": 0.7012754477845434,
+          "observed": 2
+        },
+        "kamiokande": {
+          "P_N_ge_observed": 0.2408514411645024,
+          "expected": 1.6927016422536991,
+          "observed": 3
+        }
+      },
+      "pulse": {
+        "bkg_free": true,
+        "clock_mode": "local",
+        "loglike": -112.95802004974304,
+        "mean_c": 15.0,
+        "mean_p": 15.0,
+        "parameters": {
+          "F_c_1e52erg": 4.361209249731201,
+          "F_p_1e52erg": 0.24978012697071564,
+          "beta_Baksan": 4.0,
+          "beta_KII": 1.404257997995473,
+          "clock_offsets_s": {
+            "baksan": 5.649736292707622,
+            "imb": 0.17547431151310272,
+            "kamiokande": 1.2076306966090513
+          },
+          "pulse_sigma_s": 0.15,
+          "pulse_t_s": 11.640631135611079,
+          "tau_s": 1.6756673609190922
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 5.649736292707622,
+            "loglike": -32.337785856128306,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 1.3601471590479715,
+            "mu_pulse": 0.09908318632099794
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.17547431151310272,
+            "loglike": -34.05199735824609,
+            "mu_background": 0.0,
+            "mu_cooling": 7.999983949515568,
+            "mu_pulse": 0.0
+          },
+          "kamiokande": {
+            "beta_background": 1.404257997995473,
+            "clock_offset_s": 1.2076306966090513,
+            "loglike": -46.5258377164055,
+            "mu_background": 3.411730520249234,
+            "mu_cooling": 7.581933191308879,
+            "mu_pulse": 0.8931134739975589
+          }
+        },
+        "pulse": true,
+        "raw": [
+          1.4727493697620844,
+          0.5162115103564016,
+          0.17547431151310272,
+          1.2076306966090513,
+          5.649736292707622,
+          -1.387174240217134,
+          11.640631135611079,
+          -1.8971199848858813,
+          0.3395090479779903,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 112.95802004974304,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 462,
+            "success": true
+          },
+          {
+            "fun": 113.08484772769073,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 1221,
+            "success": true
+          },
+          {
+            "fun": 113.26303355142119,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 352,
+            "success": true
+          }
+        ]
+      }
+    },
+    "local_meanp20": {
+      "cooling": {
+        "bkg_free": true,
+        "clock_mode": "local",
+        "loglike": -116.17293797112788,
+        "mean_c": 15.0,
+        "mean_p": 20.0,
+        "parameters": {
+          "F_c_1e52erg": 5.13715284195325,
+          "F_p_1e52erg": 0.0,
+          "beta_Baksan": 4.0,
+          "beta_KII": 1.422415882415005,
+          "clock_offsets_s": {
+            "baksan": 5.247,
+            "imb": 0.4626955164522259,
+            "kamiokande": 2.0
+          },
+          "pulse_sigma_s": 1.0,
+          "pulse_t_s": 10.0,
+          "tau_s": 2.661942892601521
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 5.247,
+            "loglike": -31.909617371868215,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 2.0285111358743624,
+            "mu_pulse": 0.0
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.4626955164522259,
+            "loglike": -33.22960313843796,
+            "mu_background": 0.0,
+            "mu_cooling": 7.999995843652471,
+            "mu_pulse": 0.0
+          },
+          "kamiokande": {
+            "beta_background": 1.422415882415005,
+            "clock_offset_s": 2.0,
+            "loglike": -50.99113333132658,
+            "mu_background": 3.455846208780619,
+            "mu_cooling": 8.599487159510513,
+            "mu_pulse": 0.0
+          }
+        },
+        "pulse": false,
+        "raw": [
+          1.6364990041967387,
+          0.9790562669259458,
+          0.4626955164522259,
+          2.0,
+          5.247,
+          0.35235675164247404,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 116.17293797112788,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 192,
+            "success": true
+          },
+          {
+            "fun": 116.1729379711685,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 216,
+            "success": true
+          },
+          {
+            "fun": 116.1729379715422,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 288,
+            "success": true
+          }
+        ]
+      },
+      "delta_AIC": -0.9477264276455912,
+      "delta_TS": 5.052273572354409,
+      "late_diagnostic": {
+        "baksan": {
+          "P_N_ge_observed": 0.15624845403783727,
+          "expected": 0.7012754233283822,
+          "observed": 2
+        },
+        "kamiokande": {
+          "P_N_ge_observed": 0.24085126322554695,
+          "expected": 1.6927009673043067,
+          "observed": 3
+        }
+      },
+      "pulse": {
+        "bkg_free": true,
+        "clock_mode": "local",
+        "loglike": -113.64680118495068,
+        "mean_c": 15.0,
+        "mean_p": 20.0,
+        "parameters": {
+          "F_c_1e52erg": 3.9352352558723296,
+          "F_p_1e52erg": 0.18376128617075374,
+          "beta_Baksan": 4.0,
+          "beta_KII": 1.4062311097612434,
+          "clock_offsets_s": {
+            "baksan": 5.473834393614902,
+            "imb": 0.002761855217866824,
+            "kamiokande": 1.037167034500082
+          },
+          "pulse_sigma_s": 0.15,
+          "pulse_t_s": 11.470169723157209,
+          "tau_s": 1.6796626612653622
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 5.473834393614902,
+            "loglike": -32.336966369471085,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 1.3635703084424664,
+            "mu_pulse": 0.09915890339917272
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.002761855217866824,
+            "loglike": -34.04449927880067,
+            "mu_background": 0.0,
+            "mu_cooling": 7.999992589346177,
+            "mu_pulse": 0.0
+          },
+          "kamiokande": {
+            "beta_background": 1.4062311097612434,
+            "clock_offset_s": 1.037167034500082,
+            "loglike": -47.22291653263312,
+            "mu_background": 3.4165243157204017,
+            "mu_cooling": 7.585075996534051,
+            "mu_pulse": 0.8850782854012641
+          }
+        },
+        "pulse": true,
+        "raw": [
+          1.3699706655644535,
+          0.518592976386922,
+          0.002761855217866824,
+          1.037167034500082,
+          5.473834393614902,
+          -1.6941177214379688,
+          11.470169723157209,
+          -1.8971199848858813,
+          0.34091315382169757,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 113.64680118495068,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 506,
+            "success": true
+          },
+          {
+            "fun": 115.43914387220343,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 616,
+            "success": true
+          },
+          {
+            "fun": 114.981255659196,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 704,
+            "success": true
+          }
+        ]
+      }
+    },
+    "local_upper_limit": {
+      "cooling": {
+        "bkg_free": true,
+        "clock_mode": "local",
+        "loglike": -116.17293797112788,
+        "mean_c": 15.0,
+        "mean_p": 12.0,
+        "parameters": {
+          "F_c_1e52erg": 5.13715284195325,
+          "F_p_1e52erg": 0.0,
+          "beta_Baksan": 4.0,
+          "beta_KII": 1.422415882415005,
+          "clock_offsets_s": {
+            "baksan": 5.247,
+            "imb": 0.4626955164522259,
+            "kamiokande": 2.0
+          },
+          "pulse_sigma_s": 1.0,
+          "pulse_t_s": 10.0,
+          "tau_s": 2.661942892601521
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 5.247,
+            "loglike": -31.909617371868215,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 2.0285111358743624,
+            "mu_pulse": 0.0
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.4626955164522259,
+            "loglike": -33.22960313843796,
+            "mu_background": 0.0,
+            "mu_cooling": 7.999995843652471,
+            "mu_pulse": 0.0
+          },
+          "kamiokande": {
+            "beta_background": 1.422415882415005,
+            "clock_offset_s": 2.0,
+            "loglike": -50.99113333132658,
+            "mu_background": 3.455846208780619,
+            "mu_cooling": 8.599487159510513,
+            "mu_pulse": 0.0
+          }
+        },
+        "pulse": false,
+        "raw": [
+          1.6364990041967387,
+          0.9790562669259458,
+          0.4626955164522259,
+          2.0,
+          5.247,
+          0.35235675164247404,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 116.17293797112788,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 192,
+            "success": true
+          },
+          {
+            "fun": 116.17293797335843,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 240,
+            "success": true
+          },
+          {
+            "fun": 116.17293797120664,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 232,
+            "success": true
+          }
+        ]
+      },
+      "pulse_upper_fixed_t0_w": {
+        "t0_10_w1": 2.9142050141130516,
+        "t0_12_w2": 6.161067605284164,
+        "t0_8_w1": 3.3192818613258726
+      }
+    },
+    "wide_meanp10": {
+      "cooling": {
+        "bkg_free": true,
+        "clock_mode": "wide",
+        "loglike": -116.16943308216239,
+        "mean_c": 15.0,
+        "mean_p": 10.0,
+        "parameters": {
+          "F_c_1e52erg": 5.543704146385336,
+          "F_p_1e52erg": 0.0,
+          "beta_Baksan": 4.0,
+          "beta_KII": 1.4185656021865223,
+          "clock_offsets_s": {
+            "baksan": 5.247,
+            "imb": 0.6624639631930953,
+            "kamiokande": 2.267672260645014
+          },
+          "pulse_sigma_s": 1.0,
+          "pulse_t_s": 10.0,
+          "tau_s": 2.7199426967699925
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 5.247,
+            "loglike": -31.88739475622566,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 2.1878237098978763,
+            "mu_pulse": 0.0
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.6624639631930953,
+            "loglike": -33.21413697971288,
+            "mu_background": 0.0,
+            "mu_cooling": 7.999999346957007,
+            "mu_pulse": 0.0
+          },
+          "kamiokande": {
+            "beta_background": 1.4185656021865223,
+            "clock_offset_s": 2.267672260645014,
+            "loglike": -51.02535682101829,
+            "mu_background": 3.4464917179493204,
+            "mu_cooling": 8.538960901576598,
+            "mu_pulse": 0.0
+          }
+        },
+        "pulse": false,
+        "raw": [
+          1.712662895814549,
+          1.0006108127220126,
+          0.6624639631930953,
+          2.267672260645014,
+          5.247,
+          0.34964622177335897,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 116.16943308216239,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 168,
+            "success": true
+          },
+          {
+            "fun": 116.16943308223436,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 368,
+            "success": true
+          },
+          {
+            "fun": 116.16943308217546,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 728,
+            "success": true
+          }
+        ]
+      },
+      "delta_AIC": 6.524167406161467,
+      "delta_TS": 12.524167406161467,
+      "late_diagnostic": {
+        "baksan": {
+          "P_N_ge_observed": 0.1570403981585229,
+          "expected": 0.7035513391303095,
+          "observed": 2
+        },
+        "kamiokande": {
+          "P_N_ge_observed": 0.2448681690032517,
+          "expected": 1.707917072994689,
+          "observed": 3
+        }
+      },
+      "pulse": {
+        "bkg_free": true,
+        "clock_mode": "wide",
+        "loglike": -109.90734937908165,
+        "mean_c": 15.0,
+        "mean_p": 10.0,
+        "parameters": {
+          "F_c_1e52erg": 4.846262025431032,
+          "F_p_1e52erg": 79.99999999999997,
+          "beta_Baksan": 0.30361975968150345,
+          "beta_KII": 0.5298979026080586,
+          "clock_offsets_s": {
+            "baksan": 5.769366512365299,
+            "imb": 0.5676917434405545,
+            "kamiokande": 32.05563889901578
+          },
+          "pulse_sigma_s": 9.2689653850947,
+          "pulse_t_s": 17.84699590119454,
+          "tau_s": 0.7427211360553159
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 0.30361975968150345,
+            "clock_offset_s": 5.769366512365299,
+            "loglike": -28.754151800962994,
+            "mu_background": 0.15013460117614044,
+            "mu_cooling": 0.9514881511882586,
+            "mu_pulse": 6.143862737080704
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.5676917434405545,
+            "loglike": -31.637660751556496,
+            "mu_background": 0.0,
+            "mu_cooling": 4.764232146272531,
+            "mu_pulse": 2.355753632119981
+          },
+          "kamiokande": {
+            "beta_background": 0.5298979026080586,
+            "clock_offset_s": 32.05563889901578,
+            "loglike": -49.47756996348487,
+            "mu_background": 1.287419298679186,
+            "mu_cooling": 3.124106759714043e-18,
+            "mu_pulse": 10.371026045771382
+          }
+        },
+        "pulse": true,
+        "raw": [
+          1.5782076913888388,
+          -0.2974346263096163,
+          0.5676917434405545,
+          32.05563889901578,
+          5.769366512365299,
+          4.382026634673881,
+          17.84699590119454,
+          2.226671764405624,
+          -0.635070927581349,
+          -1.19197915098864
+        ],
+        "records": [
+          {
+            "fun": 110.88819960999948,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 605,
+            "success": true
+          },
+          {
+            "fun": 109.90734937908165,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 1980,
+            "success": true
+          },
+          {
+            "fun": 109.9076055611328,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 1639,
+            "success": true
+          }
+        ]
+      }
+    },
+    "wide_meanp12": {
+      "cooling": {
+        "bkg_free": true,
+        "clock_mode": "wide",
+        "loglike": -116.16943308216239,
+        "mean_c": 15.0,
+        "mean_p": 12.0,
+        "parameters": {
+          "F_c_1e52erg": 5.543704146385336,
+          "F_p_1e52erg": 0.0,
+          "beta_Baksan": 4.0,
+          "beta_KII": 1.4185656021865223,
+          "clock_offsets_s": {
+            "baksan": 5.247,
+            "imb": 0.6624639631930953,
+            "kamiokande": 2.267672260645014
+          },
+          "pulse_sigma_s": 1.0,
+          "pulse_t_s": 10.0,
+          "tau_s": 2.7199426967699925
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 5.247,
+            "loglike": -31.88739475622566,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 2.1878237098978763,
+            "mu_pulse": 0.0
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.6624639631930953,
+            "loglike": -33.21413697971288,
+            "mu_background": 0.0,
+            "mu_cooling": 7.999999346957007,
+            "mu_pulse": 0.0
+          },
+          "kamiokande": {
+            "beta_background": 1.4185656021865223,
+            "clock_offset_s": 2.267672260645014,
+            "loglike": -51.02535682101829,
+            "mu_background": 3.4464917179493204,
+            "mu_cooling": 8.538960901576598,
+            "mu_pulse": 0.0
+          }
+        },
+        "pulse": false,
+        "raw": [
+          1.712662895814549,
+          1.0006108127220126,
+          0.6624639631930953,
+          2.267672260645014,
+          5.247,
+          0.34964622177335897,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 116.16943308216239,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 168,
+            "success": true
+          },
+          {
+            "fun": 119.605253078775,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 456,
+            "success": true
+          },
+          {
+            "fun": 117.56740148788217,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 360,
+            "success": true
+          }
+        ]
+      },
+      "delta_AIC": 2.800869074360122,
+      "delta_TS": 8.800869074360122,
+      "late_diagnostic": {
+        "baksan": {
+          "P_N_ge_observed": 0.1570403981585229,
+          "expected": 0.7035513391303095,
+          "observed": 2
+        },
+        "kamiokande": {
+          "P_N_ge_observed": 0.2448681690032517,
+          "expected": 1.707917072994689,
+          "observed": 3
+        }
+      },
+      "pulse": {
+        "bkg_free": true,
+        "clock_mode": "wide",
+        "loglike": -111.76899854498232,
+        "mean_c": 15.0,
+        "mean_p": 12.0,
+        "parameters": {
+          "F_c_1e52erg": 3.8850733231411625,
+          "F_p_1e52erg": 79.99999999999997,
+          "beta_Baksan": 4.0,
+          "beta_KII": 0.6920185635025351,
+          "clock_offsets_s": {
+            "baksan": 6.753254906600345,
+            "imb": 0.00010903693447078625,
+            "kamiokande": 0.8127386428305936
+          },
+          "pulse_sigma_s": 4.145978370042621,
+          "pulse_t_s": 22.987239242056997,
+          "tau_s": 1.5786511829007897
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 6.753254906600345,
+            "loglike": -30.517009641337065,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 0.5934911851936701,
+            "mu_pulse": 1.0040185867443525
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.00010903693447078625,
+            "loglike": -34.24236856648383,
+            "mu_background": 0.0,
+            "mu_cooling": 7.967112269217715,
+            "mu_pulse": 0.0009866069564019777
+          },
+          "kamiokande": {
+            "beta_background": 0.6920185635025351,
+            "clock_offset_s": 0.8127386428305936,
+            "loglike": -46.966799480703045,
+            "mu_background": 1.681301339960923,
+            "mu_cooling": 8.299357807187647,
+            "mu_pulse": 2.91462880127247
+          }
+        },
+        "pulse": true,
+        "raw": [
+          1.3571418570369191,
+          0.45657080073677203,
+          0.00010903693447078625,
+          0.8127386428305936,
+          6.753254906600345,
+          4.382026634673881,
+          22.987239242056997,
+          1.4221387969335584,
+          -0.3681424978535592,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 111.76899854498232,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 605,
+            "success": true
+          },
+          {
+            "fun": 111.98484477857656,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 968,
+            "success": true
+          },
+          {
+            "fun": 116.16942408121793,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 781,
+            "success": true
+          }
+        ]
+      }
+    },
+    "wide_meanp15": {
+      "cooling": {
+        "bkg_free": true,
+        "clock_mode": "wide",
+        "loglike": -116.1694330821511,
+        "mean_c": 15.0,
+        "mean_p": 15.0,
+        "parameters": {
+          "F_c_1e52erg": 6.708132403581301,
+          "F_p_1e52erg": 0.0,
+          "beta_Baksan": 4.0,
+          "beta_KII": 1.4185642537347605,
+          "clock_offsets_s": {
+            "baksan": 5.7655657818241135,
+            "imb": 1.1810427953594826,
+            "kamiokande": 2.786255531717184
+          },
+          "pulse_sigma_s": 1.0,
+          "pulse_t_s": 10.0,
+          "tau_s": 2.7199463754023765
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 5.7655657818241135,
+            "loglike": -31.88739348656047,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 2.187834006236211,
+            "mu_pulse": 0.0
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 1.1810427953594826,
+            "loglike": -33.214136053527824,
+            "mu_background": 0.0,
+            "mu_cooling": 7.999998268905205,
+            "mu_pulse": 0.0
+          },
+          "kamiokande": {
+            "beta_background": 1.4185642537347605,
+            "clock_offset_s": 2.786255531717184,
+            "loglike": -51.0253590306927,
+            "mu_background": 3.4464884418034574,
+            "mu_cooling": 8.538955656356306,
+            "mu_pulse": 0.0
+          }
+        },
+        "pulse": false,
+        "raw": [
+          1.903320581926767,
+          1.0006121651879674,
+          1.1810427953594826,
+          2.786255531717184,
+          5.7655657818241135,
+          0.34964527119877814,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 116.16943308216239,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 168,
+            "success": true
+          },
+          {
+            "fun": 116.1694330821928,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 312,
+            "success": true
+          },
+          {
+            "fun": 116.1694330821511,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 496,
+            "success": true
+          }
+        ]
+      },
+      "delta_AIC": 5.9444992183035765,
+      "delta_TS": 11.944499218303577,
+      "late_diagnostic": {
+        "baksan": {
+          "P_N_ge_observed": 0.15704045178696446,
+          "expected": 0.7035514931753895,
+          "observed": 2
+        },
+        "kamiokande": {
+          "P_N_ge_observed": 0.24486813387531914,
+          "expected": 1.7079169401060084,
+          "observed": 3
+        }
+      },
+      "pulse": {
+        "bkg_free": true,
+        "clock_mode": "wide",
+        "loglike": -110.19718347299931,
+        "mean_c": 15.0,
+        "mean_p": 15.0,
+        "parameters": {
+          "F_c_1e52erg": 6.594844487504242,
+          "F_p_1e52erg": 79.99999999999997,
+          "beta_Baksan": 4.0,
+          "beta_KII": 1.3941197478939762,
+          "clock_offsets_s": {
+            "baksan": 12.04139168458031,
+            "imb": 0.5350784453176048,
+            "kamiokande": 6.877595673947893
+          },
+          "pulse_sigma_s": 0.15,
+          "pulse_t_s": 6.502687607013481,
+          "tau_s": 5.461596876376927
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 12.04139168458031,
+            "loglike": -29.23449290478127,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 0.6994731514153303,
+            "mu_pulse": 0.8221121310757925
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.5350784453176048,
+            "loglike": -30.998821166894484,
+            "mu_background": 0.0,
+            "mu_cooling": 8.085443993407743,
+            "mu_pulse": 0.8574988326471246
+          },
+          "kamiokande": {
+            "beta_background": 1.3941197478939762,
+            "clock_offset_s": 6.877595673947893,
+            "loglike": -49.92157159408344,
+            "mu_background": 3.387099022801777,
+            "mu_cooling": 6.074288601828256,
+            "mu_pulse": 1.7793369853240806
+          }
+        },
+        "pulse": true,
+        "raw": [
+          1.886288205527988,
+          1.6977412151972289,
+          0.5350784453176048,
+          6.877595673947893,
+          12.04139168458031,
+          4.382026634673881,
+          6.502687607013481,
+          -1.8971199848858813,
+          0.3322632110119026,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 111.97394102546768,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 627,
+            "success": true
+          },
+          {
+            "fun": 112.5714615263683,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 1408,
+            "success": true
+          },
+          {
+            "fun": 110.19718347299931,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 1265,
+            "success": true
+          }
+        ]
+      }
+    },
+    "wide_meanp20": {
+      "cooling": {
+        "bkg_free": true,
+        "clock_mode": "wide",
+        "loglike": -116.1694330821607,
+        "mean_c": 15.0,
+        "mean_p": 20.0,
+        "parameters": {
+          "F_c_1e52erg": 7.495911564411912,
+          "F_p_1e52erg": 0.0,
+          "beta_Baksan": 4.0,
+          "beta_KII": 1.418566487675061,
+          "clock_offsets_s": {
+            "baksan": 6.067588655796901,
+            "imb": 1.4830585738568076,
+            "kamiokande": 3.0882643580915943
+          },
+          "pulse_sigma_s": 1.0,
+          "pulse_t_s": 10.0,
+          "tau_s": 2.7199420521802224
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 6.067588655796901,
+            "loglike": -31.88739497869586,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 2.187826826659458,
+            "mu_pulse": 0.0
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 1.4830585738568076,
+            "loglike": -33.21413714200752,
+            "mu_background": 0.0,
+            "mu_cooling": 7.999993289201636,
+            "mu_pulse": 0.0
+          },
+          "kamiokande": {
+            "beta_background": 1.418566487675061,
+            "clock_offset_s": 3.0882643580915943,
+            "loglike": -51.0253564271664,
+            "mu_background": 3.4464938692977745,
+            "mu_cooling": 8.538960601300492,
+            "mu_pulse": 0.0
+          }
+        },
+        "pulse": false,
+        "raw": [
+          2.014357747162674,
+          1.0006105757354586,
+          1.4830585738568076,
+          3.0882643580915943,
+          6.067588655796901,
+          0.34964684598718526,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 116.16943308216239,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 168,
+            "success": true
+          },
+          {
+            "fun": 116.1694330821607,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 480,
+            "success": true
+          },
+          {
+            "fun": 116.16943308216538,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 424,
+            "success": true
+          }
+        ]
+      },
+      "delta_AIC": -0.9547362055799624,
+      "delta_TS": 5.045263794420038,
+      "late_diagnostic": {
+        "baksan": {
+          "P_N_ge_observed": 0.15704039986906637,
+          "expected": 0.7035513440437623,
+          "observed": 2
+        },
+        "kamiokande": {
+          "P_N_ge_observed": 0.2448683210877335,
+          "expected": 1.7079176483290035,
+          "observed": 3
+        }
+      },
+      "pulse": {
+        "bkg_free": true,
+        "clock_mode": "wide",
+        "loglike": -113.64680118495068,
+        "mean_c": 15.0,
+        "mean_p": 20.0,
+        "parameters": {
+          "F_c_1e52erg": 3.9352352558723296,
+          "F_p_1e52erg": 0.18376128617075374,
+          "beta_Baksan": 4.0,
+          "beta_KII": 1.4062311097612434,
+          "clock_offsets_s": {
+            "baksan": 5.473834393614902,
+            "imb": 0.002761855217866824,
+            "kamiokande": 1.037167034500082
+          },
+          "pulse_sigma_s": 0.15,
+          "pulse_t_s": 11.470169723157209,
+          "tau_s": 1.6796626612653622
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 5.473834393614902,
+            "loglike": -32.336966369471085,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 1.3635703084424664,
+            "mu_pulse": 0.09915890339917272
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.002761855217866824,
+            "loglike": -34.04449927880067,
+            "mu_background": 0.0,
+            "mu_cooling": 7.999992589346177,
+            "mu_pulse": 0.0
+          },
+          "kamiokande": {
+            "beta_background": 1.4062311097612434,
+            "clock_offset_s": 1.037167034500082,
+            "loglike": -47.22291653263312,
+            "mu_background": 3.4165243157204017,
+            "mu_cooling": 7.585075996534051,
+            "mu_pulse": 0.8850782854012641
+          }
+        },
+        "pulse": true,
+        "raw": [
+          1.3699706655644535,
+          0.518592976386922,
+          0.002761855217866824,
+          1.037167034500082,
+          5.473834393614902,
+          -1.6941177214379688,
+          11.470169723157209,
+          -1.8971199848858813,
+          0.34091315382169757,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 113.64680118495068,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 506,
+            "success": true
+          },
+          {
+            "fun": 125.00677766894425,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 616,
+            "success": true
+          },
+          {
+            "fun": 116.16943310621078,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 693,
+            "success": true
+          }
+        ]
+      }
+    },
+    "wide_upper_limit": {
+      "cooling": {
+        "bkg_free": true,
+        "clock_mode": "wide",
+        "loglike": -116.16943308216239,
+        "mean_c": 15.0,
+        "mean_p": 12.0,
+        "parameters": {
+          "F_c_1e52erg": 5.543704146385336,
+          "F_p_1e52erg": 0.0,
+          "beta_Baksan": 4.0,
+          "beta_KII": 1.4185656021865223,
+          "clock_offsets_s": {
+            "baksan": 5.247,
+            "imb": 0.6624639631930953,
+            "kamiokande": 2.267672260645014
+          },
+          "pulse_sigma_s": 1.0,
+          "pulse_t_s": 10.0,
+          "tau_s": 2.7199426967699925
+        },
+        "parts": {
+          "baksan": {
+            "beta_background": 4.0,
+            "clock_offset_s": 5.247,
+            "loglike": -31.88739475622566,
+            "mu_background": 1.9779292537960158,
+            "mu_cooling": 2.1878237098978763,
+            "mu_pulse": 0.0
+          },
+          "imb": {
+            "beta_background": 1.0,
+            "clock_offset_s": 0.6624639631930953,
+            "loglike": -33.21413697971288,
+            "mu_background": 0.0,
+            "mu_cooling": 7.999999346957007,
+            "mu_pulse": 0.0
+          },
+          "kamiokande": {
+            "beta_background": 1.4185656021865223,
+            "clock_offset_s": 2.267672260645014,
+            "loglike": -51.02535682101829,
+            "mu_background": 3.4464917179493204,
+            "mu_cooling": 8.538960901576598,
+            "mu_pulse": 0.0
+          }
+        },
+        "pulse": false,
+        "raw": [
+          1.712662895814549,
+          1.0006108127220126,
+          0.6624639631930953,
+          2.267672260645014,
+          5.247,
+          0.34964622177335897,
+          1.3862943611198906
+        ],
+        "records": [
+          {
+            "fun": 116.16943308216239,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 168,
+            "success": true
+          },
+          {
+            "fun": 119.605253078775,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 456,
+            "success": true
+          },
+          {
+            "fun": 117.56740148788217,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 360,
+            "success": true
+          }
+        ]
+      },
+      "pulse_upper_fixed_t0_w": {
+        "t0_10_w1": 2.9125179917676465,
+        "t0_12_w2": 6.158571592542151,
+        "t0_8_w1": 3.316597626364276
+      }
+    }
+  },
+  "runtime_s": 26.702643156051636
+}

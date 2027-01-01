@@ -1,0 +1,90 @@
+{
+  "energy_budgets": {
+    "abc-k3-n24-t80.npz": {
+      "delta_energy": -0.15683913259947657,
+      "integrated_dissipation": 20.89794030517774,
+      "integrated_input": 20.72943633616619,
+      "relative_to_integrated_input": 0.0005627184561560682,
+      "trapezoid_residual": 0.011664836412072943
+    },
+    "abc-k4-n24-t80.npz": {
+      "delta_energy": -0.17989156443007093,
+      "integrated_dissipation": 27.35634725370826,
+      "integrated_input": 27.16238849297207,
+      "relative_to_integrated_input": 0.0005178924640504118,
+      "trapezoid_residual": 0.014067196306119856
+    },
+    "abc-k4-n32-t80.npz": {
+      "delta_energy": -0.18209214032142618,
+      "integrated_dissipation": 27.470058831415848,
+      "integrated_input": 27.27472313410803,
+      "relative_to_integrated_input": 0.0004855615553373266,
+      "trapezoid_residual": 0.013243556986392457
+    },
+    "abc-k5-n30-t80.npz": {
+      "delta_energy": -0.2022721775714229,
+      "integrated_dissipation": 34.502647597423156,
+      "integrated_input": 34.28326628743027,
+      "relative_to_integrated_input": 0.0004990519945800272,
+      "trapezoid_residual": 0.017109132421460282
+    },
+    "cba-k3-n24-t80.npz": {
+      "delta_energy": -0.32981466409284965,
+      "integrated_dissipation": 16.825261325957914,
+      "integrated_input": 16.48422804354499,
+      "relative_to_integrated_input": 0.0006805667993938095,
+      "trapezoid_residual": 0.011218618320073093
+    },
+    "cba-k4-n24-t80.npz": {
+      "delta_energy": -0.3272451813583808,
+      "integrated_dissipation": 20.762183361148168,
+      "integrated_input": 20.42070456299693,
+      "relative_to_integrated_input": 0.00069701888830257,
+      "trapezoid_residual": 0.014233616792855341
+    },
+    "cba-k4-n32-t80.npz": {
+      "delta_energy": -0.32553925206951895,
+      "integrated_dissipation": 20.137766450495995,
+      "integrated_input": 19.79879455649679,
+      "relative_to_integrated_input": 0.0006784575642398194,
+      "trapezoid_residual": 0.013432641929685407
+    },
+    "cba-k5-n30-t80.npz": {
+      "delta_energy": -0.33261376981588536,
+      "integrated_dissipation": 27.137816744889278,
+      "integrated_input": 26.788012416727987,
+      "relative_to_integrated_input": 0.0006417257868176389,
+      "trapezoid_residual": 0.01719055834540545
+    },
+    "cba-mixedphase-k4-n24-t80.npz": {
+      "delta_energy": -0.35825557312470757,
+      "integrated_dissipation": 19.553282261963425,
+      "integrated_input": 19.180631846447696,
+      "relative_to_integrated_input": 0.0007504884357439471,
+      "trapezoid_residual": 0.014394842391021068
+    }
+  },
+  "matched_nontrivial_force_phase": {
+    "energy_mixed": 0.1536,
+    "energy_standard": 0.1536,
+    "field_difference_l2": 0.4525483399593903,
+    "helicity_mixed": 1.4286235330544526e-16,
+    "helicity_standard": 1.6089792857403236e-16,
+    "initial_target_max_abs_difference": 0.0,
+    "modal_energy_max_abs_difference": 3.469446951953614e-18,
+    "modal_helicity_max_abs_difference": 9.017787634293521e-18
+  },
+  "timestep_control": {
+    "duk_relative_l2": 2.013253642872639e-05,
+    "final_energy_relative": 1.660877329704982e-06,
+    "groups_relative_l2": 1.7930909690778837e-05,
+    "uk_relative_l2": 5.2620478611209195e-06
+  },
+  "translation_control": {
+    "group_max_abs": 5.222209201006511e-17,
+    "measure_max_abs": 1.1102230246251565e-16,
+    "rhs_max_abs": 8.641030098560686e-17,
+    "velocity_max_abs": 2.969368287472575e-17
+  }
+}
+CONTROL CHECKS PASS (energy integration uses sampled diagnostics)

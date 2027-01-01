@@ -1,0 +1,2923 @@
+{
+  "confidence": 0.95,
+  "starts": [
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    4.0,
+    6.0
+  ],
+  "scales": [
+    1.0,
+    2.0,
+    3.5,
+    5.0,
+    10.0,
+    20.0
+  ],
+  "cutoffs": [
+    {
+      "condition_last_KII": false,
+      "sizes": [
+        11,
+        4
+      ],
+      "fixed": 0.0087049406962701,
+      "six": 0.0010618803522389317,
+      "all_pairs": 0.00024926216496899803
+    },
+    {
+      "condition_last_KII": true,
+      "sizes": [
+        10,
+        4
+      ],
+      "fixed": 0.0087049406962701,
+      "six": 0.0010618803522389317,
+      "all_pairs": 0.0002738437033864196
+    }
+  ],
+  "analyses": [
+    {
+      "start_s": 1.5,
+      "condition_last_KII": false,
+      "observations": [
+        {
+          "detector": "KII",
+          "n": 6,
+          "first": 1.541,
+          "duration": 11.5,
+          "wait": 0.040999999999999925,
+          "stop": 13.0
+        },
+        {
+          "detector": "Baksan",
+          "n": 3,
+          "first": 1.71,
+          "duration": 11.5,
+          "wait": 0.20999999999999996,
+          "stop": 13.0
+        }
+      ],
+      "bounds": [
+        {
+          "tau_s": 1.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.781247987934999
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.781247987934999
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.781247987934999
+          }
+        },
+        {
+          "tau_s": 2.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9275661349903331
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9275661349903331
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9275661349903331
+          }
+        },
+        {
+          "tau_s": 3.5,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9714741890391988
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9714741890391988
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9714741890391988
+          }
+        },
+        {
+          "tau_s": 5.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.983274396318372
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.983274396318372
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.983274396318372
+          }
+        },
+        {
+          "tau_s": 10.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.99239802642351
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.99239802642351
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.99239802642351
+          }
+        },
+        {
+          "tau_s": 20.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9952584246895544
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9952584246895544
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9952584246895544
+          }
+        }
+      ]
+    },
+    {
+      "start_s": 2.0,
+      "condition_last_KII": false,
+      "observations": [
+        {
+          "detector": "KII",
+          "n": 3,
+          "first": 9.219,
+          "duration": 11.0,
+          "wait": 7.218999999999999,
+          "stop": 13.0
+        },
+        {
+          "detector": "Baksan",
+          "n": 2,
+          "first": 7.687,
+          "duration": 11.0,
+          "wait": 5.687,
+          "stop": 13.0
+        }
+      ],
+      "bounds": [
+        {
+          "tau_s": 1.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.016861972323018958,
+            "independent_maximum": 0.01686197232301903,
+            "fractions": {
+              "KII": 0.014883644372896798,
+              "Baksan": 0.0198294642482022
+            },
+            "level": 0.9872032972977429,
+            "reference_if_all_fast": 1.4236298841104195e-13
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.355925678313436,
+            "independent_maximum": 0.35592567831343597,
+            "fractions": {
+              "KII": 0.3539473503633138,
+              "Baksan": 0.3588931702386192
+            },
+            "level": 0.6481395913073259,
+            "reference_if_all_fast": 1.4236298841104195e-13
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.5190172827375126,
+            "independent_maximum": 0.5190172827375128,
+            "fractions": {
+              "KII": 0.5170389547873904,
+              "Baksan": 0.5219847746626958
+            },
+            "level": 0.4850479868832493,
+            "reference_if_all_fast": 1.4236298841104195e-13
+          }
+        },
+        {
+          "tau_s": 2.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.01868251822857552,
+            "independent_maximum": 0.01868251822857556,
+            "fractions": {
+              "KII": 0.0,
+              "Baksan": 0.046706295571438794
+            },
+            "level": 1.0801052807674265,
+            "reference_if_all_fast": 6.580417032716887e-07
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.3879796591842691,
+            "independent_maximum": 0.38797965918426913,
+            "fractions": {
+              "KII": 0.3660372942187645,
+              "Baksan": 0.42089320663252583
+            },
+            "level": 0.7059183697063395,
+            "reference_if_all_fast": 6.580417032716887e-07
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.5656101589283387,
+            "independent_maximum": 0.565610158928336,
+            "fractions": {
+              "KII": 0.543667793962834,
+              "Baksan": 0.5985237063765954
+            },
+            "level": 0.52828786996227,
+            "reference_if_all_fast": 6.580417032716887e-07
+          }
+        },
+        {
+          "tau_s": 3.5,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.024848132440735072,
+            "independent_maximum": 0.02484813244073508,
+            "fractions": {
+              "KII": 0.0,
+              "Baksan": 0.06212033110183768
+            },
+            "level": 1.4365621774368613,
+            "reference_if_all_fast": 0.00020869688693383648
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.49942913152195345,
+            "independent_maximum": 0.4994291315219547,
+            "fractions": {
+              "KII": 0.4370877035262455,
+              "Baksan": 0.5929412735155153
+            },
+            "level": 0.9057412350231837,
+            "reference_if_all_fast": 0.00020869688693383648
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.7273411325694761,
+            "independent_maximum": 0.7273411325694766,
+            "fractions": {
+              "KII": 0.6649997045737681,
+              "Baksan": 0.8208532745630379
+            },
+            "level": 0.6778292339756611,
+            "reference_if_all_fast": 0.00020869688693383648
+          }
+        },
+        {
+          "tau_s": 5.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.032421296454222405,
+            "independent_maximum": 0.03242129645422244,
+            "fractions": {
+              "KII": 0.0,
+              "Baksan": 0.08105324113555601
+            },
+            "level": 1.8743947192284829,
+            "reference_if_all_fast": 0.001519608138321411
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.6404756472401543,
+            "independent_maximum": 0.6404756472401543,
+            "fractions": {
+              "KII": 0.5359359702269777,
+              "Baksan": 0.7972851627599191
+            },
+            "level": 1.1581627976041198,
+            "reference_if_all_fast": 0.001519608138321411
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.929129610931738,
+            "independent_maximum": 0.9291296109317381,
+            "fractions": {
+              "KII": 0.8818826848862297,
+              "Baksan": 1.0
+            },
+            "level": 0.8122160829448678,
+            "reference_if_all_fast": 0.001519608138321411
+          }
+        },
+        {
+          "tau_s": 10.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.06014028160228992,
+            "independent_maximum": 0.06014028160228989,
+            "fractions": {
+              "KII": 0.0,
+              "Baksan": 0.1503507040057248
+            },
+            "level": 3.4769314795110517,
+            "reference_if_all_fast": 0.01109141367756098
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.01109141367756098
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.01109141367756098
+          }
+        },
+        {
+          "tau_s": 20.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.11771584457608242,
+            "independent_maximum": 0.1177158445760826,
+            "fractions": {
+              "KII": 0.0,
+              "Baksan": 0.29428961144020604
+            },
+            "level": 6.805587116310208,
+            "reference_if_all_fast": 0.025734104783734762
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.025734104783734762
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.025734104783734762
+          }
+        }
+      ]
+    },
+    {
+      "start_s": 2.5,
+      "condition_last_KII": false,
+      "observations": [
+        {
+          "detector": "KII",
+          "n": 3,
+          "first": 9.219,
+          "duration": 10.5,
+          "wait": 6.718999999999999,
+          "stop": 13.0
+        },
+        {
+          "detector": "Baksan",
+          "n": 2,
+          "first": 7.687,
+          "duration": 10.5,
+          "wait": 5.187,
+          "stop": 13.0
+        }
+      ],
+      "bounds": [
+        {
+          "tau_s": 1.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.06188361549190704,
+            "independent_maximum": 0.0618836154919085,
+            "fractions": {
+              "KII": 0.05875376708023783,
+              "Baksan": 0.06657838810941086
+            },
+            "level": 0.944534592048907,
+            "reference_if_all_fast": 1.6073070407266519e-12
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.38629237718555787,
+            "independent_maximum": 0.38629237718555803,
+            "fractions": {
+              "KII": 0.3831625287738887,
+              "Baksan": 0.3909871498030617
+            },
+            "level": 0.6201258303552561,
+            "reference_if_all_fast": 1.6073070407266519e-12
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.542334868608514,
+            "independent_maximum": 0.542334868608514,
+            "fractions": {
+              "KII": 0.5392050201968448,
+              "Baksan": 0.5470296412260178
+            },
+            "level": 0.4640833389323001,
+            "reference_if_all_fast": 1.6073070407266519e-12
+          }
+        },
+        {
+          "tau_s": 2.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.06922990450456346,
+            "independent_maximum": 0.06922990450456183,
+            "fractions": {
+              "KII": 0.04104570839190935,
+              "Baksan": 0.11150619867354461
+            },
+            "level": 1.048717193687921,
+            "reference_if_all_fast": 2.1502126600889647e-06
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.4294211024077962,
+            "independent_maximum": 0.42942110240779624,
+            "fractions": {
+              "KII": 0.4012369062951421,
+              "Baksan": 0.47169739657677734
+            },
+            "level": 0.6885259957846882,
+            "reference_if_all_fast": 2.1502126600889647e-06
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.6026751526868557,
+            "independent_maximum": 0.602675152686858,
+            "fractions": {
+              "KII": 0.5744909565742016,
+              "Baksan": 0.6449514468558368
+            },
+            "level": 0.5152719455056287,
+            "reference_if_all_fast": 2.1502126600889647e-06
+          }
+        },
+        {
+          "tau_s": 3.5,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.09314180905110318,
+            "independent_maximum": 0.09314180905110317,
+            "fractions": {
+              "KII": 0.017218723890102927,
+              "Baksan": 0.20702643679260357
+            },
+            "level": 1.3776433602910734,
+            "reference_if_all_fast": 0.0004137341483120724
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.566305608799334,
+            "independent_maximum": 0.5663056087993341,
+            "fractions": {
+              "KII": 0.4903825236383338,
+              "Baksan": 0.6801902365408344
+            },
+            "level": 0.9044795605428425,
+            "reference_if_all_fast": 0.0004137341483120724
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.7939001342320051,
+            "independent_maximum": 0.7939001342320051,
+            "fractions": {
+              "KII": 0.7179770490710049,
+              "Baksan": 0.9077847619735055
+            },
+            "level": 0.6768850351101714,
+            "reference_if_all_fast": 0.0004137341483120724
+          }
+        },
+        {
+          "tau_s": 5.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.12282984244058506,
+            "independent_maximum": 0.12282984244058501,
+            "fractions": {
+              "KII": 0.0,
+              "Baksan": 0.30707460610146264
+            },
+            "level": 1.786268525584931,
+            "reference_if_all_fast": 0.0025211848350901738
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.7348940867472894,
+            "independent_maximum": 0.7348940867472894,
+            "fractions": {
+              "KII": 0.609254273352309,
+              "Baksan": 0.92335380683976
+            },
+            "level": 1.1699893248466338,
+            "reference_if_all_fast": 0.0025211848350901738
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.0025211848350901738
+          }
+        },
+        {
+          "tau_s": 10.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.2309355988546212,
+            "independent_maximum": 0.23093559885462117,
+            "fractions": {
+              "KII": 0.0,
+              "Baksan": 0.577338997136553
+            },
+            "level": 3.358410167062269,
+            "reference_if_all_fast": 0.015393514037127336
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.015393514037127336
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.015393514037127336
+          }
+        },
+        {
+          "tau_s": 20.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.4498138138832662,
+            "independent_maximum": 0.44981381388326636,
+            "fractions": {
+              "KII": 0.08302302313877696,
+              "Baksan": 1.0
+            },
+            "level": 6.051531004880749,
+            "reference_if_all_fast": 0.033162051097653654
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.033162051097653654
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.033162051097653654
+          }
+        }
+      ]
+    },
+    {
+      "start_s": 3.0,
+      "condition_last_KII": false,
+      "observations": [
+        {
+          "detector": "KII",
+          "n": 3,
+          "first": 9.219,
+          "duration": 10.0,
+          "wait": 6.218999999999999,
+          "stop": 13.0
+        },
+        {
+          "detector": "Baksan",
+          "n": 2,
+          "first": 7.687,
+          "duration": 10.0,
+          "wait": 4.687,
+          "stop": 13.0
+        }
+      ],
+      "bounds": [
+        {
+          "tau_s": 1.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.10726513374026425,
+            "independent_maximum": 0.10726513374026422,
+            "fractions": {
+              "KII": 0.10230988979148103,
+              "Baksan": 0.11469799966343908
+            },
+            "level": 0.9028633197946397,
+            "reference_if_all_fast": 1.80339200738866e-11
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.41736152832316353,
+            "independent_maximum": 0.417361528323165,
+            "fractions": {
+              "KII": 0.4124062843743803,
+              "Baksan": 0.42479439424633836
+            },
+            "level": 0.5927669252117405,
+            "reference_if_all_fast": 1.80339200738866e-11
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.5665196883536469,
+            "independent_maximum": 0.5665196883536469,
+            "fractions": {
+              "KII": 0.5615644444048636,
+              "Baksan": 0.5739525542768217
+            },
+            "level": 0.44360876518125714,
+            "reference_if_all_fast": 1.80339200738866e-11
+          }
+        },
+        {
+          "tau_s": 2.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.122737324773593,
+            "independent_maximum": 0.12273732477359296,
+            "fractions": {
+              "KII": 0.08619332408938019,
+              "Baksan": 0.17755332579991223
+            },
+            "level": 1.0260039198903848,
+            "reference_if_all_fast": 6.99801679099655e-06
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.47512744785257527,
+            "independent_maximum": 0.47512744785257527,
+            "fractions": {
+              "KII": 0.4385834471683624,
+              "Baksan": 0.5299434488788944
+            },
+            "level": 0.6736137968114025,
+            "reference_if_all_fast": 6.99801679099655e-06
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.6446291360036897,
+            "independent_maximum": 0.6446291360036908,
+            "fractions": {
+              "KII": 0.6080851353194768,
+              "Baksan": 0.6994451370300089
+            },
+            "level": 0.5041121086602881,
+            "reference_if_all_fast": 6.99801679099655e-06
+          }
+        },
+        {
+          "tau_s": 3.5,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.16834182784886811,
+            "independent_maximum": 0.1683418278488702,
+            "fractions": {
+              "KII": 0.0746321143175146,
+              "Baksan": 0.3089063981458984
+            },
+            "level": 1.3820902101706058,
+            "reference_if_all_fast": 0.0008207241029947806
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.6430329375283634,
+            "independent_maximum": 0.6430329375283623,
+            "fractions": {
+              "KII": 0.54932322399701,
+              "Baksan": 0.7835975078253937
+            },
+            "level": 0.9073991004911105,
+            "reference_if_all_fast": 0.0008207241029947806
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.871293356919292,
+            "independent_maximum": 0.871293356919292,
+            "fractions": {
+              "KII": 0.78548892819882,
+              "Baksan": 1.0
+            },
+            "level": 0.6712333962893005,
+            "reference_if_all_fast": 0.0008207241029947806
+          }
+        },
+        {
+          "tau_s": 5.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.2233428557868526,
+            "independent_maximum": 0.22334285578685273,
+            "fractions": {
+              "KII": 0.0701715393768112,
+              "Baksan": 0.4530998304019147
+            },
+            "level": 1.8089685693710433,
+            "reference_if_all_fast": 0.004196526753037552
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.8431771220672246,
+            "independent_maximum": 0.8431771220672246,
+            "fractions": {
+              "KII": 0.7386285367787075,
+              "Baksan": 1.0
+            },
+            "level": 1.140511571969147,
+            "reference_if_all_fast": 0.004196526753037552
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.004196526753037552
+          }
+        },
+        {
+          "tau_s": 10.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.4228162106980258,
+            "independent_maximum": 0.42281621069802605,
+            "fractions": {
+              "KII": 0.06504141087893123,
+              "Baksan": 0.9594784104266676
+            },
+            "level": 3.351220329124466,
+            "reference_if_all_fast": 0.021492850654576554
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.021492850654576554
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.021492850654576554
+          }
+        },
+        {
+          "tau_s": 20.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.7909231568408115,
+            "independent_maximum": 0.7909231568408117,
+            "fractions": {
+              "KII": 0.6515385947346859,
+              "Baksan": 1.0
+            },
+            "level": 5.945569543798699,
+            "reference_if_all_fast": 0.043029746051566675
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.043029746051566675
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.043029746051566675
+          }
+        }
+      ]
+    },
+    {
+      "start_s": 4.0,
+      "condition_last_KII": false,
+      "observations": [
+        {
+          "detector": "KII",
+          "n": 3,
+          "first": 9.219,
+          "duration": 9.0,
+          "wait": 5.218999999999999,
+          "stop": 13.0
+        },
+        {
+          "detector": "Baksan",
+          "n": 2,
+          "first": 7.687,
+          "duration": 9.0,
+          "wait": 3.6870000000000003,
+          "stop": 13.0
+        }
+      ],
+      "bounds": [
+        {
+          "tau_s": 1.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.2005930435849444,
+            "independent_maximum": 0.20059304358494434,
+            "fractions": {
+              "KII": 0.18805949288510304,
+              "Baksan": 0.21939336963470646
+            },
+            "level": 0.824692948644317,
+            "reference_if_all_fast": 2.217580802725331e-09
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.48384113264311085,
+            "independent_maximum": 0.48384113264311085,
+            "fractions": {
+              "KII": 0.4713075819432695,
+              "Baksan": 0.5026414586928729
+            },
+            "level": 0.5414448595861505,
+            "reference_if_all_fast": 2.217580802725331e-09
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.6200851023703098,
+            "independent_maximum": 0.6200851023703097,
+            "fractions": {
+              "KII": 0.6075515516704684,
+              "Baksan": 0.6388854284200718
+            },
+            "level": 0.40520088985895164,
+            "reference_if_all_fast": 2.217580802725331e-09
+          }
+        },
+        {
+          "tau_s": 2.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.24464359599283036,
+            "independent_maximum": 0.24464359599283042,
+            "fractions": {
+              "KII": 0.1806150944130438,
+              "Baksan": 0.3406863483625102
+            },
+            "level": 0.9963411344774784,
+            "reference_if_all_fast": 7.308050797580163e-05
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.5868457730027213,
+            "independent_maximum": 0.5868457730027213,
+            "fractions": {
+              "KII": 0.5228172714229348,
+              "Baksan": 0.6828885253724012
+            },
+            "level": 0.6541389574675874,
+            "reference_if_all_fast": 7.308050797580163e-05
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.7514470001465444,
+            "independent_maximum": 0.7514470001465443,
+            "fractions": {
+              "KII": 0.6874184985667579,
+              "Baksan": 0.8474897525162243
+            },
+            "level": 0.48953773032376435,
+            "reference_if_all_fast": 7.308050797580163e-05
+          }
+        },
+        {
+          "tau_s": 3.5,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.35404177065660475,
+            "independent_maximum": 0.35404177065660364,
+            "fractions": {
+              "KII": 0.20342954249211798,
+              "Baksan": 0.5799601129033349
+            },
+            "level": 1.417882016197433,
+            "reference_if_all_fast": 0.0032364472238691237
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.8395174013600378,
+            "independent_maximum": 0.8395174013600378,
+            "fractions": {
+              "KII": 0.7325290022667296,
+              "Baksan": 1.0
+            },
+            "level": 0.8887825564228214,
+            "reference_if_all_fast": 0.0032364472238691237
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.0032364472238691237
+          }
+        },
+        {
+          "tau_s": 5.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.47987823939758945,
+            "independent_maximum": 0.4798782393975882,
+            "fractions": {
+              "KII": 0.23907239282813797,
+              "Baksan": 0.8410870092517666
+            },
+            "level": 1.901073703918127,
+            "reference_if_all_fast": 0.01175210490038969
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.01175210490038969
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.01175210490038969
+          }
+        },
+        {
+          "tau_s": 10.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.8828116896823452,
+            "independent_maximum": 0.8828116896823452,
+            "fractions": {
+              "KII": 0.8046861494705753,
+              "Baksan": 1.0
+            },
+            "level": 3.1852224790220656,
+            "reference_if_all_fast": 0.04272145297559732
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.04272145297559732
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.04272145297559732
+          }
+        },
+        {
+          "tau_s": 20.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.07407950778833826
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.07407950778833826
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.07407950778833826
+          }
+        }
+      ]
+    },
+    {
+      "start_s": 6.0,
+      "condition_last_KII": false,
+      "observations": [
+        {
+          "detector": "KII",
+          "n": 3,
+          "first": 9.219,
+          "duration": 7.0,
+          "wait": 3.2189999999999994,
+          "stop": 13.0
+        },
+        {
+          "detector": "Baksan",
+          "n": 2,
+          "first": 7.687,
+          "duration": 7.0,
+          "wait": 1.6870000000000003,
+          "stop": 13.0
+        }
+      ],
+      "bounds": [
+        {
+          "tau_s": 1.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.44355507905238073,
+            "independent_maximum": 0.44355507905238056,
+            "fractions": {
+              "KII": 0.34648286454279353,
+              "Baksan": 0.5891634008167614
+            },
+            "level": 0.7315948731061406,
+            "reference_if_all_fast": 2.8690538331013665e-05
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.6948278104522457,
+            "independent_maximum": 0.6948278104522456,
+            "fractions": {
+              "KII": 0.5977555959426586,
+              "Baksan": 0.8404361322166265
+            },
+            "level": 0.4803221417062756,
+            "reference_if_all_fast": 2.8690538331013665e-05
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.8156914481344881,
+            "independent_maximum": 0.8156914481344881,
+            "fractions": {
+              "KII": 0.7186192336249009,
+              "Baksan": 0.9612997698988688
+            },
+            "level": 0.35945850402403323,
+            "reference_if_all_fast": 2.8690538331013665e-05
+          }
+        },
+        {
+          "tau_s": 2.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.6775807790267092,
+            "independent_maximum": 0.6775807790267091,
+            "fractions": {
+              "KII": 0.462634631711182,
+              "Baksan": 1.0
+            },
+            "level": 1.0169421306933486,
+            "reference_if_all_fast": 0.00730259752045142
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.9851354970011208,
+            "independent_maximum": 0.9851354970011206,
+            "fractions": {
+              "KII": 0.9752258283352012,
+              "Baksan": 1.0
+            },
+            "level": 0.5043509340693294,
+            "reference_if_all_fast": 0.00730259752045142
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.00730259752045142
+          }
+        },
+        {
+          "tau_s": 3.5,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.050363724247233746
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.050363724247233746
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.050363724247233746
+          }
+        },
+        {
+          "tau_s": 5.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.09608412221447679
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.09608412221447679
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.09608412221447679
+          }
+        },
+        {
+          "tau_s": 10.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.18314705668517037
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.18314705668517037
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.18314705668517037
+          }
+        },
+        {
+          "tau_s": 20.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.24145803763128623
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.24145803763128623
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.24145803763128623
+          }
+        }
+      ]
+    },
+    {
+      "start_s": 1.5,
+      "condition_last_KII": true,
+      "observations": [
+        {
+          "detector": "KII",
+          "n": 5,
+          "first": 1.541,
+          "duration": 10.939,
+          "wait": 0.040999999999999925,
+          "stop": 12.439
+        },
+        {
+          "detector": "Baksan",
+          "n": 3,
+          "first": 1.71,
+          "duration": 11.5,
+          "wait": 0.20999999999999996,
+          "stop": 13.0
+        }
+      ],
+      "bounds": [
+        {
+          "tau_s": 1.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.7961557547572897
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.7961557547572897
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.7961557547572897
+          }
+        },
+        {
+          "tau_s": 2.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9332825685824909
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9332825685824909
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9332825685824909
+          }
+        },
+        {
+          "tau_s": 3.5,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9737928426742443
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9737928426742443
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9737928426742443
+          }
+        },
+        {
+          "tau_s": 5.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9846152128426576
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9846152128426576
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9846152128426576
+          }
+        },
+        {
+          "tau_s": 10.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9929735649971583
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9929735649971583
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.9929735649971583
+          }
+        },
+        {
+          "tau_s": 20.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.995598525838735
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.995598525838735
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.995598525838735
+          }
+        }
+      ]
+    },
+    {
+      "start_s": 2.0,
+      "condition_last_KII": true,
+      "observations": [
+        {
+          "detector": "KII",
+          "n": 2,
+          "first": 9.219,
+          "duration": 10.439,
+          "wait": 7.218999999999999,
+          "stop": 12.439
+        },
+        {
+          "detector": "Baksan",
+          "n": 2,
+          "first": 7.687,
+          "duration": 11.0,
+          "wait": 5.687,
+          "stop": 13.0
+        }
+      ],
+      "bounds": [
+        {
+          "tau_s": 1.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.2096228614742549,
+            "independent_maximum": 0.2096228614742549,
+            "fractions": {
+              "KII": 0.20724908739445558,
+              "Baksan": 0.21199663555405424
+            },
+            "level": 0.7950361259918909,
+            "reference_if_all_fast": 1.5140137513331077e-10
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.5348034978976357,
+            "independent_maximum": 0.5348034978976358,
+            "fractions": {
+              "KII": 0.5324297238178364,
+              "Baksan": 0.537177271977435
+            },
+            "level": 0.46985548956851003,
+            "reference_if_all_fast": 1.5140137513331077e-10
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.6698315039046706,
+            "independent_maximum": 0.6698315039046706,
+            "fractions": {
+              "KII": 0.6674577298248713,
+              "Baksan": 0.6722052779844699
+            },
+            "level": 0.3348274835614752,
+            "reference_if_all_fast": 1.5140137513331077e-10
+          }
+        },
+        {
+          "tau_s": 2.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.23003366664970848,
+            "independent_maximum": 0.23003366664970853,
+            "fractions": {
+              "KII": 0.20460178007888719,
+              "Baksan": 0.2554655532205298
+            },
+            "level": 0.8713460231183355,
+            "reference_if_all_fast": 2.0280363084611665e-05
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.5864260934581123,
+            "independent_maximum": 0.5864260934581129,
+            "fractions": {
+              "KII": 0.560994206887291,
+              "Baksan": 0.6118579800289335
+            },
+            "level": 0.5149535963099318,
+            "reference_if_all_fast": 2.0280363084611665e-05
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.7344144831643543,
+            "independent_maximum": 0.7344144831643543,
+            "fractions": {
+              "KII": 0.708982596593533,
+              "Baksan": 0.7598463697351756
+            },
+            "level": 0.36696520660368964,
+            "reference_if_all_fast": 2.0280363084611665e-05
+          }
+        },
+        {
+          "tau_s": 3.5,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.2990065460899397,
+            "independent_maximum": 0.29900654608994093,
+            "fractions": {
+              "KII": 0.22636554530072273,
+              "Baksan": 0.3716475468791567
+            },
+            "level": 1.1270349616595423,
+            "reference_if_all_fast": 0.0016244506329719302
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.7599792416974714,
+            "independent_maximum": 0.7599792416974716,
+            "fractions": {
+              "KII": 0.6873382409082545,
+              "Baksan": 0.8326202424866884
+            },
+            "level": 0.6660622660520106,
+            "reference_if_all_fast": 0.0016244506329719302
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.9508143563712184,
+            "independent_maximum": 0.9508143563712184,
+            "fractions": {
+              "KII": 0.9016287127424367,
+              "Baksan": 1.0
+            },
+            "level": 0.45177179421782837,
+            "reference_if_all_fast": 0.0016244506329719302
+          }
+        },
+        {
+          "tau_s": 5.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.3855442437204145,
+            "independent_maximum": 0.3855442437204146,
+            "fractions": {
+              "KII": 0.26212851514500013,
+              "Baksan": 0.5089599722958289
+            },
+            "level": 1.44648798806821,
+            "reference_if_all_fast": 0.007292182335422632
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.9718821609366238,
+            "independent_maximum": 0.9718821609366239,
+            "fractions": {
+              "KII": 0.9437643218732477,
+              "Baksan": 1.0
+            },
+            "level": 0.7648521813399625,
+            "reference_if_all_fast": 0.007292182335422632
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.007292182335422632
+          }
+        },
+        {
+          "tau_s": 10.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.70467687515453,
+            "independent_maximum": 0.70467687515453,
+            "fractions": {
+              "KII": 0.40935375030906007,
+              "Baksan": 1.0
+            },
+            "level": 2.6138580852304516,
+            "reference_if_all_fast": 0.03262807414670716
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.03262807414670716
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.03262807414670716
+          }
+        },
+        {
+          "tau_s": 20.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.061456825245845594
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.061456825245845594
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.061456825245845594
+          }
+        }
+      ]
+    },
+    {
+      "start_s": 2.5,
+      "condition_last_KII": true,
+      "observations": [
+        {
+          "detector": "KII",
+          "n": 2,
+          "first": 9.219,
+          "duration": 9.939,
+          "wait": 6.718999999999999,
+          "stop": 12.439
+        },
+        {
+          "detector": "Baksan",
+          "n": 2,
+          "first": 7.687,
+          "duration": 10.5,
+          "wait": 5.187,
+          "stop": 13.0
+        }
+      ],
+      "bounds": [
+        {
+          "tau_s": 1.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.24739719389363934,
+            "independent_maximum": 0.2473971938936393,
+            "fractions": {
+              "KII": 0.24363668546659967,
+              "Baksan": 0.251157702320679
+            },
+            "level": 0.7599552778376388,
+            "reference_if_all_fast": 1.0356071519250983e-09
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.5582292841866925,
+            "independent_maximum": 0.5582292841866925,
+            "fractions": {
+              "KII": 0.5544687757596528,
+              "Baksan": 0.5619897926137322
+            },
+            "level": 0.4491231875445857,
+            "reference_if_all_fast": 1.0356071519250983e-09
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.6872991999630546,
+            "independent_maximum": 0.6872991999630544,
+            "fractions": {
+              "KII": 0.6835386915360149,
+              "Baksan": 0.6910597083900942
+            },
+            "level": 0.3200532717682236,
+            "reference_if_all_fast": 1.0356071519250983e-09
+          }
+        },
+        {
+          "tau_s": 2.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.27723753467677537,
+            "independent_maximum": 0.27723753467677537,
+            "fractions": {
+              "KII": 0.2444278907269407,
+              "Baksan": 0.31004717862661
+            },
+            "level": 0.8501762137348555,
+            "reference_if_all_fast": 5.1578573767926766e-05
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.6249712202491216,
+            "independent_maximum": 0.6249712202491219,
+            "fractions": {
+              "KII": 0.5921615762992869,
+              "Baksan": 0.6577808641989562
+            },
+            "level": 0.5024425281625093,
+            "reference_if_all_fast": 5.1578573767926766e-05
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.7693641542834164,
+            "independent_maximum": 0.7693641542834164,
+            "fractions": {
+              "KII": 0.7365545103335818,
+              "Baksan": 0.8021737982332511
+            },
+            "level": 0.35804959412821447,
+            "reference_if_all_fast": 5.1578573767926766e-05
+          }
+        },
+        {
+          "tau_s": 3.5,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.36932726186734155,
+            "independent_maximum": 0.3693272618673416,
+            "fractions": {
+              "KII": 0.2803870170775977,
+              "Baksan": 0.4582675066570854
+            },
+            "level": 1.1264022904265916,
+            "reference_if_all_fast": 0.002781163907068552
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.8300411862977511,
+            "independent_maximum": 0.8300411862977504,
+            "fractions": {
+              "KII": 0.7411009415080073,
+              "Baksan": 0.918981431087495
+            },
+            "level": 0.665688365996182,
+            "reference_if_all_fast": 0.002781163907068552
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.002781163907068552
+          }
+        },
+        {
+          "tau_s": 5.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.48181254661345996,
+            "independent_maximum": 0.48181254661345996,
+            "fractions": {
+              "KII": 0.33278695764112554,
+              "Baksan": 0.6308381355857944
+            },
+            "level": 1.4625049961005994,
+            "reference_if_all_fast": 0.010852973950513276
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.010852973950513276
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.010852973950513276
+          }
+        },
+        {
+          "tau_s": 10.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.8810658113847325,
+            "independent_maximum": 0.8810658113847325,
+            "fractions": {
+              "KII": 0.762131622769465,
+              "Baksan": 1.0
+            },
+            "level": 2.4536884386690736,
+            "reference_if_all_fast": 0.042223343717363505
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.042223343717363505
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.042223343717363505
+          }
+        },
+        {
+          "tau_s": 20.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.07504960229107896
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.07504960229107896
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.07504960229107896
+          }
+        }
+      ]
+    },
+    {
+      "start_s": 3.0,
+      "condition_last_KII": true,
+      "observations": [
+        {
+          "detector": "KII",
+          "n": 2,
+          "first": 9.219,
+          "duration": 9.439,
+          "wait": 6.218999999999999,
+          "stop": 12.439
+        },
+        {
+          "detector": "Baksan",
+          "n": 2,
+          "first": 7.687,
+          "duration": 10.0,
+          "wait": 4.687,
+          "stop": 13.0
+        }
+      ],
+      "bounds": [
+        {
+          "tau_s": 1.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.28581478221649603,
+            "independent_maximum": 0.2858147822164961,
+            "fractions": {
+              "KII": 0.27985204859976187,
+              "Baksan": 0.2917775158332302
+            },
+            "level": 0.7257838036248486,
+            "reference_if_all_fast": 7.038270856848431e-09
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.5826702727441272,
+            "independent_maximum": 0.5826702727441273,
+            "fractions": {
+              "KII": 0.576707539127393,
+              "Baksan": 0.5886330063608614
+            },
+            "level": 0.42892831309721746,
+            "reference_if_all_fast": 7.038270856848431e-09
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.7059365452967085,
+            "independent_maximum": 0.7059365452967084,
+            "fractions": {
+              "KII": 0.6999738116799743,
+              "Baksan": 0.7118992789134426
+            },
+            "level": 0.3056620405446362,
+            "reference_if_all_fast": 7.038270856848431e-09
+          }
+        },
+        {
+          "tau_s": 2.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.3285241216600281,
+            "independent_maximum": 0.3285241216600281,
+            "fractions": {
+              "KII": 0.2857809512177527,
+              "Baksan": 0.37126729210230347
+            },
+            "level": 0.8322899535879935,
+            "reference_if_all_fast": 0.00013063439062617482
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.6689420824902638,
+            "independent_maximum": 0.6689420824902639,
+            "fractions": {
+              "KII": 0.6261989120479884,
+              "Baksan": 0.7116852529325391
+            },
+            "level": 0.49187199275775784,
+            "reference_if_all_fast": 0.00013063439062617482
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.8102972350155222,
+            "independent_maximum": 0.8102972350155222,
+            "fractions": {
+              "KII": 0.7675540645732468,
+              "Baksan": 0.8530404054577976
+            },
+            "level": 0.35051684023249935,
+            "reference_if_all_fast": 0.00013063439062617482
+          }
+        },
+        {
+          "tau_s": 3.5,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.4493320367542959,
+            "independent_maximum": 0.44933203675429584,
+            "fractions": {
+              "KII": 0.3389489135509405,
+              "Baksan": 0.5597151599576513
+            },
+            "level": 1.131281448358853,
+            "reference_if_all_fast": 0.004761431819374699
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.9116777316287004,
+            "independent_maximum": 0.9116777316287004,
+            "fractions": {
+              "KII": 0.8233554632574007,
+              "Baksan": 1.0
+            },
+            "level": 0.6468748986523927,
+            "reference_if_all_fast": 0.004761431819374699
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.004761431819374699
+          }
+        },
+        {
+          "tau_s": 5.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.5932760406760781,
+            "independent_maximum": 0.5932760406760781,
+            "fractions": {
+              "KII": 0.41072419382125314,
+              "Baksan": 0.775827887530903
+            },
+            "level": 1.486240512242055,
+            "reference_if_all_fast": 0.016188646663585157
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.016188646663585157
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.016188646663585157
+          }
+        },
+        {
+          "tau_s": 10.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.05489017477537637
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.05489017477537637
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.05489017477537637
+          }
+        },
+        {
+          "tau_s": 20.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.09213846285051491
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.09213846285051491
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.09213846285051491
+          }
+        }
+      ]
+    },
+    {
+      "start_s": 4.0,
+      "condition_last_KII": true,
+      "observations": [
+        {
+          "detector": "KII",
+          "n": 2,
+          "first": 9.219,
+          "duration": 8.439,
+          "wait": 5.218999999999999,
+          "stop": 12.439
+        },
+        {
+          "detector": "Baksan",
+          "n": 2,
+          "first": 7.687,
+          "duration": 9.0,
+          "wait": 3.6870000000000003,
+          "stop": 13.0
+        }
+      ],
+      "bounds": [
+        {
+          "tau_s": 1.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.36679745673317166,
+            "independent_maximum": 0.36679745673317166,
+            "fractions": {
+              "KII": 0.35165930732038175,
+              "Baksan": 0.38193560614596156
+            },
+            "level": 0.6621507121330619,
+            "reference_if_all_fast": 3.172923777465224e-07
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.6376261435566685,
+            "independent_maximum": 0.6376261435566685,
+            "fractions": {
+              "KII": 0.6224879941438786,
+              "Baksan": 0.6527642929694584
+            },
+            "level": 0.3913220253095651,
+            "reference_if_all_fast": 3.172923777465224e-07
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.7500850462561129,
+            "independent_maximum": 0.750085046256113,
+            "fractions": {
+              "KII": 0.734946896843323,
+              "Baksan": 0.7652231956689028
+            },
+            "level": 0.2788631226101206,
+            "reference_if_all_fast": 3.172923777465224e-07
+          }
+        },
+        {
+          "tau_s": 2.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.4510138259721338,
+            "independent_maximum": 0.45101382597213374,
+            "fractions": {
+              "KII": 0.3753226442082396,
+              "Baksan": 0.526705007736028
+            },
+            "level": 0.8103224751039606,
+            "reference_if_all_fast": 0.0008255910899323854
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.7824467880073241,
+            "independent_maximum": 0.782446788007324,
+            "fractions": {
+              "KII": 0.7067556062434299,
+              "Baksan": 0.8581379697712184
+            },
+            "level": 0.47888951306877026,
+            "reference_if_all_fast": 0.0008255910899323854
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.9200710096733059,
+            "independent_maximum": 0.9200710096733076,
+            "fractions": {
+              "KII": 0.8443798279094117,
+              "Baksan": 0.9957621914372001
+            },
+            "level": 0.34126529140278844,
+            "reference_if_all_fast": 0.0008255910899323854
+          }
+        },
+        {
+          "tau_s": 3.5,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.6537978872773897,
+            "independent_maximum": 0.6537978872773897,
+            "fractions": {
+              "KII": 0.4743304042013803,
+              "Baksan": 0.8332653703533992
+            },
+            "level": 1.1645767587473688,
+            "reference_if_all_fast": 0.013952325943930564
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.013952325943930564
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.013952325943930564
+          }
+        },
+        {
+          "tau_s": 5.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.8763178467703763,
+            "independent_maximum": 0.8763178467703763,
+            "fractions": {
+              "KII": 0.7526356935407525,
+              "Baksan": 1.0
+            },
+            "level": 1.4099035399439663,
+            "reference_if_all_fast": 0.03627780802442251
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.03627780802442251
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.03627780802442251
+          }
+        },
+        {
+          "tau_s": 10.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.09412751777035763
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.09412751777035763
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.09412751777035763
+          }
+        },
+        {
+          "tau_s": 20.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.1412653144829724
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.1412653144829724
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.1412653144829724
+          }
+        }
+      ]
+    },
+    {
+      "start_s": 6.0,
+      "condition_last_KII": true,
+      "observations": [
+        {
+          "detector": "KII",
+          "n": 2,
+          "first": 9.219,
+          "duration": 6.439,
+          "wait": 3.2189999999999994,
+          "stop": 12.439
+        },
+        {
+          "detector": "Baksan",
+          "n": 2,
+          "first": 7.687,
+          "duration": 7.0,
+          "wait": 1.6870000000000003,
+          "stop": 13.0
+        }
+      ],
+      "bounds": [
+        {
+          "tau_s": 1.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.6089865647389939,
+            "independent_maximum": 0.6089865647389939,
+            "fractions": {
+              "KII": 0.4902635039278125,
+              "Baksan": 0.7277096255501754
+            },
+            "level": 0.5930486483727266,
+            "reference_if_all_fast": 0.0005476964853710457
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 0.8515515634895489,
+            "independent_maximum": 0.851551563489549,
+            "fractions": {
+              "KII": 0.7328285026783674,
+              "Baksan": 0.9702746243007303
+            },
+            "level": 0.35048364962217177,
+            "reference_if_all_fast": 0.0005476964853710457
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 0.9444169049007527,
+            "independent_maximum": 0.9444169049007527,
+            "fractions": {
+              "KII": 0.8888338098015055,
+              "Baksan": 1.0
+            },
+            "level": 0.19447834249903362,
+            "reference_if_all_fast": 0.0005476964853710457
+          }
+        },
+        {
+          "tau_s": 2.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 0.9107249438725825,
+            "independent_maximum": 0.9107249438725825,
+            "fractions": {
+              "KII": 0.821449887745165,
+              "Baksan": 1.0
+            },
+            "level": 0.6784729411229107,
+            "reference_if_all_fast": 0.030032955262177606
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.030032955262177606
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.030032955262177606
+          }
+        },
+        {
+          "tau_s": 3.5,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.11822323597065619
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.11822323597065619
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.11822323597065619
+          }
+        },
+        {
+          "tau_s": 5.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.1863686884284288
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.1863686884284288
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.1863686884284288
+          }
+        },
+        {
+          "tau_s": 10.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.29328189658990095
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.29328189658990095
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.29328189658990095
+          }
+        },
+        {
+          "tau_s": 20.0,
+          "pointwise": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.35613736054018075
+          },
+          "simultaneous_six_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.35613736054018075
+          },
+          "arbitrary_starts": {
+            "empty": false,
+            "maximum": 1.0,
+            "independent_maximum": 1.0,
+            "fractions": {
+              "KII": 1.0,
+              "Baksan": 1.0
+            },
+            "level": 0.0,
+            "reference_if_all_fast": 0.35613736054018075
+          }
+        }
+      ]
+    }
+  ]
+}

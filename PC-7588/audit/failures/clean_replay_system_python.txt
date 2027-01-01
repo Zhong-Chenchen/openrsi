@@ -1,0 +1,5 @@
+UTC start: 2027-01-01T12:26:46Z
+Python: Python 2.7.18
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ImportError: No module named scipy

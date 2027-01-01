@@ -1,0 +1,74 @@
+{
+  "amplitude": 0.32,
+  "budgets": {
+    "dE_direct": 0.0724586385444227,
+    "dE_injection_minus_diss": 0.07245863854442272,
+    "dH_direct": 0.49536104376027934,
+    "dH_injection_minus_diss": 0.49536104376027856,
+    "energy_residual": -2.7755575615628914e-17,
+    "helicity_residual": 7.771561172376096e-16,
+    "nonlinear_energy_work": -5.204170427930421e-17,
+    "nonlinear_helicity_work": -2.7755575615628914e-17
+  },
+  "kf": 4,
+  "n": 24,
+  "nu": 0.025,
+  "physical_vs_spectral": {
+    "dissipation_phys": 0.24395685015931096,
+    "dissipation_spec": 0.24395685015931098,
+    "energy_phys": 0.2820720524456077,
+    "energy_spec": 0.2820720524456077,
+    "helicity_phys": 0.8709484755469378,
+    "helicity_spec": 0.8709484755469381,
+    "injection_phys": 0.3164154887037337,
+    "injection_spec": 0.3164154887037337,
+    "u_imag_max": 2.8388723844463743e-16
+  },
+  "time_convergence": {
+    "T": 0.4,
+    "dt": [
+      0.08,
+      0.04,
+      0.02,
+      0.01
+    ],
+    "error_ratios": [
+      16.83533354212624,
+      16.41804542186507,
+      16.265797099375995
+    ],
+    "reference_dt": 0.0025,
+    "relative_L2_errors": [
+      1.1759069367965442e-05,
+      6.98475580453532e-07,
+      4.2543162873902326e-08,
+      2.6154981900969616e-09
+    ]
+  },
+  "triads": {
+    "[0, 0, 1]": {
+      "absolute_error": 5.5283680341832774e-18,
+      "direct_norm": 0.0036043173103325263
+    },
+    "[0, 1, 0]": {
+      "absolute_error": 1.7525969662353656e-17,
+      "direct_norm": 0.005437117774950692
+    },
+    "[1, 0, 0]": {
+      "absolute_error": 1.204196757666443e-17,
+      "direct_norm": 0.0052575830455947
+    },
+    "[4, 0, 0]": {
+      "absolute_error": 1.3434380575181428e-16,
+      "direct_norm": 0.062492693494116194
+    },
+    "[7, -7, 6]": {
+      "absolute_error": 4.238107322917219e-18,
+      "direct_norm": 0.006431652807953792
+    },
+    "[7, 7, 7]": {
+      "absolute_error": 1.6308145108305314e-18,
+      "direct_norm": 0.002577519849149579
+    }
+  }
+}

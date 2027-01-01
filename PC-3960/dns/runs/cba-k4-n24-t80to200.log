@@ -1,0 +1,11 @@
+start_utc 2027-01-01T08:13:18.275355+00:00
+parameters {"amp": 0.32, "dt": 0.04, "energy": 0.6, "force": "CBA", "initial_grid": null, "kf": 4, "n": 24, "nu": 0.025, "output": "dns/runs/cba-k4-n24-t80to200.npz", "phase_axis": null, "relative_phase": null, "restart": "dns/runs/cba-k4-n24-t80.npz", "seed": 3960, "shift": [0.0, 0.0, 0.0], "source_sign_every": 5, "steps": 3000, "stride": 10, "triads": true}
+step=0 t=80 E=0.272755 inject=0.264598 diss=0.264574 E_low=0.0418921 wall_s=0.11
+step=500 t=100 E=0.276542 inject=0.24649 diss=0.244231 E_low=0.0540961 wall_s=13.51
+step=1000 t=120 E=0.272173 inject=0.245035 diss=0.24595 E_low=0.0547933 wall_s=26.27
+step=1500 t=140 E=0.26746 inject=0.259875 diss=0.259824 E_low=0.0317908 wall_s=38.61
+step=2000 t=160 E=0.270077 inject=0.264667 diss=0.266489 E_low=0.0530539 wall_s=51.25
+step=2500 t=180 E=0.261221 inject=0.277678 diss=0.277749 E_low=0.0230304 wall_s=64.01
+step=3000 t=200 E=0.269638 inject=0.255298 diss=0.257147 E_low=0.059171 wall_s=76.48
+finish_utc 2027-01-01T08:14:34.795148+00:00
+output dns/runs/cba-k4-n24-t80to200.npz seconds 76.52

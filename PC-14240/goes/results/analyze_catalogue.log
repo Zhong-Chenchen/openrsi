@@ -1,0 +1,140 @@
+{
+  "filter": "2011-2018 inclusive; GOES 1-8 A; reported M/X; duration >=400 s",
+  "caveat": "selected catalogue, unknown trigger denominator; class is reported observed class, not background-subtracted; full flare window, not phase separated",
+  "n": 723,
+  "labels": {
+    "No": 488,
+    "Yes": 235
+  },
+  "quality_by_label": {
+    "Yes": {
+      "[]": 145,
+      "['B0', 'B2']": 28,
+      "['B0']": 38,
+      "['B0', 'B1', 'B2']": 23,
+      "['B2']": 1
+    },
+    "No": {
+      "[]": 415,
+      "['B0']": 13,
+      "['B0', 'B1', 'B2']": 48,
+      "['B0', 'B1']": 6,
+      "['B0', 'B2']": 5,
+      "['S']": 1
+    }
+  },
+  "duration_bins": {
+    "1800+": {
+      "yes": 87,
+      "no": 129,
+      "fraction_yes": 0.4027777777777778
+    },
+    "400-899": {
+      "yes": 78,
+      "no": 192,
+      "fraction_yes": 0.28888888888888886
+    },
+    "900-1799": {
+      "yes": 70,
+      "no": 167,
+      "fraction_yes": 0.29535864978902954
+    }
+  },
+  "logistic": {
+    "n": 723,
+    "dates": 397,
+    "predictors": "intercept, log2(duration/600 s), log10(reported GOES peak-class flux/1e-5)",
+    "uncertainty": "Wald sandwich errors clustered by UTC date, finite-sample correction",
+    "coefficients": {
+      "intercept": {
+        "log_odds": -1.1221919006212793,
+        "se_cluster_day": 0.14682326459909148,
+        "odds_ratio": 0.32556540496008685,
+        "or_ci_95": [
+          0.24415170642865763,
+          0.4341269387678722
+        ],
+        "p_normal_two_sided": 2.119745510718788e-14
+      },
+      "per_doubling_duration": {
+        "log_odds": 0.08523392091116509,
+        "se_cluster_day": 0.07751276066860437,
+        "odds_ratio": 1.0889717701757151,
+        "or_ci_95": [
+          0.9354841371123543,
+          1.267642570509141
+        ],
+        "p_normal_two_sided": 0.27150144110786956
+      },
+      "per_decade_class_flux": {
+        "log_odds": 0.788242802522938,
+        "se_cluster_day": 0.22619120331212866,
+        "odds_ratio": 2.1995280233840218,
+        "or_ci_95": [
+          1.411860084736252,
+          3.426630994072893
+        ],
+        "p_normal_two_sided": 0.0004924098455110958
+      }
+    }
+  },
+  "detected_only_correlations": {
+    "n": 235,
+    "spearman_period_duration": 0.7346403814607747,
+    "spearman_period_class": 0.09194740387806714,
+    "pearson_logperiod_logduration": 0.7481408920997346,
+    "pearson_logperiod_logclass": 0.10772613150725337
+  },
+  "sensitivity_exclude_S_and_B1": {
+    "n": 645,
+    "labels": {
+      "No": 433,
+      "Yes": 212
+    },
+    "logistic": {
+      "n": 645,
+      "dates": 359,
+      "predictors": "intercept, log2(duration/600 s), log10(reported GOES peak-class flux/1e-5)",
+      "uncertainty": "Wald sandwich errors clustered by UTC date, finite-sample correction",
+      "coefficients": {
+        "intercept": {
+          "log_odds": -1.2010770442780039,
+          "se_cluster_day": 0.16262982191049527,
+          "odds_ratio": 0.3008699870433065,
+          "or_ci_95": [
+            0.21874874405525768,
+            0.41382065755117037
+          ],
+          "p_normal_two_sided": 1.5206067812804354e-13
+        },
+        "per_doubling_duration": {
+          "log_odds": 0.17739576356232103,
+          "se_cluster_day": 0.08881936881688751,
+          "odds_ratio": 1.1941035823114863,
+          "or_ci_95": [
+            1.0033152841195232,
+            1.4211717770655046
+          ],
+          "p_normal_two_sided": 0.04579646822473267
+        },
+        "per_decade_class_flux": {
+          "log_odds": 0.9138134777905147,
+          "se_cluster_day": 0.2631063866415677,
+          "odds_ratio": 2.4938145294452374,
+          "or_ci_95": [
+            1.4890300874417486,
+            4.176618699462958
+          ],
+          "p_normal_two_sided": 0.0005143474926417157
+        }
+      }
+    },
+    "detected_only_correlations": {
+      "n": 212,
+      "spearman_period_duration": 0.6935324050768424,
+      "spearman_period_class": -0.02873910185849439,
+      "pearson_logperiod_logduration": 0.7172984406775431,
+      "pearson_logperiod_logclass": -0.027375982769720947
+    }
+  }
+}

@@ -1,0 +1,1657 @@
+{
+  "schema": "pc3819-crossseason-subset-sensitivity/2",
+  "fixed_model": "replay_expanded common symmetric lag-error convention, flat LCDM H0=70, Om prior [0,1]",
+  "base_50_effect_delta2lnL_om03": -0.7117858659608913,
+  "full_68_effect_delta2lnL_om03": 1.4317081963375076,
+  "extra_count": 18,
+  "extras": [
+    {
+      "index": 0,
+      "old_name": "SDSSJ141324*",
+      "rm_name": "RM017"
+    },
+    {
+      "index": 1,
+      "old_name": "SDSSJ141645.58*",
+      "rm_name": "RM191"
+    },
+    {
+      "index": 2,
+      "old_name": "SDSSJ141018*",
+      "rm_name": "RM229"
+    },
+    {
+      "index": 3,
+      "old_name": "SDSSJ142023*",
+      "rm_name": "RM265"
+    },
+    {
+      "index": 4,
+      "old_name": "SDSSJ141112*",
+      "rm_name": "RM267"
+    },
+    {
+      "index": 5,
+      "old_name": "SDSSJ141625*",
+      "rm_name": "RM272"
+    },
+    {
+      "index": 6,
+      "old_name": "SDSSJ142010*",
+      "rm_name": "RM301"
+    },
+    {
+      "index": 7,
+      "old_name": "SDSSJ142038*",
+      "rm_name": "RM320"
+    },
+    {
+      "index": 8,
+      "old_name": "SDSSJ142043*",
+      "rm_name": "RM377"
+    },
+    {
+      "index": 9,
+      "old_name": "SDSSJ142112*",
+      "rm_name": "RM392"
+    },
+    {
+      "index": 10,
+      "old_name": "SDSSJ141712*",
+      "rm_name": "RM519"
+    },
+    {
+      "index": 11,
+      "old_name": "SDSSJ141147*",
+      "rm_name": "RM551"
+    },
+    {
+      "index": 12,
+      "old_name": "SDSSJ141706*",
+      "rm_name": "RM694"
+    },
+    {
+      "index": 13,
+      "old_name": "SDSSJ140759*",
+      "rm_name": "RM775"
+    },
+    {
+      "index": 14,
+      "old_name": "SDSSJ140812*",
+      "rm_name": "RM776"
+    },
+    {
+      "index": 15,
+      "old_name": "SDSSJ141923*",
+      "rm_name": "RM779"
+    },
+    {
+      "index": 16,
+      "old_name": "SDSSJ141729*",
+      "rm_name": "RM790"
+    },
+    {
+      "index": 17,
+      "old_name": "SDSSJ141645.15*",
+      "rm_name": "RM840"
+    }
+  ],
+  "addition_k1": {
+    "tested_count": 18,
+    "positive_count": 2,
+    "success_stats": {
+      "fit_count": 36,
+      "free_success_count": 36,
+      "fixed_om03_success_count": 36,
+      "fixed_om23_success_count": 36,
+      "all_required_fit_success": true
+    },
+    "minimum": {
+      "kind": "add",
+      "indices": [
+        7
+      ],
+      "members": [
+        {
+          "index": 7,
+          "old_name": "SDSSJ142038*",
+          "rm_name": "RM320"
+        }
+      ],
+      "effect_delta2lnL_om03": -1.126361773541345,
+      "base_fit": {
+        "success": true,
+        "fixed_om03_success": true,
+        "fixed_om23_success": true,
+        "nll": 1.762421360709653,
+        "delta2lnL_om03": 1.202642326149232,
+        "om": 0.9999999999999996,
+        "gamma": 0.43332291201629963,
+        "sigma": 0.21384218691253973
+      },
+      "rfe_fit": {
+        "success": true,
+        "fixed_om03_success": true,
+        "fixed_om23_success": true,
+        "nll": -12.83498091260474,
+        "delta2lnL_om03": 0.07628055260788713,
+        "om": 0.6581746376940729,
+        "gamma": 0.4785844997406398,
+        "sigma": 0.13752168824296526
+      },
+      "all_required_fit_success": true
+    },
+    "maximum": {
+      "kind": "add",
+      "indices": [
+        11
+      ],
+      "members": [
+        {
+          "index": 11,
+          "old_name": "SDSSJ141147*",
+          "rm_name": "RM551"
+        }
+      ],
+      "effect_delta2lnL_om03": 0.4868899994347622,
+      "base_fit": {
+        "success": true,
+        "fixed_om03_success": true,
+        "fixed_om23_success": true,
+        "nll": 3.2819482677599554,
+        "delta2lnL_om03": 2.5223951582531594,
+        "om": 0.9999999999999999,
+        "gamma": 0.4339391229035175,
+        "sigma": 0.2233471342390784
+      },
+      "rfe_fit": {
+        "success": true,
+        "fixed_om03_success": true,
+        "fixed_om23_success": true,
+        "nll": -9.082670669469369,
+        "delta2lnL_om03": 3.0092851576879216,
+        "om": 1.0,
+        "gamma": 0.4835037201536469,
+        "sigma": 0.15236512503185612
+      },
+      "all_required_fit_success": true
+    },
+    "all": [
+      {
+        "kind": "add",
+        "indices": [
+          0
+        ],
+        "members": [
+          {
+            "index": 0,
+            "old_name": "SDSSJ141324*",
+            "rm_name": "RM017"
+          }
+        ],
+        "effect_delta2lnL_om03": -0.8260532053691594,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.1624786955377084,
+          "delta2lnL_om03": 1.431334222936591,
+          "om": 0.9999999999999998,
+          "gamma": 0.4360582797811534,
+          "sigma": 0.21034877778075187
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -14.309192350149146,
+          "delta2lnL_om03": 0.6052810175674317,
+          "om": 1.0,
+          "gamma": 0.48936273926570395,
+          "sigma": 0.12914880453839883
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          1
+        ],
+        "members": [
+          {
+            "index": 1,
+            "old_name": "SDSSJ141645.58*",
+            "rm_name": "RM191"
+          }
+        ],
+        "effect_delta2lnL_om03": -0.12823761224278218,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.6076493625737736,
+          "delta2lnL_om03": 2.000894298635896,
+          "om": 1.0,
+          "gamma": 0.4368768422852962,
+          "sigma": 0.21333981747407446
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -13.382655045397165,
+          "delta2lnL_om03": 1.872656686393114,
+          "om": 0.9999999999999996,
+          "gamma": 0.49027901743803715,
+          "sigma": 0.1336443176511809
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          2
+        ],
+        "members": [
+          {
+            "index": 2,
+            "old_name": "SDSSJ141018*",
+            "rm_name": "RM229"
+          }
+        ],
+        "effect_delta2lnL_om03": -0.7228758999465765,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.043260560209559,
+          "delta2lnL_om03": 1.4811545466091478,
+          "om": 1.0,
+          "gamma": 0.43544560895057494,
+          "sigma": 0.20979430646506533
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -14.537150794961475,
+          "delta2lnL_om03": 0.7582786466625713,
+          "om": 1.0,
+          "gamma": 0.4890852850567267,
+          "sigma": 0.12833832396211992
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          3
+        ],
+        "members": [
+          {
+            "index": 3,
+            "old_name": "SDSSJ142023*",
+            "rm_name": "RM265"
+          }
+        ],
+        "effect_delta2lnL_om03": -0.05465138362509059,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.578290257845187,
+          "delta2lnL_om03": 2.2772328184800603,
+          "om": 1.0,
+          "gamma": 0.4331589533626525,
+          "sigma": 0.21663127516340827
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -12.038058013663852,
+          "delta2lnL_om03": 2.2225814348549697,
+          "om": 0.9999999999999997,
+          "gamma": 0.4864620879174591,
+          "sigma": 0.13535432264929512
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          4
+        ],
+        "members": [
+          {
+            "index": 4,
+            "old_name": "SDSSJ141112*",
+            "rm_name": "RM267"
+          }
+        ],
+        "effect_delta2lnL_om03": -0.4378901291811641,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 0.9673289562766504,
+          "delta2lnL_om03": 1.7573920232669746,
+          "om": 0.9999999999999999,
+          "gamma": 0.43551112050296087,
+          "sigma": 0.20948165798260696
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -14.689021302176036,
+          "delta2lnL_om03": 1.3195018940858105,
+          "om": 1.0,
+          "gamma": 0.4895025007515873,
+          "sigma": 0.12753461353410253
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          5
+        ],
+        "members": [
+          {
+            "index": 5,
+            "old_name": "SDSSJ141625*",
+            "rm_name": "RM272"
+          }
+        ],
+        "effect_delta2lnL_om03": -0.2621716904592941,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.233291951605276,
+          "delta2lnL_om03": 1.6774969764330092,
+          "om": 1.0,
+          "gamma": 0.4352912686217777,
+          "sigma": 0.21101456234632235
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -12.895394200143958,
+          "delta2lnL_om03": 1.415325285973715,
+          "om": 1.0,
+          "gamma": 0.48516477178747813,
+          "sigma": 0.1365524352902054
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          6
+        ],
+        "members": [
+          {
+            "index": 6,
+            "old_name": "SDSSJ142010*",
+            "rm_name": "RM301"
+          }
+        ],
+        "effect_delta2lnL_om03": -0.5714229285069079,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.5719136979895016,
+          "delta2lnL_om03": 1.9076794958611947,
+          "om": 0.9999999999999998,
+          "gamma": 0.4348757331945255,
+          "sigma": 0.21232016920667213
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -13.971958622454927,
+          "delta2lnL_om03": 1.3362565673542868,
+          "om": 1.0,
+          "gamma": 0.48920573020532043,
+          "sigma": 0.1298817430117588
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          7
+        ],
+        "members": [
+          {
+            "index": 7,
+            "old_name": "SDSSJ142038*",
+            "rm_name": "RM320"
+          }
+        ],
+        "effect_delta2lnL_om03": -1.126361773541345,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.762421360709653,
+          "delta2lnL_om03": 1.202642326149232,
+          "om": 0.9999999999999996,
+          "gamma": 0.43332291201629963,
+          "sigma": 0.21384218691253973
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -12.83498091260474,
+          "delta2lnL_om03": 0.07628055260788713,
+          "om": 0.6581746376940729,
+          "gamma": 0.4785844997406398,
+          "sigma": 0.13752168824296526
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          8
+        ],
+        "members": [
+          {
+            "index": 8,
+            "old_name": "SDSSJ142043*",
+            "rm_name": "RM377"
+          }
+        ],
+        "effect_delta2lnL_om03": -0.4974385193837638,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.901505913858777,
+          "delta2lnL_om03": 2.017215619792719,
+          "om": 0.9999999999999982,
+          "gamma": 0.4393356083690444,
+          "sigma": 0.21585480367975465
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -14.177620180193015,
+          "delta2lnL_om03": 1.5197771004089553,
+          "om": 1.0,
+          "gamma": 0.49349589481342315,
+          "sigma": 0.12981678213467468
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          9
+        ],
+        "members": [
+          {
+            "index": 9,
+            "old_name": "SDSSJ142112*",
+            "rm_name": "RM392"
+          }
+        ],
+        "effect_delta2lnL_om03": 0.3374089389056705,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.7083410275397202,
+          "delta2lnL_om03": 2.264315656679096,
+          "om": 1.0,
+          "gamma": 0.4331961659701849,
+          "sigma": 0.21388021924876305
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -12.648092041851198,
+          "delta2lnL_om03": 2.6017245955847663,
+          "om": 1.0,
+          "gamma": 0.4847616050489874,
+          "sigma": 0.13683493371537717
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          10
+        ],
+        "members": [
+          {
+            "index": 10,
+            "old_name": "SDSSJ141712*",
+            "rm_name": "RM519"
+          }
+        ],
+        "effect_delta2lnL_om03": -0.9567665284290205,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.1169332931077114,
+          "delta2lnL_om03": 1.3209009851759914,
+          "om": 0.9999999999999993,
+          "gamma": 0.4337300788925612,
+          "sigma": 0.21023659203096615
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -14.144624614289498,
+          "delta2lnL_om03": 0.36413445674697087,
+          "om": 1.0,
+          "gamma": 0.4864925405795224,
+          "sigma": 0.13018513114290417
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          11
+        ],
+        "members": [
+          {
+            "index": 11,
+            "old_name": "SDSSJ141147*",
+            "rm_name": "RM551"
+          }
+        ],
+        "effect_delta2lnL_om03": 0.4868899994347622,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 3.2819482677599554,
+          "delta2lnL_om03": 2.5223951582531594,
+          "om": 0.9999999999999999,
+          "gamma": 0.4339391229035175,
+          "sigma": 0.2233471342390784
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -9.082670669469369,
+          "delta2lnL_om03": 3.0092851576879216,
+          "om": 1.0,
+          "gamma": 0.4835037201536469,
+          "sigma": 0.15236512503185612
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          12
+        ],
+        "members": [
+          {
+            "index": 12,
+            "old_name": "SDSSJ141706*",
+            "rm_name": "RM694"
+          }
+        ],
+        "effect_delta2lnL_om03": -0.13953119061125285,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.11934542180504,
+          "delta2lnL_om03": 2.0118583264097065,
+          "om": 0.9999999999999996,
+          "gamma": 0.43365664818753513,
+          "sigma": 0.21468829625551275
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -12.266412483795484,
+          "delta2lnL_om03": 1.8723271357984537,
+          "om": 1.0,
+          "gamma": 0.4858456632603536,
+          "sigma": 0.13524831898806644
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          13
+        ],
+        "members": [
+          {
+            "index": 13,
+            "old_name": "SDSSJ140759*",
+            "rm_name": "RM775"
+          }
+        ],
+        "effect_delta2lnL_om03": -0.7438945578599698,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.330309889988932,
+          "delta2lnL_om03": 1.5328936826190036,
+          "om": 0.9999999999999999,
+          "gamma": 0.43575881541539113,
+          "sigma": 0.21097936729138386
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -14.03277651153692,
+          "delta2lnL_om03": 0.7889991247590338,
+          "om": 1.0,
+          "gamma": 0.4889908516469935,
+          "sigma": 0.1297123650211209
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          14
+        ],
+        "members": [
+          {
+            "index": 14,
+            "old_name": "SDSSJ140812*",
+            "rm_name": "RM776"
+          }
+        ],
+        "effect_delta2lnL_om03": -0.841839942756353,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 0.9480917254581832,
+          "delta2lnL_om03": 1.5552951249039582,
+          "om": 0.9999999999999993,
+          "gamma": 0.4355833311683434,
+          "sigma": 0.2092724782284133
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -14.457839108111294,
+          "delta2lnL_om03": 0.7134551821476052,
+          "om": 0.9999999999999998,
+          "gamma": 0.48641686586351024,
+          "sigma": 0.12940338099854995
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          15
+        ],
+        "members": [
+          {
+            "index": 15,
+            "old_name": "SDSSJ141923*",
+            "rm_name": "RM779"
+          }
+        ],
+        "effect_delta2lnL_om03": -0.8105481971736079,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.0087478910399272,
+          "delta2lnL_om03": 1.4917490192020804,
+          "om": 0.999999999999999,
+          "gamma": 0.43426644572987083,
+          "sigma": 0.20962369469921976
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -14.614101417102438,
+          "delta2lnL_om03": 0.6812008220284724,
+          "om": 1.0,
+          "gamma": 0.48743419608504807,
+          "sigma": 0.1282807680960956
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          16
+        ],
+        "members": [
+          {
+            "index": 16,
+            "old_name": "SDSSJ141729*",
+            "rm_name": "RM790"
+          }
+        ],
+        "effect_delta2lnL_om03": -0.6507983253739837,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.773087397371563,
+          "delta2lnL_om03": 1.691850763813001,
+          "om": 0.9999999999999972,
+          "gamma": 0.4375996092136656,
+          "sigma": 0.21234691002400174
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -13.539226831135153,
+          "delta2lnL_om03": 1.0410524384390172,
+          "om": 1.0,
+          "gamma": 0.49062496212346834,
+          "sigma": 0.13021326536944414
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "add",
+        "indices": [
+          17
+        ],
+        "members": [
+          {
+            "index": 17,
+            "old_name": "SDSSJ141645.15*",
+            "rm_name": "RM840"
+          }
+        ],
+        "effect_delta2lnL_om03": -0.7947664939513253,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.8280528727201149,
+          "delta2lnL_om03": 1.835123020175022,
+          "om": 1.0,
+          "gamma": 0.439701097703105,
+          "sigma": 0.21411913480500064
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -14.3402865025666,
+          "delta2lnL_om03": 1.0403565262236967,
+          "om": 0.9999999999999998,
+          "gamma": 0.4917531835030975,
+          "sigma": 0.12851588175775264
+        },
+        "all_required_fit_success": true
+      }
+    ]
+  },
+  "removal_k1": {
+    "tested_count": 18,
+    "negative_count": 0,
+    "success_stats": {
+      "fit_count": 36,
+      "free_success_count": 36,
+      "fixed_om03_success_count": 36,
+      "fixed_om23_success_count": 36,
+      "all_required_fit_success": true
+    },
+    "minimum": {
+      "kind": "remove",
+      "indices": [
+        9
+      ],
+      "members": [
+        {
+          "index": 9,
+          "old_name": "SDSSJ142112*",
+          "rm_name": "RM392"
+        }
+      ],
+      "effect_delta2lnL_om03": 1.0362935787938081,
+      "base_fit": {
+        "success": true,
+        "fixed_om03_success": true,
+        "fixed_om23_success": true,
+        "nll": 2.3245189705652525,
+        "delta2lnL_om03": 4.58713452417846,
+        "om": 1.0,
+        "gamma": 0.4292369724615616,
+        "sigma": 0.21512505432363363
+      },
+      "rfe_fit": {
+        "success": true,
+        "fixed_om03_success": true,
+        "fixed_om23_success": true,
+        "nll": -10.73859353635767,
+        "delta2lnL_om03": 5.623428102972268,
+        "om": 0.9999999999999982,
+        "gamma": 0.47144397338364386,
+        "sigma": 0.15686773321167338
+      },
+      "all_required_fit_success": true
+    },
+    "all": [
+      {
+        "kind": "remove",
+        "indices": [
+          0
+        ],
+        "members": [
+          {
+            "index": 0,
+            "old_name": "SDSSJ141324*",
+            "rm_name": "RM017"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.482969814034468,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.6266403109538357,
+          "delta2lnL_om03": 5.146934532649261,
+          "om": 0.9999999999999977,
+          "gamma": 0.4263569623211735,
+          "sigma": 0.21682682027998607
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -9.776273428763396,
+          "delta2lnL_om03": 6.629904346683729,
+          "om": 0.9999999999999998,
+          "gamma": 0.4670463612089677,
+          "sigma": 0.16137880616781258
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          1
+        ],
+        "members": [
+          {
+            "index": 1,
+            "old_name": "SDSSJ141645.58*",
+            "rm_name": "RM191"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.2662247382078418,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.3998079479847916,
+          "delta2lnL_om03": 4.773840819470947,
+          "om": 1.0,
+          "gamma": 0.42610168924438624,
+          "sigma": 0.21545389495142594
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -10.227425647076492,
+          "delta2lnL_om03": 6.040065557678789,
+          "om": 0.9999999999999996,
+          "gamma": 0.46686947172435667,
+          "sigma": 0.1590048984397315
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          2
+        ],
+        "members": [
+          {
+            "index": 2,
+            "old_name": "SDSSJ141018*",
+            "rm_name": "RM229"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.4186260127352597,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.7627013969422114,
+          "delta2lnL_om03": 5.118704774715013,
+          "om": 1.0,
+          "gamma": 0.42726471377611785,
+          "sigma": 0.21728323747612507
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -9.554605221543298,
+          "delta2lnL_om03": 6.537330787450273,
+          "om": 0.9999999999999983,
+          "gamma": 0.46767147669498815,
+          "sigma": 0.16205471675384883
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          3
+        ],
+        "members": [
+          {
+            "index": 3,
+            "old_name": "SDSSJ142023*",
+            "rm_name": "RM265"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.2053474773243593,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.4778468990037825,
+          "delta2lnL_om03": 4.596810823241189,
+          "om": 0.9999999999999998,
+          "gamma": 0.4294498622873862,
+          "sigma": 0.21303190399651184
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -11.414818697004197,
+          "delta2lnL_om03": 5.802158300565548,
+          "om": 0.9999999999999999,
+          "gamma": 0.4703218149558445,
+          "sigma": 0.15698522163042208
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          4
+        ],
+        "members": [
+          {
+            "index": 4,
+            "old_name": "SDSSJ141112*",
+            "rm_name": "RM267"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.3590877350429835,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.9154732052342034,
+          "delta2lnL_om03": 4.926298986809401,
+          "om": 0.9999999999999946,
+          "gamma": 0.42684343586855283,
+          "sigma": 0.2179037542116703
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -9.36678303509713,
+          "delta2lnL_om03": 6.285386721852385,
+          "om": 1.0,
+          "gamma": 0.46719058483559,
+          "sigma": 0.16284237721401998
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          5
+        ],
+        "members": [
+          {
+            "index": 5,
+            "old_name": "SDSSJ141625*",
+            "rm_name": "RM272"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.4399579726388216,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.7135738756032253,
+          "delta2lnL_om03": 4.980505572503756,
+          "om": 1.0,
+          "gamma": 0.42726287608846286,
+          "sigma": 0.21695295977622603
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -10.543677816490494,
+          "delta2lnL_om03": 6.420463545142578,
+          "om": 0.9999999999999993,
+          "gamma": 0.47080360092125006,
+          "sigma": 0.1570761344938358
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          6
+        ],
+        "members": [
+          {
+            "index": 6,
+            "old_name": "SDSSJ142010*",
+            "rm_name": "RM301"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.3915970830969,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.4076490922750406,
+          "delta2lnL_om03": 4.833561121756358,
+          "om": 0.9999999999999998,
+          "gamma": 0.42771073387090514,
+          "sigma": 0.21597182316978958
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -9.888729906201021,
+          "delta2lnL_om03": 6.225158204853258,
+          "om": 0.9999999999999998,
+          "gamma": 0.46772196474707817,
+          "sigma": 0.16107833404958585
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          7
+        ],
+        "members": [
+          {
+            "index": 7,
+            "old_name": "SDSSJ142038*",
+            "rm_name": "RM320"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.8045000069426163,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.8922468981563603,
+          "delta2lnL_om03": 5.3752412449766,
+          "om": 1.0,
+          "gamma": 0.42927140034940164,
+          "sigma": 0.2134715127597709
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -11.155760544754402,
+          "delta2lnL_om03": 7.179741251919216,
+          "om": 1.0,
+          "gamma": 0.47172810285004657,
+          "sigma": 0.15480522928470666
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          8
+        ],
+        "members": [
+          {
+            "index": 8,
+            "old_name": "SDSSJ142043*",
+            "rm_name": "RM377"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.3619157313835526,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.1229327985044693,
+          "delta2lnL_om03": 4.790565228122498,
+          "om": 1.0,
+          "gamma": 0.4239640129127633,
+          "sigma": 0.2136441869363806
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -9.722531915581358,
+          "delta2lnL_om03": 6.15248095950605,
+          "om": 1.0,
+          "gamma": 0.4645264879126506,
+          "sigma": 0.16132456309222168
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          9
+        ],
+        "members": [
+          {
+            "index": 9,
+            "old_name": "SDSSJ142112*",
+            "rm_name": "RM392"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.0362935787938081,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.3245189705652525,
+          "delta2lnL_om03": 4.58713452417846,
+          "om": 1.0,
+          "gamma": 0.4292369724615616,
+          "sigma": 0.21512505432363363
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -10.73859353635767,
+          "delta2lnL_om03": 5.623428102972268,
+          "om": 0.9999999999999982,
+          "gamma": 0.47144397338364386,
+          "sigma": 0.15686773321167338
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          10
+        ],
+        "members": [
+          {
+            "index": 10,
+            "old_name": "SDSSJ141712*",
+            "rm_name": "RM519"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.5589620862061508,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.6532721440792892,
+          "delta2lnL_om03": 5.286538419192958,
+          "om": 0.9999999999999963,
+          "gamma": 0.42923044722783527,
+          "sigma": 0.21673141398816317
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -9.886599250142266,
+          "delta2lnL_om03": 6.845500505399109,
+          "om": 1.0,
+          "gamma": 0.47000332382119286,
+          "sigma": 0.16068447914705833
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          11
+        ],
+        "members": [
+          {
+            "index": 11,
+            "old_name": "SDSSJ141147*",
+            "rm_name": "RM551"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.0627336160502159,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 0.7472491966600043,
+          "delta2lnL_om03": 4.450400981853883,
+          "om": 1.0,
+          "gamma": 0.42900294955724155,
+          "sigma": 0.20799402967981812
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -14.050808828319635,
+          "delta2lnL_om03": 5.513134597904099,
+          "om": 0.9999999999999656,
+          "gamma": 0.4726680186758511,
+          "sigma": 0.14510002894845545
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          12
+        ],
+        "members": [
+          {
+            "index": 12,
+            "old_name": "SDSSJ141706*",
+            "rm_name": "RM694"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.2646875655192327,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 1.9151779513927685,
+          "delta2lnL_om03": 4.798319047887634,
+          "om": 1.0,
+          "gamma": 0.4289193826224849,
+          "sigma": 0.21437077681133165
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -11.188856892337151,
+          "delta2lnL_om03": 6.063006613406866,
+          "om": 1.0,
+          "gamma": 0.4707118704370684,
+          "sigma": 0.15717994593073223
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          13
+        ],
+        "members": [
+          {
+            "index": 13,
+            "old_name": "SDSSJ140759*",
+            "rm_name": "RM775"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.4365217753637358,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.5203885173735414,
+          "delta2lnL_om03": 5.042596675417534,
+          "om": 1.0,
+          "gamma": 0.4268853465524617,
+          "sigma": 0.21657660029169756
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -9.952295250077267,
+          "delta2lnL_om03": 6.47911845078127,
+          "om": 1.0,
+          "gamma": 0.4676424051706291,
+          "sigma": 0.16104888838172388
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          14
+        ],
+        "members": [
+          {
+            "index": 14,
+            "old_name": "SDSSJ140812*",
+            "rm_name": "RM776"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.4655376975280419,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.881970612201565,
+          "delta2lnL_om03": 5.0008439213345,
+          "om": 0.9999999999999993,
+          "gamma": 0.4274446965285805,
+          "sigma": 0.21777869007656173
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -9.624737435367205,
+          "delta2lnL_om03": 6.466381618862542,
+          "om": 1.0,
+          "gamma": 0.4698669919643402,
+          "sigma": 0.1613065042127701
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          15
+        ],
+        "members": [
+          {
+            "index": 15,
+            "old_name": "SDSSJ141923*",
+            "rm_name": "RM779"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.4269242084138094,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.7742567418677155,
+          "delta2lnL_om03": 5.061156661226348,
+          "om": 1.0,
+          "gamma": 0.42873807817846254,
+          "sigma": 0.21724479927518203
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -9.521185574510076,
+          "delta2lnL_om03": 6.488080869640157,
+          "om": 1.0,
+          "gamma": 0.4691925226060398,
+          "sigma": 0.16198878875481948
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          16
+        ],
+        "members": [
+          {
+            "index": 16,
+            "old_name": "SDSSJ141729*",
+            "rm_name": "RM790"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.410152680401536,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.1724674644299267,
+          "delta2lnL_om03": 4.970477828280025,
+          "om": 1.0,
+          "gamma": 0.42535535579414024,
+          "sigma": 0.21575580175822104
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -10.323185897767758,
+          "delta2lnL_om03": 6.380630508681561,
+          "om": 0.9999999999999997,
+          "gamma": 0.46627762453675115,
+          "sigma": 0.1605152097756446
+        },
+        "all_required_fit_success": true
+      },
+      {
+        "kind": "remove",
+        "indices": [
+          17
+        ],
+        "members": [
+          {
+            "index": 17,
+            "old_name": "SDSSJ141645.15*",
+            "rm_name": "RM840"
+          }
+        ],
+        "effect_delta2lnL_om03": 1.429318228202674,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 2.16375453838133,
+          "delta2lnL_om03": 4.899225576105056,
+          "om": 0.9999999999999997,
+          "gamma": 0.423583535191591,
+          "sigma": 0.2147464447979952
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -9.659678141449557,
+          "delta2lnL_om03": 6.32854380430773,
+          "om": 0.9999999999999998,
+          "gamma": 0.46541533912023686,
+          "sigma": 0.16194998798033305
+        },
+        "all_required_fit_success": true
+      }
+    ]
+  },
+  "removal_k2_k3_exhaustive": {
+    "2": {
+      "tested_count": 153,
+      "negative_count": 0,
+      "success_stats": {
+        "fit_count": 306,
+        "free_success_count": 306,
+        "fixed_om03_success_count": 306,
+        "fixed_om23_success_count": 306,
+        "all_required_fit_success": true
+      },
+      "minimum_effect": {
+        "kind": "remove",
+        "indices": [
+          9,
+          11
+        ],
+        "members": [
+          {
+            "index": 9,
+            "old_name": "SDSSJ142112*",
+            "rm_name": "RM392"
+          },
+          {
+            "index": 11,
+            "old_name": "SDSSJ141147*",
+            "rm_name": "RM551"
+          }
+        ],
+        "effect_delta2lnL_om03": 0.4762259747391351,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": 0.6917238726998313,
+          "delta2lnL_om03": 3.8890371004794932,
+          "om": 1.0,
+          "gamma": 0.43157446059571386,
+          "sigma": 0.20730376591976313
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -14.798040462542158,
+          "delta2lnL_om03": 4.365263075218628,
+          "om": 1.0,
+          "gamma": 0.4767646668260936,
+          "sigma": 0.1408579773214653
+        },
+        "all_required_fit_success": true
+      }
+    },
+    "3": {
+      "tested_count": 816,
+      "negative_count": 0,
+      "success_stats": {
+        "fit_count": 1632,
+        "free_success_count": 1632,
+        "fixed_om03_success_count": 1632,
+        "fixed_om23_success_count": 1632,
+        "all_required_fit_success": true
+      },
+      "minimum_effect": {
+        "kind": "remove",
+        "indices": [
+          3,
+          9,
+          11
+        ],
+        "members": [
+          {
+            "index": 3,
+            "old_name": "SDSSJ142023*",
+            "rm_name": "RM265"
+          },
+          {
+            "index": 9,
+            "old_name": "SDSSJ142112*",
+            "rm_name": "RM392"
+          },
+          {
+            "index": 11,
+            "old_name": "SDSSJ141147*",
+            "rm_name": "RM551"
+          }
+        ],
+        "effect_delta2lnL_om03": 0.06349938111592834,
+        "base_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -0.28561509519461836,
+          "delta2lnL_om03": 3.288732822075392,
+          "om": 1.0,
+          "gamma": 0.43438015553193404,
+          "sigma": 0.2043990728748896
+        },
+        "rfe_fit": {
+          "success": true,
+          "fixed_om03_success": true,
+          "fixed_om23_success": true,
+          "nll": -16.286057947029988,
+          "delta2lnL_om03": 3.3522322031913205,
+          "om": 1.0,
+          "gamma": 0.4795679258115502,
+          "sigma": 0.13719499090542556
+        },
+        "all_required_fit_success": true
+      }
+    }
+  },
+  "removal_k4_witness": {
+    "kind": "remove",
+    "indices": [
+      3,
+      9,
+      11,
+      12
+    ],
+    "members": [
+      {
+        "index": 3,
+        "old_name": "SDSSJ142023*",
+        "rm_name": "RM265"
+      },
+      {
+        "index": 9,
+        "old_name": "SDSSJ142112*",
+        "rm_name": "RM392"
+      },
+      {
+        "index": 11,
+        "old_name": "SDSSJ141147*",
+        "rm_name": "RM551"
+      },
+      {
+        "index": 12,
+        "old_name": "SDSSJ141706*",
+        "rm_name": "RM694"
+      }
+    ],
+    "effect_delta2lnL_om03": -0.3273026055645549,
+    "base_fit": {
+      "success": true,
+      "fixed_om03_success": true,
+      "fixed_om23_success": true,
+      "nll": -0.8294159802523189,
+      "delta2lnL_om03": 2.8989328750392223,
+      "om": 0.9999999999999997,
+      "gamma": 0.43669970312824724,
+      "sigma": 0.20283839750726415
+    },
+    "rfe_fit": {
+      "success": true,
+      "fixed_om03_success": true,
+      "fixed_om23_success": true,
+      "nll": -17.624119941605286,
+      "delta2lnL_om03": 2.5716302694746673,
+      "om": 1.0,
+      "gamma": 0.48280546181740347,
+      "sigma": 0.13366728953118015
+    },
+    "all_required_fit_success": true
+  },
+  "historical_failed_attempt": "submission/data/crossseason_powell_failure_history.json",
+  "runtime_seconds": 102.00811100006104
+}

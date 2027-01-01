@@ -1,0 +1,2 @@
+eps,sample,n_states,area_fraction,var_log_state,var_log_volume,mean_log_state,mean_log_volume,min_log,max_log,mean_n_simplex,mean_simplex_shape,corr_log_n,corr_log_shape
+0.12,0,1,0.033284172303846456,0.0,0.0,-0.6300845789405481,-0.6300845789405481,-0.6300845789405481,-0.6300845789405481,1.0,0.9087631171389623,nan,nan

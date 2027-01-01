@@ -1,0 +1,5 @@
+PASS all 24 detector bounds via independent ordered-volume recursion
+6-10 no_signal {'single_crossing': [0.162539, 0.011544], 'product_cutoff': 8.767284438115581e-05, 'hits': 9732, 'raw_product_mc': 0.009732, 'binomial_95': [0.009540511932121836, 0.009926335809127732]}
+6-10 joint {'single_crossing': [0.349754, 0.048626], 'product_cutoff': 0.0006277038616902777, 'hits': 68798, 'raw_product_mc': 0.068798, 'binomial_95': [0.06830266224909101, 0.06929583714548533]}
+6-10 outer_baksan {'single_crossing': [0.349957, 0.156106], 'product_cutoff': 0.002275133313482404, 'hits': 175125, 'raw_product_mc': 0.175125, 'binomial_95': [0.1743805103506199, 0.17587137189663726]}
+6-10 unknown_background {'single_crossing': [0.350995, 0.10418], 'product_cutoff': 0.0017725126338902649, 'hits': 116043, 'raw_product_mc': 0.116043, 'binomial_95': [0.11541588227607551, 0.11667234264739254]}

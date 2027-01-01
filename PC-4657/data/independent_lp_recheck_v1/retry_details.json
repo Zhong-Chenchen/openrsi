@@ -1,0 +1,3044 @@
+{
+  "generated_utc": "2027-01-01T08:50:41.123861+00:00",
+  "replayed_retry_starts": 30,
+  "bitwise_equal_endpoints": 30,
+  "note": "Reconstructed deterministically after the original replay; original full-precision endpoints retained in the input NPZ.",
+  "events": [
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 37,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.5465147463363614,
+          "increment": 0.5465147463363614,
+          "trust": 0.35,
+          "min_gap": 0.1100275545983469,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.826587046170292,
+          "increment": 0.2800722998339306,
+          "trust": 0.378,
+          "min_gap": 0.05728975894202171,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.0172379512789549,
+          "increment": 0.1906509051086628,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.00014545654410214048,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.0210893256976772,
+          "increment": 0.0038513744187223878,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.003946023020175549,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.070042399623913,
+          "increment": 0.04895307392623587,
+          "trust": 0.47617113600000016,
+          "min_gap": 0.0048682444516541246,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.1589026208927067,
+          "increment": 0.08886022126879364,
+          "trust": 0.5,
+          "min_gap": 0.00028145531097356624,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1770776887232415,
+          "increment": 0.018175067830534873,
+          "trust": 0.5,
+          "min_gap": 2.8058009578835197e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "exact_gap_reject",
+          "increment": 0.00031965266662203873,
+          "trust": 0.25,
+          "min_gap": -5.743238529198891e-08
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.1773973206594535,
+          "increment": 0.00031963193621204584,
+          "trust": 0.25,
+          "min_gap": 3.857539399021448e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 9,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": 4.0241879871338745e-08,
+          "trust": 0.27,
+          "min_gap": 0.0,
+          "lp_status": 0
+        },
+        {
+          "iteration": 10,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 0.0,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 115,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.3935170665716402,
+          "increment": 0.3935170665716402,
+          "trust": 0.35,
+          "min_gap": 0.037483061479678115,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.7100434269671704,
+          "increment": 0.31652636039553017,
+          "trust": 0.378,
+          "min_gap": 0.06474123909296903,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.0286349480856933,
+          "increment": 0.31859152111852285,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.0166949246697623,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.1360714709266273,
+          "increment": 0.10743652284093402,
+          "trust": 0.4408992000000001,
+          "min_gap": 4.218191235860758e-06,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.176967258231319,
+          "increment": 0.04089578730469187,
+          "trust": 0.47617113600000016,
+          "min_gap": 7.4135037921863045e-06,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "exact_gap_reject",
+          "increment": 0.0004300601677584191,
+          "trust": 0.25,
+          "min_gap": -5.219137344525393e-08
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1773972875128453,
+          "increment": 0.0004300292815262913,
+          "trust": 0.25,
+          "min_gap": 1.4540213477687303e-10,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": 7.338848798702599e-08,
+          "trust": 0.27,
+          "min_gap": -4.6629367034256575e-15,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": -4.6629367034256575e-15,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 211,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.7866265135426189,
+          "increment": 0.7866265135426189,
+          "trust": 0.35,
+          "min_gap": 0.004773809416991348,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.9760924023564667,
+          "increment": 0.18946588881384774,
+          "trust": 0.378,
+          "min_gap": 0.0469185991566029,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.1229562663027695,
+          "increment": 0.1468638639463028,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.0013337440902141395,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.1766877868309182,
+          "increment": 0.05373152052814886,
+          "trust": 0.4408992000000001,
+          "min_gap": 4.463195396176012e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "exact_gap_reject",
+          "increment": 0.0007094634323483568,
+          "trust": 0.23808556800000008,
+          "min_gap": -6.151681319899183e-08
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.1773972259842145,
+          "increment": 0.0007094391532962451,
+          "trust": 0.23808556800000008,
+          "min_gap": 8.471001677889944e-12,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1773973609013297,
+          "increment": 1.3491711534189742e-07,
+          "trust": 0.2571324134400001,
+          "min_gap": -1.3322676295501878e-15,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1773973609013297,
+          "increment": -0.0,
+          "trust": 0.27770300651520013,
+          "min_gap": -1.3322676295501878e-15,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 551,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.740388583290138,
+          "increment": 0.740388583290138,
+          "trust": 0.35,
+          "min_gap": 3.81403201688002e-07,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 1.0905933675438493,
+          "increment": 0.3502047842537114,
+          "trust": 0.378,
+          "min_gap": 0.0024296330099358165,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.1476123240238774,
+          "increment": 0.05701895648002811,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.0003479280622822323,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.1770684675792364,
+          "increment": 0.029456143555359138,
+          "trust": 0.4408992000000001,
+          "min_gap": 4.638368769960266e-06,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "exact_gap_reject",
+          "increment": 0.0003288848298674679,
+          "trust": 0.23808556800000008,
+          "min_gap": -6.549632902697056e-08
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.1773973216925673,
+          "increment": 0.0003288541133308555,
+          "trust": 0.23808556800000008,
+          "min_gap": 3.7233549576853875e-11,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1773973609013335,
+          "increment": 3.920876627628883e-08,
+          "trust": 0.2571324134400001,
+          "min_gap": -1.9984014443252818e-15,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1773973609013335,
+          "increment": -0.0,
+          "trust": 0.27770300651520013,
+          "min_gap": -1.9984014443252818e-15,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 556,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.657205604540969,
+          "increment": 0.657205604540969,
+          "trust": 0.35,
+          "min_gap": 0.005162952519896402,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.8234286771149882,
+          "increment": 0.16622307257401922,
+          "trust": 0.378,
+          "min_gap": 0.025453812914653984,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.0364655672308265,
+          "increment": 0.21303689011583823,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.0012442845665410207,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.1489942975856409,
+          "increment": 0.11252873035481437,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.0004623142290123283,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.1768267987531489,
+          "increment": 0.027832501167508114,
+          "trust": 0.47617113600000016,
+          "min_gap": 2.084668659940725e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "exact_gap_reject",
+          "increment": 0.0005704817010031459,
+          "trust": 0.25,
+          "min_gap": -5.817626314019719e-08
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1773972583311165,
+          "increment": 0.0005704595779677349,
+          "trust": 0.25,
+          "min_gap": 7.245353650375819e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1773973609013313,
+          "increment": 1.0257021484556534e-07,
+          "trust": 0.27,
+          "min_gap": 0.0,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.1773973609013313,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 0.0,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 574,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.41053541073997424,
+          "increment": 0.41053541073997424,
+          "trust": 0.35,
+          "min_gap": 0.13184705344509562,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.8670770705957641,
+          "increment": 0.45654165985578987,
+          "trust": 0.378,
+          "min_gap": 0.040687418383894225,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.0671498091675238,
+          "increment": 0.20007273857175956,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.001630649571741305,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.1478405179313376,
+          "increment": 0.08069070876381382,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.0003311330176889449,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.177183300768358,
+          "increment": 0.029342782837020586,
+          "trust": 0.47617113600000016,
+          "min_gap": 5.267459164404187e-06,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "exact_gap_reject",
+          "increment": 0.00021404886906924273,
+          "trust": 0.25,
+          "min_gap": -7.425646164627153e-08
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1773973233043906,
+          "increment": 0.00021402253603248854,
+          "trust": 0.25,
+          "min_gap": 2.2260993048917044e-10,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1773973609013335,
+          "increment": 3.7596942835761854e-08,
+          "trust": 0.27,
+          "min_gap": -1.9984014443252818e-15,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.1773973609013335,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": -1.9984014443252818e-15,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 628,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.9733127719144148,
+          "increment": 0.9733127719144148,
+          "trust": 0.35,
+          "min_gap": 0.000977071377996075,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 1.0205767778881967,
+          "increment": 0.04726400597378192,
+          "trust": 0.378,
+          "min_gap": 1.3843238145350156e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.021533004487932,
+          "increment": 0.0009562265997353078,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.004494088819122499,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.0724783988991042,
+          "increment": 0.05094539441117226,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.0025099169032241075,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.1589450455967754,
+          "increment": 0.08646664669767123,
+          "trust": 0.47617113600000016,
+          "min_gap": 7.966580545692992e-06,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.1770691191307905,
+          "increment": 0.018124073534015142,
+          "trust": 0.5,
+          "min_gap": 2.8777264236001798e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "exact_gap_reject",
+          "increment": 0.0003282211946035334,
+          "trust": 0.25,
+          "min_gap": -6.399746865781708e-08
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1773973172647842,
+          "increment": 0.00032819813399383743,
+          "trust": 0.25,
+          "min_gap": 4.182769020033561e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": 4.363654901406453e-08,
+          "trust": 0.27,
+          "min_gap": 0.0,
+          "lp_status": 0
+        },
+        {
+          "iteration": 9,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 0.0,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 706,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.5715275818947493,
+          "increment": 0.5715275818947493,
+          "trust": 0.35,
+          "min_gap": 0.11433645548950278,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.9197456999669699,
+          "increment": 0.3482181180722206,
+          "trust": 0.378,
+          "min_gap": 0.028530211145865514,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.0544988997109916,
+          "increment": 0.1347531997440217,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.002559753703275769,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.1619266870237435,
+          "increment": 0.10742778731275188,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.0006061580080249929,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.177093482511902,
+          "increment": 0.015166795488158392,
+          "trust": 0.47617113600000016,
+          "min_gap": 1.7875378837128864e-06,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "exact_gap_reject",
+          "increment": 0.00030385409805742844,
+          "trust": 0.25,
+          "min_gap": -7.370365051606598e-08
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.177397310358922,
+          "increment": 0.00030382784702000053,
+          "trust": 0.25,
+          "min_gap": 1.283059436474332e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.177397360901333,
+          "increment": 5.0542411155556395e-08,
+          "trust": 0.27,
+          "min_gap": -1.1102230246251565e-15,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.177397360901333,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": -1.1102230246251565e-15,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 821,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.5755185926652714,
+          "increment": 0.5755185926652714,
+          "trust": 0.35,
+          "min_gap": 2.8234743791877293e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.8198303822738622,
+          "increment": 0.24431178960859073,
+          "trust": 0.378,
+          "min_gap": 0.00726417792878753,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 0.9953493001039122,
+          "increment": 0.17551891783005005,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.016123165306622056,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.027890746611878,
+          "increment": 0.032541446507965886,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.02010300627506756,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.1534365149826065,
+          "increment": 0.1255457683707284,
+          "trust": 0.47617113600000016,
+          "min_gap": 0.0007566608150884058,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.1769359542989282,
+          "increment": 0.0234994393163218,
+          "trust": 0.5,
+          "min_gap": 3.9824042516789504e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "exact_gap_reject",
+          "increment": 0.00046136583232460435,
+          "trust": 0.25,
+          "min_gap": -6.394582574564822e-08
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.177397295838642,
+          "increment": 0.00046134153971386744,
+          "trust": 0.25,
+          "min_gap": 7.882771768663588e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.1773973609013328,
+          "increment": 6.506269088761098e-08,
+          "trust": 0.27,
+          "min_gap": 2.220446049250313e-16,
+          "lp_status": 0
+        },
+        {
+          "iteration": 9,
+          "event": "accepted",
+          "radius": 1.1773973609013328,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 2.220446049250313e-16,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 874,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.5146395546157858,
+          "increment": 0.5146395546157858,
+          "trust": 0.35,
+          "min_gap": 0.031975619820009515,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.8060376863620562,
+          "increment": 0.29139813174627033,
+          "trust": 0.378,
+          "min_gap": 0.00022862774040854905,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 0.9909493146495735,
+          "increment": 0.1849116282875173,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.018271237616686586,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.020563025917612,
+          "increment": 0.02961371126803856,
+          "trust": 0.4408992000000001,
+          "min_gap": 2.6091165169939146e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.0212059893707908,
+          "increment": 0.0006429634531789071,
+          "trust": 0.47617113600000016,
+          "min_gap": 0.0021666345978035295,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.0608041823582912,
+          "increment": 0.039598192987500516,
+          "trust": 0.5,
+          "min_gap": 0.009930876172220104,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1564835830387246,
+          "increment": 0.0956794006804334,
+          "trust": 0.5,
+          "min_gap": 0.0004783170181583696,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1769900653590277,
+          "increment": 0.020506482320303217,
+          "trust": 0.5,
+          "min_gap": 3.5358223358761265e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "exact_gap_reject",
+          "increment": 0.0004072638048616249,
+          "trust": 0.25,
+          "min_gap": -9.123097433061389e-08
+        },
+        {
+          "iteration": 9,
+          "event": "accepted",
+          "radius": 1.1773972962127726,
+          "increment": 0.00040723085374481363,
+          "trust": 0.25,
+          "min_gap": 6.1992442290659255e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 10,
+          "event": "accepted",
+          "radius": 1.1773973609013328,
+          "increment": 6.468856036043128e-08,
+          "trust": 0.27,
+          "min_gap": 2.220446049250313e-16,
+          "lp_status": 0
+        },
+        {
+          "iteration": 11,
+          "event": "accepted",
+          "radius": 1.1773973609013328,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 2.220446049250313e-16,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 933,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.7754311566962896,
+          "increment": 0.7754311566962896,
+          "trust": 0.35,
+          "min_gap": 0.011327308686806203,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.9934130956784155,
+          "increment": 0.21798193898212587,
+          "trust": 0.378,
+          "min_gap": 0.006602238823635087,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.0203300345128044,
+          "increment": 0.026916938834388764,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.0002496137911498497,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.0211459952005044,
+          "increment": 0.0008159606877000146,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.0034203316983485443,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.067139512035405,
+          "increment": 0.04599351683490053,
+          "trust": 0.47617113600000016,
+          "min_gap": 0.005532703653637228,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.157640420687661,
+          "increment": 0.09050090865225585,
+          "trust": 0.5,
+          "min_gap": 0.00023796284159138814,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1770276196556815,
+          "increment": 0.019387198968020655,
+          "trust": 0.5,
+          "min_gap": 3.224391084577505e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "exact_gap_reject",
+          "increment": 0.00036971511258251585,
+          "trust": 0.25,
+          "min_gap": -7.81184290588044e-08
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.177397306586785,
+          "increment": 0.00036968693110360533,
+          "trust": 0.25,
+          "min_gap": 5.2056539079359254e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 9,
+          "event": "accepted",
+          "radius": 1.177397360901333,
+          "increment": 5.431454804008917e-08,
+          "trust": 0.27,
+          "min_gap": 0.0,
+          "lp_status": 0
+        },
+        {
+          "iteration": 10,
+          "event": "accepted",
+          "radius": 1.177397360901333,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 0.0,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 1037,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.6449236437868429,
+          "increment": 0.6449236437868429,
+          "trust": 0.35,
+          "min_gap": 0.003449780801706326,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.8897996707899335,
+          "increment": 0.24487602700309066,
+          "trust": 0.378,
+          "min_gap": 0.042142447637573355,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.0190165977716685,
+          "increment": 0.12921692698173504,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.0013195135264767455,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.0221818443107116,
+          "increment": 0.0031652465390429926,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.034902474141428996,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.152755057815765,
+          "increment": 0.13057321350505358,
+          "trust": 0.47617113600000016,
+          "min_gap": 0.0010598753872972377,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.1769372386914978,
+          "increment": 0.024182180875732717,
+          "trust": 0.5,
+          "min_gap": 3.970485763304943e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "exact_gap_reject",
+          "increment": 0.0004600816618222582,
+          "trust": 0.25,
+          "min_gap": -5.8884532805336676e-08
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1773972981670113,
+          "increment": 0.00046005947551355753,
+          "trust": 0.25,
+          "min_gap": 6.715664691014922e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.177397360901333,
+          "increment": 6.27343216568453e-08,
+          "trust": 0.27,
+          "min_gap": -2.220446049250313e-16,
+          "lp_status": 0
+        },
+        {
+          "iteration": 9,
+          "event": "accepted",
+          "radius": 1.177397360901333,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": -2.220446049250313e-16,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 1059,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.468856017639262,
+          "increment": 0.468856017639262,
+          "trust": 0.35,
+          "min_gap": 8.376452919778288e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.5091966849068573,
+          "increment": 0.04034066726759533,
+          "trust": 0.378,
+          "min_gap": 0.13002791717810236,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 0.802719142463983,
+          "increment": 0.29352245755712564,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.08461231497431987,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.016052897191221,
+          "increment": 0.21333375472723795,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.00024912672457277907,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.0209658499543404,
+          "increment": 0.004912952763119237,
+          "trust": 0.47617113600000016,
+          "min_gap": 0.0031958689593769574,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.0665538906873429,
+          "increment": 0.0455880407330025,
+          "trust": 0.5,
+          "min_gap": 0.008280790768060653,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1588610410392015,
+          "increment": 0.09230715035185863,
+          "trust": 0.5,
+          "min_gap": 0.0005986181548318648,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1770877476134194,
+          "increment": 0.01822670657421779,
+          "trust": 0.5,
+          "min_gap": 2.7212134369403174e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "exact_gap_reject",
+          "increment": 0.0003095949896328785,
+          "trust": 0.25,
+          "min_gap": -5.021335236499169e-08
+        },
+        {
+          "iteration": 9,
+          "event": "accepted",
+          "radius": 1.1773973244364577,
+          "increment": 0.0003095768230383015,
+          "trust": 0.25,
+          "min_gap": 3.495654210539101e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 10,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": 3.646487564168601e-08,
+          "trust": 0.27,
+          "min_gap": 0.0,
+          "lp_status": 0
+        },
+        {
+          "iteration": 11,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 0.0,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 1064,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.5882194315256162,
+          "increment": 0.5882194315256162,
+          "trust": 0.35,
+          "min_gap": 0.014868201038015894,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.7990840481737708,
+          "increment": 0.21086461664815462,
+          "trust": 0.378,
+          "min_gap": 0.08643053077608298,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.003568197783877,
+          "increment": 0.20448414961010625,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.02578621059929609,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.1527949119811973,
+          "increment": 0.14922671419732017,
+          "trust": 0.4408992000000001,
+          "min_gap": 1.9428476656146998e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.1771319212537825,
+          "increment": 0.024337009272585093,
+          "trust": 0.47617113600000016,
+          "min_gap": 6.528656726345616e-08,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "exact_gap_reject",
+          "increment": 0.000265436032979661,
+          "trust": 0.25,
+          "min_gap": -5.227944233077153e-08
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1773973345310174,
+          "increment": 0.00026541327723486635,
+          "trust": 0.25,
+          "min_gap": 3.053345576375932e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1773973609013335,
+          "increment": 2.637031618789367e-08,
+          "trust": 0.27,
+          "min_gap": -8.881784197001252e-16,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.1773973609013335,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": -8.881784197001252e-16,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 1180,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.6969603278680165,
+          "increment": 0.6969603278680165,
+          "trust": 0.35,
+          "min_gap": 0.020076308959270706,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 1.0593384773444998,
+          "increment": 0.36237814947648317,
+          "trust": 0.378,
+          "min_gap": 0.016265316046382816,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.1499309540500555,
+          "increment": 0.09059247670555574,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.0007695330692407687,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.1770663828753578,
+          "increment": 0.027135428825302215,
+          "trust": 0.4408992000000001,
+          "min_gap": 1.4986311747122727e-06,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "exact_gap_reject",
+          "increment": 0.00033095519907257176,
+          "trust": 0.23808556800000008,
+          "min_gap": -5.587485407687609e-08
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.1773973118631627,
+          "increment": 0.0003309289878048885,
+          "trust": 0.23808556800000008,
+          "min_gap": 2.1619907863978938e-08,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1773973609013335,
+          "increment": 4.90381707469244e-08,
+          "trust": 0.2571324134400001,
+          "min_gap": 0.0,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1773973609013335,
+          "increment": -0.0,
+          "trust": 0.27770300651520013,
+          "min_gap": 0.0,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 1183,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.3622506322016396,
+          "increment": 0.3622506322016396,
+          "trust": 0.35,
+          "min_gap": 0.10132820836872852,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.5050713759300431,
+          "increment": 0.14282074372840356,
+          "trust": 0.378,
+          "min_gap": 0.017175094614021558,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 0.7927060650761443,
+          "increment": 0.28763468914610113,
+          "trust": 0.40824000000000005,
+          "min_gap": 6.81402556446109e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.0004576075357468,
+          "increment": 0.20775154245960248,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.0031610215658881557,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.0204806017678556,
+          "increment": 0.02002299423210884,
+          "trust": 0.47617113600000016,
+          "min_gap": 0.00010568901952923149,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.0212487461565498,
+          "increment": 0.0007681443886942984,
+          "trust": 0.5,
+          "min_gap": 0.0018535374108672453,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.058677010486454,
+          "increment": 0.037428264329904135,
+          "trust": 0.5,
+          "min_gap": 0.012641777832337109,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.156838742042047,
+          "increment": 0.09816173155559288,
+          "trust": 0.5,
+          "min_gap": 0.00037803543898773384,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.1770007110283771,
+          "increment": 0.02016196898633006,
+          "trust": 0.5,
+          "min_gap": 3.4477508561003845e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 9,
+          "event": "exact_gap_reject",
+          "increment": 0.00039661977978515763,
+          "trust": 0.25,
+          "min_gap": -8.796969841462499e-08
+        },
+        {
+          "iteration": 10,
+          "event": "accepted",
+          "radius": 1.1773972990516421,
+          "increment": 0.00039658802326492484,
+          "trust": 0.25,
+          "min_gap": 5.927361934610076e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 11,
+          "event": "accepted",
+          "radius": 1.1773973609013328,
+          "increment": 6.184969076424645e-08,
+          "trust": 0.27,
+          "min_gap": 2.220446049250313e-16,
+          "lp_status": 0
+        },
+        {
+          "iteration": 12,
+          "event": "accepted",
+          "radius": 1.1773973609013328,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 2.220446049250313e-16,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 1210,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.5406293623957522,
+          "increment": 0.5406293623957522,
+          "trust": 0.35,
+          "min_gap": 0.10256001015265503,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.9010925638087511,
+          "increment": 0.3604632014129989,
+          "trust": 0.378,
+          "min_gap": 0.00896692076491834,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.0932943183376727,
+          "increment": 0.1922017545289215,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.012251162645041891,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.160879806315355,
+          "increment": 0.06758548797768232,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.00013213404728729117,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.1771439560451862,
+          "increment": 0.01626414972983117,
+          "trust": 0.47617113600000016,
+          "min_gap": 1.142962739120179e-06,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "exact_gap_reject",
+          "increment": 0.0002533925081603576,
+          "trust": 0.25,
+          "min_gap": -7.427411952143359e-08
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1773973205053685,
+          "increment": 0.00025336446018240396,
+          "trust": 0.25,
+          "min_gap": 8.649713389985436e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1773973609013335,
+          "increment": 4.039596492575485e-08,
+          "trust": 0.27,
+          "min_gap": -2.220446049250313e-16,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.1773973609013335,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": -2.220446049250313e-16,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 1215,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.5026486122141407,
+          "increment": 0.5026486122141407,
+          "trust": 0.35,
+          "min_gap": 0.14446412230658157,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.8058161762275362,
+          "increment": 0.30316756401339556,
+          "trust": 0.378,
+          "min_gap": 0.00896646600028117,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 0.9892952830419464,
+          "increment": 0.18347910681441015,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.0024683160495019285,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.020271198504852,
+          "increment": 0.030975915462905675,
+          "trust": 0.4408992000000001,
+          "min_gap": 1.0606729730078257e-06,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.021045162476156,
+          "increment": 0.0007739639713041067,
+          "trust": 0.47617113600000016,
+          "min_gap": 0.04882948858113223,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.155949419533945,
+          "increment": 0.13490425705778902,
+          "trust": 0.5,
+          "min_gap": 0.001176110415115561,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1770024654530569,
+          "increment": 0.021053045919111932,
+          "trust": 0.5,
+          "min_gap": 3.43321847651179e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "exact_gap_reject",
+          "increment": 0.0003948656218546705,
+          "trust": 0.25,
+          "min_gap": -7.215105757296669e-08
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.177397304855788,
+          "increment": 0.0003948394027311384,
+          "trust": 0.25,
+          "min_gap": 5.371454392388841e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 9,
+          "event": "accepted",
+          "radius": 1.177397360901333,
+          "increment": 5.60455450917321e-08,
+          "trust": 0.27,
+          "min_gap": 0.0,
+          "lp_status": 0
+        },
+        {
+          "iteration": 10,
+          "event": "accepted",
+          "radius": 1.177397360901333,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 0.0,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 1227,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.5502409208275528,
+          "increment": 0.5502409208275528,
+          "trust": 0.35,
+          "min_gap": 0.067097738046067,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.7885239150503878,
+          "increment": 0.23828299422283492,
+          "trust": 0.378,
+          "min_gap": 0.007978403203170892,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 0.9867785888190514,
+          "increment": 0.19825467376866368,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.0043072310226029975,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.0203167699977562,
+          "increment": 0.03353818117870473,
+          "trust": 0.4408992000000001,
+          "min_gap": 3.369820423371195e-06,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.021068640750484,
+          "increment": 0.0007518707527278258,
+          "trust": 0.47617113600000016,
+          "min_gap": 0.04989983950027499,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.1566263009794742,
+          "increment": 0.13555766022899007,
+          "trust": 0.5,
+          "min_gap": 0.0011462150301710938,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1770325262006816,
+          "increment": 0.020406225221207316,
+          "trust": 0.5,
+          "min_gap": 3.183543739804229e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "exact_gap_reject",
+          "increment": 0.00036480925939366866,
+          "trust": 0.25,
+          "min_gap": -5.971016858730138e-08
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.17739731373553,
+          "increment": 0.000364787534848458,
+          "trust": 0.25,
+          "min_gap": 4.520870122703968e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 9,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": 4.71658032288923e-08,
+          "trust": 0.27,
+          "min_gap": 0.0,
+          "lp_status": 0
+        },
+        {
+          "iteration": 10,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 0.0,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 1245,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.7248470083628648,
+          "increment": 0.7248470083628648,
+          "trust": 0.35,
+          "min_gap": 0.01853138355820172,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.9995396478979643,
+          "increment": 0.2746926395350996,
+          "trust": 0.378,
+          "min_gap": 0.012515571909400558,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.0387715283785879,
+          "increment": 0.039231880480623454,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.015953363893593808,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.1527334757508239,
+          "increment": 0.11396194737223597,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.00169874739833209,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.1769212476896596,
+          "increment": 0.02418777193883569,
+          "trust": 0.47617113600000016,
+          "min_gap": 4.105018922162529e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "exact_gap_reject",
+          "increment": 0.0004760697981914531,
+          "trust": 0.25,
+          "min_gap": -9.226384944938104e-08
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1773972841144495,
+          "increment": 0.0004760364247899648,
+          "trust": 0.25,
+          "min_gap": 6.419164977344849e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1773973609013324,
+          "increment": 7.678688291502195e-08,
+          "trust": 0.27,
+          "min_gap": 2.220446049250313e-16,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.1773973609013324,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 2.220446049250313e-16,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 1248,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.6221791078131582,
+          "increment": 0.6221791078131582,
+          "trust": 0.35,
+          "min_gap": 0.06817864250334593,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 1.079801805055008,
+          "increment": 0.45762269724184973,
+          "trust": 0.378,
+          "min_gap": 0.0016050670166076753,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.164636684254647,
+          "increment": 0.08483487919963886,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.00019588790325819616,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.1771207889972448,
+          "increment": 0.012484104742597776,
+          "trust": 0.4408992000000001,
+          "min_gap": 5.55494529663747e-06,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "exact_gap_reject",
+          "increment": 0.0002765528923271859,
+          "trust": 0.23808556800000008,
+          "min_gap": -7.371995480731641e-08
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.1773973155495607,
+          "increment": 0.00027652655231581095,
+          "trust": 0.23808556800000008,
+          "min_gap": 4.1003933581862384e-10,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": 4.5351772593550015e-08,
+          "trust": 0.2571324134400001,
+          "min_gap": -1.7763568394002505e-15,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": -0.0,
+          "trust": 0.27770300651520013,
+          "min_gap": -1.7763568394002505e-15,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 1527,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.5340746678854137,
+          "increment": 0.5340746678854137,
+          "trust": 0.35,
+          "min_gap": 0.061033373106178734,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.759610013019784,
+          "increment": 0.22553534513437035,
+          "trust": 0.378,
+          "min_gap": 0.031930234785487066,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.0057392108478713,
+          "increment": 0.24612919782808731,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.004891009275870051,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.0220559408317067,
+          "increment": 0.01631672998383541,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.0022848722115897946,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.0673542212143046,
+          "increment": 0.04529828038259776,
+          "trust": 0.47617113600000016,
+          "min_gap": 0.005679968433617288,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.1578499627191936,
+          "increment": 0.09049574150488904,
+          "trust": 0.5,
+          "min_gap": 0.0002373830565527424,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.177035906071144,
+          "increment": 0.0191859433519503,
+          "trust": 0.5,
+          "min_gap": 3.155467398441303e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "exact_gap_reject",
+          "increment": 0.0003614298603179636,
+          "trust": 0.25,
+          "min_gap": -7.457319561865461e-08
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.1773973090278649,
+          "increment": 0.0003614029567210458,
+          "trust": 0.25,
+          "min_gap": 4.9718140715526715e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 9,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": 5.1873468299446894e-08,
+          "trust": 0.27,
+          "min_gap": 0.0,
+          "lp_status": 0
+        },
+        {
+          "iteration": 10,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 0.0,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 1619,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.38913079646301035,
+          "increment": 0.38913079646301035,
+          "trust": 0.35,
+          "min_gap": 0.0014189583716994747,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.4798591075804337,
+          "increment": 0.09072831111742337,
+          "trust": 0.378,
+          "min_gap": 0.0009667899161264204,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 0.5189467471783157,
+          "increment": 0.039087639597882,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.1447483453997468,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 0.847255797485177,
+          "increment": 0.3283090503068613,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.0705106769720838,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.019959965234163,
+          "increment": 0.17270416774898617,
+          "trust": 0.47617113600000016,
+          "min_gap": 0.00027092490297331295,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.0210359746276487,
+          "increment": 0.0010760093934857288,
+          "trust": 0.5,
+          "min_gap": 0.0024560284606400806,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.0617149803618486,
+          "increment": 0.040679005734199865,
+          "trust": 0.5,
+          "min_gap": 0.011656589403237216,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.158043098884244,
+          "increment": 0.09632811852239553,
+          "trust": 0.5,
+          "min_gap": 0.0004376984256344585,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.1770512175432846,
+          "increment": 0.01900811865904053,
+          "trust": 0.5,
+          "min_gap": 3.027604214045354e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 9,
+          "event": "exact_gap_reject",
+          "increment": 0.000346120466774788,
+          "trust": 0.25,
+          "min_gap": -6.557457332689864e-08
+        },
+        {
+          "iteration": 10,
+          "event": "accepted",
+          "radius": 1.1773973143209353,
+          "increment": 0.0003460967776506497,
+          "trust": 0.25,
+          "min_gap": 4.4647903152394974e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 11,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": 4.658039788024052e-08,
+          "trust": 0.27,
+          "min_gap": 0.0,
+          "lp_status": 0
+        },
+        {
+          "iteration": 12,
+          "event": "accepted",
+          "radius": 1.1773973609013333,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 0.0,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 1849,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.4335963658079721,
+          "increment": 0.4335963658079721,
+          "trust": 0.35,
+          "min_gap": 0.09075373395546749,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.7541682260743996,
+          "increment": 0.3205718602664274,
+          "trust": 0.378,
+          "min_gap": 0.09889558809331278,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.0134746338075014,
+          "increment": 0.2593064077331018,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.005266357749420303,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.0227111544761855,
+          "increment": 0.009236520668684262,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.0018126717216568888,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.0676485745952338,
+          "increment": 0.04493742011904827,
+          "trust": 0.47617113600000016,
+          "min_gap": 0.005677746076801826,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.1580173672689424,
+          "increment": 0.09036879267370868,
+          "trust": 0.5,
+          "min_gap": 0.00023994860588594236,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.1770425649945868,
+          "increment": 0.019025197725644403,
+          "trust": 0.5,
+          "min_gap": 3.099898144220958e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "exact_gap_reject",
+          "increment": 0.00035477185199145415,
+          "trust": 0.25,
+          "min_gap": -7.174447946844964e-08
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.1773973109621694,
+          "increment": 0.000354745967582614,
+          "trust": 0.25,
+          "min_gap": 4.786533391865078e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 9,
+          "event": "accepted",
+          "radius": 1.177397360901333,
+          "increment": 4.993916375965925e-08,
+          "trust": 0.27,
+          "min_gap": 2.220446049250313e-16,
+          "lp_status": 0
+        },
+        {
+          "iteration": 10,
+          "event": "accepted",
+          "radius": 1.177397360901333,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 2.220446049250313e-16,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 2227,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.49374375550540195,
+          "increment": 0.49374375550540195,
+          "trust": 0.35,
+          "min_gap": 0.01508576247868787,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.5973173950655427,
+          "increment": 0.10357363956014079,
+          "trust": 0.378,
+          "min_gap": 0.10876619918388597,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 0.8927200144973341,
+          "increment": 0.29540261943179136,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.028377926890783,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.0205214113753338,
+          "increment": 0.12780139687799963,
+          "trust": 0.4408992000000001,
+          "min_gap": 1.1686938608423958e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.0211603771247892,
+          "increment": 0.000638965749455433,
+          "trust": 0.47617113600000016,
+          "min_gap": 0.0023027008544962424,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.061913027459773,
+          "increment": 0.0407526503349837,
+          "trust": 0.5,
+          "min_gap": 0.00959853107218378,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.156954768458306,
+          "increment": 0.09504174099853296,
+          "trust": 0.5,
+          "min_gap": 0.0005003342720677484,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1770105255670693,
+          "increment": 0.02005575710876349,
+          "trust": 0.5,
+          "min_gap": 3.3664317138359934e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "exact_gap_reject",
+          "increment": 0.0003868067181043612,
+          "trust": 0.25,
+          "min_gap": -8.161091979985713e-08
+        },
+        {
+          "iteration": 9,
+          "event": "accepted",
+          "radius": 1.1773973028002438,
+          "increment": 0.00038677723317451733,
+          "trust": 0.25,
+          "min_gap": 5.568336236549953e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 10,
+          "event": "accepted",
+          "radius": 1.177397360901333,
+          "increment": 5.810108927737422e-08,
+          "trust": 0.27,
+          "min_gap": 0.0,
+          "lp_status": 0
+        },
+        {
+          "iteration": 11,
+          "event": "accepted",
+          "radius": 1.177397360901333,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 0.0,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 2339,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.6790228393929435,
+          "increment": 0.6790228393929435,
+          "trust": 0.35,
+          "min_gap": 0.009514241409860569,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.8467558159597095,
+          "increment": 0.16773297656676597,
+          "trust": 0.378,
+          "min_gap": 0.10285876751621736,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.051632611950319,
+          "increment": 0.20487679599060937,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.008796272561835572,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.1504367050406028,
+          "increment": 0.09880409309028393,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.00046989147927067876,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.1768398752389753,
+          "increment": 0.026403170198372468,
+          "trust": 0.47617113600000016,
+          "min_gap": 2.723712277608037e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "exact_gap_reject",
+          "increment": 0.0005574141096442661,
+          "trust": 0.25,
+          "min_gap": -6.322074708187131e-08
+        },
+        {
+          "iteration": 6,
+          "event": "accepted",
+          "radius": 1.177397264792036,
+          "increment": 0.0005573895530609116,
+          "trust": 0.25,
+          "min_gap": 9.395746847218334e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.177397360901332,
+          "increment": 9.610929578739178e-08,
+          "trust": 0.27,
+          "min_gap": 0.0,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.177397360901332,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 0.0,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 2466,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.45783381281946034,
+          "increment": 0.45783381281946034,
+          "trust": 0.35,
+          "min_gap": 0.04804658318194166,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.7353245360842007,
+          "increment": 0.27749072326474034,
+          "trust": 0.378,
+          "min_gap": 0.10807963669513931,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.0135945407955356,
+          "increment": 0.27827000471133484,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.000898656015480892,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.022298485665184,
+          "increment": 0.008703944869648414,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.04224605860388131,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.1523394949491834,
+          "increment": 0.13004100928399953,
+          "trust": 0.47617113600000016,
+          "min_gap": 0.0013316665079861068,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.1769133709792003,
+          "increment": 0.02457387603001696,
+          "trust": 0.5,
+          "min_gap": 4.165578954484772e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "exact_gap_reject",
+          "increment": 0.000483945037310137,
+          "trust": 0.25,
+          "min_gap": -7.83636686652045e-08
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1773972871233624,
+          "increment": 0.0004839161441620689,
+          "trust": 0.25,
+          "min_gap": 7.070583230017746e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.1773973609013326,
+          "increment": 7.377797017144362e-08,
+          "trust": 0.27,
+          "min_gap": -2.220446049250313e-16,
+          "lp_status": 0
+        },
+        {
+          "iteration": 9,
+          "event": "accepted",
+          "radius": 1.1773973609013326,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": -2.220446049250313e-16,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 0,
+      "n": 2,
+      "start": 2737,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.7101696587265145,
+          "increment": 0.7101696587265145,
+          "trust": 0.35,
+          "min_gap": 0.012814351416546077,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.90502175974397,
+          "increment": 0.19485210101745548,
+          "trust": 0.378,
+          "min_gap": 0.015606802513092766,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "accepted",
+          "radius": 1.0136893096342234,
+          "increment": 0.10866754989025346,
+          "trust": 0.40824000000000005,
+          "min_gap": 0.005604308705003502,
+          "lp_status": 0
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.0214475765665152,
+          "increment": 0.007758266932291802,
+          "trust": 0.4408992000000001,
+          "min_gap": 0.03470060279793574,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.1528436933368118,
+          "increment": 0.13139611677029656,
+          "trust": 0.47617113600000016,
+          "min_gap": 0.0010249533709105751,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.1769488078393568,
+          "increment": 0.0241051145025451,
+          "trust": 0.5,
+          "min_gap": 3.87565520840738e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 6,
+          "event": "exact_gap_reject",
+          "increment": 0.00044851453638368867,
+          "trust": 0.25,
+          "min_gap": -5.081691889508022e-08
+        },
+        {
+          "iteration": 7,
+          "event": "accepted",
+          "radius": 1.1773973030547016,
+          "increment": 0.00044849521534482247,
+          "trust": 0.25,
+          "min_gap": 6.310245881380183e-09,
+          "lp_status": 0
+        },
+        {
+          "iteration": 8,
+          "event": "accepted",
+          "radius": 1.177397360901333,
+          "increment": 5.7846631503407437e-08,
+          "trust": 0.27,
+          "min_gap": 0.0,
+          "lp_status": 0
+        },
+        {
+          "iteration": 9,
+          "event": "accepted",
+          "radius": 1.177397360901333,
+          "increment": -0.0,
+          "trust": 0.2916,
+          "min_gap": 0.0,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 1,
+      "n": 2,
+      "start": 794,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 1.0320656414636935,
+          "increment": 1.0320656414636935,
+          "trust": 0.35,
+          "min_gap": 0.0029364047419915273,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 1.0586845832225606,
+          "increment": 0.026618941758867178,
+          "trust": 0.378,
+          "min_gap": 1.4175685074890865e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "exact_gap_reject",
+          "increment": 0.00025282663877713627,
+          "trust": 0.20412000000000002,
+          "min_gap": -6.147398545763849e-08
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 1.0589373901061259,
+          "increment": 0.000252806883565144,
+          "trust": 0.20412000000000002,
+          "min_gap": 8.732792267096556e-11,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 1.0589374108520815,
+          "increment": 2.074595561267483e-08,
+          "trust": 0.22044960000000005,
+          "min_gap": -2.220446049250313e-16,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 1.0589374108520815,
+          "increment": -0.0,
+          "trust": 0.23808556800000008,
+          "min_gap": -2.220446049250313e-16,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    },
+    {
+      "sample": 1,
+      "n": 2,
+      "start": 2894,
+      "mode": "no_pair",
+      "retry_count": 1,
+      "ascent_stop_reason": "increment_below_tolerance",
+      "terminal_stop_reason": "increment_below_tolerance",
+      "history": [
+        {
+          "iteration": 0,
+          "event": "accepted",
+          "radius": 0.7511316118530028,
+          "increment": 0.7511316118530028,
+          "trust": 0.35,
+          "min_gap": 0.003949444118786394,
+          "lp_status": 0
+        },
+        {
+          "iteration": 1,
+          "event": "accepted",
+          "radius": 0.7804873848391387,
+          "increment": 0.029355772986135904,
+          "trust": 0.378,
+          "min_gap": 4.038094724079233e-05,
+          "lp_status": 0
+        },
+        {
+          "iteration": 2,
+          "event": "exact_gap_reject",
+          "increment": 0.0001282098339529721,
+          "trust": 0.20412000000000002,
+          "min_gap": -5.5697298662060746e-08
+        },
+        {
+          "iteration": 3,
+          "event": "accepted",
+          "radius": 0.7806155759201401,
+          "increment": 0.00012819108100134893,
+          "trust": 0.20412000000000002,
+          "min_gap": 7.313927241625606e-12,
+          "lp_status": 0
+        },
+        {
+          "iteration": 4,
+          "event": "accepted",
+          "radius": 0.7806155965348731,
+          "increment": 2.061473305486265e-08,
+          "trust": 0.22044960000000005,
+          "min_gap": 0.0,
+          "lp_status": 0
+        },
+        {
+          "iteration": 5,
+          "event": "accepted",
+          "radius": 0.7806155965348731,
+          "increment": -0.0,
+          "trust": 0.23808556800000008,
+          "min_gap": 0.0,
+          "lp_status": 0
+        }
+      ],
+      "terminal_position_bitwise_equal": true,
+      "terminal_radius_bitwise_equal": true,
+      "max_position_difference": 0.0,
+      "radius_difference": 0.0
+    }
+  ]
+}

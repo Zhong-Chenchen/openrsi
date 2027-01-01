@@ -1,0 +1,12 @@
+{
+  "generated_utc": "2027-01-01T13:42:09.837186+00:00",
+  "method": "50-digit outward interval rectangles in (s,w) on [0,1]^2",
+  "grid_per_axis": 128,
+  "marked_total_variation_event_gap_interval": [
+    0.2706991613476985,
+    0.30278420141942314
+  ],
+  "numerical_angular_quadrature": 0.2863671657111494,
+  "meaning": "lower bound on TV for complete marked state versus uniform-start distributions; not TV of the volume marginal",
+  "integral": "(2/3) integral s X (pi+G-2X)/(1+G/pi)^3 ds dw"
+}

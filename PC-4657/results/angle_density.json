@@ -1,0 +1,48 @@
+{
+  "trials": [
+    {
+      "angles": [
+        0.2,
+        2.0,
+        4.5
+      ],
+      "det_abs": 4.3001033103472075,
+      "2_area_R3": 4.300103309872216,
+      "relative_error": 1.1046050928967197e-10
+    },
+    {
+      "angles": [
+        0.0,
+        1.5,
+        3.5
+      ],
+      "det_abs": 3.901090707632175,
+      "2_area_R3": 3.9010907078542467,
+      "relative_error": 5.692553980345162e-11
+    },
+    {
+      "angles": [
+        0.2,
+        1.0,
+        2.0
+      ],
+      "det_abs": 1.0108444803498915,
+      "2_area_R3": 1.0108444806648993,
+      "relative_error": 3.1162835000809203e-10
+    },
+    {
+      "angles": [
+        0.4,
+        2.2,
+        4.8
+      ],
+      "det_abs": 4.2179634605751,
+      "2_area_R3": 4.217963460346095,
+      "relative_error": 5.429285041303576e-11
+    }
+  ],
+  "max_relative_error": 3.1162835000809203e-10,
+  "formula": "J=2*Area(unit circumtriangle)*R^3",
+  "stable_condition": "all three cyclic angular gaps are < pi (acute triangle)",
+  "measure_note": "Ordered triples differ only by a constant 3!; it cancels in the conditional angle density."
+}

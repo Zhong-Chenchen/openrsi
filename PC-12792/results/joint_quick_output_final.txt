@@ -1,0 +1,10 @@
+joint marked Poisson likelihood
+runtime_s=75.645
+background_integrals_Hz={"baksan": 0.034468305691412515, "imb": 0.0, "kamiokande": 0.18688931067123402}
+all: cooling logL=-133.79885601 amp=24.284664 tau=2.636045 mean=11.419219 alpha=2.000000
+all: pulse logL=-131.84059751 delta_TS=3.916517 delta_AIC=2.083483 f=0.134361 tp=11.61111099005472
+early: cooling logL=-75.05121299 amp=17.300790 tau=1.361405 mean=12.281346 alpha=2.000000
+early: pulse logL=-71.93701646 delta_TS=6.228393 delta_AIC=-0.228393 f=0.104113 tp=5.298889662775637
+late: cooling logL=-29.93354833 amp=11.732647 tau=10.260821 mean=8.000000 alpha=3.000000
+late: pulse logL=-23.94639258 delta_TS=11.974311 delta_AIC=-5.974311 f=0.999665 tp=11.380157529688192
+coverage={"coverage_95pct": 0.8333333333333334, "failures": 0, "mean_hat": 6.887118235140989, "mean_interval_width": 7.976164283792408, "replicates": 30, "sd_hat": 2.4370033330413885, "seed": 20270101, "true_amp": 8.0, "truth": {"alpha": 2.3, "amp": 8.0, "delta": {"baksan": 5.3, "imb": 0.25, "kamiokande": 0.3}, "mean": 15.0, "tau": 3.5}}

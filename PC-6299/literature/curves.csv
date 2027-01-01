@@ -1,0 +1,226 @@
+record,file,curve,curve_title,method,npoints,quantity,x_unit,caption_state
+4982,2D_Fig1.txt,0,r_s=10,PIMC,4,mean fermion sign,N,theta=4
+4982,2D_Fig1.txt,1,r_s=4,PIMC,4,mean fermion sign,N,theta=4
+4982,2D_Fig1.txt,2,r_s=1,PIMC,6,mean fermion sign,N,theta=4
+4982,2D_Fig1.txt,3,r_s=0.5,PIMC,4,mean fermion sign,N,theta=4
+4982,2D_Fig10a.txt,0,"r_s=20, N=34",PIMC,100,chi(q)/(n beta),q/qF,theta=4
+4982,2D_Fig10a.txt,1,"r_s=10, N=54",PIMC,100,chi(q)/(n beta),q/qF,theta=4
+4982,2D_Fig10a.txt,2,"r_s=10, N=34",PIMC,100,chi(q)/(n beta),q/qF,theta=4
+4982,2D_Fig10a.txt,3,"r_s=4, N=54",PIMC,100,chi(q)/(n beta),q/qF,theta=4
+4982,2D_Fig10a.txt,4,"r_s=4, N=34",PIMC,40,chi(q)/(n beta),q/qF,theta=4
+4982,2D_Fig10a.txt,5,"r_s=1, N=54",PIMC,100,chi(q)/(n beta),q/qF,theta=4
+4982,2D_Fig10a.txt,6,"r_s=1, N=34",PIMC,40,chi(q)/(n beta),q/qF,theta=4
+4982,2D_Fig10a.txt,7,"r_s=0.5, N=34",PIMC,100,chi(q)/(n beta),q/qF,theta=4
+4982,2D_Fig10a.txt,8,"STLS, r_s=1",STLS,501,chi(q)/(n beta),q/qF,theta=4
+4982,2D_Fig10a.txt,9,"STLS, r_s=0.5",STLS,201,chi(q)/(n beta),q/qF,theta=4
+4982,2D_Fig10a.txt,10,"STLS, r_s=4",STLS,201,chi(q)/(n beta),q/qF,theta=4
+4982,2D_Fig10a.txt,11,"STLS, r_s=10",STLS,201,chi(q)/(n beta),q/qF,theta=4
+4982,2D_Fig10a.txt,12,"STLS, r_s=20",STLS,201,chi(q)/(n beta),q/qF,theta=4
+4982,2D_Fig10a.txt,13,ideal,ideal,201,chi(q)/(n beta),q/qF,theta=4
+4982,2D_Fig10b.txt,0,"r_s=20, N=34",PIMC,100,chi(q)/(n beta),q/qF,theta=1
+4982,2D_Fig10b.txt,1,"r_s=10, N=34",PIMC,100,chi(q)/(n beta),q/qF,theta=1
+4982,2D_Fig10b.txt,2,"r_s=4, N=34",PIMC,100,chi(q)/(n beta),q/qF,theta=1
+4982,2D_Fig10b.txt,3,"r_s=1, N=14",PIMC,100,chi(q)/(n beta),q/qF,theta=1
+4982,2D_Fig10b.txt,4,"r_s=0.5, N=14",PIMC,100,chi(q)/(n beta),q/qF,theta=1
+4982,2D_Fig10b.txt,5,"STLS, r_s=20",STLS,201,chi(q)/(n beta),q/qF,theta=1
+4982,2D_Fig10b.txt,6,"STLS, r_s=10",STLS,201,chi(q)/(n beta),q/qF,theta=1
+4982,2D_Fig10b.txt,7,"STLS, r_s=4",STLS,201,chi(q)/(n beta),q/qF,theta=1
+4982,2D_Fig10b.txt,8,"STLS, r_s=1",STLS,501,chi(q)/(n beta),q/qF,theta=1
+4982,2D_Fig10b.txt,9,"STLS, r_s=0.5",STLS,201,chi(q)/(n beta),q/qF,theta=1
+4982,2D_Fig10b.txt,10,ideal,ideal,201,chi(q)/(n beta),q/qF,theta=1
+4982,2D_Fig2a.txt,0,N=54,PIMC,100,S(q),q/qF,rs=1;theta=4
+4982,2D_Fig2a.txt,1,N=34,PIMC,40,S(q),q/qF,rs=1;theta=4
+4982,2D_Fig2a.txt,2,HNC,HNC,201,S(q),q/qF,rs=1;theta=4
+4982,2D_Fig2a.txt,3,STLS,STLS,201,S(q),q/qF,rs=1;theta=4
+4982,2D_Fig2a.txt,4,RPA,RPA,201,S(q),q/qF,rs=1;theta=4
+4982,2D_Fig2b.txt,0,N=54,PIMC,100,S(q),q/qF,rs=4;theta=4
+4982,2D_Fig2b.txt,1,N=34,PIMC,40,S(q),q/qF,rs=4;theta=4
+4982,2D_Fig2b.txt,2,HNC,HNC,201,S(q),q/qF,rs=4;theta=4
+4982,2D_Fig2b.txt,3,STLS,STLS,201,S(q),q/qF,rs=4;theta=4
+4982,2D_Fig2b.txt,4,RPA,RPA,201,S(q),q/qF,rs=4;theta=4
+4982,2D_Fig2c.txt,0,N=54,PIMC,100,S(q),q/qF,rs=10;theta=4
+4982,2D_Fig2c.txt,1,N=34,PIMC,100,S(q),q/qF,rs=10;theta=4
+4982,2D_Fig2c.txt,2,HNC,HNC,201,S(q),q/qF,rs=10;theta=4
+4982,2D_Fig2c.txt,3,STLS,STLS,201,S(q),q/qF,rs=10;theta=4
+4982,2D_Fig2c.txt,4,RPA,RPA,201,S(q),q/qF,rs=10;theta=4
+4982,2D_Fig2d.txt,0,N=14,PIMC,100,S(q),q/qF,rs=1;theta=1
+4982,2D_Fig2d.txt,1,HNC,HNC,201,S(q),q/qF,rs=1;theta=1
+4982,2D_Fig2d.txt,2,STLS,STLS,201,S(q),q/qF,rs=1;theta=1
+4982,2D_Fig2d.txt,3,RPA,RPA,201,S(q),q/qF,rs=1;theta=1
+4982,2D_Fig2e.txt,0,N=44,PIMC,100,S(q),q/qF,rs=4;theta=1
+4982,2D_Fig2e.txt,1,N=34,PIMC,100,S(q),q/qF,rs=4;theta=1
+4982,2D_Fig2e.txt,2,HNC,HNC,201,S(q),q/qF,rs=4;theta=1
+4982,2D_Fig2e.txt,3,STLS,STLS,201,S(q),q/qF,rs=4;theta=1
+4982,2D_Fig2e.txt,4,RPA,RPA,201,S(q),q/qF,rs=4;theta=1
+4982,2D_Fig2f.txt,0,N=54,PIMC,100,S(q),q/qF,rs=10;theta=1
+4982,2D_Fig2f.txt,1,N=34,PIMC,100,S(q),q/qF,rs=10;theta=1
+4982,2D_Fig2f.txt,2,HNC,HNC,201,S(q),q/qF,rs=10;theta=1
+4982,2D_Fig2f.txt,3,STLS,STLS,201,S(q),q/qF,rs=10;theta=1
+4982,2D_Fig2f.txt,4,RPA,RPA,201,S(q),q/qF,rs=10;theta=1
+4982,2D_Fig3a.txt,0,"r_s=10, N=54",PIMC,100,S(q),q/qF,theta=4
+4982,2D_Fig3a.txt,1,"r_s=4, N=54",PIMC,100,S(q),q/qF,theta=4
+4982,2D_Fig3a.txt,2,"r_s=1, N=54",PIMC,100,S(q),q/qF,theta=4
+4982,2D_Fig3a.txt,3,"r_s=0.5, N=34",PIMC,100,S(q),q/qF,theta=4
+4982,2D_Fig3a.txt,4,"r_s=1, N=34",PIMC,40,S(q),q/qF,theta=4
+4982,2D_Fig3a.txt,5,"r_s=4, N=34",PIMC,40,S(q),q/qF,theta=4
+4982,2D_Fig3a.txt,6,"r_s=10, N=34",PIMC,100,S(q),q/qF,theta=4
+4982,2D_Fig3a.txt,7,"r_s=20, N=34",PIMC,100,S(q),q/qF,theta=4
+4982,2D_Fig3a.txt,8,"STLS, r_s=1",STLS,501,S(q),q/qF,theta=4
+4982,2D_Fig3a.txt,9,"STLS, r_s=0.5",STLS,201,S(q),q/qF,theta=4
+4982,2D_Fig3a.txt,10,"STLS, r_s=4",STLS,201,S(q),q/qF,theta=4
+4982,2D_Fig3a.txt,11,"STLS, r_s=10",STLS,201,S(q),q/qF,theta=4
+4982,2D_Fig3a.txt,12,"STLS, r_s=20",STLS,201,S(q),q/qF,theta=4
+4982,2D_Fig3b.txt,0,"r_s=20, N=34",PIMC,100,S(q),q/qF,theta=1
+4982,2D_Fig3b.txt,1,"r_s=10, N=34",PIMC,100,S(q),q/qF,theta=1
+4982,2D_Fig3b.txt,2,"r_s=4, N=34",PIMC,100,S(q),q/qF,theta=1
+4982,2D_Fig3b.txt,3,"r_s=1, N=14",PIMC,100,S(q),q/qF,theta=1
+4982,2D_Fig3b.txt,4,"r_s=0.5, N=14",PIMC,100,S(q),q/qF,theta=1
+4982,2D_Fig3b.txt,5,"STLS, r_s=20",STLS,201,S(q),q/qF,theta=1
+4982,2D_Fig3b.txt,6,"STLS, r_s=10",STLS,201,S(q),q/qF,theta=1
+4982,2D_Fig3b.txt,7,"STLS, r_s=4",STLS,201,S(q),q/qF,theta=1
+4982,2D_Fig3b.txt,8,"STLS, r_s=1",STLS,501,S(q),q/qF,theta=1
+4982,2D_Fig3b.txt,9,"STLS, r_s=0.5",STLS,201,S(q),q/qF,theta=1
+4982,2D_Fig5.txt,0,"{/Symbol Q}=0.5, N=14",PIMC,100,S(q),q/qF,rs=10
+4982,2D_Fig5.txt,1,"{/Symbol Q}=0.75, N=14",PIMC,100,S(q),q/qF,rs=10
+4982,2D_Fig5.txt,2,"{/Symbol Q}=1, N=34",PIMC,100,S(q),q/qF,rs=10
+4982,2D_Fig5.txt,3,"{/Symbol Q}=2, N=34",PIMC,100,S(q),q/qF,rs=10
+4982,2D_Fig5.txt,4,"{/Symbol Q}=4, N=34",PIMC,100,S(q),q/qF,rs=10
+4982,2D_Fig5.txt,5,"STLS, theta=4",STLS,201,S(q),q/qF,rs=10
+4982,2D_Fig5.txt,6,"STLS, theta=2",STLS,201,S(q),q/qF,rs=10
+4982,2D_Fig5.txt,7,"STLS, theta=1",STLS,201,S(q),q/qF,rs=10
+4982,2D_Fig5.txt,8,"STLS, theta=0.75",STLS,201,S(q),q/qF,rs=10
+4982,2D_Fig5.txt,9,"STLS, theta=0.5",STLS,201,S(q),q/qF,rs=10
+4982,2D_Fig6a.txt,0,N=14,PIMC,99,g(r),r/rs,theta=4;rs=0.5
+4982,2D_Fig6a.txt,1,N=34,PIMC,99,g(r),r/rs,theta=4;rs=0.5
+4982,2D_Fig6a.txt,2,STLS,STLS,1000,g(r),r/rs,theta=4;rs=0.5
+4982,2D_Fig6a.txt,3,HNC,HNC,1000,g(r),r/rs,theta=4;rs=0.5
+4982,2D_Fig6a.txt,4,RPA,RPA,1000,g(r),r/rs,theta=4;rs=0.5
+4982,2D_Fig6b.txt,0,N=14,PIMC,99,g(r),r/rs,theta=4;rs=0.2
+4982,2D_Fig6b.txt,1,N=34,PIMC,99,g(r),r/rs,theta=4;rs=0.2
+4982,2D_Fig6b.txt,2,STLS,STLS,1000,g(r),r/rs,theta=4;rs=0.2
+4982,2D_Fig6b.txt,3,HNC,HNC,1000,g(r),r/rs,theta=4;rs=0.2
+4982,2D_Fig6b.txt,4,RPA,RPA,1000,g(r),r/rs,theta=4;rs=0.2
+4982,2D_Fig6c.txt,0,N=14,PIMC,99,g(r),r/rs,theta=4;rs=0.1
+4982,2D_Fig6c.txt,1,N=34,PIMC,99,g(r),r/rs,theta=4;rs=0.1
+4982,2D_Fig6c.txt,2,STLS,STLS,1000,g(r),r/rs,theta=4;rs=0.1
+4982,2D_Fig6c.txt,3,HNC,HNC,1000,g(r),r/rs,theta=4;rs=0.1
+4982,2D_Fig6c.txt,4,RPA,RPA,1000,g(r),r/rs,theta=4;rs=0.1
+4982,2D_Fig7.txt,0,"HNC, theta=0.5",HNC,1000,g(r),r/rs,rs=10;PIMC N=34
+4982,2D_Fig7.txt,1,"HNC, theta=1",HNC,1000,g(r),r/rs,rs=10;PIMC N=34
+4982,2D_Fig7.txt,2,"HNC, theta=4",HNC,1000,g(r),r/rs,rs=10;PIMC N=34
+4982,2D_Fig7.txt,3,{/Symbol Q}=0.5,PIMC,99,g(r),r/rs,rs=10;PIMC N=34
+4982,2D_Fig7.txt,4,{/Symbol Q}=1,PIMC,99,g(r),r/rs,rs=10;PIMC N=34
+4982,2D_Fig7.txt,5,{/Symbol Q}=4,PIMC,99,g(r),r/rs,rs=10;PIMC N=34
+4982,2D_Fig9a.txt,0,"r_s=1, N=54",PIMC,100,chi(q)/(n beta),q/qF,rs=1;theta=4
+4982,2D_Fig9a.txt,1,"r_s=1, N=34",PIMC,40,chi(q)/(n beta),q/qF,rs=1;theta=4
+4982,2D_Fig9a.txt,2,HNC,HNC,201,chi(q)/(n beta),q/qF,rs=1;theta=4
+4982,2D_Fig9a.txt,3,STLS,STLS,201,chi(q)/(n beta),q/qF,rs=1;theta=4
+4982,2D_Fig9a.txt,4,RPA,RPA,201,chi(q)/(n beta),q/qF,rs=1;theta=4
+4982,2D_Fig9b.txt,0,"r_s=4, N=54",PIMC,100,chi(q)/(n beta),q/qF,rs=4;theta=4
+4982,2D_Fig9b.txt,1,"r_s=4, N=34",PIMC,40,chi(q)/(n beta),q/qF,rs=4;theta=4
+4982,2D_Fig9b.txt,2,HNC,HNC,201,chi(q)/(n beta),q/qF,rs=4;theta=4
+4982,2D_Fig9b.txt,3,STLS,STLS,201,chi(q)/(n beta),q/qF,rs=4;theta=4
+4982,2D_Fig9b.txt,4,RPA,RPA,201,chi(q)/(n beta),q/qF,rs=4;theta=4
+4982,2D_Fig9c.txt,0,"r_s=10, N=54",PIMC,100,chi(q)/(n beta),q/qF,rs=10;theta=4
+4982,2D_Fig9c.txt,1,"r_s=10, N=34",PIMC,100,chi(q)/(n beta),q/qF,rs=10;theta=4
+4982,2D_Fig9c.txt,2,HNC,HNC,201,chi(q)/(n beta),q/qF,rs=10;theta=4
+4982,2D_Fig9c.txt,3,STLS,STLS,201,chi(q)/(n beta),q/qF,rs=10;theta=4
+4982,2D_Fig9c.txt,4,RPA,RPA,201,chi(q)/(n beta),q/qF,rs=10;theta=4
+4982,2D_Fig9d.txt,0,"r_s=1, N=14",PIMC,100,chi(q)/(n beta),q/qF,rs=1;theta=1
+4982,2D_Fig9d.txt,1,HNC,HNC,201,chi(q)/(n beta),q/qF,rs=1;theta=1
+4982,2D_Fig9d.txt,2,STLS,STLS,201,chi(q)/(n beta),q/qF,rs=1;theta=1
+4982,2D_Fig9d.txt,3,RPA,RPA,201,chi(q)/(n beta),q/qF,rs=1;theta=1
+4982,2D_Fig9e.txt,0,"r_s=4, N=44",PIMC,100,chi(q)/(n beta),q/qF,rs=4;theta=1
+4982,2D_Fig9e.txt,1,"r_s=4, N=34",PIMC,100,chi(q)/(n beta),q/qF,rs=4;theta=1
+4982,2D_Fig9e.txt,2,HNC,HNC,201,chi(q)/(n beta),q/qF,rs=4;theta=1
+4982,2D_Fig9e.txt,3,STLS,STLS,201,chi(q)/(n beta),q/qF,rs=4;theta=1
+4982,2D_Fig9e.txt,4,RPA,RPA,201,chi(q)/(n beta),q/qF,rs=4;theta=1
+4982,2D_Fig9f.txt,0,"r_s=10, N=54",PIMC,100,chi(q)/(n beta),q/qF,rs=10;theta=1
+4982,2D_Fig9f.txt,1,"r_s=10, N=34",PIMC,100,chi(q)/(n beta),q/qF,rs=10;theta=1
+4982,2D_Fig9f.txt,2,HNC,HNC,201,chi(q)/(n beta),q/qF,rs=10;theta=1
+4982,2D_Fig9f.txt,3,STLS,STLS,201,chi(q)/(n beta),q/qF,rs=10;theta=1
+4982,2D_Fig9f.txt,4,RPA,RPA,201,chi(q)/(n beta),q/qF,rs=10;theta=1
+5025,Annalen_Fig14a.txt,0,{/Symbol Q}=16,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,rs=30
+5025,Annalen_Fig14a.txt,1,{/Symbol Q}=8,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,rs=30
+5025,Annalen_Fig14a.txt,2,{/Symbol Q}=4,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,rs=30
+5025,Annalen_Fig14a.txt,3,{/Symbol Q}=2,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,rs=30
+5025,Annalen_Fig14a.txt,4,{/Symbol Q}=1,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,rs=30
+5025,Annalen_Fig14a.txt,5,{/Symbol Q}=0.5,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,rs=30
+5025,Annalen_Fig14b.txt,0,r_s=0.1,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=4
+5025,Annalen_Fig14b.txt,1,r_s=0.5,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=4
+5025,Annalen_Fig14b.txt,2,r_s=4,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=4
+5025,Annalen_Fig14b.txt,3,r_s=10,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=4
+5025,Annalen_Fig14b.txt,4,r_s=20,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=4
+5025,Annalen_Fig14b.txt,5,r_s=30,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=4
+5025,Annalen_Fig14b.txt,6,r_s=50,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=4
+5025,Annalen_Fig16a.txt,0,PIMC,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=20
+5025,Annalen_Fig16a.txt,1,ideal,ideal,102,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=20
+5025,Annalen_Fig16a.txt,2,RPA,RPA,1002,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=20
+5025,Annalen_Fig16a.txt,3,STLS,STLS,1002,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=20
+5025,Annalen_Fig16a.txt,4,HNC,HNC,1002,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=20
+5025,Annalen_Fig16a.txt,5,limit,limit,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=20
+5025,Annalen_Fig16b.txt,0,PIMC,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=30
+5025,Annalen_Fig16b.txt,1,ideal,ideal,102,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=30
+5025,Annalen_Fig16b.txt,2,RPA,RPA,1002,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=30
+5025,Annalen_Fig16b.txt,3,STLS,STLS,1002,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=30
+5025,Annalen_Fig16b.txt,4,HNC,HNC,1002,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=30
+5025,Annalen_Fig16b.txt,5,limit,limit,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=30
+5025,Annalen_Fig16c.txt,0,PIMC,PIMC,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=50
+5025,Annalen_Fig16c.txt,1,ideal,ideal,102,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=50
+5025,Annalen_Fig16c.txt,2,RPA,RPA,1002,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=50
+5025,Annalen_Fig16c.txt,3,STLS,STLS,1002,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=50
+5025,Annalen_Fig16c.txt,4,HNC,HNC,1002,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=50
+5025,Annalen_Fig16c.txt,5,limit,limit,100,"Delta F=(F(q,0)-F(q,beta/2))/F(q,0)",q/qF,theta=1;rs=50
+5025,Annalen_Fig2a.txt,0, P=1000,PIMC,100,S(q),q/qF,rs=30;theta=0.5;N=14
+5025,Annalen_Fig2a.txt,1,P=500,PIMC,100,S(q),q/qF,rs=30;theta=0.5;N=14
+5025,Annalen_Fig2a.txt,2,P=200,PIMC,100,S(q),q/qF,rs=30;theta=0.5;N=14
+5025,Annalen_Fig2a.txt,3,P=100,PIMC,100,S(q),q/qF,rs=30;theta=0.5;N=14
+5025,Annalen_Fig2b.txt,0, P=1000,PIMC,100,"F(q,beta/2)",q/qF,rs=30;theta=0.5;N=14
+5025,Annalen_Fig2b.txt,1,P=500,PIMC,100,"F(q,beta/2)",q/qF,rs=30;theta=0.5;N=14
+5025,Annalen_Fig2b.txt,2,P=200,PIMC,100,"F(q,beta/2)",q/qF,rs=30;theta=0.5;N=14
+5025,Annalen_Fig2b.txt,3,P=100,PIMC,100,"F(q,beta/2)",q/qF,rs=30;theta=0.5;N=14
+5025,Annalen_Fig3.txt,0,PIMC,PIMC,100,S(q),q/qF,rs=0.5;theta=4;N=14
+5025,Annalen_Fig3.txt,1,CPIMC,CPIMC,43,S(q),q/qF,rs=0.5;theta=4;N=14
+5025,Annalen_Fig4.txt,0,"N=34, tau=0",PIMC,100,"F(q,tau)",q/qF,rs=0.5;theta=4
+5025,Annalen_Fig4.txt,1,"N=14, tau=0",PIMC,100,"F(q,tau)",q/qF,rs=0.5;theta=4
+5025,Annalen_Fig4.txt,2,"N=34, tau=beta/10",PIMC,100,"F(q,tau)",q/qF,rs=0.5;theta=4
+5025,Annalen_Fig4.txt,3,"N=14, tau=beta/10",PIMC,100,"F(q,tau)",q/qF,rs=0.5;theta=4
+5025,Annalen_Fig4.txt,4,"N=34, tau=beta/2",PIMC,100,"F(q,tau)",q/qF,rs=0.5;theta=4
+5025,Annalen_Fig4.txt,5,"N=14, tau=beta/2",PIMC,100,"F(q,tau)",q/qF,rs=0.5;theta=4
+5025,Annalen_Fig5a.txt,0,N=70,PIMC,100,"F(q,tau)",q/qF,rs=50;theta=1;tau=0
+5025,Annalen_Fig5a.txt,1,N=34,PIMC,100,"F(q,tau)",q/qF,rs=50;theta=1;tau=0
+5025,Annalen_Fig5a.txt,2,N=14,PIMC,100,"F(q,tau)",q/qF,rs=50;theta=1;tau=0
+5025,Annalen_Fig5b.txt,0,N=70,PIMC,100,"F(q,tau)",q/qF,rs=50;theta=1;tau=beta/10
+5025,Annalen_Fig5b.txt,1,N=34,PIMC,100,"F(q,tau)",q/qF,rs=50;theta=1;tau=beta/10
+5025,Annalen_Fig5b.txt,2,N=14,PIMC,100,"F(q,tau)",q/qF,rs=50;theta=1;tau=beta/10
+5025,Annalen_Fig5c.txt,0,N=70,PIMC,100,"F(q,tau)",q/qF,rs=50;theta=1;tau=beta/2
+5025,Annalen_Fig5c.txt,1,N=34,PIMC,100,"F(q,tau)",q/qF,rs=50;theta=1;tau=beta/2
+5025,Annalen_Fig5c.txt,2,N=14,PIMC,100,"F(q,tau)",q/qF,rs=50;theta=1;tau=beta/2
+5025,Annalen_Fig6a.txt,0,r_s=30,PIMC,6,mean fermion sign,1/theta,N=34
+5025,Annalen_Fig6a.txt,1,r_s=10,PIMC,5,mean fermion sign,1/theta,N=34
+5025,Annalen_Fig6b.txt,0,{/Symbol Q}=1,PIMC,7,mean fermion sign,rs,N=34
+5025,Annalen_Fig6b.txt,1,{/Symbol Q}=4,PIMC,7,mean fermion sign,rs,N=34
+5025,Annalen_Fig7.txt,0,{/Symbol Q}=16,PIMC,100,S(q),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig7.txt,1,{/Symbol Q}=8,PIMC,100,S(q),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig7.txt,2,{/Symbol Q}=4,PIMC,100,S(q),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig7.txt,3,{/Symbol Q}=2,PIMC,100,S(q),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig7.txt,4,{/Symbol Q}=1,PIMC,100,S(q),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig7.txt,5,{/Symbol Q}=0.5,PIMC,100,S(q),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig7.txt,6,"HNC, {/Symbol Q}=16",HNC,201,S(q),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig7.txt,7,"HNC, {/Symbol Q}=1",HNC,201,S(q),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig7.txt,8,"HNC, {/Symbol Q}=2",HNC,201,S(q),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig7.txt,9,"HNC, {/Symbol Q}=4",HNC,201,S(q),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig7.txt,10,"HNC, {/Symbol Q}=8",HNC,201,S(q),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig7.txt,11,"HNC, {/Symbol Q}=0.5",HNC,201,S(q),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig8.txt,0,{/Symbol Q}=16,PIMC,100,chi(q)/(n beta),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig8.txt,1,{/Symbol Q}=8,PIMC,100,chi(q)/(n beta),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig8.txt,2,{/Symbol Q}=4,PIMC,100,chi(q)/(n beta),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig8.txt,3,{/Symbol Q}=2,PIMC,100,chi(q)/(n beta),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig8.txt,4,{/Symbol Q}=1,PIMC,100,chi(q)/(n beta),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig8.txt,5,{/Symbol Q}=0.5,PIMC,100,chi(q)/(n beta),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig8.txt,6,"HNC, {/Symbol Q}=16",HNC,201,chi(q)/(n beta),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig8.txt,7,"HNC, {/Symbol Q}=8",HNC,201,chi(q)/(n beta),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig8.txt,8,"HNC, {/Symbol Q}=4",HNC,201,chi(q)/(n beta),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig8.txt,9,"HNC, {/Symbol Q}=2",HNC,201,chi(q)/(n beta),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig8.txt,10,"HNC, {/Symbol Q}=1",HNC,201,chi(q)/(n beta),q/qF,rs=30;PIMC N=34
+5025,Annalen_Fig8.txt,11,"HNC, {/Symbol Q}=0.5",HNC,201,chi(q)/(n beta),q/qF,rs=30;PIMC N=34

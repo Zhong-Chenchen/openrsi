@@ -1,0 +1,201 @@
+{
+  "bands": {
+    "11-14": {
+      "mean_all": 6.284285714285713,
+      "mean_p1": 6.7631250000000005,
+      "median_all": 3.04,
+      "median_p1": 3.585,
+      "n_components": 21,
+      "n_p1": 16,
+      "rho_class_depth": -0.5298014679347343,
+      "rho_class_period": -0.023882751826878813
+    },
+    "14-17": {
+      "mean_all": 7.541666666666667,
+      "mean_p1": 8.549999999999999,
+      "median_all": 4.43,
+      "median_p1": 5.08,
+      "n_components": 18,
+      "n_p1": 13,
+      "rho_class_depth": -0.46703296703296704,
+      "rho_class_period": 0.013968442383364817
+    },
+    "17-20": {
+      "mean_all": 11.703684210526317,
+      "mean_p1": 13.260714285714284,
+      "median_all": 8.43,
+      "median_p1": 10.43,
+      "n_components": 19,
+      "n_p1": 14,
+      "rho_class_depth": -0.6615384615384616,
+      "rho_class_period": 0.39795859172027176
+    },
+    "8-11": {
+      "mean_all": 4.568095238095238,
+      "mean_p1": 4.871874999999999,
+      "median_all": 2.24,
+      "median_p1": 2.355,
+      "n_components": 21,
+      "n_p1": 16,
+      "rho_class_depth": -0.5533481998429446,
+      "rho_class_period": -0.02660772048954291
+    }
+  },
+  "class_depth_8_11": {
+    "permutation": {
+      "extreme": 56543,
+      "p_two_sided": 0.028271985864007067,
+      "permutations": 2000000,
+      "rho": -0.5533481998429447,
+      "seed": 91826
+    },
+    "scipy_asymptotic_p_two_sided": 0.02618110229290099,
+    "scipy_spearman": -0.5533481998429446
+  },
+  "no_qpp_events": [
+    11
+  ],
+  "number_of_events": 18,
+  "paired": {
+    "increases": 13,
+    "median_ratio": 4.075409836065574,
+    "n": 13,
+    "sign_p_two_sided": 0.000244140625
+  },
+  "pdf_source_comparison": {
+    "fields": [
+      "event",
+      "date",
+      "GOES class",
+      "band",
+      "component",
+      "period",
+      "period uncertainty",
+      "depth"
+    ],
+    "row_mismatches": 0,
+    "rows_compared": 79
+  },
+  "selection_audit": {
+    "bootstrap_replicates": 5000,
+    "bootstrap_seed": 14242,
+    "bounds": {
+      "1.0": {
+        "geometric_depth_ratio_interval": [
+          0.3438998635196957,
+          0.3438998635196957
+        ],
+        "log_contrast_interval": [
+          -1.0674047584044324,
+          -1.0674047584044324
+        ],
+        "percentile_95_for_lower_log_endpoint": [
+          -1.748054319480357,
+          -0.371773789317284
+        ],
+        "percentile_95_for_upper_log_endpoint": [
+          -1.748054319480357,
+          -0.371773789317284
+        ]
+      },
+      "1.25": {
+        "geometric_depth_ratio_interval": [
+          0.30070371177858884,
+          0.3942211285539257
+        ],
+        "log_contrast_interval": [
+          -1.2016298452707255,
+          -0.9308432871358767
+        ],
+        "percentile_95_for_lower_log_endpoint": [
+          -1.8526557754071051,
+          -0.4740469269210309
+        ],
+        "percentile_95_for_upper_log_endpoint": [
+          -1.6325660515086835,
+          -0.27643139591181387
+        ]
+      },
+      "1.5": {
+        "geometric_depth_ratio_interval": [
+          0.2704292574160086,
+          0.4405311197665009
+        ],
+        "log_contrast_interval": [
+          -1.3077447401635898,
+          -0.8197741896392696
+        ],
+        "percentile_95_for_lower_log_endpoint": [
+          -1.9387019010928215,
+          -0.5634372679046754
+        ],
+        "percentile_95_for_upper_log_endpoint": [
+          -1.54177441219507,
+          -0.20125868464061622
+        ]
+      },
+      "2.0": {
+        "geometric_depth_ratio_interval": [
+          0.22952309358915737,
+          0.5221180344295295
+        ],
+        "log_contrast_interval": [
+          -1.471751628883143,
+          -0.6498615970638814
+        ],
+        "percentile_95_for_lower_log_endpoint": [
+          -2.0748477945689774,
+          -0.7055183239606216
+        ],
+        "percentile_95_for_upper_log_endpoint": [
+          -1.394390724542341,
+          -0.07852251895695637
+        ]
+      },
+      "3.0": {
+        "geometric_depth_ratio_interval": [
+          0.18153469812230588,
+          0.6496856931922116
+        ],
+        "log_contrast_interval": [
+          -1.706308469321115,
+          -0.4312665819750011
+        ],
+        "percentile_95_for_lower_log_endpoint": [
+          -2.2497153725304013,
+          -0.9066996082954372
+        ],
+        "percentile_95_for_upper_log_endpoint": [
+          -1.18369705420137,
+          0.07940593974559126
+        ]
+      },
+      "5.0": {
+        "geometric_depth_ratio_interval": [
+          0.1378833899092826,
+          0.8203816403761042
+        ],
+        "log_contrast_interval": [
+          -1.9813469516966054,
+          -0.19798563190303964
+        ],
+        "percentile_95_for_lower_log_endpoint": [
+          -2.441977645252769,
+          -1.166426428589202
+        ],
+        "percentile_95_for_upper_log_endpoint": [
+          -0.9185114084437047,
+          0.26506341734830824
+        ]
+      }
+    },
+    "groups": [
+      8,
+      8
+    ],
+    "threshold": 7.949915601355091
+  },
+  "selection_json_comparison": "all six interval pairs, 12 endpoint quantile pairs, and threshold agree",
+  "source_archive_sha256": "24fa271e81de51084b354ed774963bf8fb7f1a84cba4bc49a379342827d3a332",
+  "source_table_sha256": "3990f235f6081a750f2f188b775e751a4b6e937c66aab5b636dd4efdff976cd6"
+}

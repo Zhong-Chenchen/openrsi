@@ -1,0 +1,1 @@
+{"axes": 64, "threshold": 0.8, "tolerance": 2e-12, "candidate_count": 2956, "maximum_including_tolerance": 16, "strict_interior_count_at_witness": 14, "witness_axis": [0.8046630440031358, 0.002526631720837086, -0.5937263694226111], "probability_of_S_at_least_19_under_deterministic_nonidentical_axes": 0}

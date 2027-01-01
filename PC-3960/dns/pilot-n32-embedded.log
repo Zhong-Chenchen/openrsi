@@ -1,0 +1,6 @@
+start_utc 2027-01-01T08:02:08.367889+00:00
+parameters {"amp": 0.32, "dt": 0.04, "energy": 0.6, "force": "ABC", "initial_grid": 24, "kf": 4, "n": 32, "nu": 0.025, "output": "dns/runs/pilot-n32-embedded.npz", "phase_axis": null, "relative_phase": null, "restart": null, "seed": 3960, "shift": [0.0, 0.0, 0.0], "source_sign_every": 5, "steps": 5, "stride": 5, "triads": true}
+step=0 t=0 E=0.6 inject=-0.00365078 diss=0.67348 E_low=0.0717178 wall_s=0.18
+step=5 t=0.2 E=0.481389 inject=0.0506029 diss=0.577922 E_low=0.0670516 wall_s=0.52
+finish_utc 2027-01-01T08:02:08.919978+00:00
+output dns/runs/pilot-n32-embedded.npz seconds 0.552

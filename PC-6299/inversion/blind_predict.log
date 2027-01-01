@@ -1,0 +1,50 @@
+direct_closure_failed 20 "(34, 'Numerical result out of range')"
+direct_closure_failed 60 "(34, 'Numerical result out of range')"
+{
+  "frozen_fit": "inversion/results/positive_fit.json",
+  "bridge": "B_G=(G/10)B_10 operational taper",
+  "blind": [
+    {
+      "gamma": 20,
+      "data": "simulation/blind_g20_n64_s62992001",
+      "blocks": 10,
+      "solver_residual": 9.656449528883115e-10,
+      "continuation": {
+        "direct_success": false,
+        "direct_failure": "(34, 'Numerical result out of range')",
+        "continuation_steps": 10
+      },
+      "g": {
+        "hnc_rmse": 0.0752233071758735,
+        "bridge_rmse": 0.03237814980075701,
+        "ratio": 0.43042709788146233
+      },
+      "S": {
+        "hnc_rmse": 0.10041788407921487,
+        "bridge_rmse": 0.05422599696019296,
+        "ratio": 0.5400033814436546
+      }
+    },
+    {
+      "gamma": 60,
+      "data": "simulation/blind_g60_n64_s62996001",
+      "blocks": 6,
+      "solver_residual": 4.5187485697706364e-10,
+      "continuation": {
+        "direct_success": false,
+        "direct_failure": "(34, 'Numerical result out of range')",
+        "continuation_steps": 10
+      },
+      "g": {
+        "hnc_rmse": 0.1796994518894102,
+        "bridge_rmse": 0.07802707155227218,
+        "ratio": 0.4342087342608659
+      },
+      "S": {
+        "hnc_rmse": 0.24789080146352346,
+        "bridge_rmse": 0.14429157577466026,
+        "ratio": 0.5820771683449998
+      }
+    }
+  ]
+}

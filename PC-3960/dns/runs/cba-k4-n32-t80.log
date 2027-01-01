@@ -1,0 +1,9 @@
+start_utc 2027-01-01T08:03:52.504968+00:00
+parameters {"amp": 0.32, "dt": 0.04, "energy": 0.6, "force": "CBA", "initial_grid": 24, "kf": 4, "n": 32, "nu": 0.025, "output": "dns/runs/cba-k4-n32-t80.npz", "phase_axis": null, "relative_phase": null, "restart": null, "seed": 3960, "shift": [0.0, 0.0, 0.0], "source_sign_every": 5, "steps": 2000, "stride": 10, "triads": true}
+step=0 t=0 E=0.6 inject=-0.0027745 diss=0.67348 E_low=0.0717178 wall_s=0.17
+step=500 t=20 E=0.262705 inject=0.210597 diss=0.213883 E_low=0.0223466 wall_s=27.41
+step=1000 t=40 E=0.265654 inject=0.249561 diss=0.25027 E_low=0.0400879 wall_s=54.22
+step=1500 t=60 E=0.269281 inject=0.246317 diss=0.244639 E_low=0.0372719 wall_s=81.39
+step=2000 t=80 E=0.274461 inject=0.266703 diss=0.267115 E_low=0.0521731 wall_s=108.82
+finish_utc 2027-01-01T08:05:41.375390+00:00
+output dns/runs/cba-k4-n32-t80.npz seconds 108.87

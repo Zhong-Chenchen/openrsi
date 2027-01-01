@@ -1,0 +1,15 @@
+802 1.98 normal 10 sum 168.922046 Fig9 177.076865 relative shortfall 0.046052
+802 1.98 normal 5 sum 93.866374 Fig9 98.006558 relative shortfall 0.042244
+802 1.98 normal 2 sum 49.950863 Fig9 51.869928 relative shortfall 0.036998
+802 1.98 normal 1 sum 36.015518 Fig9 37.313254 relative shortfall 0.034779
+804 1.98 inverted 10 sum 32.907909 Fig9 34.266508 relative shortfall 0.039648
+804 1.98 inverted 5 sum 24.883604 Fig9 25.803325 relative shortfall 0.035644
+804 1.98 inverted 2 sum 20.382996 Fig9 21.063943 relative shortfall 0.032328
+804 1.98 inverted 1 sum 18.591016 Fig9 19.226223 relative shortfall 0.033039
+806 1.41 normal 10 sum 111.98447 Fig9 116.964087 relative shortfall 0.042574
+806 1.41 normal 5 sum 60.011688 Fig9 62.606273 relative shortfall 0.041443
+806 1.41 normal 2 sum 30.17737 Fig9 31.364845 relative shortfall 0.03786
+808 1.41 inverted 10 sum 19.205109 Fig9 19.903278 relative shortfall 0.035078
+808 1.41 inverted 5 sum 14.64897 Fig9 15.163896 relative shortfall 0.033957
+808 1.41 inverted 2 sum 11.791498 Fig9 12.165511 relative shortfall 0.030744
+PASS 980 spectral points and 14 figure totals 99c0e052108bea08b3e115615799278e7c69e4e0acd691aab46af1763147115d

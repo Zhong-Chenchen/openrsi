@@ -1,0 +1,607 @@
+{
+  "cooling_tail": {
+    "baksan": {
+      "expected_cooling_plus_fixed_background": 0.2552193933579032,
+      "observed_late": 2
+    },
+    "kamiokande": {
+      "expected_cooling_plus_fixed_background": 0.9027943459535296,
+      "observed_late": 3
+    }
+  },
+  "late_window_scan": {
+    "discrete_tail_union_bound": 0.01976517204219247,
+    "minimum_discrete_tail": {
+      "Baksan_P_ge_observed": 0.018685282465001816,
+      "Baksan_bkg_mean": 0.20700000000000002,
+      "Baksan_count": 2,
+      "KII_P_ge_observed": 0.10405375490067637,
+      "KII_bkg_mean": 1.1219999999999999,
+      "KII_count": 3,
+      "discrete_joint_tail": 0.004941293010548117,
+      "joint_tail_product": 0.0019442738018632048,
+      "start_s": 7.0
+    },
+    "rows": [
+      {
+        "Baksan_P_ge_observed": 0.024865310095975156,
+        "Baksan_bkg_mean": 0.24150000000000002,
+        "Baksan_count": 2,
+        "KII_P_ge_observed": 0.1449651122779649,
+        "KII_bkg_mean": 1.309,
+        "KII_count": 3,
+        "discrete_joint_tail": 0.009172019385730012,
+        "joint_tail_product": 0.003604602469889453,
+        "start_s": 6.0
+      },
+      {
+        "Baksan_P_ge_observed": 0.018685282465001816,
+        "Baksan_bkg_mean": 0.20700000000000002,
+        "Baksan_count": 2,
+        "KII_P_ge_observed": 0.10405375490067637,
+        "KII_bkg_mean": 1.1219999999999999,
+        "KII_count": 3,
+        "discrete_joint_tail": 0.004941293010548117,
+        "joint_tail_product": 0.0019442738018632048,
+        "start_s": 7.0
+      },
+      {
+        "Baksan_P_ge_observed": 0.15844171118822675,
+        "Baksan_bkg_mean": 0.17250000000000001,
+        "Baksan_count": 1,
+        "KII_P_ge_observed": 0.06874216104936616,
+        "KII_bkg_mean": 0.935,
+        "KII_count": 3,
+        "discrete_joint_tail": 0.02065691884070025,
+        "joint_tail_product": 0.010891625627438244,
+        "start_s": 8.0
+      },
+      {
+        "Baksan_P_ge_observed": 0.1289013082542017,
+        "Baksan_bkg_mean": 0.138,
+        "Baksan_count": 1,
+        "KII_P_ge_observed": 0.040240176539988674,
+        "KII_bkg_mean": 0.748,
+        "KII_count": 3,
+        "discrete_joint_tail": 0.010517725955300159,
+        "joint_tail_product": 0.005187011400384576,
+        "start_s": 9.0
+      }
+    ]
+  },
+  "metadata": {
+    "correction": "Nominal chi-square multiples for pulse templates, separate union bound for discrete count tails",
+    "n_templates": 24,
+    "pulse_grid_t0_s": [
+      6.0,
+      8.0,
+      10.0,
+      12.0,
+      14.0,
+      16.0
+    ],
+    "pulse_grid_width_s": [
+      0.5,
+      1.0,
+      2.0,
+      3.0
+    ],
+    "source": "joint_likelihood.py; 2308.01403 C4",
+    "utc": "2027-01-01T12:52:01Z"
+  },
+  "null": {
+    "fixed_shape_parameters": [
+      3.144320223754387,
+      0.7412150077256042,
+      11.567720964216464,
+      2.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.08367010869722394,
+      1.0
+    ],
+    "loglike": -130.85208915069043
+  },
+  "pulse_scan": {
+    "late_only_maximum": {
+      "TS": 7.489484384339562,
+      "local_p_chi2_1": 0.006206032359804071,
+      "loglike": -127.10734695852065,
+      "records": [
+        {
+          "fun": 127.10734695852065,
+          "nfev": 333,
+          "success": false
+        },
+        {
+          "fun": 132.28387016936833,
+          "nfev": 279,
+          "success": false
+        }
+      ],
+      "t0_s": 8.0,
+      "width_s": 2.0
+    },
+    "late_only_nominal_chi2_times_20": 0.12412064719608143,
+    "maximum": {
+      "TS": 7.489484384339562,
+      "local_p_chi2_1": 0.006206032359804071,
+      "loglike": -127.10734695852065,
+      "records": [
+        {
+          "fun": 127.10734695852065,
+          "nfev": 333,
+          "success": false
+        },
+        {
+          "fun": 132.28387016936833,
+          "nfev": 279,
+          "success": false
+        }
+      ],
+      "t0_s": 8.0,
+      "width_s": 2.0
+    },
+    "nominal_chi2_times_24": 0.1489447766352977,
+    "rows": [
+      {
+        "TS": 0.0,
+        "local_p_chi2_1": 1.0,
+        "loglike": -130.86697412467043,
+        "records": [
+          {
+            "fun": 130.86697412467043,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 133.84814404749437,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 6.0,
+        "width_s": 0.5
+      },
+      {
+        "TS": 0.0,
+        "local_p_chi2_1": 1.0,
+        "loglike": -130.88575978714363,
+        "records": [
+          {
+            "fun": 130.88575978714363,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 133.84892138490113,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 6.0,
+        "width_s": 1.0
+      },
+      {
+        "TS": 0.0,
+        "local_p_chi2_1": 1.0,
+        "loglike": -132.0066315110543,
+        "records": [
+          {
+            "fun": 132.94693216196012,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 132.0066315110543,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 6.0,
+        "width_s": 2.0
+      },
+      {
+        "TS": 6.8774016719314375,
+        "local_p_chi2_1": 0.008729237540690774,
+        "loglike": -127.41338831472471,
+        "records": [
+          {
+            "fun": 127.41338831472471,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 141.55353913369754,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 6.0,
+        "width_s": 3.0
+      },
+      {
+        "TS": 0.04749415100144461,
+        "local_p_chi2_1": 0.8274824615065827,
+        "loglike": -130.8283420751897,
+        "records": [
+          {
+            "fun": 130.8283420751897,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 134.25374096734186,
+            "nfev": 270,
+            "success": false
+          }
+        ],
+        "t0_s": 8.0,
+        "width_s": 0.5
+      },
+      {
+        "TS": 2.159217361923595,
+        "local_p_chi2_1": 0.14171685593175146,
+        "loglike": -129.77248046972863,
+        "records": [
+          {
+            "fun": 129.77248046972863,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 135.27298474304075,
+            "nfev": 171,
+            "success": true
+          }
+        ],
+        "t0_s": 8.0,
+        "width_s": 1.0
+      },
+      {
+        "TS": 7.489484384339562,
+        "local_p_chi2_1": 0.006206032359804071,
+        "loglike": -127.10734695852065,
+        "records": [
+          {
+            "fun": 127.10734695852065,
+            "nfev": 333,
+            "success": false
+          },
+          {
+            "fun": 132.28387016936833,
+            "nfev": 279,
+            "success": false
+          }
+        ],
+        "t0_s": 8.0,
+        "width_s": 2.0
+      },
+      {
+        "TS": 0.0,
+        "local_p_chi2_1": 1.0,
+        "loglike": -137.3291878275076,
+        "records": [
+          {
+            "fun": 137.3291878275076,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 141.51039095644273,
+            "nfev": 540,
+            "success": false
+          }
+        ],
+        "t0_s": 8.0,
+        "width_s": 3.0
+      },
+      {
+        "TS": 0.0,
+        "local_p_chi2_1": 1.0,
+        "loglike": -132.12613464463857,
+        "records": [
+          {
+            "fun": 132.12613464463857,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 132.9402132356932,
+            "nfev": 333,
+            "success": true
+          }
+        ],
+        "t0_s": 10.0,
+        "width_s": 0.5
+      },
+      {
+        "TS": 0.0,
+        "local_p_chi2_1": 1.0,
+        "loglike": -133.03031317538188,
+        "records": [
+          {
+            "fun": 137.84633053713625,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 133.03031317538188,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 10.0,
+        "width_s": 1.0
+      },
+      {
+        "TS": 6.331944104514122,
+        "local_p_chi2_1": 0.01185822581230488,
+        "loglike": -127.68611709843337,
+        "records": [
+          {
+            "fun": 127.68611709843337,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 132.62325801785752,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 10.0,
+        "width_s": 2.0
+      },
+      {
+        "TS": 0.0,
+        "local_p_chi2_1": 1.0,
+        "loglike": -132.13560246393817,
+        "records": [
+          {
+            "fun": 138.01885578416665,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 132.13560246393817,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 10.0,
+        "width_s": 3.0
+      },
+      {
+        "TS": 0.6128167901709389,
+        "local_p_chi2_1": 0.4337292058296257,
+        "loglike": -130.54568075560496,
+        "records": [
+          {
+            "fun": 130.54568075560496,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 133.836130075972,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 12.0,
+        "width_s": 0.5
+      },
+      {
+        "TS": 3.0272246419648354,
+        "local_p_chi2_1": 0.08187795995465567,
+        "loglike": -129.33847682970801,
+        "records": [
+          {
+            "fun": 129.33847682970801,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 132.68291146509316,
+            "nfev": 495,
+            "success": false
+          }
+        ],
+        "t0_s": 12.0,
+        "width_s": 1.0
+      },
+      {
+        "TS": 3.800152338686928,
+        "local_p_chi2_1": 0.0512479200436307,
+        "loglike": -128.95201298134697,
+        "records": [
+          {
+            "fun": 128.95201298134697,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 132.44445953810322,
+            "nfev": 477,
+            "success": false
+          }
+        ],
+        "t0_s": 12.0,
+        "width_s": 2.0
+      },
+      {
+        "TS": 0.0,
+        "local_p_chi2_1": 1.0,
+        "loglike": -132.76699659828296,
+        "records": [
+          {
+            "fun": 139.11334574047405,
+            "nfev": 657,
+            "success": false
+          },
+          {
+            "fun": 132.76699659828296,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 12.0,
+        "width_s": 3.0
+      },
+      {
+        "TS": 0.0,
+        "local_p_chi2_1": 1.0,
+        "loglike": -131.03002626106598,
+        "records": [
+          {
+            "fun": 131.03002626106598,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 134.16302729777294,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 14.0,
+        "width_s": 0.5
+      },
+      {
+        "TS": 0.0,
+        "local_p_chi2_1": 1.0,
+        "loglike": -133.8775663199036,
+        "records": [
+          {
+            "fun": 140.59369524890823,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 133.8775663199036,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 14.0,
+        "width_s": 1.0
+      },
+      {
+        "TS": 0.2676174492214045,
+        "local_p_chi2_1": 0.6049345037493924,
+        "loglike": -130.71828042607973,
+        "records": [
+          {
+            "fun": 130.71828042607973,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 136.89228385989804,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 14.0,
+        "width_s": 2.0
+      },
+      {
+        "TS": 1.2088530954974885,
+        "local_p_chi2_1": 0.2715593823964101,
+        "loglike": -130.2476626029417,
+        "records": [
+          {
+            "fun": 130.2476626029417,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 133.68009560754243,
+            "nfev": 369,
+            "success": false
+          }
+        ],
+        "t0_s": 14.0,
+        "width_s": 3.0
+      },
+      {
+        "TS": 0.0,
+        "local_p_chi2_1": 1.0,
+        "loglike": -130.86703999254846,
+        "records": [
+          {
+            "fun": 130.86703999254846,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 134.27337855525553,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 16.0,
+        "width_s": 0.5
+      },
+      {
+        "TS": 0.0,
+        "local_p_chi2_1": 1.0,
+        "loglike": -130.8672524266537,
+        "records": [
+          {
+            "fun": 130.8672524266537,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 134.28958291900986,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 16.0,
+        "width_s": 1.0
+      },
+      {
+        "TS": 0.0,
+        "local_p_chi2_1": 1.0,
+        "loglike": -131.06617224628516,
+        "records": [
+          {
+            "fun": 131.06617224628516,
+            "nfev": 486,
+            "success": false
+          },
+          {
+            "fun": 134.27500408611968,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 16.0,
+        "width_s": 2.0
+      },
+      {
+        "TS": 0.0,
+        "local_p_chi2_1": 1.0,
+        "loglike": -130.86195839654246,
+        "records": [
+          {
+            "fun": 130.86195839654246,
+            "nfev": 189,
+            "success": false
+          },
+          {
+            "fun": 134.26988508635634,
+            "nfev": 189,
+            "success": false
+          }
+        ],
+        "t0_s": 16.0,
+        "width_s": 3.0
+      }
+    ]
+  },
+  "runtime_s": 123.98629546165466
+}

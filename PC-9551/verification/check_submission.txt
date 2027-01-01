@@ -1,0 +1,6 @@
+required_files=PASS
+formula_wall_re=PASS
+source_hashes=PASS
+replay_artifacts=PASS
+git_diff_check=PASS
+all_checks=PASS

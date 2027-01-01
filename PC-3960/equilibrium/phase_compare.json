@@ -1,0 +1,81 @@
+{
+  "forcing_energy_mixed": 0.1536,
+  "forcing_energy_standard": 0.1536,
+  "forcing_helicity_mixed": 1.4286235330544526e-16,
+  "forcing_helicity_standard": 1.6089792857403236e-16,
+  "initial_field_max_difference": 0.0,
+  "modes": [
+    {
+      "best_scalar_translation_residual": 0.0,
+      "energy_mixed": 0.02559999999999999,
+      "energy_standard": 0.02559999999999999,
+      "helicity_mixed": 2.8033131371785197e-17,
+      "helicity_standard": 2.8033131371785197e-17,
+      "k": [
+        -4,
+        0,
+        0
+      ]
+    },
+    {
+      "best_scalar_translation_residual": 0.0,
+      "energy_mixed": 0.02559999999999999,
+      "energy_standard": 0.02559999999999999,
+      "helicity_mixed": 2.8033131371785197e-17,
+      "helicity_standard": 2.8033131371785197e-17,
+      "k": [
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "best_scalar_translation_residual": 1.2266347333466993e-16,
+      "energy_mixed": 0.025599999999999998,
+      "energy_standard": 0.0256,
+      "helicity_mixed": 2.664535259100374e-17,
+      "helicity_standard": 2.6645352591003756e-17,
+      "k": [
+        0,
+        -4,
+        0
+      ]
+    },
+    {
+      "best_scalar_translation_residual": 1.2266347333466993e-16,
+      "energy_mixed": 0.025599999999999998,
+      "energy_standard": 0.0256,
+      "helicity_mixed": 2.664535259100374e-17,
+      "helicity_standard": 2.6645352591003756e-17,
+      "k": [
+        0,
+        4,
+        0
+      ]
+    },
+    {
+      "best_scalar_translation_residual": 1.0,
+      "energy_mixed": 0.02559999999999999,
+      "energy_standard": 0.02559999999999999,
+      "helicity_mixed": 1.675269268993376e-17,
+      "helicity_standard": 2.577048032422728e-17,
+      "k": [
+        0,
+        0,
+        -4
+      ]
+    },
+    {
+      "best_scalar_translation_residual": 1.0,
+      "energy_mixed": 0.02559999999999999,
+      "energy_standard": 0.02559999999999999,
+      "helicity_mixed": 1.675269268993376e-17,
+      "helicity_standard": 2.577048032422728e-17,
+      "k": [
+        0,
+        0,
+        4
+      ]
+    }
+  ]
+}

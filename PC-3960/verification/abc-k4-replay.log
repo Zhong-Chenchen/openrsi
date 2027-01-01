@@ -1,0 +1,9 @@
+start_utc 2027-01-01T08:27:46.454454+00:00
+parameters {"amp": 0.32, "dt": 0.04, "energy": 0.6, "force": "ABC", "kf": 4, "n": 24, "nu": 0.025, "output": "../abc-k4-replay.npz", "relative_phase": null, "restart": null, "seed": 3960, "shift": [0.0, 0.0, 0.0], "source_sign_every": 5, "steps": 2000, "stride": 10, "triads": true}
+step=0 t=0 E=0.6 inject=-0.00365078 diss=0.67348 E_low=0.0717178 wall_s=0.12
+step=500 t=20 E=0.465239 inject=0.35105 diss=0.358996 E_low=0.0819508 wall_s=13.90
+step=1000 t=40 E=0.440461 inject=0.315696 diss=0.327951 E_low=0.0838868 wall_s=27.42
+step=1500 t=60 E=0.396835 inject=0.270998 diss=0.272451 E_low=0.0995904 wall_s=40.66
+step=2000 t=80 E=0.420108 inject=0.294421 diss=0.294297 E_low=0.100464 wall_s=52.69
+finish_utc 2027-01-01T08:28:39.189176+00:00
+output ../abc-k4-replay.npz seconds 52.735

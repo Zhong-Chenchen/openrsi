@@ -1,0 +1,23 @@
+PC-10504 exact Decimal/Fraction difference audit
+Command: python3 submission/exact_difference_decimal.py
+Arithmetic: all printed decimal frequencies, uncertainties and correlations parsed as Fraction; Decimal used only for sqrt/display; matrices inverted by exact Fraction Gauss-Jordan.
+
+Pair results (kHz):
+A6-A7 = 0.017000000000000000000000000000 +/- 0.008092094907995086039838620727, z=2.10081569646492872357680816650, rho=0.7069.
+A12-A23 = 13.300000000000000000000000000000 +/- 6.705221845696084051378278222606, z=1.98352870435404621626626112902, printed rho=0.
+A9-A22 = -5.710000000000000000000000000000 +/- 2.697850996626759592842831045066, z=-2.11649939419910932006108008179.
+A26-A27 = 17 +/- 21.931712199461308816548071696128, z=0.77513327939884043634.
+A26-A29 = 32.2 +/- 20.254382241875460369421828596899, z=1.58977941738589563157.
+A10-(2026 2S-8S) = 10.350000000000000000000000000000 +/- 8.816098910515920476426110449684, z=1.17398864339582542408.
+
+Exact GLS/common-line Q: A12/A23 3.93438612099644128114; A9/A22 4.47956968564519674654; A6/A7 4.41342659051342353624; A26/A27/A29 4.80528561753056360488; old joint 17.63266801468562516879/5 dof (p=0.0034438184).
+
+Difference matrix D has six rows [A12-A23,A9-A22,A6-A7,A26-A27,A26-A29,A10-N8S]. It uses the full printed selected Table XIII covariance, including Cov(A10,A12)=24.944128 kHz^2 and Cov(A6,A7) from rho=0.7069. Joint old+2026 Q=17.77084300647480476996/6 dof (p=0.0068311289), not the marginal sum. The conditional 2026 increment given old rows is Q=0.13817499178917960117 (p=0.7101021), with predicted contrast 7.37893466192170818505 kHz, residual 2.97106533807829181495 kHz and conditional variance 63.88442024732241992883 kHz^2. The marginal 2026 control alone is Q=1.37824933482237055412 (p=0.2403996).
+
+A23 unreported covariance sensitivity: with rho(A12,A23), rho(A10,A23) independently scanned over [-1e-4,1e-4] (the printed Table XIII cutoff), Q_full ranges 17.7706131752--17.7710728642, old Q 17.6324440055--17.6328920494, conditional increment 0.1380944236--0.1382555713, and A12-A23 z 1.9834722362--1.9835851773. Stress scans at rho(A12,A23)=+/-0.1 give Q_full 17.5962887802--17.9713814854; rho(A10,A23)=+/-0.1 gives 17.7305957147--17.8169071936. These broad values are mathematical stress tests, not inferred covariances.
+
+Files: exact_difference_result.json (full exact fractions, Decimal displays and sensitivity grid), exact_difference_matrix.tsv (D and S), exact_difference_stdout.json, exact_difference_failures.md. No final issue text was changed.
+
+Clean replay: running the script from /tmp via its absolute project path reproduced the JSON byte content after removing the generated_utc timestamp (all exact fields matched).
+The offline assertion script verification/exact_difference_check.py passes (D shape 6x11; exact old/full/conditional/marginal Q records match).
+The separate unreported rho(A23,N8S) scan gives Q_full 17.7708332619--17.7708527513 over +/-1e-4 and 17.7612465825--17.7807350227 over the +/-0.1 stress grid; all points remain positive definite.

@@ -1,0 +1,797 @@
+{
+  "comparisons": {},
+  "coverage": {
+    "result_file": "results/validation_window.json",
+    "status": "see validation.py; fixed-shape overlap-window calibration"
+  },
+  "detector_background_integrals_Hz": {
+    "baksan": 0.034468305691412515,
+    "imb": 0.0,
+    "kamiokande": 0.18688931067123402
+  },
+  "fits": {
+    "all": {
+      "cooling": {
+        "detector_parts": {
+          "baksan": {
+            "clock_offset_s": 0.0,
+            "loglike": -32.111141393849,
+            "mu_background": 0.6295215000000001,
+            "mu_signal": 1.4373055517626643,
+            "window_s": 18.247
+          },
+          "imb": {
+            "clock_offset_s": 0.0,
+            "loglike": -34.794193793142504,
+            "mu_background": 0.0,
+            "mu_signal": 6.144488242706586,
+            "window_s": 5.582
+          },
+          "kamiokande": {
+            "clock_offset_s": 0.0,
+            "loglike": -63.94675396369891,
+            "mu_background": 4.453218,
+            "mu_signal": 13.2512139140619,
+            "window_s": 23.814
+          }
+        },
+        "loglike": -130.85208915069043,
+        "n_parameters": 9,
+        "optimization_records": [
+          {
+            "fun": 135.96106971448225,
+            "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+            "nfev": 760,
+            "success": false
+          },
+          {
+            "fun": 143.32641187087103,
+            "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+            "nfev": 490,
+            "success": false
+          },
+          {
+            "fun": 134.07869543486987,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 630,
+            "success": true
+          },
+          {
+            "candidate_clock": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fixed_pulse_template": false,
+            "loglike": -130.85208915069043,
+            "nfev": 238,
+            "success": true
+          },
+          {
+            "candidate_clock": [
+              0.0,
+              0.0,
+              5.247
+            ],
+            "fixed_pulse_template": false,
+            "loglike": -134.01142251574737,
+            "nfev": 329,
+            "success": true
+          }
+        ],
+        "parameters": {
+          "alpha": 2.0,
+          "amplitude_kam_reference": 23.203896653107954,
+          "clock_offsets_s": {
+            "baksan": 0.0,
+            "imb": 0.0,
+            "kamiokande": 0.0
+          },
+          "imb_xi": -0.08367010869722394,
+          "imb_zeta": 1.0,
+          "mean_nu_MeV": 11.567720964216464,
+          "pulse_fraction": 0.0,
+          "pulse_sigma_s": null,
+          "pulse_time_s": null,
+          "tau_s": 2.0984836400194715
+        },
+        "parameters_raw": {
+          "alpha": 2.0,
+          "delta_baksan": 0.0,
+          "delta_imb": 0.0,
+          "delta_kam": 0.0,
+          "log_amp": 3.144320223754387,
+          "log_tau": 0.7412150077256042,
+          "mean_nu": 11.567720964216464,
+          "xi_imb": -0.08367010869722394,
+          "zeta_imb": 1.0
+        },
+        "pulse": false,
+        "pulse_template_fixed_candidate": false,
+        "subset": "all"
+      },
+      "cooling_plus_pulse": {
+        "detector_parts": {
+          "baksan": {
+            "clock_offset_s": 0.0,
+            "loglike": -30.10017866904452,
+            "mu_background": 0.6295215000000001,
+            "mu_signal": 1.6186226302553044,
+            "window_s": 18.247
+          },
+          "imb": {
+            "clock_offset_s": 0.0,
+            "loglike": -36.3481256473623,
+            "mu_background": 0.0,
+            "mu_signal": 6.026205618026924,
+            "window_s": 5.582
+          },
+          "kamiokande": {
+            "clock_offset_s": 0.0,
+            "loglike": -60.37127101587099,
+            "mu_background": 4.453218,
+            "mu_signal": 15.005955987712667,
+            "window_s": 23.814
+          }
+        },
+        "loglike": -126.81957533227781,
+        "n_parameters": 12,
+        "optimization_records": [
+          {
+            "fun": 140.19339159355079,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 1677,
+            "success": true
+          },
+          {
+            "fun": 132.72382650097694,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 2184,
+            "success": true
+          },
+          {
+            "fun": 137.32445136774598,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 1300,
+            "success": true
+          },
+          {
+            "candidate_clock": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fixed_pulse_template": true,
+            "loglike": -128.0945832808256,
+            "nfev": 288,
+            "success": true
+          },
+          {
+            "free_shape_at_clock": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "loglike": -126.81957533227781,
+            "nfev": 350,
+            "success": true
+          },
+          {
+            "loglike": -126.81957533227781,
+            "nfev": 117,
+            "released_clock": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "success": true
+          },
+          {
+            "candidate_clock": [
+              0.0,
+              0.0,
+              5.247
+            ],
+            "fixed_pulse_template": true,
+            "loglike": -132.16778590662818,
+            "nfev": 808,
+            "success": true
+          },
+          {
+            "free_shape_at_clock": [
+              0.0,
+              0.0,
+              5.247
+            ],
+            "loglike": -132.0608364195371,
+            "nfev": 250,
+            "success": true
+          },
+          {
+            "loglike": -132.0608364195371,
+            "nfev": 104,
+            "released_clock": [
+              0.0,
+              0.0,
+              5.247
+            ],
+            "success": true
+          }
+        ],
+        "parameters": {
+          "alpha": 2.0,
+          "amplitude_kam_reference": 28.905158608145086,
+          "clock_offsets_s": {
+            "baksan": 0.0,
+            "imb": 0.0,
+            "kamiokande": 0.0
+          },
+          "imb_xi": -0.3048179273028434,
+          "imb_zeta": 1.0,
+          "mean_nu_MeV": 11.115861802063614,
+          "pulse_fraction": 0.24116767196037264,
+          "pulse_sigma_s": 2.6145905245252026,
+          "pulse_time_s": 8.0421108933551,
+          "tau_s": 0.9270609644175625
+        },
+        "parameters_raw": {
+          "alpha": 2.0,
+          "delta_baksan": 0.0,
+          "delta_imb": 0.0,
+          "delta_kam": 0.0,
+          "log_amp": 3.3640200777411486,
+          "log_pulse_sigma": 0.961107498076179,
+          "log_tau": -0.07573595029548436,
+          "logit_pulse_fraction": -1.1462884154621404,
+          "mean_nu": 11.115861802063614,
+          "pulse_time": 8.0421108933551,
+          "xi_imb": -0.3048179273028434,
+          "zeta_imb": 1.0
+        },
+        "pulse": true,
+        "pulse_template_fixed_candidate": false,
+        "subset": "all"
+      },
+      "delta_AIC_pulse": -2.065027636825249,
+      "delta_TS_pulse": 8.06502763682525
+    },
+    "early": {
+      "cooling": {
+        "detector_parts": {
+          "baksan": {
+            "clock_offset_s": 0.0,
+            "loglike": -12.429442887308369,
+            "mu_background": 0.058995000000000006,
+            "mu_signal": 1.211738600758768,
+            "window_s": 1.71
+          },
+          "imb": {
+            "clock_offset_s": 0.0,
+            "loglike": -35.62536928856571,
+            "mu_background": 0.0,
+            "mu_signal": 6.2803233061366335,
+            "window_s": 5.582
+          },
+          "kamiokande": {
+            "clock_offset_s": 0.0,
+            "loglike": -27.043670685190364,
+            "mu_background": 0.358105,
+            "mu_signal": 11.09393875158496,
+            "window_s": 1.915
+          }
+        },
+        "loglike": -75.09848286106444,
+        "n_parameters": 9,
+        "optimization_records": [
+          {
+            "fun": 77.61220703124367,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 140,
+            "success": true
+          },
+          {
+            "fun": 84.72792437445999,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 2000,
+            "success": true
+          },
+          {
+            "fun": 78.30278943731605,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 650,
+            "success": true
+          },
+          {
+            "candidate_clock": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fixed_pulse_template": false,
+            "loglike": -75.09848286106444,
+            "nfev": 336,
+            "success": true
+          },
+          {
+            "candidate_clock": [
+              0.0,
+              0.0,
+              5.247
+            ],
+            "fixed_pulse_template": false,
+            "loglike": -82.19792819739888,
+            "nfev": 371,
+            "success": true
+          }
+        ],
+        "parameters": {
+          "alpha": 2.0,
+          "amplitude_kam_reference": 16.950728664747643,
+          "clock_offsets_s": {
+            "baksan": 0.0,
+            "imb": 0.0,
+            "kamiokande": 0.0
+          },
+          "imb_xi": 0.2699232332911738,
+          "imb_zeta": 1.0,
+          "mean_nu_MeV": 12.26258500427284,
+          "pulse_fraction": 0.0,
+          "pulse_sigma_s": null,
+          "pulse_time_s": null,
+          "tau_s": 1.3616287188234573
+        },
+        "parameters_raw": {
+          "alpha": 2.0,
+          "delta_baksan": 0.0,
+          "delta_imb": 0.0,
+          "delta_kam": 0.0,
+          "log_amp": 2.830310821973113,
+          "log_tau": 0.3086815705824142,
+          "mean_nu": 12.26258500427284,
+          "xi_imb": 0.2699232332911738,
+          "zeta_imb": 1.0
+        },
+        "pulse": false,
+        "pulse_template_fixed_candidate": false,
+        "subset": "early"
+      },
+      "cooling_plus_pulse": {
+        "detector_parts": {
+          "baksan": {
+            "clock_offset_s": 0.017132908319220957,
+            "loglike": -12.347979686682416,
+            "mu_background": 0.058995000000000006,
+            "mu_signal": 1.1958269842537417,
+            "window_s": 1.71
+          },
+          "imb": {
+            "clock_offset_s": 0.008347535997259303,
+            "loglike": -34.82603377505106,
+            "mu_background": 0.0,
+            "mu_signal": 5.8309726151288945,
+            "window_s": 5.582
+          },
+          "kamiokande": {
+            "clock_offset_s": 1.97908462642817e-11,
+            "loglike": -26.984285615390597,
+            "mu_background": 0.358105,
+            "mu_signal": 10.920138389070235,
+            "window_s": 1.915
+          }
+        },
+        "loglike": -74.15829907712407,
+        "n_parameters": 12,
+        "optimization_records": [
+          {
+            "fun": 79.2230058246149,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 1404,
+            "success": true
+          },
+          {
+            "fun": 82.31941143817536,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 780,
+            "success": true
+          },
+          {
+            "fun": 74.15829907712407,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 2028,
+            "success": true
+          },
+          {
+            "candidate_clock": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fixed_pulse_template": true,
+            "loglike": -75.10470424856705,
+            "nfev": 456,
+            "success": true
+          },
+          {
+            "free_shape_at_clock": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "loglike": -75.10470424856547,
+            "nfev": 60,
+            "success": true
+          },
+          {
+            "loglike": -75.10470424856547,
+            "nfev": 104,
+            "released_clock": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "success": true
+          },
+          {
+            "candidate_clock": [
+              0.0,
+              0.0,
+              5.247
+            ],
+            "fixed_pulse_template": true,
+            "loglike": -82.20358215348512,
+            "nfev": 488,
+            "success": true
+          },
+          {
+            "free_shape_at_clock": [
+              0.0,
+              0.0,
+              5.247
+            ],
+            "loglike": -82.20358187049477,
+            "nfev": 170,
+            "success": true
+          },
+          {
+            "loglike": -82.20358187049477,
+            "nfev": 104,
+            "released_clock": [
+              0.0,
+              0.0,
+              5.247
+            ],
+            "success": true
+          }
+        ],
+        "parameters": {
+          "alpha": 2.296780237242028,
+          "amplitude_kam_reference": 15.608755159965028,
+          "clock_offsets_s": {
+            "baksan": 0.017132908319220957,
+            "imb": 0.008347535997259303,
+            "kamiokande": 1.97908462642817e-11
+          },
+          "imb_xi": 0.004542387032850905,
+          "imb_zeta": 1.0,
+          "mean_nu_MeV": 12.763638852239383,
+          "pulse_fraction": 0.09453582416461678,
+          "pulse_sigma_s": 1.4779293954429917,
+          "pulse_time_s": 5.035618813405289,
+          "tau_s": 0.9591919977449611
+        },
+        "parameters_raw": {
+          "alpha": 2.296780237242028,
+          "delta_baksan": 0.017132908319220957,
+          "delta_imb": 0.008347535997259303,
+          "delta_kam": 1.97908462642817e-11,
+          "log_amp": 2.74783198502873,
+          "log_pulse_sigma": 0.3906420510487003,
+          "log_tau": -0.04166401793816015,
+          "logit_pulse_fraction": -2.2594688593348207,
+          "mean_nu": 12.763638852239383,
+          "pulse_time": 5.035618813405289,
+          "xi_imb": 0.004542387032850905,
+          "zeta_imb": 1.0
+        },
+        "pulse": true,
+        "pulse_template_fixed_candidate": false,
+        "subset": "early"
+      },
+      "delta_AIC_pulse": 4.119632432119261,
+      "delta_TS_pulse": 1.8803675678807394
+    },
+    "late": {
+      "cooling": {
+        "detector_parts": {
+          "baksan": {
+            "clock_offset_s": -6.728506322258724,
+            "loglike": -11.414899623116241,
+            "mu_background": 0.20700000000000002,
+            "mu_signal": 0.3058634965287986,
+            "window_s": 6.0
+          },
+          "imb": {
+            "clock_offset_s": 0.6620373237097708,
+            "loglike": -0.050462345103695454,
+            "mu_background": 0.0,
+            "mu_signal": 0.050462345103695454,
+            "window_s": 5.582
+          },
+          "kamiokande": {
+            "clock_offset_s": -10.43299999999443,
+            "loglike": -14.22453315793134,
+            "mu_background": 0.748,
+            "mu_signal": 3.2232724619710433,
+            "window_s": 4.0
+          }
+        },
+        "loglike": -25.689895126151278,
+        "n_parameters": 9,
+        "optimization_records": [
+          {
+            "fun": 26.03906826137892,
+            "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+            "nfev": 980,
+            "success": false
+          },
+          {
+            "fun": 25.689895126151278,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 1680,
+            "success": true
+          },
+          {
+            "fun": 30.618976382178673,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 1400,
+            "success": true
+          },
+          {
+            "candidate_clock": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fixed_pulse_template": false,
+            "loglike": -30.06895493300935,
+            "nfev": 210,
+            "success": true
+          },
+          {
+            "candidate_clock": [
+              0.0,
+              0.0,
+              5.247
+            ],
+            "fixed_pulse_template": false,
+            "loglike": -30.224989765233513,
+            "nfev": 217,
+            "success": true
+          }
+        ],
+        "parameters": {
+          "alpha": 3.0,
+          "amplitude_kam_reference": 17.169630838857923,
+          "clock_offsets_s": {
+            "baksan": -6.728506322258724,
+            "imb": 0.6620373237097708,
+            "kamiokande": -10.43299999999443
+          },
+          "imb_xi": -1.0,
+          "imb_zeta": -1.0,
+          "mean_nu_MeV": 8.0,
+          "pulse_fraction": 0.0,
+          "pulse_sigma_s": null,
+          "pulse_time_s": null,
+          "tau_s": 2.2161024651530217
+        },
+        "parameters_raw": {
+          "alpha": 3.0,
+          "delta_baksan": -6.728506322258724,
+          "delta_imb": 0.6620373237097708,
+          "delta_kam": -10.43299999999443,
+          "log_amp": 2.8431421743205267,
+          "log_tau": 0.7957500066035224,
+          "mean_nu": 8.0,
+          "xi_imb": -1.0,
+          "zeta_imb": -1.0
+        },
+        "pulse": false,
+        "pulse_template_fixed_candidate": false,
+        "subset": "late"
+      },
+      "cooling_plus_pulse": {
+        "detector_parts": {
+          "baksan": {
+            "clock_offset_s": 1.3581921596366517,
+            "loglike": -10.89347174282727,
+            "mu_background": 0.20700000000000002,
+            "mu_signal": 0.36068802452892007,
+            "window_s": 6.0
+          },
+          "imb": {
+            "clock_offset_s": 0.0,
+            "loglike": -0.05950747236957324,
+            "mu_background": 0.0,
+            "mu_signal": 0.05950747236957324,
+            "window_s": 5.582
+          },
+          "kamiokande": {
+            "clock_offset_s": -1.010206550912719,
+            "loglike": -13.129140698428657,
+            "mu_background": 0.748,
+            "mu_signal": 3.8010282038260175,
+            "window_s": 4.0
+          }
+        },
+        "loglike": -24.082119913625498,
+        "n_parameters": 12,
+        "optimization_records": [
+          {
+            "fun": 24.082396424857542,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 208,
+            "success": true
+          },
+          {
+            "fun": 24.686483056358675,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 611,
+            "success": true
+          },
+          {
+            "fun": 26.395669926815017,
+            "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+            "nfev": 442,
+            "success": true
+          },
+          {
+            "candidate_clock": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "fixed_pulse_template": true,
+            "loglike": -25.844433175618487,
+            "nfev": 296,
+            "success": true
+          },
+          {
+            "free_shape_at_clock": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "loglike": -25.350671103137543,
+            "nfev": 210,
+            "success": true
+          },
+          {
+            "loglike": -24.082119913625498,
+            "nfev": 156,
+            "released_clock": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "success": true
+          },
+          {
+            "candidate_clock": [
+              0.0,
+              0.0,
+              5.247
+            ],
+            "fixed_pulse_template": true,
+            "loglike": -25.65175328471239,
+            "nfev": 336,
+            "success": true
+          },
+          {
+            "free_shape_at_clock": [
+              0.0,
+              0.0,
+              5.247
+            ],
+            "loglike": -25.595964760492933,
+            "nfev": 90,
+            "success": true
+          },
+          {
+            "loglike": -24.08217061542573,
+            "nfev": 195,
+            "released_clock": [
+              0.0,
+              0.0,
+              5.247
+            ],
+            "success": true
+          }
+        ],
+        "parameters": {
+          "alpha": 3.0,
+          "amplitude_kam_reference": 20.247202753648637,
+          "clock_offsets_s": {
+            "baksan": 1.3581921596366517,
+            "imb": 0.0,
+            "kamiokande": -1.010206550912719
+          },
+          "imb_xi": -1.0,
+          "imb_zeta": -1.0,
+          "mean_nu_MeV": 8.0,
+          "pulse_fraction": 0.9996646498695336,
+          "pulse_sigma_s": 1.1317102032126258,
+          "pulse_time_s": 9.681550551641278,
+          "tau_s": 9.976588695786441
+        },
+        "parameters_raw": {
+          "alpha": 3.0,
+          "delta_baksan": 1.3581921596366517,
+          "delta_imb": 0.0,
+          "delta_kam": -1.010206550912719,
+          "log_amp": 3.008016648388655,
+          "log_pulse_sigma": 0.12372994277718573,
+          "log_tau": 2.30024121784218,
+          "logit_pulse_fraction": 8.0,
+          "mean_nu": 8.0,
+          "pulse_time": 9.681550551641278,
+          "xi_imb": -1.0,
+          "zeta_imb": -1.0
+        },
+        "pulse": true,
+        "pulse_template_fixed_candidate": false,
+        "subset": "late"
+      },
+      "delta_AIC_pulse": 2.7844495749484395,
+      "delta_TS_pulse": 3.2155504250515605
+    }
+  },
+  "metadata": {
+    "numpy": "2.0.1",
+    "python": "Python 3 with NumPy 2.0.1 and SciPy 1.14.1",
+    "script": "joint_likelihood.py",
+    "source": "2308.01403 Appendix A-C; Tables II-IV, VI; equations A2,A6,A7,A9,A10,B1,C2-C6",
+    "utc": "2027-01-01T15:00:03Z"
+  },
+  "runtime_s": 108.464022397995,
+  "sensitivity": {
+    "imb_dead_factor_0.86": {
+      "loglike": -130.85208915069043,
+      "parameters": {
+        "alpha": 2.0,
+        "amplitude_kam_reference": 23.203896653107954,
+        "clock_offsets_s": {
+          "baksan": 0.0,
+          "imb": 0.0,
+          "kamiokande": 0.0
+        },
+        "imb_xi": -0.08367010869722394,
+        "imb_zeta": 1.0,
+        "mean_nu_MeV": 11.567720964216464,
+        "pulse_fraction": 0.0,
+        "pulse_sigma_s": null,
+        "pulse_time_s": null,
+        "tau_s": 2.0984836400194715
+      }
+    },
+    "imb_dead_factor_1.00": {
+      "loglike": -130.57994969460037,
+      "parameters": {
+        "alpha": 2.0,
+        "amplitude_kam_reference": 23.70602133965543,
+        "clock_offsets_s": {
+          "baksan": 0.0,
+          "imb": 0.0,
+          "kamiokande": 0.0
+        },
+        "imb_xi": -0.552970972177341,
+        "imb_zeta": 1.0,
+        "mean_nu_MeV": 11.43593722801557,
+        "pulse_fraction": 0.0,
+        "pulse_sigma_s": null,
+        "pulse_time_s": null,
+        "tau_s": 2.10182617995132
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "runs": 12000,
+  "increment_tol": 5e-08,
+  "strict_fraction": 1.0,
+  "stop_reasons": {
+    "increment_below_tolerance": 12000
+  },
+  "bands": [
+    {
+      "eps": 0.04,
+      "all": {
+        "n": 678,
+        "unique": 307,
+        "singleton_fraction": 0.8534201954397395,
+        "var_log_state": 0.5174627098295783,
+        "var_log_volume": 2.126158536895124
+      },
+      "strict": {
+        "n": 678,
+        "unique": 307,
+        "singleton_fraction": 0.8534201954397395,
+        "var_log_state": 0.5174627098295783,
+        "var_log_volume": 2.126158536895124
+      },
+      "strict_fraction": 1.0,
+      "max_increment": 4.7935689071938916e-14
+    },
+    {
+      "eps": 0.08,
+      "all": {
+        "n": 1670,
+        "unique": 848,
+        "singleton_fraction": 0.8443396226415094,
+        "var_log_state": 0.4239428139259744,
+        "var_log_volume": 2.0070856819667724
+      },
+      "strict": {
+        "n": 1670,
+        "unique": 848,
+        "singleton_fraction": 0.8443396226415094,
+        "var_log_state": 0.4239428139259744,
+        "var_log_volume": 2.0070856819667724
+      },
+      "strict_fraction": 1.0,
+      "max_increment": 4.7935689071938916e-14
+    },
+    {
+      "eps": 0.12,
+      "all": {
+        "n": 4130,
+        "unique": 2181,
+        "singleton_fraction": 0.8486932599724897,
+        "var_log_state": 0.35003642472569557,
+        "var_log_volume": 2.6669173595963067
+      },
+      "strict": {
+        "n": 4130,
+        "unique": 2181,
+        "singleton_fraction": 0.8486932599724897,
+        "var_log_state": 0.35003642472569557,
+        "var_log_volume": 2.6669173595963067
+      },
+      "strict_fraction": 1.0,
+      "max_increment": 6.036549485969903e-14
+    }
+  ],
+  "paired": {
+    "n": 6000,
+    "both_strict_fraction": 1.0,
+    "either_failed_fraction": 0.0,
+    "radius_delta_mean": -0.13811427470150167,
+    "radius_delta_sd": 0.18655574169564157
+  }
+}

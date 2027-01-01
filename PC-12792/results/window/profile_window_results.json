@@ -1,0 +1,253 @@
+{
+  "cooling": {
+    "alpha": 2.3,
+    "loglike": -116.16943309440548,
+    "mean_c": 15.0,
+    "mean_p": 12.0,
+    "parameters": {
+      "F_c_1e52erg": 9.725007841690703,
+      "F_p_1e52erg": 0.0,
+      "beta_Baksan": 3.9999999845502447,
+      "beta_KII": 1.4185581083839636,
+      "clock_offsets_s": {
+        "baksan": 6.775550546880562,
+        "imb": 2.1911864633415017,
+        "kamiokande": 3.7963555307110393
+      },
+      "pulse_sigma_s": 1.0,
+      "pulse_t_s": 10.0,
+      "tau_s": 2.719981426397922
+    },
+    "parts": {
+      "baksan": {
+        "beta_background": 3.9999999845502447,
+        "clock_offset_s": 6.775550546880562,
+        "loglike": -31.887381397772664,
+        "mu_background": 1.977929246156385,
+        "mu_cooling": 2.187969124436758,
+        "mu_pulse": 0.0
+      },
+      "imb": {
+        "beta_background": 1.0,
+        "clock_offset_s": 2.1911864633415017,
+        "loglike": -33.21412722895286,
+        "mu_background": 0.0,
+        "mu_cooling": 8.00002168764991,
+        "mu_pulse": 0.0
+      },
+      "kamiokande": {
+        "beta_background": 1.4185581083839636,
+        "clock_offset_s": 3.7963555307110393,
+        "loglike": -51.0253800195853,
+        "mu_background": 3.446473511298592,
+        "mu_cooling": 8.539211514447873,
+        "mu_pulse": 0.0
+      }
+    },
+    "pulse": false,
+    "raw": [
+      2.274700695847702,
+      1.0006250517544157,
+      2.1911864633415017,
+      3.7963555307110393,
+      6.775550546880562,
+      0.3496409390974356,
+      1.3862943572574518
+    ],
+    "records": [
+      {
+        "fun": 116.16943313170084,
+        "message": "Optimization terminated successfully.",
+        "nfev": 1303,
+        "start": 0,
+        "success": true
+      },
+      {
+        "fun": 116.16943309440548,
+        "message": "Optimization terminated successfully.",
+        "nfev": 1238,
+        "start": 1,
+        "success": true
+      },
+      {
+        "fun": 116.16943457343227,
+        "message": "Optimization terminated successfully.",
+        "nfev": 2140,
+        "start": 2,
+        "success": true
+      },
+      {
+        "fun": 116.16943310387329,
+        "message": "Optimization terminated successfully.",
+        "nfev": 5150,
+        "start": 3,
+        "success": true
+      }
+    ],
+    "windows_s": {
+      "baksan": [
+        -5.247,
+        9.099
+      ],
+      "imb": [
+        0.0,
+        5.582
+      ],
+      "kamiokande": [
+        0.0,
+        13.0
+      ]
+    }
+  },
+  "coverage": {
+    "coverage_95pct": 0.975,
+    "failures": [],
+    "mean_hat": 8.009175877572098,
+    "mean_interval_width": 4.946925036696587,
+    "replicates": 40,
+    "sd_hat": 1.0500229214728478,
+    "seed": 20270101,
+    "shape": {
+      "alpha": 2.3,
+      "delta": {
+        "baksan": 5.547,
+        "imb": 0.25,
+        "kamiokande": 0.3
+      },
+      "fc": 8.0,
+      "mean": 15.0,
+      "tau": 3.5
+    },
+    "true_fc": 8.0,
+    "valid_intervals": 40
+  },
+  "delta_AIC": 0.9192970720676215,
+  "delta_TS": 6.9192970720676215,
+  "failures": [],
+  "metadata": {
+    "numpy": "2.0.1",
+    "optimizer": "scipy.optimize.minimize Powell with explicit box bounds",
+    "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+    "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+    "source": "2308.01403 Appendix A--C, Tables II--VI",
+    "utc": "2027-01-01T11:42:24Z",
+    "windows_s": {
+      "baksan": [
+        -5.247,
+        9.099
+      ],
+      "imb": [
+        0.0,
+        5.582
+      ],
+      "kamiokande": [
+        0.0,
+        13.0
+      ]
+    }
+  },
+  "pulse": {
+    "alpha": 2.3,
+    "loglike": -112.70978455837167,
+    "mean_c": 15.0,
+    "mean_p": 12.0,
+    "parameters": {
+      "F_c_1e52erg": 14.185567861843063,
+      "F_p_1e52erg": 2.0159695316886364,
+      "beta_Baksan": 3.999999989348307,
+      "beta_KII": 0.6654011808484991,
+      "clock_offsets_s": {
+        "baksan": 15.137900738063415,
+        "imb": 2.370362585803707,
+        "kamiokande": 3.545734563527726
+      },
+      "pulse_sigma_s": 1.7488781605750927,
+      "pulse_t_s": 15.837530062768623,
+      "tau_s": 1.86756580092913
+    },
+    "parts": {
+      "baksan": {
+        "beta_background": 3.999999989348307,
+        "clock_offset_s": 15.137900738063415,
+        "loglike": -31.47725654435188,
+        "mu_background": 1.977929248528942,
+        "mu_cooling": 0.02818393136003668,
+        "mu_pulse": 0.5932902351078251
+      },
+      "imb": {
+        "beta_background": 1.0,
+        "clock_offset_s": 2.370362585803707,
+        "loglike": -33.75232754164463,
+        "mu_background": 0.0,
+        "mu_cooling": 7.997746548494721,
+        "mu_pulse": 6.0307474045620954e-06
+      },
+      "kamiokande": {
+        "beta_background": 0.6654011808484991,
+        "clock_offset_s": 3.545734563527726,
+        "loglike": -47.43674651651034,
+        "mu_background": 1.6166327841118144,
+        "mu_cooling": 7.589933981287436,
+        "mu_pulse": 3.5881633576963865
+      }
+    },
+    "pulse": true,
+    "raw": [
+      2.6522251000180854,
+      0.6246358721720466,
+      2.370362585803707,
+      3.545734563527726,
+      15.137900738063415,
+      0.7011002368452315,
+      15.837530062768623,
+      0.5589745312743645,
+      -0.4073651407547621,
+      1.3862943584569674
+    ],
+    "records": [
+      {
+        "fun": 113.2219519980361,
+        "message": "Optimization terminated successfully.",
+        "nfev": 1166,
+        "start": 0,
+        "success": true
+      },
+      {
+        "fun": 114.69270555474155,
+        "message": "Optimization terminated successfully.",
+        "nfev": 1194,
+        "start": 1,
+        "success": true
+      },
+      {
+        "fun": 112.70978455837167,
+        "message": "Optimization terminated successfully.",
+        "nfev": 317,
+        "start": 2,
+        "success": true
+      },
+      {
+        "fun": 116.94511574791841,
+        "message": "Optimization terminated successfully.",
+        "nfev": 359,
+        "start": 3,
+        "success": true
+      }
+    ],
+    "windows_s": {
+      "baksan": [
+        -5.247,
+        9.099
+      ],
+      "imb": [
+        0.0,
+        5.582
+      ],
+      "kamiokande": [
+        0.0,
+        13.0
+      ]
+    }
+  },
+  "runtime_s": 8.560087203979492
+}

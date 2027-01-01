@@ -1,0 +1,64 @@
+{
+  "generated_utc": "2027-01-01T09:33:53.798274+00:00",
+  "source_commit": "a406da3",
+  "issue_omitted": true,
+  "byte_checks": [
+    {
+      "path": "data/baseline_M64_v4/basins.csv",
+      "sha256": "fe8f0ace2831d04d7b814f98f349990ff82ed0c3d25284d3525c74c266a396fd",
+      "same": true
+    },
+    {
+      "path": "data/baseline_M64_v4/bands.csv",
+      "sha256": "aca3306fcd0a805e6cfd85eb6830bea3127317fea1c338298c20fca183f94c4a",
+      "same": true
+    },
+    {
+      "path": "data/check_baseline/basins.csv",
+      "sha256": "31bd5e6712dae809fd42343dc33c80066d6db75efbbbeac5345a0ba9071b2b6b",
+      "same": true
+    },
+    {
+      "path": "data/check_baseline/samples.json",
+      "sha256": "91f9d0264229165eba7cddb81bfd7b372f291e6b417ff2df24f35ea7b72dc233",
+      "same": true
+    },
+    {
+      "path": "data/check_multibody/runs.csv",
+      "sha256": "ead1868550b252923a7a4eaca2ca49e40e26bff88ca67cd9688307f7e8461fbb",
+      "same": true
+    },
+    {
+      "path": "data/check_motif/motif.json",
+      "sha256": "59260e1e88d5b1379f0589f82438c16d4636e6214fa330e3e32811abfc95be3e",
+      "same": true
+    }
+  ],
+  "json_checks": [
+    {
+      "path": "results/check_lune_singleton.json",
+      "same_excluding_generation_time": true
+    },
+    {
+      "path": "results/check_lune_geometry.json",
+      "same_excluding_generation_time": true
+    },
+    {
+      "path": "results/check_sampling_laws.json",
+      "same_excluding_generation_time": true
+    },
+    {
+      "path": "results/check_sampling_laws_independent.json",
+      "same_excluding_generation_time": true
+    },
+    {
+      "path": "results/check_shape_isolation.json",
+      "same_excluding_generation_time": true
+    },
+    {
+      "path": "results/check_shape_isolation_independent.json",
+      "same_excluding_generation_time": true
+    }
+  ],
+  "harness": "pass"
+}

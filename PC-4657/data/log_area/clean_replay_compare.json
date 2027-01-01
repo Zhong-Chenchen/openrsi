@@ -1,0 +1,12 @@
+{
+  "generated_utc": "2027-01-01T15:42:37.224153+00:00",
+  "staged_tree": "b346154c616bed113a43c16c65012c9d2a6b691c",
+  "clean_manifest": "PASS before replay, 329 files",
+  "replayed_results_equal_except_generated_utc": [
+    "results/check_marked_tv_taylor.json",
+    "results/check_log_area_certificate.json",
+    "results/check_log_area_independent.json"
+  ],
+  "harness": "PASS",
+  "simulations_or_LP": "none"
+}

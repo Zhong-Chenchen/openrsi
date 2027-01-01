@@ -1,0 +1,925 @@
+{
+  "reference": [
+    {
+      "a": 1.0,
+      "h": 0.8,
+      "points": [
+        [
+          0.0,
+          1.7320508075688772
+        ],
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.8
+        ],
+        [
+          1.1928203230275511,
+          1.2660254037844385
+        ],
+        [
+          -1.1928203230275511,
+          1.2660254037844385
+        ]
+      ],
+      "triangles": [
+        {
+          "index": 0,
+          "vertices": [
+            1,
+            0,
+            5
+          ],
+          "area": 0.8000000000000002,
+          "center": [
+            -0.3051442841485015,
+            0.7535254037844387
+          ],
+          "radius": 1.025,
+          "barycentric": [
+            0.6406249999999998,
+            0.6406249999999998,
+            -0.28124999999999956
+          ],
+          "stable": false,
+          "terminal": 2
+        },
+        {
+          "index": 1,
+          "vertices": [
+            0,
+            2,
+            4
+          ],
+          "area": 0.8000000000000002,
+          "center": [
+            0.3051442841485015,
+            0.7535254037844387
+          ],
+          "radius": 1.025,
+          "barycentric": [
+            0.6406249999999998,
+            0.6406249999999998,
+            -0.28124999999999956
+          ],
+          "stable": false,
+          "terminal": 2
+        },
+        {
+          "index": 2,
+          "vertices": [
+            1,
+            2,
+            0
+          ],
+          "area": 1.7320508075688772,
+          "center": [
+            0.0,
+            0.5773502691896256
+          ],
+          "radius": 1.1547005383792515,
+          "barycentric": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333334
+          ],
+          "stable": true,
+          "terminal": 2
+        },
+        {
+          "index": 3,
+          "vertices": [
+            2,
+            1,
+            3
+          ],
+          "area": 0.8,
+          "center": [
+            -0.0,
+            0.22499999999999992
+          ],
+          "radius": 1.025,
+          "barycentric": [
+            0.6406249999999999,
+            0.6406249999999999,
+            -0.2812499999999998
+          ],
+          "stable": false,
+          "terminal": 2
+        }
+      ],
+      "root_index": 2,
+      "root_area": 1.7320508075688772,
+      "root_radius": 1.1547005383792515,
+      "basin_area": 4.132050807568877,
+      "basin_members": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ratio": 2.385640646055102,
+      "protected": {
+        "O": [
+          0.0,
+          0.5773502691896258
+        ],
+        "R": 1.1547005383792517,
+        "two_R": 2.3094010767585034,
+        "candidate_empty_centers_in_root": [
+          {
+            "triple": [
+              0,
+              1,
+              2
+            ],
+            "center": [
+              8.61268352493407e-17,
+              0.5773502691896256
+            ],
+            "radius": 1.1547005383792515,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              1,
+              5
+            ],
+            "center": [
+              -0.3051442841485015,
+              0.7535254037844387
+            ],
+            "radius": 1.025,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              2,
+              4
+            ],
+            "center": [
+              0.3051442841485015,
+              0.7535254037844387
+            ],
+            "radius": 1.025,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              2,
+              3
+            ],
+            "center": [
+              0.0,
+              0.22499999999999992
+            ],
+            "radius": 1.025,
+            "empty": true,
+            "in_root": true
+          }
+        ],
+        "all_triple_margin_audit": [
+          {
+            "triple": [
+              0,
+              1,
+              2
+            ],
+            "empty_margin": 0.2226497308103741,
+            "root_bary_min": 0.3333333333333332,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              1,
+              3
+            ],
+            "empty_margin": -0.34857403991769254,
+            "root_bary_min": 0.2690598923241497,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              1,
+              4
+            ],
+            "empty_margin": -0.34857403991769276,
+            "root_bary_min": 0.2690598923241496,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              1,
+              5
+            ],
+            "empty_margin": 0.4820508075688774,
+            "root_bary_min": 0.1299038105676657,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              2,
+              3
+            ],
+            "empty_margin": -0.34857403991769254,
+            "root_bary_min": 0.2690598923241497,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              2,
+              4
+            ],
+            "empty_margin": 0.4820508075688774,
+            "root_bary_min": 0.1299038105676657,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              2,
+              5
+            ],
+            "empty_margin": -0.34857403991769276,
+            "root_bary_min": 0.2690598923241497,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              3,
+              4
+            ],
+            "empty_margin": -0.34857403991769276,
+            "root_bary_min": 0.2690598923241496,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              3,
+              5
+            ],
+            "empty_margin": -0.34857403991769276,
+            "root_bary_min": 0.2690598923241497,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              4,
+              5
+            ],
+            "empty_margin": -0.9870706537980379,
+            "root_bary_min": -0.015882861515588917,
+            "empty": false,
+            "in_root": false
+          },
+          {
+            "triple": [
+              1,
+              2,
+              3
+            ],
+            "empty_margin": 0.4820508075688774,
+            "root_bary_min": 0.12990381056766576,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              2,
+              4
+            ],
+            "empty_margin": -0.34857403991769276,
+            "root_bary_min": 0.2690598923241496,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              2,
+              5
+            ],
+            "empty_margin": -0.34857403991769276,
+            "root_bary_min": 0.2690598923241496,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              3,
+              4
+            ],
+            "empty_margin": -0.34857403991769265,
+            "root_bary_min": 0.2690598923241496,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              3,
+              5
+            ],
+            "empty_margin": -0.9870706537980375,
+            "root_bary_min": -0.01588286151558877,
+            "empty": false,
+            "in_root": false
+          },
+          {
+            "triple": [
+              1,
+              4,
+              5
+            ],
+            "empty_margin": -0.34857403991769265,
+            "root_bary_min": 0.2690598923241497,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              2,
+              3,
+              4
+            ],
+            "empty_margin": -0.9870706537980375,
+            "root_bary_min": -0.01588286151558893,
+            "empty": false,
+            "in_root": false
+          },
+          {
+            "triple": [
+              2,
+              3,
+              5
+            ],
+            "empty_margin": -0.34857403991769265,
+            "root_bary_min": 0.2690598923241497,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              2,
+              4,
+              5
+            ],
+            "empty_margin": -0.34857403991769265,
+            "root_bary_min": 0.2690598923241497,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              3,
+              4,
+              5
+            ],
+            "empty_margin": -0.22264973081037454,
+            "root_bary_min": 0.3333333333333333,
+            "empty": false,
+            "in_root": true
+          }
+        ],
+        "min_abs_empty_margin": 0.2226497308103741,
+        "min_abs_root_bary_margin": 0.01588286151558877,
+        "candidate_count": 4,
+        "expected_A_or_B": "A=1, B=4",
+        "guard_rectangle": [
+          -3.0,
+          -2.5,
+          3.0,
+          3.5
+        ],
+        "guard_contains_protection_disks": true,
+        "proof_bound": "For x in root, the Delaunay radius r_s equals nearest-obstacle distance <= R. Thus every vertex y satisfies |y-O| <= |y-x|+|x-O| <= 2R.",
+        "guard_instruction": "Require no additional Poisson points in B(O,2R) and in every candidate circumdisk; the rectangle used below contains this finite guard union."
+      },
+      "label": "B_one_or_three_unstable",
+      "root_radius_min": 1.1540374649664942,
+      "root_radius_max": 1.1552905166315044,
+      "root_radius_mean": 1.1547365144191108,
+      "basin_area_min": 4.128707128158174,
+      "basin_area_max": 4.135134587644324,
+      "basin_area_mean": 4.132208534722338,
+      "ratio_min": 2.383567619629761,
+      "ratio_max": 2.3878627688635032,
+      "ratio_mean": 2.3855839973130255,
+      "n_min": 4.0,
+      "n_max": 4.0,
+      "n_mean": 4.0,
+      "stable_neighbor_min": 0
+    },
+    {
+      "a": 1.0,
+      "h": 1.2,
+      "points": [
+        [
+          0.0,
+          1.7320508075688772
+        ],
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.2
+        ],
+        [
+          1.5392304845413265,
+          1.4660254037844385
+        ],
+        [
+          -1.5392304845413265,
+          1.4660254037844385
+        ]
+      ],
+      "triangles": [
+        {
+          "index": 0,
+          "vertices": [
+            1,
+            0,
+            5
+          ],
+          "area": 1.2,
+          "center": [
+            -0.6587713240271473,
+            0.9576920704511054
+          ],
+          "radius": 1.0166666666666666,
+          "barycentric": [
+            0.423611111111111,
+            0.423611111111111,
+            0.15277777777777807
+          ],
+          "stable": true,
+          "terminal": 0
+        },
+        {
+          "index": 1,
+          "vertices": [
+            0,
+            2,
+            4
+          ],
+          "area": 1.2,
+          "center": [
+            0.6587713240271471,
+            0.9576920704511053
+          ],
+          "radius": 1.0166666666666666,
+          "barycentric": [
+            0.4236111111111111,
+            0.4236111111111111,
+            0.15277777777777773
+          ],
+          "stable": true,
+          "terminal": 1
+        },
+        {
+          "index": 2,
+          "vertices": [
+            1,
+            2,
+            0
+          ],
+          "area": 1.7320508075688772,
+          "center": [
+            0.0,
+            0.5773502691896256
+          ],
+          "radius": 1.1547005383792515,
+          "barycentric": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333334
+          ],
+          "stable": true,
+          "terminal": 2
+        },
+        {
+          "index": 3,
+          "vertices": [
+            2,
+            1,
+            3
+          ],
+          "area": 1.2,
+          "center": [
+            -0.0,
+            -0.18333333333333332
+          ],
+          "radius": 1.0166666666666666,
+          "barycentric": [
+            0.4236111111111111,
+            0.4236111111111111,
+            0.15277777777777773
+          ],
+          "stable": true,
+          "terminal": 3
+        }
+      ],
+      "root_index": 2,
+      "root_area": 1.7320508075688772,
+      "root_radius": 1.1547005383792515,
+      "basin_area": 1.7320508075688772,
+      "basin_members": [
+        2
+      ],
+      "ratio": 1.0,
+      "protected": {
+        "O": [
+          0.0,
+          0.5773502691896258
+        ],
+        "R": 1.1547005383792517,
+        "two_R": 2.3094010767585034,
+        "candidate_empty_centers_in_root": [
+          {
+            "triple": [
+              0,
+              1,
+              2
+            ],
+            "center": [
+              8.61268352493407e-17,
+              0.5773502691896256
+            ],
+            "radius": 1.1547005383792515,
+            "empty": true,
+            "in_root": true
+          }
+        ],
+        "all_triple_margin_audit": [
+          {
+            "triple": [
+              0,
+              1,
+              2
+            ],
+            "empty_margin": 0.622649730810374,
+            "root_bary_min": 0.3333333333333332,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              1,
+              3
+            ],
+            "empty_margin": -1.0299991276124532,
+            "root_bary_min": 0.15358983848622454,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              1,
+              4
+            ],
+            "empty_margin": -1.0299991276124536,
+            "root_bary_min": 0.1535898384862245,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              1,
+              5
+            ],
+            "empty_margin": 0.8987174742355439,
+            "root_bary_min": -0.10584754935143137,
+            "empty": true,
+            "in_root": false
+          },
+          {
+            "triple": [
+              0,
+              2,
+              3
+            ],
+            "empty_margin": -1.0299991276124532,
+            "root_bary_min": 0.15358983848622454,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              2,
+              4
+            ],
+            "empty_margin": 0.8987174742355439,
+            "root_bary_min": -0.10584754935143138,
+            "empty": true,
+            "in_root": false
+          },
+          {
+            "triple": [
+              0,
+              2,
+              5
+            ],
+            "empty_margin": -1.0299991276124536,
+            "root_bary_min": 0.15358983848622443,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              3,
+              4
+            ],
+            "empty_margin": -1.0299991276124534,
+            "root_bary_min": 0.15358983848622454,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              3,
+              5
+            ],
+            "empty_margin": -1.0299991276124534,
+            "root_bary_min": 0.15358983848622454,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              4,
+              5
+            ],
+            "empty_margin": -2.932050807568877,
+            "root_bary_min": -1.647744607812323,
+            "empty": false,
+            "in_root": false
+          },
+          {
+            "triple": [
+              1,
+              2,
+              3
+            ],
+            "empty_margin": 0.8987174742355439,
+            "root_bary_min": -0.10584754935143138,
+            "empty": true,
+            "in_root": false
+          },
+          {
+            "triple": [
+              1,
+              2,
+              4
+            ],
+            "empty_margin": -1.0299991276124536,
+            "root_bary_min": 0.15358983848622448,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              2,
+              5
+            ],
+            "empty_margin": -1.0299991276124536,
+            "root_bary_min": 0.15358983848622454,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              3,
+              4
+            ],
+            "empty_margin": -1.0299991276124538,
+            "root_bary_min": 0.15358983848622454,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              3,
+              5
+            ],
+            "empty_margin": -2.932050807568877,
+            "root_bary_min": -1.6477446078123241,
+            "empty": false,
+            "in_root": false
+          },
+          {
+            "triple": [
+              1,
+              4,
+              5
+            ],
+            "empty_margin": -1.0299991276124536,
+            "root_bary_min": 0.15358983848622448,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              2,
+              3,
+              4
+            ],
+            "empty_margin": -2.932050807568877,
+            "root_bary_min": -1.6477446078123237,
+            "empty": false,
+            "in_root": false
+          },
+          {
+            "triple": [
+              2,
+              3,
+              5
+            ],
+            "empty_margin": -1.0299991276124538,
+            "root_bary_min": 0.15358983848622454,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              2,
+              4,
+              5
+            ],
+            "empty_margin": -1.0299991276124536,
+            "root_bary_min": 0.15358983848622457,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              3,
+              4,
+              5
+            ],
+            "empty_margin": -0.6226497308103744,
+            "root_bary_min": 0.3333333333333333,
+            "empty": false,
+            "in_root": true
+          }
+        ],
+        "min_abs_empty_margin": 0.622649730810374,
+        "min_abs_root_bary_margin": 0.10584754935143137,
+        "candidate_count": 1,
+        "expected_A_or_B": "A=1, B=4",
+        "guard_rectangle": [
+          -3.0,
+          -2.5,
+          3.0,
+          3.5
+        ],
+        "guard_contains_protection_disks": true,
+        "proof_bound": "For x in root, the Delaunay radius r_s equals nearest-obstacle distance <= R. Thus every vertex y satisfies |y-O| <= |y-x|+|x-O| <= 2R.",
+        "guard_instruction": "Require no additional Poisson points in B(O,2R) and in every candidate circumdisk; the rectangle used below contains this finite guard union."
+      },
+      "label": "A_all_neighbors_stable",
+      "root_radius_min": 1.1539229678222003,
+      "root_radius_max": 1.1554487306334202,
+      "root_radius_mean": 1.1547204571674425,
+      "basin_area_min": 1.7297188717392353,
+      "basin_area_max": 1.7342960347181415,
+      "basin_area_mean": 1.7321100238263645,
+      "ratio_min": 1.0,
+      "ratio_max": 1.0,
+      "ratio_mean": 1.0,
+      "n_min": 1.0,
+      "n_max": 1.0,
+      "n_mean": 1.0,
+      "stable_neighbor_min": 0
+    }
+  ],
+  "ratio_reference": 2.385640646055102,
+  "delta_log_reference": 0.8694677029679917,
+  "variance_bound_symbolic": "q_A*q_B*Delta_epsilon^2; p*(1-p)*Delta_epsilon^2 only after conditioning on E_A union E_B",
+  "variance_certificate": {
+    "a": 1.0,
+    "h_A": 1.2,
+    "h_B": 0.8,
+    "delta": 1e-05,
+    "rho": 1.0,
+    "root_radius_reference": 1.1547005383792517,
+    "root_radius_interval": [
+      1.1546392323253192,
+      1.1547618479577055
+    ],
+    "band_epsilon": 6.131057845384977e-05,
+    "root_area_interval": [
+      1.7320108073688771,
+      1.7320908077688772
+    ],
+    "B_neighbor_area_lower": 0.7999835968257626,
+    "B_basin_ratio_lower": 2.3855731415948913,
+    "Delta_log_lower": 0.8694394064115096,
+    "guard_area": 36.0,
+    "placement_disc_area": 3.141592653589794e-10,
+    "event_probability_lower": 2.229964183247376e-73,
+    "q_A_lower": 2.229964183247376e-73,
+    "q_B_lower": 2.229964183247376e-73,
+    "variance_lower_bound_qAqB": 3.759018090295025e-146,
+    "A_candidate_count": 1,
+    "B_candidate_count": 4,
+    "A_min_abs_empty_margin": 0.622649730810374,
+    "B_min_abs_empty_margin": 0.2226497308103741,
+    "A_min_abs_root_bary_margin": 0.10584754935143137,
+    "B_min_abs_root_bary_margin": 0.01588286151558877,
+    "empty_margin_lipschitz_bound": 93.0,
+    "root_barycentric_lipschitz_bound": 200.0,
+    "certified_delta_max": 1e-05,
+    "lipschitz_open_neighborhood_certified": true,
+    "bound_note": "The q_A q_B bound is for the full finite radius band. p(1-p) is only the conditional bound after restricting to E_A union E_B."
+  },
+  "scaling_audit": [
+    {
+      "a": 0.5,
+      "h": 0.4,
+      "ratio": 2.385640646055102,
+      "radius": 0.5773502691896257,
+      "expected_radius": 0.5773502691896258,
+      "point_scale_error": 0.0
+    },
+    {
+      "a": 1.0,
+      "h": 0.8,
+      "ratio": 2.385640646055102,
+      "radius": 1.1547005383792515,
+      "expected_radius": 1.1547005383792517,
+      "point_scale_error": 0.0
+    },
+    {
+      "a": 2.0,
+      "h": 1.6,
+      "ratio": 2.385640646055102,
+      "radius": 2.309401076758503,
+      "expected_radius": 2.3094010767585034,
+      "point_scale_error": 0.0
+    }
+  ],
+  "poisson": {
+    "rho": 1.0,
+    "delta": 1e-05,
+    "guard_area": 36.0,
+    "disc_area": 3.141592653589794e-10,
+    "probability_lower_bound": 2.2299641832473924e-73,
+    "log_probability": -167.28672626454633,
+    "note": "one obstacle in each of six disjoint placement discs; no other obstacle in the guard rectangle, which contains B(O,2R) and all six-point candidate circumdisks"
+  },
+  "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+  "numpy": "2.0.1",
+  "scipy": "1.14.1",
+  "eta": 0.001,
+  "trials": 100,
+  "seed": 20270177
+}

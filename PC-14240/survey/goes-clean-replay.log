@@ -1,0 +1,59 @@
+{
+  "success": true,
+  "python": "3.10.20",
+  "pythonpath_provided": false,
+  "input_sha256": {
+    "parse_catalogue.py": "6c995158e7732b61b0c4834698529c8cf418eb2c285ac12e554560e589546cd5",
+    "analyze_catalogue.py": "ff53a0438f54ebb72cc401d71274dc7b92dc0ac506ae0662cec7e426b3406195",
+    "validate.py": "18f5195eac916f1bb2f498c2d42e73159702f0cd6305a067526eb0b6bc639397",
+    "inject_goes.py": "587f00f726d852cd97a019ec9239e3659157a27585fd96af1b4041d7017c6d87",
+    "calibrated_injections.py": "c02ad60d8d619d63595e1e58d93ba7ab4751ab6d40ba0cdf16f7fc3a6006b5a1",
+    "summarize_pairs.py": "9a0d1ec69fee639f0487724796bcb693693899c712b90f1c7be4163afed66248",
+    "data/afino-master.csv": "9304f14cc40f02994c3e1f7d34922ad1144c40a4fa40053d379e8716ee8e0443",
+    "data/g15_xrs_2s_20110209.csv": "ee8f1f8b3ae6646c0fb9a011bf72b74c009a6370b45945200f7e9dfd0546abe9",
+    "data/g15_xrs_2s_20110213.csv": "9bdf37c0269c3a5f5a9b2f655ee9894db4992829cb3abc7ba2e85d2ac5763173",
+    "data/g15_xrs_2s_20110214.csv": "e096ac43e36f2a85ed533b97da6d73595535e1717768af3ef4f74dbf09dc5cee",
+    "data/g15_xrs_2s_20110215.csv": "f6bca5c911112fd33869edffc01e699009d6f757015ea0d8351016f28ba1709d",
+    "data/g15_xrs_2s_20110216.csv": "31db5a747e5d918705d27f05088957d3564de1c52d14c13031fe7aa8cb517261",
+    "data/g15_xrs_2s_20110218.csv": "df633b1cde071eb86def956343061a4b221a08633d7377afc2b2370773cd5598",
+    "data/g15_xrs_2s_20110224.csv": "4606ba8ff7db7cfc532011a647f146b045fdb6b8420e5149a1c4166e4c04b4df",
+    "data/g15_xrs_2s_20110228.csv": "4534ca70ce09f14f422b41991607abe4f7b0da98cf39630a12e5748447014c2d"
+  },
+  "issue_md_exists": false,
+  "git_exists": false,
+  "catalogue_rows": 854,
+  "selected": 723,
+  "labels": {
+    "No": 488,
+    "Yes": 235
+  },
+  "spearman": {
+    "n": 235,
+    "spearman_period_duration": 0.7346403814607747,
+    "spearman_period_class": 0.09194740387806714,
+    "pearson_logperiod_logduration": 0.7481408920997346,
+    "pearson_logperiod_logclass": 0.10772613150725338
+  },
+  "injection_selected": 14,
+  "injection_analyzed": 14,
+  "calibrated_null_hits": 845,
+  "calibrated_null_trials": 73728,
+  "control_hits": 16,
+  "matched_64s_30s_detrend_ratio": {
+    "n": 10,
+    "median": 3.0
+  },
+  "zero_amplitude_target_hits": {
+    "16.0": 4,
+    "32.0": 1,
+    "64.0": 3
+  },
+  "stderr": {
+    "parse_catalogue.py": "",
+    "analyze_catalogue.py": "",
+    "validate.py": "",
+    "inject_goes.py": "",
+    "calibrated_injections.py": "",
+    "summarize_pairs.py": ""
+  }
+}

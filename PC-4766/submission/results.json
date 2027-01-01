@@ -1,0 +1,2210 @@
+{
+  "generated_utc": "2027-01-01T14:54:22Z",
+  "threshold": {
+    "dot": 0.8,
+    "angle_deg": 36.86989764584401,
+    "axis_is_undirected": true,
+    "target_l_deg": 180.0,
+    "target_b_deg": -60.0
+  },
+  "source_data": {
+    "baseline_csv": "data/baseline_streams.csv",
+    "current_csv": "data/current_catalog.csv",
+    "galstreams_revision": "6a304c05bea7f774390a11082ea127719e99b70a"
+  },
+  "baseline_coordinate_audit": {
+    "max_axis_error_deg": 16.30693785132291,
+    "median_axis_error_deg": 0.11038400494751427,
+    "n_axis_error_lt_1deg": 62,
+    "recomputed_fixed_count": 20,
+    "published_fixed_count": 20,
+    "errors_deg": {
+      "20.0-1": 4.402279359568449,
+      "Acheron": 0.026879320168463727,
+      "ACS": 0.03994605735901467,
+      "Aliqa Uma": 0.09045860136374871,
+      "Alpheus": 0.10030195871047286,
+      "ATLAS": 0.1619789020076988,
+      "Cetus": 0.109180686808225,
+      "Chenab": 0.11098221985566943,
+      "Cocytos": 0.0880673661222272,
+      "Corvus": 16.30693785132291,
+      "EBS": 0.11565000185326013,
+      "Elqui": 0.13791873574382876,
+      "Fimbulthul": 0.16625109466480434,
+      "Fjorm": 0.02401469996688924,
+      "Gaia-1": 0.02270201225274616,
+      "Gaia-2": 0.04167616885058308,
+      "Gaia-3": 0.05816640701859055,
+      "Gaia-4": 0.06480689587687602,
+      "Gaia-5": 0.08663437021114796,
+      "GD-1": 0.07439837350066189,
+      "Gjoll": 0.06001837146492006,
+      "Hermus": 0.15412360336783237,
+      "Hyllus": 0.1392835469871084,
+      "Indus": 0.1847787212226485,
+      "Jet": 0.1266021227226298,
+      "Jhelum": 0.05625159923200817,
+      "Kshir": 0.10713610114787364,
+      "Kwando": 0.10023856406742404,
+      "Leiptr": 0.11028195475263633,
+      "Lethe": 0.14019459344369942,
+      "Magellanic": 0.12150158064762122,
+      "Molonglo": 0.12986713600673366,
+      "Murrumbidgee": 0.13114519901280206,
+      "NGC 5053": 0.0761105782874528,
+      "NGC 5466": 0.058501742292352596,
+      "NGC 5904": 0.03311022910475664,
+      "Orinoco": 0.11079993164927861,
+      "Orphan": 0.10067337081248162,
+      "Pal 5": 0.18863807172887403,
+      "Palca": 0.1754858030481537,
+      "PAndAS": 0.1271877006424782,
+      "Pegasus": 0.1798367766213347,
+      "Phlegethon": 0.13217513489098096,
+      "Phoenix": 0.1104860551423922,
+      "PS1-A": 0.06879333553320006,
+      "PS1-B": 0.11751939938154975,
+      "PS1-C": 0.15161682847968663,
+      "PS1-D": 0.10597679653734352,
+      "PS1-E": 0.10344353077380528,
+      "Ravi": 0.17922683710375245,
+      "Sangarius": 0.09533736202568668,
+      "Scamander": 0.07090544489907115,
+      "Slidr": 0.1356372167554995,
+      "Styx": 0.1268928459413844,
+      "Svol": 0.17073736338800788,
+      "Sylgr": 0.032338729890607716,
+      "Triangulum/Pisces": 0.06525477980347304,
+      "Tucana III": 0.11254344943993955,
+      "Turbio": 0.07267378197957275,
+      "Turranburra": 0.16578747841803726,
+      "Wambelong": 0.1376125219226476,
+      "Willka Yaku": 0.06883531724255773,
+      "Ylgr": 0.12352262479614977,
+      "Sagittarius": 1.2074182697257333e-06
+    }
+  },
+  "sets": [
+    {
+      "label": "Riley-Strigari central published axes (64)",
+      "n": 64,
+      "fixed_count": 20,
+      "fixed_binomial_tail_p": 0.022153579259736777,
+      "scan": {
+        "max_count": 25,
+        "direction_l_deg": 352.65430976807994,
+        "direction_b_deg": 43.8962678405516,
+        "candidate_count": 5832,
+        "ties": 30
+      },
+      "fixed_hit_names": [
+        "Acheron",
+        "ACS",
+        "Cocytos",
+        "EBS",
+        "Fimbulthul",
+        "Fjorm",
+        "Gaia-1",
+        "Gaia-3",
+        "Gaia-4",
+        "Gaia-5",
+        "GD-1",
+        "Kshir",
+        "Orphan",
+        "Pegasus",
+        "PS1-C",
+        "PS1-D",
+        "PS1-E",
+        "Sangarius",
+        "Scamander",
+        "Ylgr"
+      ],
+      "scan_hit_names": [
+        "Acheron",
+        "ACS",
+        "Chenab",
+        "Cocytos",
+        "EBS",
+        "Fimbulthul",
+        "Fjorm",
+        "Gaia-1",
+        "Gaia-3",
+        "Gaia-4",
+        "Gaia-5",
+        "GD-1",
+        "Indus",
+        "Jet",
+        "Kshir",
+        "Lethe",
+        "NGC 5053",
+        "Orphan",
+        "PS1-B",
+        "PS1-D",
+        "PS1-E",
+        "Ravi",
+        "Sangarius",
+        "Scamander",
+        "Ylgr"
+      ]
+    },
+    {
+      "label": "galstreams v1.2 all enabled unique names (141)",
+      "n": 141,
+      "fixed_count": 32,
+      "fixed_binomial_tail_p": 0.24021760487156407,
+      "scan": {
+        "max_count": 46,
+        "direction_l_deg": 303.5933751952115,
+        "direction_b_deg": 56.790472117897835,
+        "candidate_count": 29197,
+        "ties": 54
+      },
+      "fixed_hit_names": [
+        "20.0-1",
+        "ACS",
+        "Acheron",
+        "C-22",
+        "C-24",
+        "Cocytos",
+        "GD-1",
+        "Gaia-1",
+        "Gaia-11",
+        "Gaia-3",
+        "Gaia-6",
+        "Gaia-7",
+        "Kshir",
+        "M3-Svol",
+        "M68-Fjorm",
+        "Monoceros",
+        "NGC1261a",
+        "New-11",
+        "New-18",
+        "New-19",
+        "New-8",
+        "OmegaCen-Fimbulthul",
+        "PS1-C",
+        "PS1-D",
+        "PS1-E",
+        "Pegasus",
+        "Perpendicular",
+        "Sangarius",
+        "Scamander",
+        "Spectre",
+        "Yangtze",
+        "Ylgr"
+      ],
+      "scan_hit_names": [
+        "ACS",
+        "C-10",
+        "C-11",
+        "C-13",
+        "C-20",
+        "C-22",
+        "C-24",
+        "Eridanus",
+        "GD-1",
+        "Gaia-1",
+        "Gaia-11",
+        "Gaia-5",
+        "Gaia-6",
+        "Gaia-8",
+        "Gaia-9",
+        "Hyllus",
+        "Kshir",
+        "Lethe",
+        "M68-Fjorm",
+        "Monoceros",
+        "NGC1261",
+        "NGC1261a",
+        "NGC1851",
+        "NGC7492",
+        "New-10",
+        "New-11",
+        "New-14",
+        "New-15",
+        "New-16",
+        "New-18",
+        "New-20",
+        "New-22",
+        "New-24",
+        "New-25",
+        "New-26",
+        "New-8",
+        "OmegaCen-Fimbulthul",
+        "PS1-B",
+        "PS1-D",
+        "PS1-E",
+        "Pal15",
+        "Sangarius",
+        "Scamander",
+        "TucanaIII",
+        "Yangtze",
+        "Ylgr"
+      ]
+    },
+    {
+      "label": "all enabled excluding explicit disk/warp names",
+      "n": 138,
+      "fixed_count": 29,
+      "fixed_binomial_tail_p": 0.4160730365184344,
+      "scan": {
+        "max_count": 43,
+        "direction_l_deg": 298.8603753116339,
+        "direction_b_deg": 51.181840926242764,
+        "candidate_count": 27926,
+        "ties": 80
+      },
+      "fixed_hit_names": [
+        "20.0-1",
+        "Acheron",
+        "C-22",
+        "C-24",
+        "Cocytos",
+        "GD-1",
+        "Gaia-1",
+        "Gaia-11",
+        "Gaia-3",
+        "Gaia-6",
+        "Gaia-7",
+        "Kshir",
+        "M3-Svol",
+        "M68-Fjorm",
+        "NGC1261a",
+        "New-11",
+        "New-18",
+        "New-19",
+        "New-8",
+        "OmegaCen-Fimbulthul",
+        "PS1-C",
+        "PS1-D",
+        "PS1-E",
+        "Pegasus",
+        "Perpendicular",
+        "Sangarius",
+        "Scamander",
+        "Spectre",
+        "Ylgr"
+      ],
+      "scan_hit_names": [
+        "C-10",
+        "C-11",
+        "C-13",
+        "C-20",
+        "C-22",
+        "C-24",
+        "Eridanus",
+        "GD-1",
+        "Gaia-1",
+        "Gaia-11",
+        "Gaia-4",
+        "Gaia-5",
+        "Gaia-6",
+        "Gaia-8",
+        "Gaia-9",
+        "Hyllus",
+        "Indus",
+        "Kshir",
+        "Lethe",
+        "NGC1261",
+        "NGC1851",
+        "NGC5466",
+        "NGC7492",
+        "New-10",
+        "New-11",
+        "New-13",
+        "New-14",
+        "New-15",
+        "New-16",
+        "New-18",
+        "New-20",
+        "New-21",
+        "New-22",
+        "New-24",
+        "New-25",
+        "New-26",
+        "OmegaCen-Fimbulthul",
+        "PS1-B",
+        "PS1-D",
+        "PS1-E",
+        "Pal15",
+        "Sangarius",
+        "TucanaIII"
+      ]
+    },
+    {
+      "label": "earliest discovery <=2020 (baseline-era)",
+      "n": 62,
+      "fixed_count": 14,
+      "fixed_binomial_tail_p": 0.35315881806896116,
+      "scan": {
+        "max_count": 23,
+        "direction_l_deg": 316.50465729336094,
+        "direction_b_deg": 2.1243530656680583,
+        "candidate_count": 5530,
+        "ties": 58
+      },
+      "fixed_hit_names": [
+        "20.0-1",
+        "Acheron",
+        "Cocytos",
+        "GD-1",
+        "Gaia-3",
+        "M68-Fjorm",
+        "OmegaCen-Fimbulthul",
+        "PS1-C",
+        "PS1-D",
+        "PS1-E",
+        "Pegasus",
+        "Perpendicular",
+        "Sangarius",
+        "Scamander"
+      ],
+      "scan_hit_names": [
+        "300S",
+        "Cocytos",
+        "Elqui",
+        "Eridanus",
+        "Gaia-4",
+        "Gaia-5",
+        "Indus",
+        "Jet",
+        "Jhelum-a",
+        "Jhelum-b",
+        "Lethe",
+        "M5",
+        "Molonglo",
+        "NGC5053",
+        "NGC5466",
+        "Ophiuchus",
+        "Orinoco",
+        "PS1-B",
+        "Pal5",
+        "Parallel",
+        "Ravi",
+        "Styx",
+        "TucanaIII"
+      ]
+    },
+    {
+      "label": "earliest discovery >=2021 (new-discovery holdout)",
+      "n": 79,
+      "fixed_count": 18,
+      "fixed_binomial_tail_p": 0.3087002136353233,
+      "scan": {
+        "max_count": 32,
+        "direction_l_deg": 278.5942874565645,
+        "direction_b_deg": 52.899959221565744,
+        "candidate_count": 9491,
+        "ties": 48
+      },
+      "fixed_hit_names": [
+        "ACS",
+        "C-22",
+        "C-24",
+        "Gaia-1",
+        "Gaia-11",
+        "Gaia-6",
+        "Gaia-7",
+        "Kshir",
+        "M3-Svol",
+        "Monoceros",
+        "NGC1261a",
+        "New-11",
+        "New-18",
+        "New-19",
+        "New-8",
+        "Spectre",
+        "Yangtze",
+        "Ylgr"
+      ],
+      "scan_hit_names": [
+        "ACS",
+        "C-10",
+        "C-11",
+        "C-13",
+        "C-20",
+        "C-22",
+        "C-24",
+        "C-25",
+        "Gaia-1",
+        "Gaia-11",
+        "Gaia-9",
+        "Kshir",
+        "NGC1261",
+        "NGC1261a",
+        "NGC1851",
+        "NGC7492",
+        "New-10",
+        "New-11",
+        "New-12",
+        "New-13",
+        "New-14",
+        "New-15",
+        "New-16",
+        "New-18",
+        "New-20",
+        "New-21",
+        "New-22",
+        "New-24",
+        "New-25",
+        "New-26",
+        "Phlegethon",
+        "Yangtze"
+      ]
+    },
+    {
+      "label": "strict InfoFlags distance+PM+RV (111)",
+      "n": 55,
+      "fixed_count": 9,
+      "fixed_binomial_tail_p": 0.7975465782468477,
+      "scan": {
+        "max_count": 23,
+        "direction_l_deg": 95.3682295550897,
+        "direction_b_deg": 36.51183992525064,
+        "candidate_count": 4571,
+        "ties": 8
+      },
+      "fixed_hit_names": [
+        "C-22",
+        "C-24",
+        "GD-1",
+        "Gaia-1",
+        "Kshir",
+        "M3-Svol",
+        "New-11",
+        "New-19",
+        "Ylgr"
+      ],
+      "scan_hit_names": [
+        "Aquarius",
+        "C-12",
+        "C-23",
+        "C-5",
+        "C-9",
+        "Gunnthra",
+        "Hrid",
+        "Hydrus",
+        "LMS-1",
+        "Leiptr",
+        "NGC1261b",
+        "NGC6397",
+        "New-19",
+        "New-2",
+        "New-27",
+        "New-3",
+        "New-4",
+        "New-5",
+        "New-6",
+        "New-7",
+        "New-9",
+        "Slidr",
+        "Sylgr"
+      ]
+    },
+    {
+      "label": "non-disk earliest<=2020 merged sensitivity",
+      "n": 59,
+      "fixed_count": 12,
+      "fixed_binomial_tail_p": 0.5258179607113487,
+      "scan": {
+        "max_count": 22,
+        "direction_l_deg": 316.50465729336094,
+        "direction_b_deg": 2.1243530656680583,
+        "candidate_count": 5003,
+        "ties": 50
+      },
+      "fixed_hit_names": [
+        "GD-1+Kshir",
+        "PS1-D+Sangarius+Scamander",
+        "20.0-1",
+        "Acheron",
+        "Cocytos",
+        "Gaia-3",
+        "M68-Fjorm",
+        "OmegaCen-Fimbulthul",
+        "PS1-C",
+        "PS1-E",
+        "Pegasus",
+        "Perpendicular"
+      ],
+      "scan_hit_names": [
+        "Jhelum-a+Jhelum-b",
+        "300S",
+        "Cocytos",
+        "Elqui",
+        "Eridanus",
+        "Gaia-4",
+        "Gaia-5",
+        "Indus",
+        "Jet",
+        "Lethe",
+        "M5",
+        "Molonglo",
+        "NGC5053",
+        "NGC5466",
+        "Ophiuchus",
+        "Orinoco",
+        "PS1-B",
+        "Pal5",
+        "Parallel",
+        "Ravi",
+        "Styx",
+        "TucanaIII"
+      ]
+    },
+    {
+      "label": "non-disk all merged sensitivity",
+      "n": 134,
+      "fixed_count": 26,
+      "fixed_binomial_tail_p": 0.602748956915145,
+      "scan": {
+        "max_count": 42,
+        "direction_l_deg": 112.23435676705009,
+        "direction_b_deg": 59.33234495168676,
+        "candidate_count": 26330,
+        "ties": 32
+      },
+      "fixed_hit_names": [
+        "GD-1+Kshir",
+        "PS1-D+Sangarius+Scamander",
+        "20.0-1",
+        "Acheron",
+        "C-22",
+        "C-24",
+        "Cocytos",
+        "Gaia-1",
+        "Gaia-11",
+        "Gaia-3",
+        "Gaia-6",
+        "Gaia-7",
+        "M3-Svol",
+        "M68-Fjorm",
+        "NGC1261a",
+        "New-11",
+        "New-18",
+        "New-19",
+        "New-8",
+        "OmegaCen-Fimbulthul",
+        "PS1-C",
+        "PS1-E",
+        "Pegasus",
+        "Perpendicular",
+        "Spectre",
+        "Ylgr"
+      ],
+      "scan_hit_names": [
+        "20.0-1",
+        "Acheron",
+        "Alpheus",
+        "Aquarius",
+        "C-12",
+        "C-22",
+        "C-23",
+        "C-24",
+        "C-4",
+        "C-7",
+        "C-8",
+        "C-9",
+        "Corvus",
+        "Gaia-12",
+        "Gaia-3",
+        "Gaia-7",
+        "Gunnthra",
+        "Hydrus",
+        "Kwando",
+        "LMS-1",
+        "Leiptr",
+        "M2",
+        "M68-Fjorm",
+        "NGC1261a",
+        "NGC1261b",
+        "NGC2298",
+        "NGC288",
+        "NGC3201-Gjoll",
+        "NGC6397",
+        "NGC7492",
+        "New-1",
+        "New-18",
+        "New-19",
+        "New-2",
+        "New-27",
+        "New-5",
+        "New-8",
+        "PS1-C",
+        "Pegasus",
+        "Slidr",
+        "Turranburra",
+        "Wambelong"
+      ]
+    }
+  ],
+  "selection_strata": [
+    {
+      "label": "min_endpoint_d<10_kpc",
+      "n": 78,
+      "fixed_count": 18,
+      "fixed_binomial_tail_p": 0.2885413255824903
+    },
+    {
+      "label": "min_endpoint_d>=10_kpc",
+      "n": 63,
+      "fixed_count": 14,
+      "fixed_binomial_tail_p": 0.377443951348623
+    },
+    {
+      "label": "any_endpoint_|b|<30deg",
+      "n": 55,
+      "fixed_count": 16,
+      "fixed_binomial_tail_p": 0.06912465255397696
+    },
+    {
+      "label": "both_endpoints_|b|>=30deg",
+      "n": 86,
+      "fixed_count": 16,
+      "fixed_binomial_tail_p": 0.6686580425401795
+    }
+  ],
+  "uncertainty_propagation": {
+    "baseline": {
+      "seed": 4766001,
+      "draws_per_anchor_pair": 2000,
+      "sum_p_hit": 18.979,
+      "n_p_gt_half": 19,
+      "members": [
+        {
+          "name": "20.0-1",
+          "draws": 2000,
+          "hits": 787,
+          "p_hit": 0.3935
+        },
+        {
+          "name": "Acheron",
+          "draws": 2000,
+          "hits": 1397,
+          "p_hit": 0.6985
+        },
+        {
+          "name": "ACS",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0
+        },
+        {
+          "name": "Aliqa Uma",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Alpheus",
+          "draws": 2000,
+          "hits": 12,
+          "p_hit": 0.006
+        },
+        {
+          "name": "ATLAS",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Cetus",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Chenab",
+          "draws": 2000,
+          "hits": 338,
+          "p_hit": 0.169
+        },
+        {
+          "name": "Cocytos",
+          "draws": 2000,
+          "hits": 1121,
+          "p_hit": 0.5605
+        },
+        {
+          "name": "Corvus",
+          "draws": 2000,
+          "hits": 179,
+          "p_hit": 0.0895
+        },
+        {
+          "name": "EBS",
+          "draws": 2000,
+          "hits": 1984,
+          "p_hit": 0.992
+        },
+        {
+          "name": "Elqui",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Fimbulthul",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0
+        },
+        {
+          "name": "Fjorm",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0
+        },
+        {
+          "name": "Gaia-1",
+          "draws": 2000,
+          "hits": 1863,
+          "p_hit": 0.9315
+        },
+        {
+          "name": "Gaia-2",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Gaia-3",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0
+        },
+        {
+          "name": "Gaia-4",
+          "draws": 2000,
+          "hits": 1436,
+          "p_hit": 0.718
+        },
+        {
+          "name": "Gaia-5",
+          "draws": 2000,
+          "hits": 1824,
+          "p_hit": 0.912
+        },
+        {
+          "name": "GD-1",
+          "draws": 2000,
+          "hits": 1231,
+          "p_hit": 0.6155
+        },
+        {
+          "name": "Gjoll",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Hermus",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Hyllus",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Indus",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Jet",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Jhelum",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Kshir",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0
+        },
+        {
+          "name": "Kwando",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Leiptr",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Lethe",
+          "draws": 2000,
+          "hits": 878,
+          "p_hit": 0.439
+        },
+        {
+          "name": "Magellanic",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Molonglo",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Murrumbidgee",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "NGC 5053",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "NGC 5466",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "NGC 5904",
+          "draws": 2000,
+          "hits": 14,
+          "p_hit": 0.007
+        },
+        {
+          "name": "Orinoco",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Orphan",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0
+        },
+        {
+          "name": "Pal 5",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Palca",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "PAndAS",
+          "draws": 2000,
+          "hits": 1,
+          "p_hit": 0.0005
+        },
+        {
+          "name": "Pegasus",
+          "draws": 2000,
+          "hits": 1772,
+          "p_hit": 0.886
+        },
+        {
+          "name": "Phlegethon",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Phoenix",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "PS1-A",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "PS1-B",
+          "draws": 2000,
+          "hits": 860,
+          "p_hit": 0.43
+        },
+        {
+          "name": "PS1-C",
+          "draws": 2000,
+          "hits": 406,
+          "p_hit": 0.203
+        },
+        {
+          "name": "PS1-D",
+          "draws": 2000,
+          "hits": 1989,
+          "p_hit": 0.9945
+        },
+        {
+          "name": "PS1-E",
+          "draws": 2000,
+          "hits": 1871,
+          "p_hit": 0.9355
+        },
+        {
+          "name": "Ravi",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Sangarius",
+          "draws": 2000,
+          "hits": 1995,
+          "p_hit": 0.9975
+        },
+        {
+          "name": "Scamander",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0
+        },
+        {
+          "name": "Slidr",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Styx",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Svol",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Sylgr",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Triangulum/Pisces",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Tucana III",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Turbio",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Turranburra",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Wambelong",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Willka Yaku",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0
+        },
+        {
+          "name": "Ylgr",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0
+        },
+        {
+          "name": "Sagittarius",
+          "draws": 0,
+          "hits": 0,
+          "p_hit": 0.0
+        }
+      ]
+    },
+    "current_stress": {
+      "seed": 4766002,
+      "draws_per_stream": 2000,
+      "distance_prior": "normal sigma=0.10*d (stress test; not a published posterior)",
+      "sum_p_hit": 33.511,
+      "n_p_gt_half": 24,
+      "members": [
+        {
+          "name": "20.0-1",
+          "draws": 2000,
+          "hits": 1781,
+          "p_hit": 0.8905,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "300S",
+          "draws": 2000,
+          "hits": 142,
+          "p_hit": 0.071,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "AAU-ATLAS",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "AAU-AliqaUma",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "ACS",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Acheron",
+          "draws": 2000,
+          "hits": 1958,
+          "p_hit": 0.979,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Alpheus",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Aquarius",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 3.777166294177743,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "C-10",
+          "draws": 2000,
+          "hits": 938,
+          "p_hit": 0.469,
+          "sigma_angle_deg": 0.5272446951073785,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "C-11",
+          "draws": 2000,
+          "hits": 10,
+          "p_hit": 0.005,
+          "sigma_angle_deg": 2.1987816071330823,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "C-12",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.7961357404089742,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "C-13",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.6019410436748782,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "C-19",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.7614360992769191,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "C-20",
+          "draws": 2000,
+          "hits": 201,
+          "p_hit": 0.1005,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "C-22",
+          "draws": 2000,
+          "hits": 817,
+          "p_hit": 0.4085,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "C-23",
+          "draws": 2000,
+          "hits": 840,
+          "p_hit": 0.42,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "C-24",
+          "draws": 2000,
+          "hits": 1991,
+          "p_hit": 0.9955,
+          "sigma_angle_deg": 0.8083961601773585,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "C-25",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 2.650014081449785,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "C-4",
+          "draws": 2000,
+          "hits": 849,
+          "p_hit": 0.4245,
+          "sigma_angle_deg": 0.548293760631245,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "C-5",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "C-7",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.7347279399384736,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "C-8",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "C-9",
+          "draws": 2000,
+          "hits": 712,
+          "p_hit": 0.356,
+          "sigma_angle_deg": 2.736287535971174,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Cetus",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Cetus-New",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 3.1640744449469502,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Cetus-Palca",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 4.401869208414823,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Cocytos",
+          "draws": 2000,
+          "hits": 1235,
+          "p_hit": 0.6175,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Corvus",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Elqui",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Eridanus",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "GD-1",
+          "draws": 2000,
+          "hits": 1996,
+          "p_hit": 0.998,
+          "sigma_angle_deg": 0.652163577596312,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Gaia-1",
+          "draws": 2000,
+          "hits": 1904,
+          "p_hit": 0.952,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Gaia-10",
+          "draws": 2000,
+          "hits": 129,
+          "p_hit": 0.0645,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Gaia-11",
+          "draws": 2000,
+          "hits": 1999,
+          "p_hit": 0.9995,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Gaia-12",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Gaia-2",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Gaia-3",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Gaia-4",
+          "draws": 2000,
+          "hits": 679,
+          "p_hit": 0.3395,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Gaia-5",
+          "draws": 2000,
+          "hits": 979,
+          "p_hit": 0.4895,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Gaia-6",
+          "draws": 2000,
+          "hits": 1951,
+          "p_hit": 0.9755,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Gaia-7",
+          "draws": 2000,
+          "hits": 1568,
+          "p_hit": 0.784,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Gaia-8",
+          "draws": 2000,
+          "hits": 959,
+          "p_hit": 0.4795,
+          "sigma_angle_deg": 0.6398448268107915,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Gaia-9",
+          "draws": 2000,
+          "hits": 8,
+          "p_hit": 0.004,
+          "sigma_angle_deg": 1.1863526998081633,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Gunnthra",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 1.5968285486919165,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Hermus",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Hrid",
+          "draws": 2000,
+          "hits": 382,
+          "p_hit": 0.191,
+          "sigma_angle_deg": 0.8716513768188588,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Hydrus",
+          "draws": 2000,
+          "hits": 547,
+          "p_hit": 0.2735,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Hyllus",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Indus",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.700077020616383,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Jet",
+          "draws": 2000,
+          "hits": 91,
+          "p_hit": 0.0455,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Jhelum-a",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Jhelum-b",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Kshir",
+          "draws": 2000,
+          "hits": 1992,
+          "p_hit": 0.996,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Kwando",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.9666381361281745,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "LMS-1",
+          "draws": 2000,
+          "hits": 479,
+          "p_hit": 0.2395,
+          "sigma_angle_deg": 8.664423802478469,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Leiptr",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5030342428092393,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Lethe",
+          "draws": 2000,
+          "hits": 867,
+          "p_hit": 0.4335,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "M2",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "M3-Svol",
+          "draws": 2000,
+          "hits": 1792,
+          "p_hit": 0.896,
+          "sigma_angle_deg": 0.527221343367194,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "M30",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "M5",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "M68-Fjorm",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0,
+          "sigma_angle_deg": 0.6841685871414684,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "M92",
+          "draws": 2000,
+          "hits": 80,
+          "p_hit": 0.04,
+          "sigma_angle_deg": 1.4085896536225646,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Molonglo",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Monoceros",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Murrumbidgee",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "NGC1261",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.9604194427686271,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "NGC1261a",
+          "draws": 2000,
+          "hits": 232,
+          "p_hit": 0.116,
+          "sigma_angle_deg": 0.8738851051607363,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "NGC1261b",
+          "draws": 2000,
+          "hits": 344,
+          "p_hit": 0.172,
+          "sigma_angle_deg": 0.6652396093043201,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "NGC1851",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "NGC2298",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "NGC288",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "NGC3201-Gjoll",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.6825662200742434,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "NGC5053",
+          "draws": 2000,
+          "hits": 1,
+          "p_hit": 0.0005,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "NGC5466",
+          "draws": 2000,
+          "hits": 1,
+          "p_hit": 0.0005,
+          "sigma_angle_deg": 1.1954159422325201,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "NGC6362",
+          "draws": 2000,
+          "hits": 398,
+          "p_hit": 0.199,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "NGC6397",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "NGC7492",
+          "draws": 2000,
+          "hits": 92,
+          "p_hit": 0.046,
+          "sigma_angle_deg": 0.7911364707854857,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-1",
+          "draws": 2000,
+          "hits": 333,
+          "p_hit": 0.1665,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-10",
+          "draws": 2000,
+          "hits": 128,
+          "p_hit": 0.064,
+          "sigma_angle_deg": 1.1528008619884234,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-11",
+          "draws": 2000,
+          "hits": 910,
+          "p_hit": 0.455,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-12",
+          "draws": 2000,
+          "hits": 77,
+          "p_hit": 0.0385,
+          "sigma_angle_deg": 1.497304232355076,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-13",
+          "draws": 2000,
+          "hits": 3,
+          "p_hit": 0.0015,
+          "sigma_angle_deg": 0.8509951008759141,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-14",
+          "draws": 2000,
+          "hits": 794,
+          "p_hit": 0.397,
+          "sigma_angle_deg": 0.756983789664759,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-15",
+          "draws": 2000,
+          "hits": 755,
+          "p_hit": 0.3775,
+          "sigma_angle_deg": 3.1469711277401045,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-16",
+          "draws": 2000,
+          "hits": 78,
+          "p_hit": 0.039,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-17",
+          "draws": 2000,
+          "hits": 84,
+          "p_hit": 0.042,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-18",
+          "draws": 2000,
+          "hits": 911,
+          "p_hit": 0.4555,
+          "sigma_angle_deg": 1.8614827230832898,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-19",
+          "draws": 2000,
+          "hits": 567,
+          "p_hit": 0.2835,
+          "sigma_angle_deg": 1.2597157245826356,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-2",
+          "draws": 2000,
+          "hits": 28,
+          "p_hit": 0.014,
+          "sigma_angle_deg": 4.3902633763424745,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-20",
+          "draws": 2000,
+          "hits": 347,
+          "p_hit": 0.1735,
+          "sigma_angle_deg": 1.8619242050610016,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-21",
+          "draws": 2000,
+          "hits": 161,
+          "p_hit": 0.0805,
+          "sigma_angle_deg": 0.991730601441476,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-22",
+          "draws": 2000,
+          "hits": 301,
+          "p_hit": 0.1505,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-23",
+          "draws": 2000,
+          "hits": 56,
+          "p_hit": 0.028,
+          "sigma_angle_deg": 0.7568985777802898,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-24",
+          "draws": 2000,
+          "hits": 145,
+          "p_hit": 0.0725,
+          "sigma_angle_deg": 0.8961355069292753,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-25",
+          "draws": 2000,
+          "hits": 505,
+          "p_hit": 0.2525,
+          "sigma_angle_deg": 1.0363558961002821,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-26",
+          "draws": 2000,
+          "hits": 876,
+          "p_hit": 0.438,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-27",
+          "draws": 2000,
+          "hits": 316,
+          "p_hit": 0.158,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-3",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 3.3591448315317827,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-4",
+          "draws": 2000,
+          "hits": 7,
+          "p_hit": 0.0035,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-5",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 3.7603889160936945,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-6",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 3.7434829209185354,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-7",
+          "draws": 2000,
+          "hits": 1,
+          "p_hit": 0.0005,
+          "sigma_angle_deg": 1.0181256446316582,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-8",
+          "draws": 2000,
+          "hits": 673,
+          "p_hit": 0.3365,
+          "sigma_angle_deg": 0.9933256057022941,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "New-9",
+          "draws": 2000,
+          "hits": 129,
+          "p_hit": 0.0645,
+          "sigma_angle_deg": 0.7684992048930576,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "OmegaCen-Fimbulthul",
+          "draws": 2000,
+          "hits": 1994,
+          "p_hit": 0.997,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Ophiuchus",
+          "draws": 2000,
+          "hits": 19,
+          "p_hit": 0.0095,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Orinoco",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Orphan-Chenab",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "PS1-A",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "PS1-B",
+          "draws": 2000,
+          "hits": 722,
+          "p_hit": 0.361,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "PS1-C",
+          "draws": 2000,
+          "hits": 755,
+          "p_hit": 0.3775,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "PS1-D",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "PS1-E",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Pal13",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Pal15",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Pal5",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Palca",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Parallel",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Pegasus",
+          "draws": 2000,
+          "hits": 1780,
+          "p_hit": 0.89,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Perpendicular",
+          "draws": 2000,
+          "hits": 1393,
+          "p_hit": 0.6965,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Phlegethon",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 1.2132557685173222,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Phoenix",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Ravi",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "SGP-S",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Sagittarius",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Sangarius",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Scamander",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Slidr",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 1.7147720524591425,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Spectre",
+          "draws": 2000,
+          "hits": 936,
+          "p_hit": 0.468,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Styx",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Svol",
+          "draws": 2000,
+          "hits": 308,
+          "p_hit": 0.154,
+          "sigma_angle_deg": 1.0486830422243394,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Sylgr",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 1.160565282663117,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Tri-Pis",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "TucanaIII",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Turbio",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Turranburra",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Wambelong",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Willka_Yaku",
+          "draws": 2000,
+          "hits": 0,
+          "p_hit": 0.0,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Yangtze",
+          "draws": 2000,
+          "hits": 1986,
+          "p_hit": 0.993,
+          "sigma_angle_deg": 0.5,
+          "distance_sigma_fraction": 0.1
+        },
+        {
+          "name": "Ylgr",
+          "draws": 2000,
+          "hits": 2000,
+          "p_hit": 1.0,
+          "sigma_angle_deg": 0.9050518591567172,
+          "distance_sigma_fraction": 0.1
+        }
+      ]
+    }
+  },
+  "isotropic_scan_calibration": {
+    "n64": {
+      "available": false,
+      "reps": 0
+    },
+    "n141": {
+      "available": false,
+      "reps": 0
+    }
+  },
+  "runtime_seconds": 31.392866134643555
+}

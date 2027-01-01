@@ -1,0 +1,32 @@
+{
+  "generated_utc": "2027-01-01T13:57:29.550331+00:00",
+  "method": "independent direct scipy double quadrature in acute triangle angles and seeded rejection sample",
+  "seed": 46570101,
+  "uniform_square_proposals": 300000,
+  "accepted_shapes": 110391,
+  "isolated_shapes": 40484,
+  "I1_I2_I3_direct": [
+    1.1780972450961722,
+    1.2126377063010636,
+    1.3008157081270237
+  ],
+  "C_direct": 0.026470733825359624,
+  "log_shape_variance_quadrature": 0.07032240013171422,
+  "isolation_probability_mc": 0.36673279524598923,
+  "log_shape_variance_isolated_mc": 0.06916415250234197,
+  "rho1_bands": [
+    {
+      "epsilon": 0.04,
+      "quadrature_bound": 0.00972169290830116
+    },
+    {
+      "epsilon": 0.08,
+      "quadrature_bound": 0.009672321488812393
+    },
+    {
+      "epsilon": 0.12,
+      "quadrature_bound": 0.009589081336536685
+    }
+  ],
+  "qualification": "Monte Carlo and numerical quadrature are cross-checks, not the rigorous inequality"
+}

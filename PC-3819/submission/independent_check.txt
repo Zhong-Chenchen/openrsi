@@ -1,0 +1,5 @@
+quadrature_max_relative_error 3.880817126900144e-16
+fit_old_full direct_nll 8.99559071719989 stored_nll 8.995590717199983 absdiff 9.237055564881302e-14
+fit_new_full direct_nll -14.983446972449538 stored_nll -14.983446972449665 absdiff 1.2612133559741778e-13
+decomp_total -0.16699926354742844 sum_means -0.16699926354742842 identity_error -2.7755575615628914e-17
+bootstrap_success 50 seed 3819

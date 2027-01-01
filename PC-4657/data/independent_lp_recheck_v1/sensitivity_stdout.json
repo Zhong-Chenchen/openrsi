@@ -1,0 +1,510 @@
+{
+  "runs": 12000,
+  "bands": [
+    {
+      "sample": 0,
+      "mode": "coupled",
+      "epsilon": 0.04,
+      "selection": {
+        "all": {
+          "n": 340,
+          "unique_keys": 118,
+          "singleton_fraction": 0.7966101694915254,
+          "var_log_key_uniform": 0.7842222376385035,
+          "var_log_key_frequency_weighted": 1.7584762990431817
+        },
+        "bounded_lp_tolerance_pass": {
+          "n": 340,
+          "unique_keys": 118,
+          "singleton_fraction": 0.7966101694915254,
+          "var_log_key_uniform": 0.7842222376385035,
+          "var_log_key_frequency_weighted": 1.7584762990431817
+        },
+        "paired_no_retries": {
+          "n": 337,
+          "unique_keys": 118,
+          "singleton_fraction": 0.7966101694915254,
+          "var_log_key_uniform": 0.777936284258834,
+          "var_log_key_frequency_weighted": 1.7405002121844384
+        },
+        "observed_full_rank": {
+          "n": 226,
+          "unique_keys": 16,
+          "singleton_fraction": 0.0625,
+          "var_log_key_uniform": 0.7774028811318481,
+          "var_log_key_frequency_weighted": 0.21795046496755405
+        },
+        "paired_raw_lp_pass": {
+          "n": 340,
+          "unique_keys": 118,
+          "singleton_fraction": 0.7966101694915254,
+          "var_log_key_uniform": 0.7842222376385035,
+          "var_log_key_frequency_weighted": 1.7584762990431817
+        }
+      }
+    },
+    {
+      "sample": 0,
+      "mode": "coupled",
+      "epsilon": 0.08,
+      "selection": {
+        "all": {
+          "n": 548,
+          "unique_keys": 199,
+          "singleton_fraction": 0.8190954773869347,
+          "var_log_key_uniform": 0.7380625266049812,
+          "var_log_key_frequency_weighted": 1.8554961000063024
+        },
+        "bounded_lp_tolerance_pass": {
+          "n": 548,
+          "unique_keys": 199,
+          "singleton_fraction": 0.8190954773869347,
+          "var_log_key_uniform": 0.7380625266049812,
+          "var_log_key_frequency_weighted": 1.8554961000063024
+        },
+        "paired_no_retries": {
+          "n": 545,
+          "unique_keys": 199,
+          "singleton_fraction": 0.8190954773869347,
+          "var_log_key_uniform": 0.7342951470497402,
+          "var_log_key_frequency_weighted": 1.8441554466053613
+        },
+        "observed_full_rank": {
+          "n": 349,
+          "unique_keys": 24,
+          "singleton_fraction": 0.041666666666666664,
+          "var_log_key_uniform": 0.6713618460237702,
+          "var_log_key_frequency_weighted": 0.2522968863182167
+        },
+        "paired_raw_lp_pass": {
+          "n": 548,
+          "unique_keys": 199,
+          "singleton_fraction": 0.8190954773869347,
+          "var_log_key_uniform": 0.7380625266049812,
+          "var_log_key_frequency_weighted": 1.8554961000063024
+        }
+      }
+    },
+    {
+      "sample": 0,
+      "mode": "coupled",
+      "epsilon": 0.12,
+      "selection": {
+        "all": {
+          "n": 1058,
+          "unique_keys": 448,
+          "singleton_fraction": 0.8683035714285714,
+          "var_log_key_uniform": 0.5557793522323278,
+          "var_log_key_frequency_weighted": 2.4160593906839707
+        },
+        "bounded_lp_tolerance_pass": {
+          "n": 1058,
+          "unique_keys": 448,
+          "singleton_fraction": 0.8683035714285714,
+          "var_log_key_uniform": 0.5557793522323278,
+          "var_log_key_frequency_weighted": 2.4160593906839707
+        },
+        "paired_no_retries": {
+          "n": 1054,
+          "unique_keys": 448,
+          "singleton_fraction": 0.8683035714285714,
+          "var_log_key_uniform": 0.5534709099709703,
+          "var_log_key_frequency_weighted": 2.4092885047958617
+        },
+        "observed_full_rank": {
+          "n": 601,
+          "unique_keys": 34,
+          "singleton_fraction": 0.029411764705882353,
+          "var_log_key_uniform": 0.706266900909761,
+          "var_log_key_frequency_weighted": 0.3892012740830741
+        },
+        "paired_raw_lp_pass": {
+          "n": 1058,
+          "unique_keys": 448,
+          "singleton_fraction": 0.8683035714285714,
+          "var_log_key_uniform": 0.5557793522323278,
+          "var_log_key_frequency_weighted": 2.4160593906839707
+        }
+      }
+    },
+    {
+      "sample": 0,
+      "mode": "no_pair",
+      "epsilon": 0.04,
+      "selection": {
+        "all": {
+          "n": 221,
+          "unique_keys": 183,
+          "singleton_fraction": 0.9508196721311475,
+          "var_log_key_uniform": 0.10986389740370102,
+          "var_log_key_frequency_weighted": 0.8025178199028021
+        },
+        "bounded_lp_tolerance_pass": {
+          "n": 221,
+          "unique_keys": 183,
+          "singleton_fraction": 0.9508196721311475,
+          "var_log_key_uniform": 0.10986389740370102,
+          "var_log_key_frequency_weighted": 0.8025178199028021
+        },
+        "paired_no_retries": {
+          "n": 221,
+          "unique_keys": 183,
+          "singleton_fraction": 0.9508196721311475,
+          "var_log_key_uniform": 0.10986389740370102,
+          "var_log_key_frequency_weighted": 0.8025178199028021
+        },
+        "observed_full_rank": {
+          "n": 40,
+          "unique_keys": 6,
+          "singleton_fraction": 0.0,
+          "var_log_key_uniform": 0.5882186106095486,
+          "var_log_key_frequency_weighted": 0.5016157433971206
+        },
+        "paired_raw_lp_pass": {
+          "n": 221,
+          "unique_keys": 183,
+          "singleton_fraction": 0.9508196721311475,
+          "var_log_key_uniform": 0.10986389740370102,
+          "var_log_key_frequency_weighted": 0.8025178199028021
+        }
+      }
+    },
+    {
+      "sample": 0,
+      "mode": "no_pair",
+      "epsilon": 0.08,
+      "selection": {
+        "all": {
+          "n": 453,
+          "unique_keys": 336,
+          "singleton_fraction": 0.9077380952380952,
+          "var_log_key_uniform": 0.1881898359927051,
+          "var_log_key_frequency_weighted": 0.8489837989317377
+        },
+        "bounded_lp_tolerance_pass": {
+          "n": 453,
+          "unique_keys": 336,
+          "singleton_fraction": 0.9077380952380952,
+          "var_log_key_uniform": 0.1881898359927051,
+          "var_log_key_frequency_weighted": 0.8489837989317377
+        },
+        "paired_no_retries": {
+          "n": 453,
+          "unique_keys": 336,
+          "singleton_fraction": 0.9077380952380952,
+          "var_log_key_uniform": 0.1881898359927051,
+          "var_log_key_frequency_weighted": 0.8489837989317377
+        },
+        "observed_full_rank": {
+          "n": 115,
+          "unique_keys": 20,
+          "singleton_fraction": 0.1,
+          "var_log_key_uniform": 0.616580872395095,
+          "var_log_key_frequency_weighted": 0.394434045646859
+        },
+        "paired_raw_lp_pass": {
+          "n": 453,
+          "unique_keys": 336,
+          "singleton_fraction": 0.9077380952380952,
+          "var_log_key_uniform": 0.1881898359927051,
+          "var_log_key_frequency_weighted": 0.8489837989317377
+        }
+      }
+    },
+    {
+      "sample": 0,
+      "mode": "no_pair",
+      "epsilon": 0.12,
+      "selection": {
+        "all": {
+          "n": 928,
+          "unique_keys": 594,
+          "singleton_fraction": 0.8888888888888888,
+          "var_log_key_uniform": 0.2842817509080526,
+          "var_log_key_frequency_weighted": 1.330012405351826
+        },
+        "bounded_lp_tolerance_pass": {
+          "n": 928,
+          "unique_keys": 594,
+          "singleton_fraction": 0.8888888888888888,
+          "var_log_key_uniform": 0.2842817509080526,
+          "var_log_key_frequency_weighted": 1.330012405351826
+        },
+        "paired_no_retries": {
+          "n": 928,
+          "unique_keys": 594,
+          "singleton_fraction": 0.8888888888888888,
+          "var_log_key_uniform": 0.2842817509080526,
+          "var_log_key_frequency_weighted": 1.330012405351826
+        },
+        "observed_full_rank": {
+          "n": 320,
+          "unique_keys": 40,
+          "singleton_fraction": 0.15,
+          "var_log_key_uniform": 0.9353723252313593,
+          "var_log_key_frequency_weighted": 0.3842914887318125
+        },
+        "paired_raw_lp_pass": {
+          "n": 928,
+          "unique_keys": 594,
+          "singleton_fraction": 0.8888888888888888,
+          "var_log_key_uniform": 0.2842817509080526,
+          "var_log_key_frequency_weighted": 1.330012405351826
+        }
+      }
+    },
+    {
+      "sample": 1,
+      "mode": "coupled",
+      "epsilon": 0.04,
+      "selection": {
+        "all": {
+          "n": 117,
+          "unique_keys": 13,
+          "singleton_fraction": 0.23076923076923078,
+          "var_log_key_uniform": 1.2665875066147751,
+          "var_log_key_frequency_weighted": 0.7231117064651937
+        },
+        "bounded_lp_tolerance_pass": {
+          "n": 117,
+          "unique_keys": 13,
+          "singleton_fraction": 0.23076923076923078,
+          "var_log_key_uniform": 1.2665875066147751,
+          "var_log_key_frequency_weighted": 0.7231117064651937
+        },
+        "paired_no_retries": {
+          "n": 117,
+          "unique_keys": 13,
+          "singleton_fraction": 0.23076923076923078,
+          "var_log_key_uniform": 1.2665875066147751,
+          "var_log_key_frequency_weighted": 0.7231117064651937
+        },
+        "observed_full_rank": {
+          "n": 117,
+          "unique_keys": 13,
+          "singleton_fraction": 0.23076923076923078,
+          "var_log_key_uniform": 1.2665875066147751,
+          "var_log_key_frequency_weighted": 0.7231117064651937
+        },
+        "paired_raw_lp_pass": {
+          "n": 113,
+          "unique_keys": 13,
+          "singleton_fraction": 0.23076923076923078,
+          "var_log_key_uniform": 1.2302790310177807,
+          "var_log_key_frequency_weighted": 0.6731937328451674
+        }
+      }
+    },
+    {
+      "sample": 1,
+      "mode": "coupled",
+      "epsilon": 0.08,
+      "selection": {
+        "all": {
+          "n": 412,
+          "unique_keys": 187,
+          "singleton_fraction": 0.8449197860962567,
+          "var_log_key_uniform": 0.5210512984787838,
+          "var_log_key_frequency_weighted": 2.0755810661157574
+        },
+        "bounded_lp_tolerance_pass": {
+          "n": 412,
+          "unique_keys": 187,
+          "singleton_fraction": 0.8449197860962567,
+          "var_log_key_uniform": 0.5210512984787838,
+          "var_log_key_frequency_weighted": 2.0755810661157574
+        },
+        "paired_no_retries": {
+          "n": 412,
+          "unique_keys": 187,
+          "singleton_fraction": 0.8449197860962567,
+          "var_log_key_uniform": 0.5210512984787838,
+          "var_log_key_frequency_weighted": 2.0755810661157574
+        },
+        "observed_full_rank": {
+          "n": 237,
+          "unique_keys": 25,
+          "singleton_fraction": 0.16,
+          "var_log_key_uniform": 1.1698526701066125,
+          "var_log_key_frequency_weighted": 0.709625135826193
+        },
+        "paired_raw_lp_pass": {
+          "n": 407,
+          "unique_keys": 187,
+          "singleton_fraction": 0.8449197860962567,
+          "var_log_key_uniform": 0.5140733091687085,
+          "var_log_key_frequency_weighted": 2.0306046973859866
+        }
+      }
+    },
+    {
+      "sample": 1,
+      "mode": "coupled",
+      "epsilon": 0.12,
+      "selection": {
+        "all": {
+          "n": 1167,
+          "unique_keys": 589,
+          "singleton_fraction": 0.9117147707979627,
+          "var_log_key_uniform": 0.3452068120051733,
+          "var_log_key_frequency_weighted": 3.459208335783999
+        },
+        "bounded_lp_tolerance_pass": {
+          "n": 1167,
+          "unique_keys": 589,
+          "singleton_fraction": 0.9117147707979627,
+          "var_log_key_uniform": 0.3452068120051733,
+          "var_log_key_frequency_weighted": 3.459208335783999
+        },
+        "paired_no_retries": {
+          "n": 1167,
+          "unique_keys": 589,
+          "singleton_fraction": 0.9117147707979627,
+          "var_log_key_uniform": 0.3452068120051733,
+          "var_log_key_frequency_weighted": 3.459208335783999
+        },
+        "observed_full_rank": {
+          "n": 574,
+          "unique_keys": 31,
+          "singleton_fraction": 0.12903225806451613,
+          "var_log_key_uniform": 1.7379524688203978,
+          "var_log_key_frequency_weighted": 0.9131394077060125
+        },
+        "paired_raw_lp_pass": {
+          "n": 1161,
+          "unique_keys": 589,
+          "singleton_fraction": 0.9117147707979627,
+          "var_log_key_uniform": 0.34264861810261643,
+          "var_log_key_frequency_weighted": 3.4482111939119315
+        }
+      }
+    },
+    {
+      "sample": 1,
+      "mode": "no_pair",
+      "epsilon": 0.04,
+      "selection": {
+        "all": {
+          "n": 0,
+          "unique_keys": 0,
+          "singleton_fraction": null,
+          "var_log_key_uniform": null,
+          "var_log_key_frequency_weighted": null
+        },
+        "bounded_lp_tolerance_pass": {
+          "n": 0,
+          "unique_keys": 0,
+          "singleton_fraction": null,
+          "var_log_key_uniform": null,
+          "var_log_key_frequency_weighted": null
+        },
+        "paired_no_retries": {
+          "n": 0,
+          "unique_keys": 0,
+          "singleton_fraction": null,
+          "var_log_key_uniform": null,
+          "var_log_key_frequency_weighted": null
+        },
+        "observed_full_rank": {
+          "n": 0,
+          "unique_keys": 0,
+          "singleton_fraction": null,
+          "var_log_key_uniform": null,
+          "var_log_key_frequency_weighted": null
+        },
+        "paired_raw_lp_pass": {
+          "n": 0,
+          "unique_keys": 0,
+          "singleton_fraction": null,
+          "var_log_key_uniform": null,
+          "var_log_key_frequency_weighted": null
+        }
+      }
+    },
+    {
+      "sample": 1,
+      "mode": "no_pair",
+      "epsilon": 0.08,
+      "selection": {
+        "all": {
+          "n": 257,
+          "unique_keys": 163,
+          "singleton_fraction": 0.901840490797546,
+          "var_log_key_uniform": 0.28023190509142964,
+          "var_log_key_frequency_weighted": 1.6040426044553922
+        },
+        "bounded_lp_tolerance_pass": {
+          "n": 257,
+          "unique_keys": 163,
+          "singleton_fraction": 0.901840490797546,
+          "var_log_key_uniform": 0.28023190509142964,
+          "var_log_key_frequency_weighted": 1.6040426044553922
+        },
+        "paired_no_retries": {
+          "n": 257,
+          "unique_keys": 163,
+          "singleton_fraction": 0.901840490797546,
+          "var_log_key_uniform": 0.28023190509142964,
+          "var_log_key_frequency_weighted": 1.6040426044553922
+        },
+        "observed_full_rank": {
+          "n": 87,
+          "unique_keys": 9,
+          "singleton_fraction": 0.1111111111111111,
+          "var_log_key_uniform": 1.027127266991015,
+          "var_log_key_frequency_weighted": 0.4354769928621171
+        },
+        "paired_raw_lp_pass": {
+          "n": 257,
+          "unique_keys": 163,
+          "singleton_fraction": 0.901840490797546,
+          "var_log_key_uniform": 0.28023190509142964,
+          "var_log_key_frequency_weighted": 1.6040426044553922
+        }
+      }
+    },
+    {
+      "sample": 1,
+      "mode": "no_pair",
+      "epsilon": 0.12,
+      "selection": {
+        "all": {
+          "n": 977,
+          "unique_keys": 684,
+          "singleton_fraction": 0.9283625730994152,
+          "var_log_key_uniform": 0.18568652628202886,
+          "var_log_key_frequency_weighted": 2.003676625038743
+        },
+        "bounded_lp_tolerance_pass": {
+          "n": 977,
+          "unique_keys": 684,
+          "singleton_fraction": 0.9283625730994152,
+          "var_log_key_uniform": 0.18568652628202886,
+          "var_log_key_frequency_weighted": 2.003676625038743
+        },
+        "paired_no_retries": {
+          "n": 977,
+          "unique_keys": 684,
+          "singleton_fraction": 0.9283625730994152,
+          "var_log_key_uniform": 0.18568652628202886,
+          "var_log_key_frequency_weighted": 2.003676625038743
+        },
+        "observed_full_rank": {
+          "n": 220,
+          "unique_keys": 14,
+          "singleton_fraction": 0.14285714285714285,
+          "var_log_key_uniform": 1.7471320589111945,
+          "var_log_key_frequency_weighted": 0.6319147025259457
+        },
+        "paired_raw_lp_pass": {
+          "n": 976,
+          "unique_keys": 684,
+          "singleton_fraction": 0.9283625730994152,
+          "var_log_key_uniform": 0.1854651259088208,
+          "var_log_key_frequency_weighted": 1.990257821652798
+        }
+      }
+    }
+  ],
+  "scope": "Four-decimal contact/position keys; counts can split continuous endpoint families and do not prove basin volumes."
+}

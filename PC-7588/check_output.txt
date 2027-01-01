@@ -1,0 +1,102 @@
+UTC start: 2027-01-01T12:32:02Z
+Python: Python 3.10.15
+NumPy: 2.0.1 SciPy: 1.14.1
+Input SHA-256:
+1cb0fc379ef066afdc2ffd1857681cc478024570d8a3eba284fb645775198cf8  inputs/Pantheon+SH0ES.dat
+abf806d966485e64afdb359c87bffc0ecc00d05eff0a31ced66f247385df0fdc  inputs/Pantheon+SH0ES_STAT+SYS.cov
+9f177129a332735d3637affd20054080d5260815f3ca0809120c05b2c902297f  inputs/Pantheon+SH0ES_STATONLY.cov
+926182e298a03c158d16b8ec34bb3540c2e262b4ec7053fa5ef8da6f61a70c22  inputs/2509.09665.pdf
+e18749ffbe1e3bb5fe2213f3509fae1db2f6d778a8cdb979b030f6a9650533bf  inputs/table_d1_velocity.csv
+$ python -B scripts/published_baseline.py --data inputs/Pantheon+SH0ES.dat --cov inputs/Pantheon+SH0ES_STAT+SYS.cov --out results/published_baseline.json
+{"H0_for_MB": 67.36, "calibrator_all_release_zHD": {"MB_at_H0_67_36": -19.22469857287147, "intercept": 24.0173945493102, "n_rows": 77, "sigma": 0.030105691677020034}, "calibrator_exclude_2005df_ANU_release_zHD": {"MB_at_H0_67_36": -19.224625763171275, "intercept": 24.017467359010396, "n_rows": 76, "sigma": 0.03011793966979178}, "calibrator_first_row_per_host_Manticore": {"MB_at_H0_67_36": -19.29989724337367, "intercept": 23.942195878808, "n_rows": 35, "sigma": 0.032214909983150714}, "calibrator_matched_all_Manticore": {"MB_at_H0_67_36": -19.306650570130927, "intercept": 23.935442552050745, "n_rows": 73, "sigma": 0.030290364788520117}, "flow_release_zHD": {"MB_at_H0_67_36": -19.436322285603378, "intercept": 23.805770836578294, "n_rows": 277, "sigma": 0.009056401483566196}, "limitation": "Separate-rung fixed-parameter GLS; not the paper posterior or the joint covariance contrast.", "omega_m": 0.3153}
+$ python -B scripts/verify7588_deletions.py --data inputs/Pantheon+SH0ES.dat --cov inputs/Pantheon+SH0ES_STAT+SYS.cov --out results/deletion
+Number of direct checks 17 maximum difference 7.21922521762508e-14
+zHD full 0.21004859837092965 fixed 0.19465702793765108 below 2 0 required []
+Manticore_HF_zHD full 0.12283479521399282 fixed 0.05369284551989031 below 2 46 required ['N4536']
+Manticore_HF_zCMB full 0.10765559307595836 fixed 0.0384425375315043 below 2 244 required ['N4536']
+C15_HF_zHD full 0.11324340704886597 fixed 0.054228954047980914 below 2 6 required ['N4424', 'N4536']
+Manticore_HF_zHD_swap full 0.12303069581827442 fixed 0.053900522026629816 below 2 44 required ['N4536']
+Manticore_D1_cz_HF_zHD full 0.12060215516741274 fixed 0.05112313026261889 below 2 49 required ['N4536']
+$ python -B scripts/intercept_replay.py --data inputs/Pantheon+SH0ES.dat --cov inputs/Pantheon+SH0ES_STAT+SYS.cov --out results/intercept.json
+{"fid_delta": 0.2053892338177441, "fid_sigma": 0.030957482091935554, "jackknife_top3": ["2011by", "2012ht", "1998aq"], "out": "results/intercept.json"}
+$ python -B scripts/hierarchical_partial_id.py --data inputs/Pantheon+SH0ES.dat --cov inputs/Pantheon+SH0ES_STAT+SYS.cov --velocity-table inputs/table_d1_velocity.csv --out results/pressure.json --draws 20000 --seed 7588
+{"out": "results/pressure.json", "central": {"sn_row_zcmb": 0.12283479521402896, "shared_D1_host_zcmb": 0.12060215516743611}, "sigma_gls": 0.031139363612578727, "cases": 12}
+$ python -B scripts/check_replay.py --deletion results/deletion/summary.json --intercept results/intercept.json --pressure results/pressure.json --published results/published_baseline.json
+PASS: separate-rung published-scale baseline and first-row host count
+PASS: same-flow baseline and named deletion agree between independent GLS implementations
+PASS: host-shared velocity central values agree with both redshift inputs
+PASS: 1, 35, 595 and 6545 subsets; Manticore and C15 counts; 17 direct checks
+PASS: 12 host-shared velocity pressure cases; 61 negative naive variance subtractions
+NOTE: velocity and selection pressure outputs are not calibrated posteriors
+Replay output SHA-256:
+fb1a33dca5725d2b6b03d50a644b31b8b995203f284db77e4b400f98840d3743  results/deletion/deletions.csv
+505130d8c511e38c89c0a1535ec1abcae3c235cbe44e05a72c3260f71073715d  results/deletion/summary.json
+50d750b272398bc224b8fdee4f34833a3bfd7ab1d12cff6803570ba909102dca  results/pressure.json
+50635ef1c5f90ed42793ad536cb5f5f60cb9cb02abc0070868be22ae42ef8a6a  results/published_baseline.json
+UTC end: 2027-01-01T12:32:15Z
+
+The clean replay directory contained only the required scripts and
+hash-verified local input copies; scripts did not import the outer project or
+read issue.md. The PDF extractor was run first with Python 3.10 and Poppler
+22.02.0:
+$ python3 scripts/extract_table_d1.py inputs/2509.09665.pdf --output inputs/table_d1_velocity.csv
+PDF SHA-256: 926182e298a03c158d16b8ec34bb3540c2e262b4ec7053fa5ef8da6f61a70c22
+Extracted CSV SHA-256: e18749ffbe1e3bb5fe2213f3509fae1db2f6d778a8cdb979b030f6a9650533bf
+The first clean run resolved system Python to 2.7.18 and failed to import
+SciPy; see audit/failures/clean_replay_system_python.txt. The successful replay
+selected the stated Python 3.10.15 environment with NumPy 2.0.1 and SciPy 1.14.1.
+
+Independent comparison with the coordinator snapshot:
+  deletion CSV SHA-256: fb1a33dca5725d2b6b03d50a644b31b8b995203f284db77e4b400f98840d3743 (both outputs, identical)
+  deletion summary SHA-256: 505130d8c511e38c89c0a1535ec1abcae3c235cbe44e05a72c3260f71073715d (both outputs, identical)
+  exact coordinator script SHA-256: bdcd9dc36ab383b96087a7e2dba1e0fe5bc2eb74cbb32034ab7777f1db449a50 (byte-for-byte identical)
+  pressure replay SHA-256: 50d750b272398bc224b8fdee4f34833a3bfd7ab1d12cff6803570ba909102dca (both outputs, identical)
+  separate-rung baseline SHA-256: 50635ef1c5f90ed42793ad536cb5f5f60cb9cb02abc0070868be22ae42ef8a6a (both outputs, identical)
+All checks above passed. There is no official checking program for this problem.
+
+Additional standalone catalogue checks after replacing the audit script's
+outer-project default with --source-dir:
+$ python3 -B scripts/audit_covariance_scope.py --source-dir inputs > results/covariance_scope.json
+$ python3 -B scripts/audit_pantheon.py --source-dir inputs --output results/catalog_audit.json
+{"duplicate_CID_groups": 127, "rows": 1701, "unique_CID": 1543}
+The independent covariance-scope outputs have identical SHA-256
+92e91590fb7fd42dffcd5fe9077221b24a94062a280701f117d8661d9b9f5bf4.
+The catalogue audit's table, covariance and method-note sections match the
+previous audit exactly; only run metadata differs.
+The standalone fixed-HF intercept replay was rerun after updating its example
+paths; the separate-rung, deletion, shared-host velocity, and scope assertions
+all passed again against the already generated clean results.
+
+Post-commit replay: scripts were exported directly from local commit
+8c79ad90e14cf86984a749de6e8d7af0e9898883 into a standalone directory without
+issue.md or parent-project dependencies. The independently extracted D1 CSV,
+all calculations, and all cross-checks passed at 2027-01-01 12:40–12:41 UTC;
+the complete additional output is audit/postcommit_check_output.txt. The
+post-commit deletion and pressure SHA-256 values again match the figures above.
+
+## Deterministic velocity-box audit added 2027-01-01 16:47 UTC
+
+$ python3 -u scripts/velocity_box_worst_case.py --data replay_clean/inputs/Pantheon+SH0ES.dat --cov replay_clean/inputs/Pantheon+SH0ES_STAT+SYS.cov --velocity-table inputs/table_d1_velocity.csv --out results/velocity_box_worst_case.json
+{"all_35_hosts": {"central_delta_mag": 0.12283479521400276, "conditional_se_mag": 0.031139363612578724, "box_lambda_1_lower_mag": -0.026485757973265578, "box_lambda_1_upper_mag": null, "critical_lambda_for_lower_zero": 0.809919675544026}, "omit_M101_N4424_N4536": {"central_delta_mag": 0.05369284551993214, "conditional_se_mag": 0.03166061043760109, "box_lambda_1_lower_mag": -0.05644236344508258, "box_lambda_1_upper_mag": 0.17392831840814438, "critical_lambda_for_lower_zero": 0.480182944252888}}
+
+The full-host upper endpoint is reported as null with box_lambda_1_upper_unbounded=true because the N4424 high endpoint makes the 2012cg corrected redshift non-positive. The lower extrema are finite and use valid positive redshifts.
+
+$ sha256sum scripts/velocity_box_worst_case.py results/velocity_box_worst_case.json
+8e866029d4523442c1f51f9a19ccfe14fffa6c1f65d0ecc9eeddc0ca3f144f73  scripts/velocity_box_worst_case.py
+e4cefd7b9ebe19dd63391ca2577d8bee853c1e32ad4a52102ce8dd8ab9cf36e0  results/velocity_box_worst_case.json
+
+Independent direct GLS refit of the stored endpoint witnesses:
+all_35_hosts critical_lambda=0.809919675544026 direct_delta_at_witness=3.1086244689504383e-15 se=0.031139363612578724 lambda1_lower_direct=-0.026485757973265578
+omit_M101_N4424_N4536 critical_lambda=0.480182944252888 direct_delta_at_witness=8.4376949871511897e-15 se=0.031660610437601093 lambda1_lower_direct=-0.056442363445083465
+
+Derivative-sign and independent coverage checks after the velocity-box revision:
+all_35_hosts endpoint_grid_audit_all_hosts=true derivative_sign_audit_all_hosts=true derivative_interval_certificate_all_hosts=true
+omit_M101_N4424_N4536 endpoint_grid_audit_all_hosts=true derivative_sign_audit_all_hosts=true derivative_interval_certificate_all_hosts=true
+Mixed-sign hosts N3147/N5584/N5728/N7250 have certified derivative lower bounds (all-host case) 4.7381e-06, 7.0826e-05, 5.5606e-06 and 1.9970e-05 mag/km/s.
+
+$ python3 verification/velocity_box_independent_check.py --data replay_clean/inputs/Pantheon+SH0ES.dat --cov replay_clean/inputs/Pantheon+SH0ES_STAT+SYS.cov --velocity-table inputs/table_d1_velocity.csv --results results/velocity_box_worst_case.json > verification/velocity_box_independent_check_output.txt
+The independent Cholesky/contrast-coefficient check obtains a^T X=[0,1] to below 1.1e-15 in both scenarios, direct critical-witness contrasts 1.51e-14 and 8.44e-15 mag, and 100/100 valid interior box draws inside the reported bounds with zero outside points. The all-host case proposed 105 random points because five had non-positive corrected redshift. Full JSON is in verification/velocity_box_independent_check_output.txt.
+
+$ sha256sum verification/velocity_box_independent_check.py verification/velocity_box_independent_check_output.txt
+ 3620c230b7d484c223db2ea964fffed3fc639e7ee57e69e39ab67d1beaf4c47e  verification/velocity_box_independent_check.py
+ ba165e768c8aef13e02c23374f1b71001963fd034667601b34eade4da9a806e1  verification/velocity_box_independent_check_output.txt

@@ -1,0 +1,125 @@
+{
+  "utc": "20270101T093826Z",
+  "algorithm": "six-phase Laurent coefficient triangle bound",
+  "witness_seed": 396001,
+  "witness_vectors_per_frame": 256,
+  "results": [
+    {
+      "name": "abc-k3-n24-t80.npz",
+      "samples": 100,
+      "max_reconstruction_error": 6.087001062749908e-18,
+      "actual_ratio": 2.0402640295848964,
+      "without_fh_ratio": 1.8768121704493879,
+      "phase_ratio_lower_bound": 1.0873507947962928,
+      "phase_ratio_witness": 1.2014239977670065
+    },
+    {
+      "name": "cba-k3-n24-t80.npz",
+      "samples": 100,
+      "max_reconstruction_error": 2.6020852139652106e-18,
+      "actual_ratio": 0.5980649509665854,
+      "without_fh_ratio": 0.6000524144370526,
+      "phase_ratio_lower_bound": 0.26172025747503136,
+      "phase_ratio_witness": 0.31151297076403683
+    },
+    {
+      "name": "abc-k4-n24-t80.npz",
+      "samples": 100,
+      "max_reconstruction_error": 5.6918032563206405e-18,
+      "actual_ratio": 5.40609524791859,
+      "without_fh_ratio": 4.261790985497099,
+      "phase_ratio_lower_bound": 1.9367253358377232,
+      "phase_ratio_witness": 2.1721865126996462
+    },
+    {
+      "name": "cba-k4-n24-t80.npz",
+      "samples": 100,
+      "max_reconstruction_error": 1.7482234731686756e-18,
+      "actual_ratio": 1.0453867617872215,
+      "without_fh_ratio": 1.0091722605535902,
+      "phase_ratio_lower_bound": 0.4437302310648074,
+      "phase_ratio_witness": 0.5308223871079052
+    },
+    {
+      "name": "abc-k5-n30-t80.npz",
+      "samples": 100,
+      "max_reconstruction_error": 7.102972443793695e-18,
+      "actual_ratio": 5.455405115024898,
+      "without_fh_ratio": 5.221740079367562,
+      "phase_ratio_lower_bound": 2.5143528002480635,
+      "phase_ratio_witness": 2.8429598937449896
+    },
+    {
+      "name": "cba-k5-n30-t80.npz",
+      "samples": 100,
+      "max_reconstruction_error": 1.9635736478923075e-18,
+      "actual_ratio": 1.1589528849159587,
+      "without_fh_ratio": 1.1319775067405282,
+      "phase_ratio_lower_bound": 0.41859061258159996,
+      "phase_ratio_witness": 0.48992713215168826
+    },
+    {
+      "name": "abc-k4-n32-t80.npz",
+      "samples": 100,
+      "max_reconstruction_error": 7.467626932500668e-18,
+      "actual_ratio": 5.08197707522283,
+      "without_fh_ratio": 4.20690044613117,
+      "phase_ratio_lower_bound": 2.0780205481528466,
+      "phase_ratio_witness": 2.3957460604292344
+    },
+    {
+      "name": "cba-k4-n32-t80.npz",
+      "samples": 100,
+      "max_reconstruction_error": 1.735570302229821e-18,
+      "actual_ratio": 0.9094425960400926,
+      "without_fh_ratio": 0.9141028796071144,
+      "phase_ratio_lower_bound": 0.44905937191104217,
+      "phase_ratio_witness": 0.5226927451356806
+    },
+    {
+      "name": "abc-k4-n40-fixed-t80.npz",
+      "samples": 100,
+      "max_reconstruction_error": 6.939740885162004e-18,
+      "actual_ratio": 4.77859104988351,
+      "without_fh_ratio": 3.9037570747644383,
+      "phase_ratio_lower_bound": 1.9874915311228272,
+      "phase_ratio_witness": 2.24920345711081
+    },
+    {
+      "name": "cba-k4-n40-fixed-t80.npz",
+      "samples": 100,
+      "max_reconstruction_error": 1.7482234731686756e-18,
+      "actual_ratio": 0.933485611879469,
+      "without_fh_ratio": 0.9048220976690464,
+      "phase_ratio_lower_bound": 0.43873308256403837,
+      "phase_ratio_witness": 0.5155642329043447
+    },
+    {
+      "name": "cba-mixedphase-k4-n24-t80.npz",
+      "samples": 100,
+      "max_reconstruction_error": 2.6020852139652106e-18,
+      "actual_ratio": 0.8576832299436639,
+      "without_fh_ratio": 1.1301060717087275,
+      "phase_ratio_lower_bound": 0.4723083265346908,
+      "phase_ratio_witness": 0.5622492196593291
+    },
+    {
+      "name": "abc-k4-n24-t80to200.npz",
+      "samples": 300,
+      "max_reconstruction_error": 6.2492288380402136e-18,
+      "actual_ratio": 4.999011070324822,
+      "without_fh_ratio": 4.160050427636784,
+      "phase_ratio_lower_bound": 2.1477368640991066,
+      "phase_ratio_witness": 2.4433984998518343
+    },
+    {
+      "name": "cba-k4-n24-t80to200.npz",
+      "samples": 300,
+      "max_reconstruction_error": 2.528772284819897e-18,
+      "actual_ratio": 1.1857268038048694,
+      "without_fh_ratio": 1.140347215999029,
+      "phase_ratio_lower_bound": 0.48221134538388805,
+      "phase_ratio_witness": 0.5738302156213428
+    }
+  ]
+}

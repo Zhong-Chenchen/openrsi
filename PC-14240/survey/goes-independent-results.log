@@ -1,0 +1,170 @@
+{
+  "full_direct_fft_checks": [
+    {
+      "date": "20110209",
+      "start": "012301",
+      "period_s": 16.0,
+      "label": "No",
+      "threshold": 2.6699619258541637e-12,
+      "peak_minus_preflare": 1.9265547073170727e-05,
+      "baseline_target_to_threshold": 1.0583855295494766,
+      "fractions": [
+        1.0,
+        0.625,
+        0.6875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fractions_with_refreshed_mean": [
+        1.0,
+        0.625,
+        0.6875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "date": "20110209",
+      "start": "012301",
+      "period_s": 64.0,
+      "label": "No",
+      "threshold": 1.597158839978294e-10,
+      "peak_minus_preflare": 1.9265547073170727e-05,
+      "baseline_target_to_threshold": 1.7262162949102493,
+      "fractions": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.8125,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fractions_with_refreshed_mean": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.8125,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "date": "20110213",
+      "start": "172801",
+      "period_s": 32.0,
+      "label": "Yes",
+      "threshold": 1.1102853044265006e-10,
+      "peak_minus_preflare": 6.627666970688814e-05,
+      "baseline_target_to_threshold": 0.09266551437648553,
+      "fractions": [
+        0.0,
+        0.0,
+        0.1875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fractions_with_refreshed_mean": [
+        0.0,
+        0.0,
+        0.1875,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "date": "20110218",
+      "start": "095501",
+      "period_s": 32.0,
+      "label": "Yes",
+      "threshold": 7.61204870627675e-12,
+      "peak_minus_preflare": 7.253130000000001e-05,
+      "baseline_target_to_threshold": 1.0836081325940714,
+      "fractions": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "fractions_with_refreshed_mean": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "zero_amplitude_counts": {
+    "16.0": {
+      "events": 14,
+      "zero_amplitude_flagged": 4,
+      "nonmonotonic_curves": 3
+    },
+    "32.0": {
+      "events": 14,
+      "zero_amplitude_flagged": 1,
+      "nonmonotonic_curves": 0
+    },
+    "64.0": {
+      "events": 14,
+      "zero_amplitude_flagged": 3,
+      "nonmonotonic_curves": 3
+    }
+  },
+  "limitation": "These checks validate the reported statistic, not that it detects the added signal."
+}

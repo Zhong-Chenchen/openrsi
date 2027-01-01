@@ -1,0 +1,59 @@
+{
+  "author_table_p1_events": 17,
+  "figures": {
+    "mean": {
+      "channel_counts": [
+        18,
+        19,
+        16,
+        17
+      ],
+      "n_extra_paths_unmatched_to_table_p1": 3,
+      "n_m_class_paths": 20,
+      "n_paths_matching_table_p1": 17,
+      "n_table_p1_paths_missing_from_figure": 0,
+      "summary_from_paths_percent": [
+        4.549444444444444,
+        6.2094736842105265,
+        7.74,
+        12.025294117647059
+      ],
+      "summary_from_vector_positions_percent_approx": [
+        4.549444518374872,
+        6.209473776822589,
+        7.740000081906015,
+        12.02529421112157
+      ]
+    },
+    "median": {
+      "channel_counts": [
+        16,
+        16,
+        13,
+        14
+      ],
+      "n_extra_paths_unmatched_to_table_p1": 0,
+      "n_m_class_paths": 17,
+      "n_paths_matching_table_p1": 17,
+      "n_table_p1_paths_missing_from_figure": 0,
+      "summary_from_paths_percent": [
+        2.355,
+        3.585,
+        5.08,
+        10.43
+      ],
+      "summary_from_vector_positions_percent_approx": [
+        2.3550000366282737,
+        3.585000025392607,
+        5.080000062919735,
+        10.430000078649671
+      ]
+    }
+  },
+  "source_sha256": "24fa271e81de51084b354ed774963bf8fb7f1a84cba4bc49a379342827d3a332",
+  "tex_table_crosscheck": {
+    "event_metadata_and_all_values_match": true,
+    "n_component_rows_compared": 79,
+    "n_events_compared": 18
+  }
+}

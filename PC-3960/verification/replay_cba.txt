@@ -1,0 +1,10 @@
+time max_abs_difference 0
+measures max_abs_difference 0
+uk max_abs_difference 0
+duk max_abs_difference 0
+nonlinear max_abs_difference 0
+groups max_abs_difference 0
+sign_groups max_abs_difference 0
+sign_times max_abs_difference 0
+final_state max_abs_difference 0
+REPLAY ARRAY COMPARISON PASS

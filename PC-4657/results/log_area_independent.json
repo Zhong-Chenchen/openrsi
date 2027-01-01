@@ -1,0 +1,15 @@
+{
+  "generated_utc": "2027-01-01T15:28:54.694342+00:00",
+  "symbolic_variance": "-2 - 2*log(2)**2 + log(4) + pi**2/6",
+  "quadrature": {
+    "normalization": 1.0,
+    "mean_log_X": -5.871581987433948e-17,
+    "variance_log_X": 0.07032240013172104,
+    "tv_lower_integral": 0.2975693980072983,
+    "tv_upper_integral": 0.43238628100795673,
+    "singleton_probability": 0.5261607543505887,
+    "unconditional_singleton_variance_bound": 0.3393389951192558,
+    "outer_quad_error_estimate_unnormalized": 2.5702211241994802e-11
+  },
+  "precision_note": "adaptive floating-point quadrature; numerical estimates, not interval bounds"
+}

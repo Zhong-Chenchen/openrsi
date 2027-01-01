@@ -1,0 +1,122 @@
+{
+  "counts": {
+    "2112": 118,
+    "2112_high": 59,
+    "2112_low": 59,
+    "2512": 113,
+    "2512_all3": 100,
+    "2512_missing3": 13
+  },
+  "fits": {
+    "2112_all_flatLCDM_Om03": {
+      "beta": 1.3245601871240362,
+      "gamma": 0.4020070614639805,
+      "k": 0.0,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 118,
+      "neg2loglike": 22.70893224070937,
+      "om": 0.3,
+      "sigma": 0.23778527384486955,
+      "success": true
+    },
+    "2112_all_flatLCDM_freeOm": {
+      "beta": 1.3606920501233746,
+      "gamma": 0.4204788345971145,
+      "k": 0.0,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 118,
+      "neg2loglike": 17.99118651942361,
+      "om": 0.9999989999999861,
+      "sigma": 0.23263571525218585,
+      "success": true
+    },
+    "2112_all_flatLCDM_freeOm_3param": {
+      "beta": 1.5627767474309529,
+      "gamma": 0.44963017670554906,
+      "k": -0.2713868816285806,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 118,
+      "neg2loglike": -2.9744131113830052,
+      "om": 0.9999989999999992,
+      "sigma": 0.20926929298325853,
+      "success": true
+    },
+    "2112_high_flatLCDM_freeOm": {
+      "beta": 1.2657098085199072,
+      "gamma": 0.3832349939076718,
+      "k": 0.0,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 59,
+      "neg2loglike": 5.269670836332104,
+      "om": 0.9999989999996991,
+      "sigma": 0.2210606857799252,
+      "success": true
+    },
+    "2112_high_flatLCDM_freeOm_3param": {
+      "beta": 1.462776993525853,
+      "gamma": 0.41154308598978806,
+      "k": -0.1872833135317561,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 59,
+      "neg2loglike": 1.923224171255277,
+      "om": 0.9999989999999472,
+      "sigma": 0.21435544882447233,
+      "success": true
+    },
+    "2112_low_flatLCDM_freeOm": {
+      "beta": 1.4601889052146464,
+      "gamma": 0.4710532386570493,
+      "k": 0.0,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 59,
+      "neg2loglike": -4.585314042712968,
+      "om": 0.9999989999999883,
+      "sigma": 0.2051743917976318,
+      "success": true
+    },
+    "2112_low_flatLCDM_freeOm_3param": {
+      "beta": 1.5944443623820137,
+      "gamma": 0.47402272314850724,
+      "k": -0.31143203983346,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 59,
+      "neg2loglike": -6.808371502572127,
+      "om": 0.9999989963572762,
+      "sigma": 0.2000675746516798,
+      "success": true
+    },
+    "2512_L5100_flatLCDM_freeOm": {
+      "beta": 1.3897119631406873,
+      "gamma": 0.4533866123552283,
+      "k": 0.0,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 113,
+      "neg2loglike": -28.496900720624243,
+      "om": 0.9999982725194867,
+      "sigma": 0.16452716413162286,
+      "success": false
+    },
+    "2512_LHbeta_flatLCDM_freeOm": {
+      "beta": 1.2631157414460716,
+      "gamma": 0.46533832777998885,
+      "k": 0.0,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH",
+      "n": 100,
+      "neg2loglike": -10.115035507872001,
+      "om": 0.9999989999158487,
+      "sigma": 0.1786273255523712,
+      "success": true
+    },
+    "2512_LOIII_flatLCDM_freeOm": {
+      "beta": 1.4412383433514127,
+      "gamma": 0.45424466146465003,
+      "k": 0.0,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH",
+      "n": 100,
+      "neg2loglike": 43.649500535323135,
+      "om": 0.42887840130392524,
+      "sigma": 0.2645896191279862,
+      "success": false
+    }
+  }
+}

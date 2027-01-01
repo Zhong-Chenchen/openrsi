@@ -1,0 +1,9 @@
+N=24 kf=4 nu=0.1 exact deterministic Fourier polynomial
+ target=(1,0,0); phase changes one H sideband, with F and target fixed
+ phi/pi  total_E  total_H  |D|^2  LL  FH  2Re(LL.FH*)  |D+|^2  |D-|^2
+   0.0   5.0000   0.0000   4.0100  1.00  1.00       2.0000   2.2050   1.8050
+   0.5   5.0000   0.0000   2.0100  1.00  1.00       0.0000   1.1050   0.9050
+   1.0   5.0000   0.0000   0.0100  1.00  1.00      -2.0000   0.0050   0.0050
+   1.5   5.0000   0.0000   2.0100  1.00  1.00      -0.0000   1.1050   0.9050
+identity: |D|^2=nu^2+2+2 cos(phi); not a stationary time average
+ALL CHECKS PASS

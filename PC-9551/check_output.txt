@@ -1,0 +1,242 @@
+PC-9551 reproducibility check output
+
+Timestamp: 2027-01-01T23:10:32+08:00 (local clock label; +08 was not independently verified and is retained as recorded)
+Working directory: repository-local PC-9551
+Python: Python 3.10.12
+Poppler: pdftocairo version 22.02.0
+QPDF: qpdf version 10.6.3
+
+Commands
+========
+python3 -m py_compile scripts/*.py fig_extract/*.py
+pdftocairo -svg source_2312/fig3.pdf verification/replay_clean_final/fig3.svg
+pdftotext -layout source_2312/fig3.pdf verification/replay_clean_final/fig3.txt
+python3 scripts/extract_fig3_points.py verification/replay_clean_final/fig3.svg verification/replay_clean_final/fig3_points.csv verification/replay_clean_final/fig3_bands.csv
+python3 scripts/fit_fig3_baseline.py verification/replay_clean_final/fig3_points.csv
+python3 scripts/extract_figS1.py fig_extract/s1/FigS1.svg verification/replay_clean_final/s1_points.csv verification/replay_clean_final/s1_bands.csv
+python3 scripts/fit_figS1.py verification/replay_clean_final/s1_points.csv
+python3 scripts/extract_figS2.py fig_extract/s2/FigS2.svg verification/replay_clean_final/s2_points.csv verification/replay_clean_final/s2_bands.csv
+python3 scripts/fit_figS2.py verification/replay_clean_final/s2_points.csv
+python3 scripts/proxy_cutoff.py verification/replay_clean_final/s1_points.csv
+python3 scripts/proxy_cutoff_sensitivity.py verification/replay_clean_final/s1_points.csv
+python3 scripts/fit_cutoff_scaling.py verification/replay_clean_final/proxy_cutoff.txt
+python3 scripts/extract_figS3.py fig_extract/s3/FigS3.svg verification/replay_clean_final/figS3_timeseries_points.csv
+python3 scripts/check_submission.py
+
+Results
+=======
+py_compile=PASS
+clean replay=PASS
+fig3 digitised mean points=1754
+fig3 digitised shaded-band points=1651
+Fig.S1 mean points=1765; shaded-band points=1679
+Fig.S2 lines=750; shaded-band points=239
+QDF/SVG mean-trace first-point agreement: <= 0.00161 PDF points
+Fig.S2 ensemble slopes on 2<=kx<=8: velocity -3.945 +/- 0.025; trace -2.145 +/- 0.031
+Fig.S2 instantaneous slopes on 2<=kx<=8: velocity -5.334 +/- 0.049, -3.849 +/- 0.113; trace -0.335 +/- 0.235, -2.131 +/- 0.195
+Spectral sharpness fits: k10_velocity ~ Wi^0.5875495752; k10_trace ~ Wi^1.7401597484
+Sharpness leave-one-out ranges: velocity 0.3375254770..0.9043558820; trace 1.1356873215..2.9692187709
+Fig.S3 vector means: Run1 6092.80, Run2 5990.34, Run3 6210.70; intervals overlap
+
+Replay artifact SHA256
+======================
+5f31dc133835d003b77dba316f09ab66562f66e73a2b3ed73432035e77f6e147  verification/replay_clean_final/fig3_points.csv
+82b92bd7a1b07b57c98a30ac9c0987fa2259210b5a1a9bc0dd1fe3dd2e7b0c07  verification/replay_clean_final/fig3_bands.csv
+40d3bc44c7cf73eb6686587fcd5c214c81fd6281411db30e11abe6bcecbe3688  verification/replay_clean_final/s1_points.csv
+bb8bf78f1cf2b523c1c0e8f0d6afb0329baecaf181baa8955cf037efab795716  verification/replay_clean_final/s2_points.csv
+74dd32c6739d52985091b2bc59993b2693112e6cc40d6dbfa142e994bc10116f  verification/replay_clean_final/figS3_timeseries_points.csv
+
+Correction guards
+=================
+wrong expression [E_Theta/k^2]^2: absent from public derivation/docs
+Eq. (17) corrected form: E_f(k) = (mu_p/(mu_f tau_p))^2 E_Theta(k)/k^2
+wall-bounded response: no-slip Stokes operator A_S and Leray P_NS stated
+nonzero Re: projected time/advection term stated
+same-trace counterexample: present and labelled instantaneous-only
+source hashes: PASS
+formula_wall_re: PASS
+replay_artifacts: PASS
+git_diff_check: PASS
+all_checks: PASS
+
+QDF replay
+==========
+python3 fig_extract/extract_qdf_lines.py fig_extract/fig3-qdf.pdf fig_extract/qdf_line_compare_replay.csv
+segments=42; target mean traces=14; QDF/SVG first-point agreement <= 0.00161 PDF points
+
+2027-01-01T15:36:39+00:00  python3 -B verification/check_response.py
+{
+  "line_fits": [
+    [
+      "velocity",
+      150,
+      -4.139609049815891
+    ],
+    [
+      "velocity",
+      120,
+      -4.207427718554684
+    ],
+    [
+      "velocity",
+      100,
+      -4.24822240388086
+    ],
+    [
+      "velocity",
+      95,
+      -4.205447370607532
+    ],
+    [
+      "velocity",
+      90,
+      -4.208753543054503
+    ],
+    [
+      "velocity",
+      85,
+      -4.2469578849580385
+    ],
+    [
+      "velocity",
+      80,
+      -4.6402825166525306
+    ],
+    [
+      "stress",
+      150,
+      -2.183110455129265
+    ],
+    [
+      "stress",
+      120,
+      -2.145514591756584
+    ],
+    [
+      "stress",
+      100,
+      -2.4834739260032577
+    ],
+    [
+      "stress",
+      95,
+      -2.4736498884315523
+    ],
+    [
+      "stress",
+      90,
+      -2.5432069959683146
+    ],
+    [
+      "stress",
+      85,
+      -3.044012720425749
+    ],
+    [
+      "stress",
+      80,
+      -3.451439412342706
+    ]
+  ],
+  "thresholds": {
+    "velocity": {
+      "0.5": {
+        "cutoffs": [
+          11.937132827565778,
+          15.708421238042131,
+          16.964759092310615,
+          16.964759092310615,
+          16.336753107729454,
+          17.592536675345,
+          18.220410692132536
+        ],
+        "slope": 0.44847737989927305
+      },
+      "1.0": {
+        "cutoffs": [
+          18.848937990815593,
+          25.760331517364225,
+          27.017290119033348,
+          27.644658895852373,
+          27.644658895852373,
+          30.160253746679157,
+          31.41735200511765
+        ],
+        "slope": 0.5875639226547135
+      },
+      "1.5": {
+        "cutoffs": [
+          26.388934618306127,
+          34.55813270046024,
+          37.068896818116286,
+          37.69848737860159,
+          38.32550669393012,
+          42.098577872185416,
+          43.35531344814071
+        ],
+        "slope": 0.6041856199903406
+      }
+    },
+    "stretch": {
+      "0.5": {
+        "cutoffs": [
+          7.540688683190344,
+          10.053205493402794,
+          20.106737079415407,
+          21.364512455268333,
+          20.735651591266933,
+          25.135101549483934,
+          23.877407104727688
+        ],
+        "slope": 1.554154107768342
+      },
+      "1.0": {
+        "cutoffs": [
+          12.567346582747472,
+          18.85111245852852,
+          36.445617454494226,
+          38.95845938652242,
+          38.95845938652242,
+          45.87120081191686,
+          47.755588713269496
+        ],
+        "slope": 1.740126361151303
+      },
+      "1.5": {
+        "cutoffs": [
+          18.22251318833234,
+          32.674037088730884,
+          51.52744228266108,
+          51.52744228266108,
+          51.52744228266108,
+          54.66869467882383,
+          59.06827072409319
+        ],
+        "slope": 1.3247742461182697
+      }
+    }
+  },
+  "wall": "PASS: solenoidal, no slip, nonzero centreline, symmetric trace-free stress, Stokes balance"
+}
+
+2027-01-01T16:11:51.840098+00:00 Sharp gain replay
+python3 -B scripts/channel_gain.py > results/channel_gain.json
+OPENBLAS_NUM_THREADS=1 python3 -B verification/check_gain.py
+max relative gain errors by Ritz order: {8: np.float64(3.125013651561481e-05), 14: np.float64(1.3494760864318778e-12), 22: np.float64(1.3322676295501878e-15)}
+matched-window checks: 35
+n=4 m=3 k*gain=0.132193534
+n=5 m=4 k*gain=0.134680542
+n=6 m=4 k*gain=0.135440916
+n=7 m=5 k*gain=0.135945325
+n=8 m=6 k*gain=0.135969413
+n=9 m=6 k*gain=0.135993702
+n=10 m=7 k*gain=0.136077346
+n=11 m=8 k*gain=0.136063728
+n=12 m=8 k*gain=0.136007934
+Wi=150 slope=0.0433872 range_factor=1.1584393 minimax_factor=1.0763082
+Wi=120 slope=-0.0620241 range_factor=1.1835348 minimax_factor=1.0879038
+Wi=100 slope=0.2351234 range_factor=1.3486791 minimax_factor=1.1613264
+Wi=95 slope=0.2680763 range_factor=1.3773213 minimax_factor=1.1735933
+Wi=90 slope=0.3343247 range_factor=1.4981339 minimax_factor=1.2239828
+Wi=85 slope=0.7969017 range_factor=2.4228304 minimax_factor=1.5565444
+Wi=80 slope=0.8109822 range_factor=2.4500126 minimax_factor=1.5652516

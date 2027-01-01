@@ -1,0 +1,2 @@
+Page-space check 980 max units 0.030568689179631847 total rates 14 max events/s 0.006910343286492093
+PASS independent Poppler reconstruction of three pages

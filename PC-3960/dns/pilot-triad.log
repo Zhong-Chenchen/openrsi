@@ -1,0 +1,6 @@
+start_utc 2027-01-01T07:57:26.709371+00:00
+parameters {"amp": 0.32, "dt": 0.02, "energy": 0.6, "force": "ABC", "kf": 4, "n": 24, "nu": 0.025, "output": "dns/runs/pilot-triad.npz", "relative_phase": null, "restart": null, "seed": 3960, "shift": [0.0, 0.0, 0.0], "source_sign_every": 5, "steps": 20, "stride": 10, "triads": true}
+step=0 t=0 E=0.6 inject=-0.00365078 diss=0.67348 E_low=0.0717178 wall_s=0.12
+step=20 t=0.4 E=0.3938 inject=0.0981663 diss=0.47997 E_low=0.0629842 wall_s=0.62
+finish_utc 2027-01-01T07:57:27.341124+00:00
+output dns/runs/pilot-triad.npz seconds 0.632

@@ -1,0 +1,254 @@
+{
+  "generated_utc": "2027-01-01T15:33:09.184407+00:00",
+  "astropy_environment": {
+    "system_astropy_importable": false,
+    "swift_astropy_importable": false,
+    "public_reference": "https://docs.astropy.org/en/stable/coordinates/galactocentric.html",
+    "latest_v4_parameters": {
+      "galcen_distance_kpc": 8.122,
+      "z_sun_kpc": 0.0208,
+      "roll_deg": 0.0,
+      "x_axis": "from projected Sun to Galactic center"
+    }
+  },
+  "geometry": {
+    "simplified": "x=-R+d*g_x,y=d*g_y,z=zsun+d*g_z",
+    "astropy": "theta=asin(zsun/R); x=cos(theta)*d*g_x+sin(theta)*d*g_z-R*cos(theta); y=d*g_y; z=-sin(theta)*d*g_x+cos(theta)*d*g_z+R*sin(theta)"
+  },
+  "baseline": {
+    "n": 64,
+    "median_error_deg": 0.10650902572236709,
+    "max_error_deg": 16.34382394171445,
+    "n_gt_1deg": 2,
+    "anomalies": [
+      [
+        "Corvus",
+        16.34382394171445
+      ],
+      [
+        "20.0-1",
+        4.4065694111945195
+      ],
+      [
+        "Pal 5",
+        0.17761870326197646
+      ],
+      [
+        "Ravi",
+        0.16069756492961831
+      ],
+      [
+        "Ylgr",
+        0.15512568950821287
+      ],
+      [
+        "Pegasus",
+        0.15448109126079226
+      ],
+      [
+        "PS1-C",
+        0.15074735898412792
+      ],
+      [
+        "Indus",
+        0.14839784764524339
+      ],
+      [
+        "Magellanic",
+        0.1456776931879937
+      ],
+      [
+        "Hermus",
+        0.14535087069435615
+      ]
+    ],
+    "simplified_stats": {
+      "n": 64,
+      "fixed_count": 20,
+      "scan_max": 25
+    },
+    "astropy_stats": {
+      "n": 64,
+      "fixed_count": 20,
+      "scan_max": 25
+    }
+  },
+  "current": {
+    "n": 141,
+    "median_error_deg": 0.09270973237352814,
+    "max_error_deg": 0.6375298758621691,
+    "n_gt_1deg": 0,
+    "anomalies": [
+      [
+        "NGC1261a",
+        0.6375298758621691
+      ],
+      [
+        "C-4",
+        0.6249389818319111
+      ],
+      [
+        "New-26",
+        0.5942954473133814
+      ],
+      [
+        "M2",
+        0.27736693034168797
+      ],
+      [
+        "New-17",
+        0.2731826548424267
+      ],
+      [
+        "NGC7492",
+        0.23956435261833317
+      ],
+      [
+        "NGC6362",
+        0.22199754451131654
+      ],
+      [
+        "TucanaIII",
+        0.19952550895193055
+      ],
+      [
+        "Hrid",
+        0.1958304026890513
+      ],
+      [
+        "New-14",
+        0.19139993910767283
+      ]
+    ],
+    "simplified_stats": {
+      "n": 141,
+      "fixed_count": 32,
+      "scan_max": 46
+    },
+    "astropy_stats": {
+      "n": 141,
+      "fixed_count": 32,
+      "scan_max": 47
+    }
+  },
+  "R_z_sensitivity": {
+    "R8.1_z0.027": {
+      "baseline": {
+        "n": 64,
+        "fixed_count": 20,
+        "scan_max": 25
+      },
+      "current": {
+        "n": 141,
+        "fixed_count": 32,
+        "scan_max": 47
+      }
+    },
+    "R8.122_z0.0208": {
+      "baseline": {
+        "n": 64,
+        "fixed_count": 20,
+        "scan_max": 25
+      },
+      "current": {
+        "n": 141,
+        "fixed_count": 32,
+        "scan_max": 47
+      }
+    },
+    "R8.5_z0.0": {
+      "baseline": {
+        "n": 64,
+        "fixed_count": 21,
+        "scan_max": 25
+      },
+      "current": {
+        "n": 141,
+        "fixed_count": 33,
+        "scan_max": 47
+      }
+    }
+  },
+  "sagittarius": {
+    "method": "fixed Law (2010) pole (273.8,-14.5) from Riley-Strigari Section 3.1; no two-point cross product",
+    "endpoint_alternative_current_only": {
+      "simp": {
+        "n": 141,
+        "fixed_count": 32,
+        "scan_max": 46,
+        "distance_from_law_deg": 2.0093978970172457
+      },
+      "ast": {
+        "n": 141,
+        "fixed_count": 32,
+        "scan_max": 47,
+        "distance_from_law_deg": 2.0105011762750022
+      }
+    }
+  },
+  "galstreams_track_audit": {
+    "available": true,
+    "n_compared": 141,
+    "median_heliocentric_midpole_vs_summary_deg": 0.13311978853868453,
+    "max_deg": 42.74921222070724,
+    "n_gt_5deg": 14,
+    "anomalies": [
+      [
+        "NGC1261",
+        5.217047426573342
+      ],
+      [
+        "OmegaCen-Fimbulthul",
+        5.67132868582981
+      ],
+      [
+        "Aquarius",
+        5.738668400849103
+      ],
+      [
+        "NGC6362",
+        7.271417789916562
+      ],
+      [
+        "New-19",
+        9.653005113304165
+      ],
+      [
+        "AAU-AliqaUma",
+        10.904791051659293
+      ],
+      [
+        "New-27",
+        10.96921826793054
+      ],
+      [
+        "New-20",
+        12.761664500971364
+      ],
+      [
+        "New-15",
+        13.28089336655283
+      ],
+      [
+        "Cetus-Palca",
+        14.294910107142433
+      ],
+      [
+        "New-21",
+        21.044394904251284
+      ],
+      [
+        "New-24",
+        22.71680888013275
+      ],
+      [
+        "C-9",
+        27.312302172897883
+      ],
+      [
+        "New-9",
+        42.74921222070724
+      ]
+    ]
+  }
+}

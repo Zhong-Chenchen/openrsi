@@ -1,0 +1,12 @@
+{
+  "generated_utc": "2027-01-01T13:45:36.068375+00:00",
+  "grid_per_axis": 32,
+  "method": "50-digit outward-rounded midpoint quadrature and interval automatic differentiation for pure second derivatives",
+  "interval": [
+    0.2860959257669165,
+    0.2866819348234533
+  ],
+  "certified_lower_claim": ">0.28609",
+  "error_proof": "per box |integral - area*midpoint| <= h^4/24*(sup|f_ss|+sup|f_ww|)",
+  "scope": "gap between singleton-event probabilities in complete marked state and start measures; not volume-marginal TV"
+}

@@ -1,0 +1,8 @@
+{"max_residual": 0.004828038876210083, "max_oz_consistency": 0.004828038878099683, "min_sk": 0.004984678873095468, "energy": -0.7813110855933452, "G": 1.0, "alpha": 1.0, "N": 2048, "R": 100.0, "calls": 3502, "success": false, "solver_message": "The maximum number of iterations allowed has been reached.", "seconds": 6.895278692245483, "rmin": 0.001, "rmax": 100.0, "offset": -0.0008137561595841841, "method": "FFTLog"}
+Traceback (most recent call last):
+  File "<PROJECT_ROOT>/baseline/hnc_fftlog.py", line 46, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "<PROJECT_ROOT>/baseline/hnc_fftlog.py", line 44, in main
+    raise RuntimeError('FFTLog HNC did not converge')
+RuntimeError: FFTLog HNC did not converge

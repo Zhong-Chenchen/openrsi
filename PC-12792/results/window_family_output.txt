@@ -1,0 +1,10 @@
+grid_rows 212
+two_baksan_events min_max 0.02550355310963652 at 7.687 min_all 0.0391860361429916 at 7.687 monotone True True
+one_baksan_event min_max 0.05550227111590925 at 9.099 min_all 0.07593133020598664 at 9.099 monotone True True
+descriptive_stratum_sum_maximum_mark 0.08100582422554578
+specified_grid_bonferroni_maximum_mark 0.14229703136105765
+specified_grid_bonferroni_all_rank 0.2183318689252657
+specified_grid_bonferroni_both_statistics 0.2845940627221153
+energy_scale 1.0 sum 0.08100582422554578
+energy_scale 1.05 sum 0.08693059591914344
+energy_scale 1.1 sum 0.09326751116353328

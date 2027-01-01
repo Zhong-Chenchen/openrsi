@@ -1,0 +1,302 @@
+{
+  "reference": [
+    {
+      "a": 1.0,
+      "h": 0.8,
+      "points": [
+        [
+          0.0,
+          1.7320508075688772
+        ],
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.8
+        ],
+        [
+          1.1928203230275511,
+          1.2660254037844385
+        ],
+        [
+          -1.1928203230275511,
+          1.2660254037844385
+        ]
+      ],
+      "triangles": [
+        {
+          "index": 0,
+          "vertices": [
+            1,
+            0,
+            5
+          ],
+          "area": 0.8000000000000002,
+          "center": [
+            -0.3051442841485015,
+            0.7535254037844387
+          ],
+          "radius": 1.025,
+          "barycentric": [
+            0.6406249999999998,
+            0.6406249999999998,
+            -0.28124999999999956
+          ],
+          "stable": false,
+          "terminal": 2
+        },
+        {
+          "index": 1,
+          "vertices": [
+            0,
+            2,
+            4
+          ],
+          "area": 0.8000000000000002,
+          "center": [
+            0.3051442841485015,
+            0.7535254037844387
+          ],
+          "radius": 1.025,
+          "barycentric": [
+            0.6406249999999998,
+            0.6406249999999998,
+            -0.28124999999999956
+          ],
+          "stable": false,
+          "terminal": 2
+        },
+        {
+          "index": 2,
+          "vertices": [
+            1,
+            2,
+            0
+          ],
+          "area": 1.7320508075688772,
+          "center": [
+            0.0,
+            0.5773502691896256
+          ],
+          "radius": 1.1547005383792515,
+          "barycentric": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333334
+          ],
+          "stable": true,
+          "terminal": 2
+        },
+        {
+          "index": 3,
+          "vertices": [
+            2,
+            1,
+            3
+          ],
+          "area": 0.8,
+          "center": [
+            -0.0,
+            0.22499999999999992
+          ],
+          "radius": 1.025,
+          "barycentric": [
+            0.6406249999999999,
+            0.6406249999999999,
+            -0.2812499999999998
+          ],
+          "stable": false,
+          "terminal": 2
+        }
+      ],
+      "root_index": 2,
+      "root_area": 1.7320508075688772,
+      "root_radius": 1.1547005383792515,
+      "basin_area": 4.132050807568877,
+      "basin_members": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ratio": 2.385640646055102,
+      "label": "B_one_or_three_unstable",
+      "root_radius_min": 1.1540058527182975,
+      "root_radius_max": 1.155330916977813,
+      "root_radius_mean": 1.1547322362208896,
+      "basin_area_min": 4.128599494818951,
+      "basin_area_max": 4.134978967777708,
+      "basin_area_mean": 4.13206314505929,
+      "ratio_min": 2.3838478202313182,
+      "ratio_max": 2.387703115493078,
+      "ratio_mean": 2.385517720649659,
+      "n_min": 4.0,
+      "n_max": 4.0,
+      "n_mean": 4.0,
+      "stable_neighbor_min": 0
+    },
+    {
+      "a": 1.0,
+      "h": 1.2,
+      "points": [
+        [
+          0.0,
+          1.7320508075688772
+        ],
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.2
+        ],
+        [
+          1.5392304845413265,
+          1.4660254037844385
+        ],
+        [
+          -1.5392304845413265,
+          1.4660254037844385
+        ]
+      ],
+      "triangles": [
+        {
+          "index": 0,
+          "vertices": [
+            1,
+            0,
+            5
+          ],
+          "area": 1.2,
+          "center": [
+            -0.6587713240271473,
+            0.9576920704511054
+          ],
+          "radius": 1.0166666666666666,
+          "barycentric": [
+            0.423611111111111,
+            0.423611111111111,
+            0.15277777777777807
+          ],
+          "stable": true,
+          "terminal": 0
+        },
+        {
+          "index": 1,
+          "vertices": [
+            0,
+            2,
+            4
+          ],
+          "area": 1.2,
+          "center": [
+            0.6587713240271471,
+            0.9576920704511053
+          ],
+          "radius": 1.0166666666666666,
+          "barycentric": [
+            0.4236111111111111,
+            0.4236111111111111,
+            0.15277777777777773
+          ],
+          "stable": true,
+          "terminal": 1
+        },
+        {
+          "index": 2,
+          "vertices": [
+            1,
+            2,
+            0
+          ],
+          "area": 1.7320508075688772,
+          "center": [
+            0.0,
+            0.5773502691896256
+          ],
+          "radius": 1.1547005383792515,
+          "barycentric": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333334
+          ],
+          "stable": true,
+          "terminal": 2
+        },
+        {
+          "index": 3,
+          "vertices": [
+            2,
+            1,
+            3
+          ],
+          "area": 1.2,
+          "center": [
+            -0.0,
+            -0.18333333333333332
+          ],
+          "radius": 1.0166666666666666,
+          "barycentric": [
+            0.4236111111111111,
+            0.4236111111111111,
+            0.15277777777777773
+          ],
+          "stable": true,
+          "terminal": 3
+        }
+      ],
+      "root_index": 2,
+      "root_area": 1.7320508075688772,
+      "root_radius": 1.1547005383792515,
+      "basin_area": 1.7320508075688772,
+      "basin_members": [
+        2
+      ],
+      "ratio": 1.0,
+      "label": "A_all_neighbors_stable",
+      "root_radius_min": 1.1540983209542446,
+      "root_radius_max": 1.1553704324543486,
+      "root_radius_mean": 1.154709886699985,
+      "basin_area_min": 1.7302438451486772,
+      "basin_area_max": 1.7340610369646496,
+      "basin_area_mean": 1.732078308257388,
+      "ratio_min": 1.0,
+      "ratio_max": 1.0,
+      "ratio_mean": 1.0,
+      "n_min": 1.0,
+      "n_max": 1.0,
+      "n_mean": 1.0,
+      "stable_neighbor_min": 0
+    }
+  ],
+  "ratio_reference": 2.385640646055102,
+  "delta_log_reference": 0.8694677029679917,
+  "variance_bound_symbolic": "p_epsilon*(1-p_epsilon)*Delta_epsilon^2",
+  "poisson": {
+    "rho": 1.0,
+    "delta": 0.001,
+    "guard_area": 36.0,
+    "disc_area": 3.1415926535897933e-06,
+    "probability_lower_bound": 2.229964183247356e-49,
+    "log_probability": -112.02468403268925,
+    "note": "one obstacle in each of six disjoint placement discs and no other obstacle in the guard rectangle"
+  },
+  "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+  "numpy": "2.0.1",
+  "scipy": "1.14.1",
+  "eta": 0.001,
+  "trials": 100,
+  "seed": 1
+}

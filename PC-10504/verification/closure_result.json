@@ -1,0 +1,117 @@
+{
+  "exact_frequency_differences_kHz": {
+    "A12_minus_A23_kHz": "13.300000000000000000",
+    "A26_minus_A27_kHz": "17.000000000000000000",
+    "A26_minus_A29_kHz": "32.200000000000000000",
+    "A27_minus_A29_kHz": "15.200000000000000000",
+    "A6_minus_A7_kHz": "0.017000000000000000",
+    "A9_minus_A22_kHz": "-5.710000000000000000"
+  },
+  "expansion_1p7_old_only": {
+    "mixed_chi2": 6.150996500501516,
+    "mixed_p": 0.4064898417170395,
+    "new_uncertainty_unscaled": true,
+    "old_chi2": 6.10126920923378,
+    "old_p": 0.2964893584461493
+  },
+  "generated_utc": "2027-01-01T15:39:22.551656+00:00",
+  "groups": {
+    "A12_A23": {
+      "chi2": 3.9343861209964412,
+      "contrast_kHz": [
+        "13.300000000000000000"
+      ],
+      "contrast_u_kHz": [
+        "6.705221845696084051"
+      ],
+      "dof": 1,
+      "p": 0.047308404052113166
+    },
+    "A26_A27_A29": {
+      "chi2": 4.805285617530564,
+      "contrast_kHz": [
+        "-17.000000000000000000",
+        "-32.200000000000000000"
+      ],
+      "contrast_u_kHz": [
+        "21.931712199461308817",
+        "20.254382241875460369"
+      ],
+      "dof": 2,
+      "p": 0.09047851961535616
+    },
+    "A6_A7": {
+      "chi2": 4.413426590513423,
+      "contrast_kHz": [
+        "0.017000000000000000"
+      ],
+      "contrast_u_kHz": [
+        "0.008092094907995086"
+      ],
+      "dof": 1,
+      "p": 0.035657148027402163
+    },
+    "A9_A22": {
+      "chi2": 4.479569685645196,
+      "contrast_kHz": [
+        "-5.710000000000000000"
+      ],
+      "contrast_u_kHz": [
+        "2.697850996626759593"
+      ],
+      "dof": 1,
+      "p": 0.03430235667400886
+    }
+  },
+  "joint_old": {
+    "chi2": 17.632668014685624,
+    "contrast_kHz": [
+      "13.300000000000000000",
+      "-5.710000000000000000",
+      "0.017000000000000000",
+      "-17.000000000000000000",
+      "-32.200000000000000000"
+    ],
+    "dof": 5,
+    "p": 0.003443818385146766
+  },
+  "limitations": [
+    "The Table XIII entries omitted by the report are set to zero only for this rounded-table audit.",
+    "The 2026 new measurement is treated independent except for the explicit unknown A23-new covariance sensitivity scan.",
+    "The 1.7 calculation scales old CODATA covariance only; it is not a nonlinear refit."
+  ],
+  "new_2026_8S": {
+    "conditional_dof": 6,
+    "conditional_increment": 0.1381749917891796,
+    "conditional_joint_chi2": 17.770843006474806,
+    "conditional_p": 0.006831128864495068,
+    "difference_A10_minus_new_kHz": "10.350000000000000000",
+    "difference_covariance_with_old_d1_kHz2": "24.944128000000000000",
+    "marginal_chi2": 1.3782493348223706,
+    "marginal_dof": 1,
+    "marginal_p": 0.24039957448643068,
+    "sensitivity_unknown_A23_new_covariance": [
+      {
+        "chi2": 17.882684688818447,
+        "increment": 0.2500166741328235,
+        "p_df6": 0.006532158071309387,
+        "rho_A23_new": "-1"
+      },
+      {
+        "chi2": 17.770843006474806,
+        "increment": 0.1381749917891796,
+        "p_df6": 0.006831128864495068,
+        "rho_A23_new": "0"
+      },
+      {
+        "chi2": 17.688781193823324,
+        "increment": 0.056113179137700496,
+        "p_df6": 0.0070588834358032895,
+        "rho_A23_new": "1"
+      }
+    ],
+    "u_kHz": "8.816098910515920476",
+    "variance_kHz2": "77.723600000000000000"
+  },
+  "numeric_policy": "all A frequencies, uncertainties, covariances and contrasts parsed as Fraction decimal strings; only chi-square tail calls use float"
+}

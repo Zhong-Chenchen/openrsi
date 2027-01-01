@@ -1,0 +1,4 @@
+The initial sandboxed read-only curl attempt for the public Aldous source
+failed with: curl: (6) Could not resolve host: www.stat.berkeley.edu
+The approved read-only retry succeeded; the original PDF and its SHA-256
+are retained in this directory and documented in README.md.

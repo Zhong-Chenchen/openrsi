@@ -1,0 +1,130 @@
+{
+  "frozen_fit": "inversion/results/positive_fit.json",
+  "bridge": "B_G=(G/10)B_10 operational taper",
+  "blind": [
+    {
+      "gamma": 20,
+      "data": "simulation/blind_g20_n100_s62992101",
+      "blocks": 10,
+      "solver_residual": 9.65645063910614e-10,
+      "continuation": {
+        "direct_success": false,
+        "direct_failure": "(34, 'Numerical result out of range')",
+        "continuation_steps": 10
+      },
+      "hnc_residual": 6.392573068114693e-10,
+      "g": {
+        "hnc_rmse": 0.07703083130361553,
+        "bridge_rmse": 0.027465281841750788,
+        "ratio": 0.35654920733617573
+      },
+      "S": {
+        "hnc_rmse": 0.1007100195567817,
+        "bridge_rmse": 0.048409088186383564,
+        "ratio": 0.4806779742415783
+      },
+      "annular": {
+        "g": {
+          "baseline_rmse": 0.07723605590820745,
+          "bridge_rmse": 0.02759557419837447,
+          "ratio_bridge_to_hnc": 0.3572887542467331,
+          "delta_mse_block_mean": -0.005203892616917756,
+          "delta_mse_block_sem_descriptive": 0.0003932355396862259,
+          "n_points": 94,
+          "block_mse_gains": [
+            0.004578572199023238,
+            0.005479730783489985,
+            0.005194704608495855,
+            0.005882046339183723,
+            0.007058750545311162,
+            0.0042494295808155735,
+            0.004685505028339747,
+            0.006873882382274008,
+            0.0028415175788246414,
+            0.005194787123419635
+          ]
+        },
+        "S": {
+          "baseline_rmse": 0.1007100195567817,
+          "bridge_rmse": 0.048409088186383564,
+          "ratio_bridge_to_hnc": 0.4806779742415783,
+          "delta_mse_block_mean": -0.007799068220090294,
+          "delta_mse_block_sem_descriptive": 0.0007774923026900533,
+          "n_points": 232,
+          "block_mse_gains": [
+            0.007026558666694033,
+            0.007243845218157074,
+            0.007024675128527589,
+            0.008773753021314928,
+            0.011369962460383822,
+            0.005729016825309804,
+            0.006101798206194427,
+            0.012337377479852491,
+            0.004421246653759461,
+            0.0079624485407093
+          ]
+        },
+        "max_residual": 9.65645063910614e-10,
+        "min_S": 0.0021078474728312866
+      }
+    },
+    {
+      "gamma": 60,
+      "data": "simulation/blind_g60_n100_s62996101",
+      "blocks": 6,
+      "solver_residual": 4.5198035591997865e-10,
+      "continuation": {
+        "direct_success": false,
+        "direct_failure": "(34, 'Numerical result out of range')",
+        "continuation_steps": 10
+      },
+      "hnc_residual": 6.362696480799457e-10,
+      "g": {
+        "hnc_rmse": 0.17180590697323248,
+        "bridge_rmse": 0.06904926469974311,
+        "ratio": 0.4019027396450406
+      },
+      "S": {
+        "hnc_rmse": 0.24648895270883053,
+        "bridge_rmse": 0.1239416493341981,
+        "ratio": 0.5028284147103598
+      },
+      "annular": {
+        "g": {
+          "baseline_rmse": 0.17221238214252052,
+          "bridge_rmse": 0.06962118819259372,
+          "ratio_bridge_to_hnc": 0.4042751591170501,
+          "delta_mse_block_mean": -0.024809994717852973,
+          "delta_mse_block_sem_descriptive": 0.0017648966998420042,
+          "n_points": 94,
+          "block_mse_gains": [
+            0.022984435634927393,
+            0.030028248169725116,
+            0.029461401010105647,
+            0.020697388323709577,
+            0.02572570037289064,
+            0.019962794795759454
+          ]
+        },
+        "S": {
+          "baseline_rmse": 0.24648895270883053,
+          "bridge_rmse": 0.1239416493341981,
+          "ratio_bridge_to_hnc": 0.5028284147103598,
+          "delta_mse_block_mean": -0.04539527136781476,
+          "delta_mse_block_sem_descriptive": 0.005722136855759449,
+          "n_points": 232,
+          "block_mse_gains": [
+            0.039739673267584756,
+            0.062468742419082374,
+            0.06294821491014,
+            0.03274997304765118,
+            0.042595609980013,
+            0.031869414582417266
+          ]
+        },
+        "max_residual": 4.5198035591997865e-10,
+        "min_S": 0.0007056670991907423
+      }
+    }
+  ]
+}

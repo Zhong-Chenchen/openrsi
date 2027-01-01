@@ -1,0 +1,181 @@
+[
+  {
+    "axis_errors": [
+      {
+        "error": -8.881784197001252e-16,
+        "float": 6.999999999999999,
+        "integer": 7
+      },
+      {
+        "error": 8.881784197001252e-16,
+        "float": -6.999999999999999,
+        "integer": -7
+      }
+    ],
+    "edge_new_only": 0,
+    "edge_old_only": 0,
+    "kf": 3,
+    "low_new_only": 0,
+    "low_new_only_vectors": [],
+    "low_old_only": 0,
+    "low_old_only_vectors": [],
+    "mask_new_only": 0,
+    "mask_new_only_examples": [],
+    "mask_old_only": 0,
+    "mask_old_only_examples": [],
+    "n": 24
+  },
+  {
+    "axis_errors": [
+      {
+        "error": -8.881784197001252e-16,
+        "float": 6.999999999999999,
+        "integer": 7
+      },
+      {
+        "error": 8.881784197001252e-16,
+        "float": -6.999999999999999,
+        "integer": -7
+      }
+    ],
+    "edge_new_only": 0,
+    "edge_old_only": 0,
+    "kf": 4,
+    "low_new_only": 0,
+    "low_new_only_vectors": [],
+    "low_old_only": 0,
+    "low_old_only_vectors": [],
+    "mask_new_only": 0,
+    "mask_new_only_examples": [],
+    "mask_old_only": 0,
+    "mask_old_only_examples": [],
+    "n": 24
+  },
+  {
+    "axis_errors": [],
+    "edge_new_only": 0,
+    "edge_old_only": 0,
+    "kf": 5,
+    "low_new_only": 0,
+    "low_new_only_vectors": [],
+    "low_old_only": 0,
+    "low_old_only_vectors": [],
+    "mask_new_only": 0,
+    "mask_new_only_examples": [],
+    "mask_old_only": 0,
+    "mask_old_only_examples": [],
+    "n": 30
+  },
+  {
+    "axis_errors": [],
+    "edge_new_only": 0,
+    "edge_old_only": 0,
+    "kf": 4,
+    "low_new_only": 0,
+    "low_new_only_vectors": [],
+    "low_old_only": 0,
+    "low_old_only_vectors": [],
+    "mask_new_only": 0,
+    "mask_new_only_examples": [],
+    "mask_old_only": 0,
+    "mask_old_only_examples": [],
+    "n": 32
+  },
+  {
+    "axis_errors": [
+      {
+        "error": 4.440892098500626e-16,
+        "float": 3.0000000000000004,
+        "integer": 3
+      },
+      {
+        "error": 8.881784197001252e-16,
+        "float": 6.000000000000001,
+        "integer": 6
+      },
+      {
+        "error": 8.881784197001252e-16,
+        "float": 7.000000000000001,
+        "integer": 7
+      },
+      {
+        "error": 1.7763568394002505e-15,
+        "float": 12.000000000000002,
+        "integer": 12
+      },
+      {
+        "error": 1.7763568394002505e-15,
+        "float": 14.000000000000002,
+        "integer": 14
+      },
+      {
+        "error": -1.7763568394002505e-15,
+        "float": -14.000000000000002,
+        "integer": -14
+      },
+      {
+        "error": -1.7763568394002505e-15,
+        "float": -12.000000000000002,
+        "integer": -12
+      },
+      {
+        "error": -8.881784197001252e-16,
+        "float": -7.000000000000001,
+        "integer": -7
+      },
+      {
+        "error": -8.881784197001252e-16,
+        "float": -6.000000000000001,
+        "integer": -6
+      },
+      {
+        "error": -4.440892098500626e-16,
+        "float": -3.0000000000000004,
+        "integer": -3
+      }
+    ],
+    "edge_new_only": 0,
+    "edge_old_only": 0,
+    "kf": 4,
+    "low_new_only": 6,
+    "low_new_only_vectors": [
+      [
+        0,
+        0,
+        3
+      ],
+      [
+        0,
+        0,
+        -3
+      ],
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        -3,
+        0
+      ],
+      [
+        3,
+        0,
+        0
+      ],
+      [
+        -3,
+        0,
+        0
+      ]
+    ],
+    "low_old_only": 0,
+    "low_old_only_vectors": [],
+    "mask_new_only": 0,
+    "mask_new_only_examples": [],
+    "mask_old_only": 0,
+    "mask_old_only_examples": [],
+    "n": 40
+  }
+]

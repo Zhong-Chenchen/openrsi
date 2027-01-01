@@ -1,0 +1,3512 @@
+PC-4657 reproducibility harness
+UTC 2027-01-01T13:56:21Z
+Python interpreter python
+Environment:
+python 3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0] numpy 2.0.1 scipy 1.14.1 shapely 2.0.6 mpmath 1.3.0
+Compile:
+SKIP_LP=1: reusing the recorded independent verifier and collective LP outputs; no LP is run.
+Fixed-dimensional interval formulas and independent geometric checks:
+{
+  "generated_utc": "2027-01-01T13:56:22.494907+00:00",
+  "arithmetic": "mpmath.iv outward-rounded, 72 decimal digits",
+  "scope": "fixed d; numerical enclosures do not establish a high-dimensional uniform lower bound",
+  "formulas": {
+    "projection": "Gamma((m+p)/2)Gamma(d/2)/(Gamma(m/2)Gamma((d+p)/2))",
+    "shape_j": "E[S^(j+1)]/((d!)^j E[S])",
+    "variance": "(Var X / M^2) exp(-(2^(d/2)-1) rho kappa_d R^d)",
+    "tv": "(Var X / (M E X)) exp(-(2^(d/2)-1) rho kappa_d R^d)"
+  },
+  "dimensions": {
+    "2": {
+      "det_one": [
+        0.6366197723675812,
+        0.6366197723675814
+      ],
+      "det_two": [
+        0.4999999999999999,
+        0.5000000000000001
+      ],
+      "det_three": [
+        0.4244131815783875,
+        0.4244131815783876
+      ],
+      "det_pair_11": [
+        0.405284734569351,
+        0.4052847345693511
+      ],
+      "det_pair_21": [
+        0.3183098861837906,
+        0.3183098861837907
+      ],
+      "det_triple_111": [
+        0.23873241463784295,
+        0.238732414637843
+      ],
+      "S1": [
+        1.9098593171027436,
+        1.909859317102744
+      ],
+      "S2": [
+        3.9317084074161057,
+        3.9317084074161066
+      ],
+      "S3": [
+        8.43521198387045,
+        8.435211983870454
+      ],
+      "shape_mean": [
+        1.0293188540663052,
+        1.0293188540663056
+      ],
+      "shape_second": [
+        1.1041666666666663,
+        1.1041666666666667
+      ],
+      "shape_variance": [
+        0.044669363330294344,
+        0.04466936333029436
+      ],
+      "max_volume": [
+        1.2990381056766576,
+        1.299038105676658
+      ],
+      "stable_intensity_over_rho": [
+        0.9999999999999998,
+        1.0000000000000002
+      ],
+      "annulus_rate": [
+        0.9999999999999998,
+        1.0000000000000002
+      ],
+      "log_variance_coefficient": [
+        0.02647073382535961,
+        0.026470733825359617
+      ],
+      "tv_coefficient": [
+        0.03340703591362673,
+        0.033407035913626745
+      ],
+      "mode_log_variance_lower": [
+        0.00973803876707129,
+        0.009738038767071293
+      ],
+      "unconditional_log_variance_lower": [
+        0.006617683456339903,
+        0.006617683456339904
+      ],
+      "mode_tv_lower": [
+        0.012289761703099308,
+        0.012289761703099311
+      ],
+      "planar_lune_mode_tv_lower": [
+        0.01949718044065122,
+        0.019497180440651227
+      ]
+    },
+    "3": {
+      "det_one": [
+        0.3926990816987241,
+        0.3926990816987242
+      ],
+      "det_two": [
+        0.22222222222222218,
+        0.22222222222222224
+      ],
+      "det_three": [
+        0.14726215563702152,
+        0.14726215563702158
+      ],
+      "det_pair_11": [
+        0.16666666666666663,
+        0.16666666666666669
+      ],
+      "det_pair_21": [
+        0.09817477042468102,
+        0.09817477042468105
+      ],
+      "det_triple_111": [
+        0.07073553026306457,
+        0.0707355302630646
+      ],
+      "S1": [
+        1.5707963267948963,
+        1.5707963267948968
+      ],
+      "S2": [
+        2.8888888888888884,
+        2.8888888888888893
+      ],
+      "S3": [
+        5.820993084150152,
+        5.820993084150154
+      ],
+      "shape_mean": [
+        0.3065206311399465,
+        0.3065206311399466
+      ],
+      "shape_second": [
+        0.10293775811624821,
+        0.10293775811624824
+      ],
+      "shape_variance": [
+        0.008982860801817042,
+        0.008982860801817046
+      ],
+      "max_volume": [
+        0.5132002392796672,
+        0.5132002392796674
+      ],
+      "stable_intensity_over_rho": [
+        1.8505508252042544,
+        1.8505508252042548
+      ],
+      "annulus_rate": [
+        1.8284271247461898,
+        1.8284271247461903
+      ],
+      "log_variance_coefficient": [
+        0.03410679960689908,
+        0.034106799606899094
+      ],
+      "tv_coefficient": [
+        0.057104207485899165,
+        0.05710420748589918
+      ],
+      "mode_log_variance_lower": [
+        0.0008804188814464927,
+        0.0008804188814464929
+      ],
+      "unconditional_log_variance_lower": [
+        0.0015073218304130635,
+        0.0015073218304130639
+      ],
+      "mode_tv_lower": [
+        0.0014740644991637997,
+        0.0014740644991638001
+      ]
+    },
+    "4": {
+      "det_one": [
+        0.24016873159665245,
+        0.2401687315966525
+      ],
+      "det_two": [
+        0.09374999999999997,
+        0.09375000000000001
+      ],
+      "det_three": [
+        0.04611239646655727,
+        0.046112396466557286
+      ],
+      "det_pair_11": [
+        0.06754745576155849,
+        0.06754745576155852
+      ],
+      "det_pair_21": [
+        0.028820247791598294,
+        0.0288202477915983
+      ],
+      "det_triple_111": [
+        0.020264236728467548,
+        0.020264236728467555
+      ],
+      "S1": [
+        1.2008436579832622,
+        1.2008436579832626
+      ],
+      "S2": [
+        1.81969911523117,
+        1.8196991152311703
+      ],
+      "S3": [
+        3.175631053536737,
+        3.175631053536738
+      ],
+      "shape_mean": [
+        0.06313960686214674,
+        0.06313960686214677
+      ],
+      "shape_second": [
+        0.004591145833333332,
+        0.004591145833333333
+      ],
+      "shape_variance": [
+        0.0006045358786268817,
+        0.0006045358786268819
+      ],
+      "max_volume": [
+        0.14557734228514252,
+        0.14557734228514257
+      ],
+      "stable_intensity_over_rho": [
+        4.74074074074074,
+        4.740740740740741
+      ],
+      "annulus_rate": [
+        2.999999999999999,
+        3.0000000000000004
+      ],
+      "log_variance_coefficient": [
+        0.02852558160601775,
+        0.028525581606017758
+      ],
+      "tv_coefficient": [
+        0.06576978482632287,
+        0.0657697848263229
+      ],
+      "mode_log_variance_lower": [
+        3.52033643745724e-06,
+        3.520336437457241e-06
+      ],
+      "unconditional_log_variance_lower": [
+        0.00011142805314850684,
+        0.00011142805314850687
+      ],
+      "mode_tv_lower": [
+        8.116636260239575e-06,
+        8.116636260239578e-06
+      ]
+    },
+    "5": {
+      "det_one": [
+        0.1463814617593209,
+        0.14638146175932096
+      ],
+      "det_two": [
+        0.03839999999999999,
+        0.038400000000000004
+      ],
+      "det_three": [
+        0.013553839051788972,
+        0.013553839051788976
+      ],
+      "det_pair_11": [
+        0.026999999999999996,
+        0.027000000000000003
+      ],
+      "det_pair_21": [
+        0.008132303431073382,
+        0.008132303431073386
+      ],
+      "det_triple_111": [
+        0.005624999999999999,
+        0.005625000000000001
+      ],
+      "S1": [
+        0.8782887705559255,
+        0.8782887705559257
+      ],
+      "S2": [
+        1.0403999999999998,
+        1.0404000000000002
+      ],
+      "S3": [
+        1.4882303431073383,
+        1.4882303431073387
+      ],
+      "shape_mean": [
+        0.009871468576914852,
+        0.009871468576914856
+      ],
+      "shape_second": [
+        0.00011767124076633428,
+        0.00011767124076633431
+      ],
+      "shape_variance": [
+        2.022534890131691e-05,
+        2.0225348901316916e-05
+      ],
+      "max_volume": [
+        0.03219937887599696,
+        0.03219937887599698
+      ],
+      "stable_intensity_over_rho": [
+        15.049240825184242,
+        15.049240825184246
+      ],
+      "annulus_rate": [
+        4.656854249492379,
+        4.656854249492381
+      ],
+      "log_variance_coefficient": [
+        0.019507473863152883,
+        0.01950747386315289
+      ],
+      "tv_coefficient": [
+        0.06363070873792702,
+        0.06363070873792705
+      ],
+      "mode_log_variance_lower": [
+        1.5864143124660843e-10,
+        1.5864143124660848e-10
+      ],
+      "unconditional_log_variance_lower": [
+        3.3676433233532084e-06,
+        3.3676433233532092e-06
+      ],
+      "mode_tv_lower": [
+        5.174666272134788e-10,
+        5.17466627213479e-10
+      ]
+    }
+  }
+}
+{
+  "generated_utc": "2027-01-01T13:56:25.211394+00:00",
+  "method": "independent iid sphere sampling, direct barycentric acceptance and determinant mixed moments; separate numerical angular and Gamma integrations",
+  "sphere_angle_triple_quad": 0.23873241463784295,
+  "sphere_angle_triple_exact": 0.238732414637843,
+  "dimensions": [
+    {
+      "dimension": 2,
+      "seed": 4657902,
+      "blocks": 32,
+      "batch": 4096,
+      "accepted": 32660,
+      "names": [
+        "well_centered_rate",
+        "shape_mean",
+        "shape_second",
+        "S1",
+        "S2",
+        "S3",
+        "D0_D1",
+        "D0_sq_D1",
+        "D0_D1_D2"
+      ],
+      "estimate": [
+        0.249176025390625,
+        1.0302360206702397,
+        1.1065220634517874,
+        1.9103866612613691,
+        3.934824548854765,
+        8.447013298448073,
+        0.4058026733913568,
+        0.31908760874641356,
+        0.23937599121746814
+      ],
+      "target": [
+        0.25,
+        1.0293188540663054,
+        1.1041666666666665,
+        1.9098593171027438,
+        3.931708407416106,
+        8.435211983870452,
+        0.40528473456935105,
+        0.31830988618379064,
+        0.23873241463784298
+      ],
+      "jackknife_se": [
+        0.0012184737983459229,
+        0.0010973048521079353,
+        0.002103614693268595,
+        0.001237972534717059,
+        0.004287792253110205,
+        0.01237824896817434,
+        0.0008107141190300406,
+        0.0008042084641148832,
+        0.0005385758123191541
+      ],
+      "abs_deviation_in_se": [
+        0.6762349838737155,
+        0.835835731676911,
+        1.1196902135443125,
+        0.4259740372558796,
+        0.7267472990088478,
+        0.9533912759359842,
+        0.6388674007866204,
+        0.9670658757352115,
+        1.194960050013876
+      ],
+      "max_stable_volume_identity_error": 4.440892098500626e-16,
+      "min_step_margin": 2.6312769710878925e-06,
+      "min_segment_margin": 0.0003607403251598973,
+      "gamma_expectation_quad": 0.24999999999999986,
+      "gamma_expectation_exact": 0.25
+    },
+    {
+      "dimension": 3,
+      "seed": 4657903,
+      "blocks": 32,
+      "batch": 4096,
+      "accepted": 16250,
+      "names": [
+        "well_centered_rate",
+        "shape_mean",
+        "shape_second",
+        "S1",
+        "S2",
+        "S3",
+        "D0_D1",
+        "D0_sq_D1",
+        "D0_D1_D2"
+      ],
+      "estimate": [
+        0.1239776611328125,
+        0.3078804880991979,
+        0.10378367718766984,
+        1.5707448454461437,
+        2.8890048948753844,
+        5.820017331862859,
+        0.16619468844492685,
+        0.09771269251045381,
+        0.07045768362626706
+      ],
+      "target": [
+        0.125,
+        0.30652063113994654,
+        0.10293775811624822,
+        1.5707963267948966,
+        2.888888888888889,
+        5.820993084150153,
+        0.16666666666666666,
+        0.09817477042468103,
+        0.07073553026306459
+      ],
+      "jackknife_se": [
+        0.0008118303058674615,
+        0.0008794517440469765,
+        0.0005301135420194864,
+        0.0018880213565600522,
+        0.005563107961978497,
+        0.014172514163667837,
+        0.00039445364819318935,
+        0.00030405047322944114,
+        0.0002085618900442428
+      ],
+      "abs_deviation_in_se": [
+        1.2593011862190888,
+        1.5462553442599118,
+        1.5957318656660993,
+        0.02726735509320619,
+        0.02085272967707595,
+        0.06884821394608935,
+        1.1965365864955744,
+        1.5197408157905934,
+        1.3322023344657514
+      ],
+      "max_stable_volume_identity_error": 2.220446049250313e-16,
+      "min_step_margin": 0.00389949323161249,
+      "min_segment_margin": 2.1901767311982567e-06,
+      "gamma_expectation_quad": 0.044194173824159216,
+      "gamma_expectation_exact": 0.04419417382415921
+    },
+    {
+      "dimension": 4,
+      "seed": 4657904,
+      "blocks": 32,
+      "batch": 4096,
+      "accepted": 8206,
+      "names": [
+        "well_centered_rate",
+        "shape_mean",
+        "shape_second",
+        "S1",
+        "S2",
+        "S3",
+        "D0_D1",
+        "D0_sq_D1",
+        "D0_D1_D2"
+      ],
+      "estimate": [
+        0.0626068115234375,
+        0.063127308343674,
+        0.004584319029021821,
+        1.2013729329409277,
+        1.8197929388827636,
+        3.172794858835206,
+        0.06716174875798633,
+        0.028598766634715653,
+        0.02019415127558494
+      ],
+      "target": [
+        0.0625,
+        0.06313960686214676,
+        0.0045911458333333325,
+        1.2008436579832624,
+        1.8196991152311701,
+        3.1756310535367374,
+        0.0675474557615585,
+        0.028820247791598298,
+        0.02026423672846755
+      ],
+      "jackknife_se": [
+        0.0006899191640719056,
+        0.0003305256498707021,
+        4.569069787477544e-05,
+        0.0018642582265622131,
+        0.005020583968618104,
+        0.01236217742889429,
+        0.0002125813083900868,
+        0.0001334912738146709,
+        9.055602266865393e-05
+      ],
+      "abs_deviation_in_se": [
+        0.15481744673839465,
+        0.03720896843427942,
+        0.14941343925674827,
+        0.2839064621650158,
+        0.018687796515296378,
+        0.22942517350560776,
+        1.8143975427246728,
+        1.6591433323958866,
+        0.7739457941859346
+      ],
+      "max_stable_volume_identity_error": 5.551115123125783e-17,
+      "min_step_margin": 0.008721732930701068,
+      "min_segment_margin": 0.0017412850032673677,
+      "gamma_expectation_quad": 0.0039062499999999996,
+      "gamma_expectation_exact": 0.00390625
+    },
+    {
+      "dimension": 5,
+      "seed": 4657905,
+      "blocks": 32,
+      "batch": 4096,
+      "accepted": 4085,
+      "names": [
+        "well_centered_rate",
+        "shape_mean",
+        "shape_second",
+        "S1",
+        "S2",
+        "S3",
+        "D0_D1",
+        "D0_sq_D1",
+        "D0_D1_D2"
+      ],
+      "estimate": [
+        0.03116607666015625,
+        0.010078635479113687,
+        0.00012329386650607153,
+        0.880262217547919,
+        1.0443173282775948,
+        1.4970982532520736,
+        0.027048806006858078,
+        0.008122828350267178,
+        0.00567115183385664
+      ],
+      "target": [
+        0.03125,
+        0.009871468576914854,
+        0.0001176712407663343,
+        0.8782887705559256,
+        1.0404,
+        1.4882303431073385,
+        0.027,
+        0.008132303431073384,
+        0.005625
+      ],
+      "jackknife_se": [
+        0.0005185508497302475,
+        0.00010293739590255878,
+        2.647588963002278e-06,
+        0.0015255066137352634,
+        0.0032565118410789696,
+        0.0072928954497343745,
+        9.947197558158666e-05,
+        5.081867234336584e-05,
+        4.0514013145187865e-05
+      ],
+      "abs_deviation_in_se": [
+        0.16184206406644072,
+        2.012552390531994,
+        2.1236777378620575,
+        1.2936338487326242,
+        1.2029215518826175,
+        1.215965621042611,
+        0.4906508247445832,
+        0.18644880649745108,
+        1.139157300740574
+      ],
+      "max_stable_volume_identity_error": 1.3877787807814457e-17,
+      "min_step_margin": 0.023294767016407897,
+      "min_segment_margin": 0.004682109696740322,
+      "gamma_expectation_quad": 0.00017263349150062188,
+      "gamma_expectation_exact": 0.00017263349150062188
+    }
+  ],
+  "qualification": "finite numerical cross-checks; the infinite graph termination is proved analytically, not by this simulation"
+}
+{
+  "generated_utc": "2027-01-01T13:56:31.276769+00:00",
+  "grid_per_axis": 32,
+  "method": "50-digit outward-rounded midpoint quadrature and interval automatic differentiation for pure second derivatives",
+  "interval": [
+    0.2860959257669165,
+    0.2866819348234533
+  ],
+  "certified_lower_claim": ">0.28609",
+  "error_proof": "per box |integral - area*midpoint| <= h^4/24*(sup|f_ss|+sup|f_ww|)",
+  "scope": "gap between singleton-event probabilities in complete marked state and start measures; not volume-marginal TV"
+}
+{
+  "generated_utc": "2027-01-01T13:56:31.455736+00:00",
+  "method": "independent arbitrary-precision numerical differentiation sampled inside four interval derivative boxes",
+  "boxes": 4,
+  "points": 36,
+  "minimum_margin": 1.5964794774154724e-05,
+  "result": "pass",
+  "scope": "point checks support the interval implementation; they do not replace its interval remainder proof"
+}
+Jacobian audit:
+{
+  "trials": [
+    {
+      "angles": [
+        0.2,
+        2.0,
+        4.5
+      ],
+      "det_abs": 4.3001033103472075,
+      "2_area_R3": 4.300103309872216,
+      "relative_error": 1.1046050928967197e-10
+    },
+    {
+      "angles": [
+        0.0,
+        1.5,
+        3.5
+      ],
+      "det_abs": 3.901090707632175,
+      "2_area_R3": 3.9010907078542467,
+      "relative_error": 5.692553980345162e-11
+    },
+    {
+      "angles": [
+        0.2,
+        1.0,
+        2.0
+      ],
+      "det_abs": 1.0108444803498915,
+      "2_area_R3": 1.0108444806648993,
+      "relative_error": 3.1162835000809203e-10
+    },
+    {
+      "angles": [
+        0.4,
+        2.2,
+        4.8
+      ],
+      "det_abs": 4.2179634605751,
+      "2_area_R3": 4.217963460346095,
+      "relative_error": 5.429285041303576e-11
+    }
+  ],
+  "max_relative_error": 3.1162835000809203e-10,
+  "formula": "J=2*Area(unit circumtriangle)*R^3",
+  "stable_condition": "all three cyclic angular gaps are < pi (acute triangle)",
+  "measure_note": "Ordered triples differ only by a constant 3!; it cancels in the conditional angle density."
+}
+Analytic isolation and independent angular verification:
+{
+  "generated_utc": "2027-01-01T13:56:31.732526+00:00",
+  "arithmetic": "mpmath.iv outward-rounded, 60 decimal digits",
+  "shape_integrals": {
+    "I1": "3*pi/8",
+    "I2": "3*pi^2/64+3/4",
+    "I3": "53*pi/128"
+  },
+  "mean_area_unit": [
+    1.0293188540663052,
+    1.0293188540663056
+  ],
+  "variance_area_unit": [
+    0.044669363330294344,
+    0.04466936333029436
+  ],
+  "X_max_squared": "27/16",
+  "C_exact": "(16/27)*(53/48-(pi/8+2/pi)^2)",
+  "C_interval": [
+    0.02647073382535961,
+    0.026470733825359617
+  ],
+  "C_claim": ">0.02647",
+  "exact_radius_bound": "C*exp(-rho*pi*R^2), for almost every R>0",
+  "rho_1_density_mode_r": [
+    0.5641895835477562,
+    0.5641895835477564
+  ],
+  "rho_1_density_mode_bound": [
+    0.00973803876707129,
+    0.009738038767071293
+  ],
+  "rho_1_radius_mode_bound": [
+    0.005906419077698948,
+    0.00590641907769895
+  ],
+  "unconditional_bound": [
+    0.006617683456339903,
+    0.006617683456339904
+  ],
+  "rho_1_radius_bands": [
+    {
+      "epsilon": "0.04",
+      "E_exp_minus_Z": [
+        0.36726193434756726,
+        0.3672619343475674
+      ],
+      "variance_bound": [
+        0.00972169290830115,
+        0.009721692908301154
+      ],
+      "rounded_down_claim": "0.00972"
+    },
+    {
+      "epsilon": "0.08",
+      "E_exp_minus_Z": [
+        0.3653968020919034,
+        0.3653968020919035
+      ],
+      "variance_bound": [
+        0.00967232148881238,
+        0.009672321488812384
+      ],
+      "rounded_down_claim": "0.00967"
+    },
+    {
+      "epsilon": "0.12",
+      "E_exp_minus_Z": [
+        0.36225219141261983,
+        0.36225219141261994
+      ],
+      "variance_bound": [
+        0.009589081336536682,
+        0.009589081336536685
+      ],
+      "rounded_down_claim": "0.00958"
+    }
+  ],
+  "qualification": "state-intensity Palm law of stable Delaunay triangles; not volume-weighted"
+}
+{
+  "generated_utc": "2027-01-01T13:56:32.363475+00:00",
+  "method": "independent direct scipy double quadrature in acute triangle angles and seeded rejection sample",
+  "seed": 46570101,
+  "uniform_square_proposals": 300000,
+  "accepted_shapes": 110391,
+  "isolated_shapes": 40484,
+  "I1_I2_I3_direct": [
+    1.1780972450961722,
+    1.2126377063010636,
+    1.3008157081270237
+  ],
+  "C_direct": 0.026470733825359624,
+  "log_shape_variance_quadrature": 0.07032240013171422,
+  "isolation_probability_mc": 0.36673279524598923,
+  "log_shape_variance_isolated_mc": 0.06916415250234197,
+  "rho1_bands": [
+    {
+      "epsilon": 0.04,
+      "quadrature_bound": 0.00972169290830116
+    },
+    {
+      "epsilon": 0.08,
+      "quadrature_bound": 0.009672321488812393
+    },
+    {
+      "epsilon": 0.12,
+      "quadrature_bound": 0.009589081336536685
+    }
+  ],
+  "qualification": "Monte Carlo and numerical quadrature are cross-checks, not the rigorous inequality"
+}
+Exact singleton law and independent conditional Delaunay enumeration:
+{
+  "generated_utc": "2027-01-01T13:56:33.005158+00:00",
+  "arithmetic": "mpmath.iv outward-rounded 60 digits; independent SciPy angular quadrature",
+  "g_formula": "(pi/2)*sin(A)^2-A+sin(A)*cos(A)",
+  "G_formula": "pi*cos(A)*cos(B)*cos(C)+2*sin(A)*sin(B)*sin(C)",
+  "G_max_exact": "pi/8+3*sqrt(3)/4",
+  "G_max_interval": [
+    1.6917371873753817,
+    1.6917371873753821
+  ],
+  "C_exact": "(16/27)*(53/48-(pi/8+2/pi)^2)",
+  "C_interval": [
+    0.02647073382535961,
+    0.026470733825359617
+  ],
+  "exact_R_lower_bound": "C*exp(-rho*R^2*G_max), almost every R>0",
+  "rho1_density_mode_bound_interval": [
+    0.01544898132009871,
+    0.015448981320098714
+  ],
+  "unconditional_variance_bound_interval": [
+    0.011183374256724438,
+    0.011183374256724441
+  ],
+  "rho1_radius_bands": [
+    {
+      "epsilon": "0.04",
+      "bound_interval": [
+        0.015422212866796929,
+        0.015422212866796932
+      ]
+    },
+    {
+      "epsilon": "0.08",
+      "bound_interval": [
+        0.015342352170305088,
+        0.015342352170305091
+      ]
+    },
+    {
+      "epsilon": "0.12",
+      "bound_interval": [
+        0.01521079683898561,
+        0.015210796838985614
+      ]
+    }
+  ],
+  "unconditional_singleton_fraction_shape_quadrature": 0.5261607543505886,
+  "at_rho_pi_R2_1_neighbor_count_probabilities_shape_quadrature": [
+    0.6803939957117001,
+    0.27851290530529177,
+    0.03919940971887189,
+    0.0018936892641362197
+  ],
+  "notes": "The singleton fraction and neighbor-count probabilities are floating-point quadrature; variance bounds use interval arithmetic."
+}
+{
+  "generated_utc": "2027-01-01T13:56:35.253024+00:00",
+  "seed": 46570202,
+  "method": "condition root and simulate its Poisson annulus; independently enumerate finite Delaunay circumcenters",
+  "guard": "B(O,sqrt(2)R) contains every possible predecessor empty circle",
+  "independent_lune_area_cross_sections": [
+    {
+      "angle": 0.2,
+      "formula": 0.05670772148487943,
+      "cross_section_quadrature": 0.056707721484879535
+    },
+    {
+      "angle": 0.5,
+      "formula": 0.28178121709315324,
+      "cross_section_quadrature": 0.2817812170931533
+    },
+    {
+      "angle": 1.0471975511965976,
+      "formula": 0.563912395791794,
+      "cross_section_quadrature": 0.5639123957917942
+    },
+    {
+      "angle": 1.3,
+      "formula": 0.41614770244008054,
+      "cross_section_quadrature": 0.4161477024400805
+    },
+    {
+      "angle": 1.5,
+      "formula": 0.1334964560346263,
+      "cross_section_quadrature": 0.13349645603462612
+    }
+  ],
+  "cases": [
+    {
+      "case": "equilateral",
+      "angles": [
+        1.0471975511965976,
+        1.0471975511965976,
+        1.0471975511965976
+      ],
+      "rho": 1.0,
+      "R": 1.0,
+      "trials": 1500,
+      "observed_neighbor_histogram": [
+        259,
+        628,
+        487,
+        126
+      ],
+      "predicted_neighbor_probabilities": [
+        0.18419925726759548,
+        0.41861228576478626,
+        0.31711355842339184,
+        0.08007489854422642
+      ],
+      "observed_singleton_fraction": 0.17266666666666666,
+      "predicted_singleton_fraction": 0.18419925726759548,
+      "total_nonadjacent_direct_predecessors": 298,
+      "equivalence_mismatches": 0
+    },
+    {
+      "case": "irregular",
+      "angles": [
+        0.5,
+        1.3,
+        1.341592653589793
+      ],
+      "rho": 1.0,
+      "R": 1.0,
+      "trials": 1500,
+      "observed_neighbor_histogram": [
+        524,
+        658,
+        267,
+        51
+      ],
+      "predicted_neighbor_probabilities": [
+        0.3439334621884411,
+        0.44313525428798417,
+        0.18711467198392498,
+        0.025816611539649644
+      ],
+      "observed_singleton_fraction": 0.34933333333333333,
+      "predicted_singleton_fraction": 0.3439334621884411,
+      "total_nonadjacent_direct_predecessors": 131,
+      "equivalence_mismatches": 0
+    }
+  ]
+}
+{
+  "generated_utc": "2027-01-01T13:56:35.398237+00:00",
+  "source": "data/baseline_M64_v4/basins.csv",
+  "states": 777,
+  "singletons": 425,
+  "pooled_state_fraction": 0.546975546975547,
+  "equal_disorder_mean_fraction": 0.5446230076654254,
+  "infinite_poisson_state_palm_prediction_quadrature": 0.5261607543505886,
+  "sample_results": {
+    "0": {
+      "states": 66,
+      "singletons": 31,
+      "n_simplex_one": 24,
+      "fraction": 0.4696969696969697
+    },
+    "1": {
+      "states": 61,
+      "singletons": 33,
+      "n_simplex_one": 30,
+      "fraction": 0.5409836065573771
+    },
+    "2": {
+      "states": 66,
+      "singletons": 38,
+      "n_simplex_one": 32,
+      "fraction": 0.5757575757575758
+    },
+    "3": {
+      "states": 70,
+      "singletons": 42,
+      "n_simplex_one": 35,
+      "fraction": 0.6
+    },
+    "4": {
+      "states": 67,
+      "singletons": 40,
+      "n_simplex_one": 33,
+      "fraction": 0.5970149253731343
+    },
+    "5": {
+      "states": 63,
+      "singletons": 29,
+      "n_simplex_one": 20,
+      "fraction": 0.4603174603174603
+    },
+    "6": {
+      "states": 70,
+      "singletons": 41,
+      "n_simplex_one": 32,
+      "fraction": 0.5857142857142857
+    },
+    "7": {
+      "states": 59,
+      "singletons": 33,
+      "n_simplex_one": 27,
+      "fraction": 0.559322033898305
+    },
+    "8": {
+      "states": 65,
+      "singletons": 33,
+      "n_simplex_one": 25,
+      "fraction": 0.5076923076923077
+    },
+    "9": {
+      "states": 58,
+      "singletons": 24,
+      "n_simplex_one": 17,
+      "fraction": 0.41379310344827586
+    },
+    "10": {
+      "states": 68,
+      "singletons": 44,
+      "n_simplex_one": 34,
+      "fraction": 0.6470588235294118
+    },
+    "11": {
+      "states": 64,
+      "singletons": 37,
+      "n_simplex_one": 27,
+      "fraction": 0.578125
+    }
+  },
+  "scope": "12 finite periodic samples with exactly 64 iid obstacles each; states in a sample are correlated, so no iid binomial significance claim",
+  "singleton_measurement": "basin area equals summed root area; not n_simplex because periodic clipping splits root pieces"
+}
+Uniform state and uniform-start measures with independent quadrature:
+{
+  "generated_utc": "2027-01-01T13:56:35.895534+00:00",
+  "method": "state-intensity Palm angular integration; full-space start probability uses mass transport and Gamma(2,1)",
+  "state_palm_singleton_probability_quadrature": 0.5261607543505886,
+  "uniform_start_singleton_probability_quadrature": 0.23979358863943923,
+  "kappa_E_positive_part_quadrature": 0.0789911210320981,
+  "kappa_closed_lower_formula": "(53/48-(pi/8+2/pi)^2)/(2*(pi/8+2/pi)^2)",
+  "kappa_closed_lower_interval": [
+    0.021080451639485003,
+    0.02108045163948501
+  ],
+  "TV_lower_formula": "exp(-rho*R^2*G_max)*kappa_closed_lower, for almost every R",
+  "TV_lower_at_rho_pi_R2_1_interval": [
+    0.012303078023686928,
+    0.012303078023686931
+  ],
+  "sample_count": 12,
+  "state_count": 777,
+  "singleton_count": 425,
+  "pooled_state_fraction": 0.546975546975547,
+  "equal_disorder_mean_state_fraction": 0.5446230076654254,
+  "equal_disorder_mean_start_fraction": 0.24574748258346205,
+  "samples": [
+    {
+      "sample": 0,
+      "states": 66,
+      "singleton_states": 31,
+      "state_fraction": 0.4696969696969697,
+      "uniform_start_fraction": 0.24093442246734456
+    },
+    {
+      "sample": 1,
+      "states": 61,
+      "singleton_states": 33,
+      "state_fraction": 0.5409836065573771,
+      "uniform_start_fraction": 0.2017738354625727
+    },
+    {
+      "sample": 2,
+      "states": 66,
+      "singleton_states": 38,
+      "state_fraction": 0.5757575757575758,
+      "uniform_start_fraction": 0.26025869057923373
+    },
+    {
+      "sample": 3,
+      "states": 70,
+      "singleton_states": 42,
+      "state_fraction": 0.6,
+      "uniform_start_fraction": 0.3114094382656223
+    },
+    {
+      "sample": 4,
+      "states": 67,
+      "singleton_states": 40,
+      "state_fraction": 0.5970149253731343,
+      "uniform_start_fraction": 0.2557457328332956
+    },
+    {
+      "sample": 5,
+      "states": 63,
+      "singleton_states": 29,
+      "state_fraction": 0.4603174603174603,
+      "uniform_start_fraction": 0.20024503436582589
+    },
+    {
+      "sample": 6,
+      "states": 70,
+      "singleton_states": 41,
+      "state_fraction": 0.5857142857142857,
+      "uniform_start_fraction": 0.3118914122629069
+    },
+    {
+      "sample": 7,
+      "states": 59,
+      "singleton_states": 33,
+      "state_fraction": 0.559322033898305,
+      "uniform_start_fraction": 0.2210626377738218
+    },
+    {
+      "sample": 8,
+      "states": 65,
+      "singleton_states": 33,
+      "state_fraction": 0.5076923076923077,
+      "uniform_start_fraction": 0.1945514619146948
+    },
+    {
+      "sample": 9,
+      "states": 58,
+      "singleton_states": 24,
+      "state_fraction": 0.41379310344827586,
+      "uniform_start_fraction": 0.15880570998052776
+    },
+    {
+      "sample": 10,
+      "states": 68,
+      "singleton_states": 44,
+      "state_fraction": 0.6470588235294118,
+      "uniform_start_fraction": 0.3308221857587928
+    },
+    {
+      "sample": 11,
+      "states": 64,
+      "singleton_states": 37,
+      "state_fraction": 0.578125,
+      "uniform_start_fraction": 0.26146922933690586
+    }
+  ],
+  "limitations": "12 correlated finite periodic fixed-count configurations; singleton area uses clipped total basin area; the theoretical start probability includes all space even if an infinite path does not terminate"
+}
+{
+  "generated_utc": "2027-01-01T13:56:36.656220+00:00",
+  "method": "independent tensor Gauss-Legendre integration over (t,v); separate Gamma integral quadrature",
+  "nodes_per_dimension": 256,
+  "shape_mass": 0.9999999999999999,
+  "state_probability": 0.5261607543505886,
+  "start_probability": 0.23979358863943923,
+  "kappa_positive_part_quadrature": 0.07899075911538833,
+  "gamma_checks": [
+    {
+      "G": 0.0,
+      "integral_z2": 2.0,
+      "closed": 2.0
+    },
+    {
+      "G": 0.4,
+      "integral_z2": 1.395994764208178,
+      "closed": 1.3959947642081816
+    },
+    {
+      "G": 1.0,
+      "integral_z2": 0.8729260799933032,
+      "closed": 0.8729260799933029
+    },
+    {
+      "G": 1.6917371873753821,
+      "integral_z2": 0.5492123728458211,
+      "closed": 0.5492123728458211
+    }
+  ],
+  "qualification": "numerical cross-check; the TV constant in the main result is an interval-certified lower bound"
+}
+Six-point outward-rounded interval certificate:
+{
+  "arithmetic": "mpmath.iv outward-rounded 50 decimal digits; coordinate squares enclose the placement discs",
+  "delta": 1e-05,
+  "rho": 1,
+  "guard": [
+    -3,
+    -2.5,
+    3,
+    3.5
+  ],
+  "neighbor_area_lower": 0.799956091034656,
+  "computed_ratio_lower": 2.385461203556176,
+  "claimed_ratio_lower": 2.38,
+  "reference_R": 1.1547005383792517,
+  "radius_interval": [
+    1.1546094708701014,
+    1.154791612824284
+  ],
+  "claimed_band_epsilon": 0.001,
+  "event_probability_p0_interval": [
+    2.2299641832473726e-73,
+    2.2299641832473732e-73
+  ],
+  "typical_state_q_interval": [
+    7.393954639202091e-76,
+    7.393954639202094e-76
+  ],
+  "lambda_all_upper": 8.377580409572781,
+  "variance_lower": 3.9e-151,
+  "normalization": "q_A,q_B >= p0/(36 * (8*pi/3)); independently obtained from a marked-state intensity bound",
+  "exact_R_half_width": 2.5e-06,
+  "angular_window_half_width": 2.5e-06,
+  "exact_R_angular_probability_interval": [
+    3.8763863501441685e-19,
+    3.8763863501441695e-19
+  ],
+  "exact_R_exterior_probability_interval": [
+    7.19197666408042e-45,
+    7.191976664080423e-45
+  ],
+  "exact_R_q_lower": 2.7e-63,
+  "exact_R_variance_lower": 5.3e-126,
+  "caveat": "stationary state-uniform Palm measure; q is not the fixed-window probability p0"
+}
+Protected geometric replay:
+{
+  "reference": [
+    {
+      "a": 1.0,
+      "h": 0.8,
+      "points": [
+        [
+          0.0,
+          1.7320508075688772
+        ],
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -0.8
+        ],
+        [
+          1.1928203230275511,
+          1.2660254037844385
+        ],
+        [
+          -1.1928203230275511,
+          1.2660254037844385
+        ]
+      ],
+      "triangles": [
+        {
+          "index": 0,
+          "vertices": [
+            1,
+            0,
+            5
+          ],
+          "area": 0.8000000000000002,
+          "center": [
+            -0.3051442841485015,
+            0.7535254037844387
+          ],
+          "radius": 1.025,
+          "barycentric": [
+            0.6406249999999998,
+            0.6406249999999998,
+            -0.28124999999999956
+          ],
+          "stable": false,
+          "terminal": 2
+        },
+        {
+          "index": 1,
+          "vertices": [
+            0,
+            2,
+            4
+          ],
+          "area": 0.8000000000000002,
+          "center": [
+            0.3051442841485015,
+            0.7535254037844387
+          ],
+          "radius": 1.025,
+          "barycentric": [
+            0.6406249999999998,
+            0.6406249999999998,
+            -0.28124999999999956
+          ],
+          "stable": false,
+          "terminal": 2
+        },
+        {
+          "index": 2,
+          "vertices": [
+            1,
+            2,
+            0
+          ],
+          "area": 1.7320508075688772,
+          "center": [
+            0.0,
+            0.5773502691896256
+          ],
+          "radius": 1.1547005383792515,
+          "barycentric": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333334
+          ],
+          "stable": true,
+          "terminal": 2
+        },
+        {
+          "index": 3,
+          "vertices": [
+            2,
+            1,
+            3
+          ],
+          "area": 0.8,
+          "center": [
+            -0.0,
+            0.22499999999999992
+          ],
+          "radius": 1.025,
+          "barycentric": [
+            0.6406249999999999,
+            0.6406249999999999,
+            -0.2812499999999998
+          ],
+          "stable": false,
+          "terminal": 2
+        }
+      ],
+      "root_index": 2,
+      "root_area": 1.7320508075688772,
+      "root_radius": 1.1547005383792515,
+      "basin_area": 4.132050807568877,
+      "basin_members": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "ratio": 2.385640646055102,
+      "protected": {
+        "O": [
+          0.0,
+          0.5773502691896258
+        ],
+        "R": 1.1547005383792517,
+        "two_R": 2.3094010767585034,
+        "candidate_empty_centers_in_root": [
+          {
+            "triple": [
+              0,
+              1,
+              2
+            ],
+            "center": [
+              8.61268352493407e-17,
+              0.5773502691896256
+            ],
+            "radius": 1.1547005383792515,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              1,
+              5
+            ],
+            "center": [
+              -0.3051442841485015,
+              0.7535254037844387
+            ],
+            "radius": 1.025,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              2,
+              4
+            ],
+            "center": [
+              0.3051442841485015,
+              0.7535254037844387
+            ],
+            "radius": 1.025,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              2,
+              3
+            ],
+            "center": [
+              0.0,
+              0.22499999999999992
+            ],
+            "radius": 1.025,
+            "empty": true,
+            "in_root": true
+          }
+        ],
+        "all_triple_margin_audit": [
+          {
+            "triple": [
+              0,
+              1,
+              2
+            ],
+            "empty_margin": 0.2226497308103741,
+            "root_bary_min": 0.3333333333333332,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              1,
+              3
+            ],
+            "empty_margin": -0.34857403991769254,
+            "root_bary_min": 0.2690598923241497,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              1,
+              4
+            ],
+            "empty_margin": -0.34857403991769276,
+            "root_bary_min": 0.2690598923241496,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              1,
+              5
+            ],
+            "empty_margin": 0.4820508075688774,
+            "root_bary_min": 0.1299038105676657,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              2,
+              3
+            ],
+            "empty_margin": -0.34857403991769254,
+            "root_bary_min": 0.2690598923241497,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              2,
+              4
+            ],
+            "empty_margin": 0.4820508075688774,
+            "root_bary_min": 0.1299038105676657,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              2,
+              5
+            ],
+            "empty_margin": -0.34857403991769276,
+            "root_bary_min": 0.2690598923241497,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              3,
+              4
+            ],
+            "empty_margin": -0.34857403991769276,
+            "root_bary_min": 0.2690598923241496,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              3,
+              5
+            ],
+            "empty_margin": -0.34857403991769276,
+            "root_bary_min": 0.2690598923241497,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              4,
+              5
+            ],
+            "empty_margin": -0.9870706537980379,
+            "root_bary_min": -0.015882861515588917,
+            "empty": false,
+            "in_root": false
+          },
+          {
+            "triple": [
+              1,
+              2,
+              3
+            ],
+            "empty_margin": 0.4820508075688774,
+            "root_bary_min": 0.12990381056766576,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              2,
+              4
+            ],
+            "empty_margin": -0.34857403991769276,
+            "root_bary_min": 0.2690598923241496,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              2,
+              5
+            ],
+            "empty_margin": -0.34857403991769276,
+            "root_bary_min": 0.2690598923241496,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              3,
+              4
+            ],
+            "empty_margin": -0.34857403991769265,
+            "root_bary_min": 0.2690598923241496,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              3,
+              5
+            ],
+            "empty_margin": -0.9870706537980375,
+            "root_bary_min": -0.01588286151558877,
+            "empty": false,
+            "in_root": false
+          },
+          {
+            "triple": [
+              1,
+              4,
+              5
+            ],
+            "empty_margin": -0.34857403991769265,
+            "root_bary_min": 0.2690598923241497,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              2,
+              3,
+              4
+            ],
+            "empty_margin": -0.9870706537980375,
+            "root_bary_min": -0.01588286151558893,
+            "empty": false,
+            "in_root": false
+          },
+          {
+            "triple": [
+              2,
+              3,
+              5
+            ],
+            "empty_margin": -0.34857403991769265,
+            "root_bary_min": 0.2690598923241497,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              2,
+              4,
+              5
+            ],
+            "empty_margin": -0.34857403991769265,
+            "root_bary_min": 0.2690598923241497,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              3,
+              4,
+              5
+            ],
+            "empty_margin": -0.22264973081037454,
+            "root_bary_min": 0.3333333333333333,
+            "empty": false,
+            "in_root": true
+          }
+        ],
+        "min_abs_empty_margin": 0.2226497308103741,
+        "min_abs_root_bary_margin": 0.01588286151558877,
+        "candidate_count": 4,
+        "expected_A_or_B": "A=1, B=4",
+        "guard_rectangle": [
+          -3.0,
+          -2.5,
+          3.0,
+          3.5
+        ],
+        "guard_contains_protection_disks": true,
+        "proof_bound": "For x in root, the Delaunay radius r_s equals nearest-obstacle distance <= R. Thus every vertex y satisfies |y-O| <= |y-x|+|x-O| <= 2R.",
+        "guard_instruction": "Require no additional Poisson points in B(O,2R) and in every candidate circumdisk; the rectangle used below contains this finite guard union."
+      },
+      "label": "B_one_or_three_unstable",
+      "root_radius_min": 1.1540374649664942,
+      "root_radius_max": 1.1552905166315044,
+      "root_radius_mean": 1.1547365144191108,
+      "basin_area_min": 4.128707128158174,
+      "basin_area_max": 4.135134587644324,
+      "basin_area_mean": 4.132208534722338,
+      "ratio_min": 2.383567619629761,
+      "ratio_max": 2.3878627688635032,
+      "ratio_mean": 2.3855839973130255,
+      "n_min": 4.0,
+      "n_max": 4.0,
+      "n_mean": 4.0,
+      "stable_neighbor_min": 0
+    },
+    {
+      "a": 1.0,
+      "h": 1.2,
+      "points": [
+        [
+          0.0,
+          1.7320508075688772
+        ],
+        [
+          -1.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          -1.2
+        ],
+        [
+          1.5392304845413265,
+          1.4660254037844385
+        ],
+        [
+          -1.5392304845413265,
+          1.4660254037844385
+        ]
+      ],
+      "triangles": [
+        {
+          "index": 0,
+          "vertices": [
+            1,
+            0,
+            5
+          ],
+          "area": 1.2,
+          "center": [
+            -0.6587713240271473,
+            0.9576920704511054
+          ],
+          "radius": 1.0166666666666666,
+          "barycentric": [
+            0.423611111111111,
+            0.423611111111111,
+            0.15277777777777807
+          ],
+          "stable": true,
+          "terminal": 0
+        },
+        {
+          "index": 1,
+          "vertices": [
+            0,
+            2,
+            4
+          ],
+          "area": 1.2,
+          "center": [
+            0.6587713240271471,
+            0.9576920704511053
+          ],
+          "radius": 1.0166666666666666,
+          "barycentric": [
+            0.4236111111111111,
+            0.4236111111111111,
+            0.15277777777777773
+          ],
+          "stable": true,
+          "terminal": 1
+        },
+        {
+          "index": 2,
+          "vertices": [
+            1,
+            2,
+            0
+          ],
+          "area": 1.7320508075688772,
+          "center": [
+            0.0,
+            0.5773502691896256
+          ],
+          "radius": 1.1547005383792515,
+          "barycentric": [
+            0.3333333333333333,
+            0.3333333333333333,
+            0.3333333333333334
+          ],
+          "stable": true,
+          "terminal": 2
+        },
+        {
+          "index": 3,
+          "vertices": [
+            2,
+            1,
+            3
+          ],
+          "area": 1.2,
+          "center": [
+            -0.0,
+            -0.18333333333333332
+          ],
+          "radius": 1.0166666666666666,
+          "barycentric": [
+            0.4236111111111111,
+            0.4236111111111111,
+            0.15277777777777773
+          ],
+          "stable": true,
+          "terminal": 3
+        }
+      ],
+      "root_index": 2,
+      "root_area": 1.7320508075688772,
+      "root_radius": 1.1547005383792515,
+      "basin_area": 1.7320508075688772,
+      "basin_members": [
+        2
+      ],
+      "ratio": 1.0,
+      "protected": {
+        "O": [
+          0.0,
+          0.5773502691896258
+        ],
+        "R": 1.1547005383792517,
+        "two_R": 2.3094010767585034,
+        "candidate_empty_centers_in_root": [
+          {
+            "triple": [
+              0,
+              1,
+              2
+            ],
+            "center": [
+              8.61268352493407e-17,
+              0.5773502691896256
+            ],
+            "radius": 1.1547005383792515,
+            "empty": true,
+            "in_root": true
+          }
+        ],
+        "all_triple_margin_audit": [
+          {
+            "triple": [
+              0,
+              1,
+              2
+            ],
+            "empty_margin": 0.622649730810374,
+            "root_bary_min": 0.3333333333333332,
+            "empty": true,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              1,
+              3
+            ],
+            "empty_margin": -1.0299991276124532,
+            "root_bary_min": 0.15358983848622454,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              1,
+              4
+            ],
+            "empty_margin": -1.0299991276124536,
+            "root_bary_min": 0.1535898384862245,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              1,
+              5
+            ],
+            "empty_margin": 0.8987174742355439,
+            "root_bary_min": -0.10584754935143137,
+            "empty": true,
+            "in_root": false
+          },
+          {
+            "triple": [
+              0,
+              2,
+              3
+            ],
+            "empty_margin": -1.0299991276124532,
+            "root_bary_min": 0.15358983848622454,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              2,
+              4
+            ],
+            "empty_margin": 0.8987174742355439,
+            "root_bary_min": -0.10584754935143138,
+            "empty": true,
+            "in_root": false
+          },
+          {
+            "triple": [
+              0,
+              2,
+              5
+            ],
+            "empty_margin": -1.0299991276124536,
+            "root_bary_min": 0.15358983848622443,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              3,
+              4
+            ],
+            "empty_margin": -1.0299991276124534,
+            "root_bary_min": 0.15358983848622454,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              3,
+              5
+            ],
+            "empty_margin": -1.0299991276124534,
+            "root_bary_min": 0.15358983848622454,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              0,
+              4,
+              5
+            ],
+            "empty_margin": -2.932050807568877,
+            "root_bary_min": -1.647744607812323,
+            "empty": false,
+            "in_root": false
+          },
+          {
+            "triple": [
+              1,
+              2,
+              3
+            ],
+            "empty_margin": 0.8987174742355439,
+            "root_bary_min": -0.10584754935143138,
+            "empty": true,
+            "in_root": false
+          },
+          {
+            "triple": [
+              1,
+              2,
+              4
+            ],
+            "empty_margin": -1.0299991276124536,
+            "root_bary_min": 0.15358983848622448,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              2,
+              5
+            ],
+            "empty_margin": -1.0299991276124536,
+            "root_bary_min": 0.15358983848622454,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              3,
+              4
+            ],
+            "empty_margin": -1.0299991276124538,
+            "root_bary_min": 0.15358983848622454,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              1,
+              3,
+              5
+            ],
+            "empty_margin": -2.932050807568877,
+            "root_bary_min": -1.6477446078123241,
+            "empty": false,
+            "in_root": false
+          },
+          {
+            "triple": [
+              1,
+              4,
+              5
+            ],
+            "empty_margin": -1.0299991276124536,
+            "root_bary_min": 0.15358983848622448,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              2,
+              3,
+              4
+            ],
+            "empty_margin": -2.932050807568877,
+            "root_bary_min": -1.6477446078123237,
+            "empty": false,
+            "in_root": false
+          },
+          {
+            "triple": [
+              2,
+              3,
+              5
+            ],
+            "empty_margin": -1.0299991276124538,
+            "root_bary_min": 0.15358983848622454,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              2,
+              4,
+              5
+            ],
+            "empty_margin": -1.0299991276124536,
+            "root_bary_min": 0.15358983848622457,
+            "empty": false,
+            "in_root": true
+          },
+          {
+            "triple": [
+              3,
+              4,
+              5
+            ],
+            "empty_margin": -0.6226497308103744,
+            "root_bary_min": 0.3333333333333333,
+            "empty": false,
+            "in_root": true
+          }
+        ],
+        "min_abs_empty_margin": 0.622649730810374,
+        "min_abs_root_bary_margin": 0.10584754935143137,
+        "candidate_count": 1,
+        "expected_A_or_B": "A=1, B=4",
+        "guard_rectangle": [
+          -3.0,
+          -2.5,
+          3.0,
+          3.5
+        ],
+        "guard_contains_protection_disks": true,
+        "proof_bound": "For x in root, the Delaunay radius r_s equals nearest-obstacle distance <= R. Thus every vertex y satisfies |y-O| <= |y-x|+|x-O| <= 2R.",
+        "guard_instruction": "Require no additional Poisson points in B(O,2R) and in every candidate circumdisk; the rectangle used below contains this finite guard union."
+      },
+      "label": "A_all_neighbors_stable",
+      "root_radius_min": 1.1539229678222003,
+      "root_radius_max": 1.1554487306334202,
+      "root_radius_mean": 1.1547204571674425,
+      "basin_area_min": 1.7297188717392353,
+      "basin_area_max": 1.7342960347181415,
+      "basin_area_mean": 1.7321100238263645,
+      "ratio_min": 1.0,
+      "ratio_max": 1.0,
+      "ratio_mean": 1.0,
+      "n_min": 1.0,
+      "n_max": 1.0,
+      "n_mean": 1.0,
+      "stable_neighbor_min": 0
+    }
+  ],
+  "ratio_reference": 2.385640646055102,
+  "delta_log_reference": 0.8694677029679917,
+  "variance_bound_symbolic": "q_A*q_B*Delta_epsilon^2; p*(1-p)*Delta_epsilon^2 only after conditioning on E_A union E_B",
+  "variance_certificate": {
+    "arithmetic": "mpmath.iv outward-rounded 50 decimal digits; coordinate squares enclose the placement discs",
+    "delta": 1e-05,
+    "rho": 1,
+    "guard": [
+      -3,
+      -2.5,
+      3,
+      3.5
+    ],
+    "A": {
+      "h": "1.2",
+      "root_R": [
+        1.1546094708701014,
+        1.154791612824284
+      ],
+      "root_area": [
+        1.7319961669527255,
+        1.7321054489850287
+      ],
+      "accepted": [
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "guard_ok": true,
+      "audit": [
+        {
+          "triple": [
+            0,
+            1,
+            2
+          ],
+          "root_inside": true,
+          "circle_empty": true,
+          "root_bary_lower": [
+            0.3332261207279557,
+            0.3332418900603254,
+            0.3332418900603254
+          ],
+          "other_power_bounds": [
+            [
+              1.8250354860349178,
+              1.8262457734856146
+            ],
+            [
+              1.8249320499958923,
+              1.8263492656145481
+            ],
+            [
+              1.8249320499958923,
+              1.8263492656145481
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            0,
+            1,
+            3
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.1534778239999501,
+            0.15345815625572154,
+            0.6926281886584048
+          ],
+          "other_power_bounds": [
+            [
+              -2.157671505771731,
+              -2.1561724033626826
+            ],
+            [
+              -0.0011969919617534532,
+              0.0011969757799570521
+            ],
+            [
+              3.3184297253036195,
+              3.321570327302181
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            0,
+            1,
+            4
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.15349785952610837,
+            0.15350547901782371,
+            0.6926790081961993
+          ],
+          "other_power_bounds": [
+            [
+              -2.1574561845496207,
+              -2.156387711211385
+            ],
+            [
+              -0.0008555869005534492,
+              0.0008555564071216751
+            ],
+            [
+              3.3189512393232024,
+              3.32104878389081
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            0,
+            1,
+            5
+          ],
+          "root_inside": false,
+          "circle_empty": true,
+          "root_bary_lower": [
+            0.5527760554802765,
+            0.5527699890609769,
+            -0.1059392502871953
+          ],
+          "other_power_bounds": [
+            [
+              2.6342240731954902,
+              2.635946519355017
+            ],
+            [
+              4.0550472078047894,
+              4.0569599933130505
+            ],
+            [
+              4.055143824584839,
+              4.056863442035307
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            0,
+            2,
+            3
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.1534778239999501,
+            0.6926281886584048,
+            0.15345815625572154
+          ],
+          "other_power_bounds": [
+            [
+              -2.157671505771731,
+              -2.1561724033626826
+            ],
+            [
+              3.3184297253036195,
+              3.321570327302181
+            ],
+            [
+              -0.0011969919617534532,
+              0.0011969757799570521
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            0,
+            2,
+            4
+          ],
+          "root_inside": false,
+          "circle_empty": true,
+          "root_bary_lower": [
+            0.5527760554802765,
+            -0.1059392502871953,
+            0.5527699890609769
+          ],
+          "other_power_bounds": [
+            [
+              2.6342240731954902,
+              2.635946519355017
+            ],
+            [
+              4.0550472078047894,
+              4.0569599933130505
+            ],
+            [
+              4.055143824584839,
+              4.056863442035307
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            0,
+            2,
+            5
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.15349785952610837,
+            0.6926790081961993,
+            0.15350547901782371
+          ],
+          "other_power_bounds": [
+            [
+              -2.1574561845496207,
+              -2.156387711211385
+            ],
+            [
+              -0.0008555869005534492,
+              0.0008555564071216751
+            ],
+            [
+              3.3189512393232024,
+              3.32104878389081
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            0,
+            3,
+            4
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.1535173161209766,
+            0.15351615948627004,
+            0.6926999919047462
+          ],
+          "other_power_bounds": [
+            [
+              -0.0005934141522484699,
+              0.0005934201366525239
+            ],
+            [
+              -2.1573370044171383,
+              -2.156506877260981
+            ],
+            [
+              3.319139525848031,
+              3.3208604936154136
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            0,
+            3,
+            5
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.1535173161209766,
+            0.6926999919047462,
+            0.15351615948627004
+          ],
+          "other_power_bounds": [
+            [
+              -2.1573370044171383,
+              -2.156506877260981
+            ],
+            [
+              -0.0005934141522484699,
+              0.0005934201366525239
+            ],
+            [
+              3.319139525848031,
+              3.3208604936154136
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            0,
+            4,
+            5
+          ],
+          "root_inside": false,
+          "circle_empty": false,
+          "root_bary_lower": [
+            -1.6483242498534774,
+            1.32343035187097,
+            1.32343035187097
+          ],
+          "other_power_bounds": [
+            [
+              -11.89571129150645,
+              -11.877224290162383
+            ],
+            [
+              -11.89571129150645,
+              -11.877224290162383
+            ],
+            [
+              -18.303563810935685,
+              -18.288463457374636
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            1,
+            2,
+            3
+          ],
+          "root_inside": false,
+          "circle_empty": true,
+          "root_bary_lower": [
+            -0.10592321390720683,
+            0.5528138704580369,
+            0.5528138735884236
+          ],
+          "other_power_bounds": [
+            [
+              2.6344815763278815,
+              2.635689020446283
+            ],
+            [
+              4.055143122629295,
+              4.056864114171065
+            ],
+            [
+              4.055143141904547,
+              4.056864133448867
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            1,
+            2,
+            4
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.6925963548836964,
+            0.15346489006464617,
+            0.15346489455806567
+          ],
+          "other_power_bounds": [
+            [
+              -2.157779517211399,
+              -2.1560644363145967
+            ],
+            [
+              3.318390053537998,
+              3.321609958872482
+            ],
+            [
+              -0.0011318778340816404,
+              0.0011318671495749043
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            1,
+            2,
+            5
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.6926734222415024,
+            0.15350875229128533,
+            0.15350875442055822
+          ],
+          "other_power_bounds": [
+            [
+              -2.157391718791205,
+              -2.1564521894305093
+            ],
+            [
+              3.3191213000605053,
+              3.3208787048336967
+            ],
+            [
+              -0.0006863912953771839,
+              0.0006863655749310502
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            1,
+            3,
+            4
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.1535117776214196,
+            0.15349659139813332,
+            0.6926807256668142
+          ],
+          "other_power_bounds": [
+            [
+              -0.0007630790447360935,
+              0.0007630674748155196
+            ],
+            [
+              -2.157439550989949,
+              -2.156404336237452
+            ],
+            [
+              3.3189103666223883,
+              3.32108964445
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            1,
+            3,
+            5
+          ],
+          "root_inside": false,
+          "circle_empty": false,
+          "root_bary_lower": [
+            1.3223288980409325,
+            -1.6488724269639667,
+            1.3225279337048321
+          ],
+          "other_power_bounds": [
+            [
+              -11.897139695389555,
+              -11.87579606532344
+            ],
+            [
+              -11.897251148899148,
+              -11.875684588919198
+            ],
+            [
+              -18.304970651094656,
+              -18.287056886496266
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            1,
+            4,
+            5
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.6926594993361078,
+            0.1534985872002128,
+            0.1534985896010894
+          ],
+          "other_power_bounds": [
+            [
+              -2.157430291098093,
+              -2.156413623650882
+            ],
+            [
+              -0.0008736200905848847,
+              0.0008736167784726831
+            ],
+            [
+              3.31908611805143,
+              3.3209138781466545
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            2,
+            3,
+            4
+          ],
+          "root_inside": false,
+          "circle_empty": false,
+          "root_bary_lower": [
+            1.3223288980409325,
+            1.3225279337048321,
+            -1.6488724269639667
+          ],
+          "other_power_bounds": [
+            [
+              -11.897139695389555,
+              -11.87579606532344
+            ],
+            [
+              -11.897251148899148,
+              -11.875684588919198
+            ],
+            [
+              -18.304970651094656,
+              -18.287056886496266
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            2,
+            3,
+            5
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.1535117776214196,
+            0.6926807256668142,
+            0.15349659139813332
+          ],
+          "other_power_bounds": [
+            [
+              -0.0007630790447360935,
+              0.0007630674748155196
+            ],
+            [
+              -2.157439550989949,
+              -2.156404336237452
+            ],
+            [
+              3.3189103666223883,
+              3.32108964445
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            2,
+            4,
+            5
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.6926594993361078,
+            0.1534985896010894,
+            0.1534985872002128
+          ],
+          "other_power_bounds": [
+            [
+              -2.157430291098093,
+              -2.156413623650882
+            ],
+            [
+              -0.0008736200905848847,
+              0.0008736167784726831
+            ],
+            [
+              3.31908611805143,
+              3.3209138781466545
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            3,
+            4,
+            5
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.33322612431708,
+            0.3332418888383479,
+            0.3332418888383479
+          ],
+          "other_power_bounds": [
+            [
+              -1.8262208929607318,
+              -1.8250604174896359
+            ],
+            [
+              -1.8262880885965032,
+              -1.8249931871385525
+            ],
+            [
+              -1.8262880885965032,
+              -1.8249931871385525
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        }
+      ]
+    },
+    "B": {
+      "h": "0.8",
+      "root_R": [
+        1.1546094708701014,
+        1.154791612824284
+      ],
+      "root_area": [
+        1.7319961669527255,
+        1.7321054489850287
+      ],
+      "accepted": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          0,
+          1,
+          5
+        ],
+        [
+          0,
+          2,
+          4
+        ],
+        [
+          1,
+          2,
+          3
+        ]
+      ],
+      "guard_ok": true,
+      "audit": [
+        {
+          "triple": [
+            0,
+            1,
+            2
+          ],
+          "root_inside": true,
+          "circle_empty": true,
+          "root_bary_lower": [
+            0.3332261207279557,
+            0.3332418900603254,
+            0.3332418900603254
+          ],
+          "other_power_bounds": [
+            [
+              0.5632441281460117,
+              0.5642767062201558
+            ],
+            [
+              0.5631639751130447,
+              0.5643569070194766
+            ],
+            [
+              0.5631639751130447,
+              0.5643569070194766
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            0,
+            1,
+            3
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.26893156759417114,
+            0.26893358504277004,
+            0.4617329526655218
+          ],
+          "other_power_bounds": [
+            [
+              -0.7720031480195619,
+              -0.7705594708513569
+            ],
+            [
+              -0.0008722822760233194,
+              0.0008722688039666365
+            ],
+            [
+              0.9190055590984991,
+              0.9209944792469585
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            0,
+            1,
+            4
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.26895724077270744,
+            0.2689744582699351,
+            0.4617747883802848
+          ],
+          "other_power_bounds": [
+            [
+              -0.7718194825667601,
+              -0.7707431248252262
+            ],
+            [
+              -0.0006378335051221179,
+              0.000637805068682525
+            ],
+            [
+              0.9192837820477615,
+              0.9207162349751368
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            0,
+            1,
+            5
+          ],
+          "root_inside": true,
+          "circle_empty": true,
+          "root_bary_lower": [
+            0.43488211428873075,
+            0.43489325457516426,
+            0.12978860300209472
+          ],
+          "other_power_bounds": [
+            [
+              1.219639295121983,
+              1.22151496359913
+            ],
+            [
+              1.4549663184426938,
+              1.4568920453733296
+            ],
+            [
+              1.45502579884503,
+              1.4568326632391695
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            0,
+            2,
+            3
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.26893156759417114,
+            0.4617329526655218,
+            0.26893358504277004
+          ],
+          "other_power_bounds": [
+            [
+              -0.7720031480195619,
+              -0.7705594708513569
+            ],
+            [
+              0.9190055590984991,
+              0.9209944792469585
+            ],
+            [
+              -0.0008722822760233194,
+              0.0008722688039666365
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            0,
+            2,
+            4
+          ],
+          "root_inside": true,
+          "circle_empty": true,
+          "root_bary_lower": [
+            0.43488211428873075,
+            0.12978860300209472,
+            0.43489325457516426
+          ],
+          "other_power_bounds": [
+            [
+              1.219639295121983,
+              1.22151496359913
+            ],
+            [
+              1.4549663184426938,
+              1.4568920453733296
+            ],
+            [
+              1.45502579884503,
+              1.4568326632391695
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            0,
+            2,
+            5
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.26895724077270744,
+            0.4617747883802848,
+            0.2689744582699351
+          ],
+          "other_power_bounds": [
+            [
+              -0.7718194825667601,
+              -0.7707431248252262
+            ],
+            [
+              -0.0006378335051221179,
+              0.000637805068682525
+            ],
+            [
+              0.9192837820477615,
+              0.9207162349751368
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            0,
+            3,
+            4
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.26896906164625484,
+            0.2689782035271632,
+            0.46178111934306704
+          ],
+          "other_power_bounds": [
+            [
+              -0.0005371271593117292,
+              0.0005371314397736682
+            ],
+            [
+              -0.7717508352576585,
+              -0.7708117610048854
+            ],
+            [
+              0.9193610918939163,
+              0.9206389267042314
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            0,
+            3,
+            5
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.26896906164625484,
+            0.46178111934306704,
+            0.2689782035271632
+          ],
+          "other_power_bounds": [
+            [
+              -0.7717508352576585,
+              -0.7708117610048854
+            ],
+            [
+              -0.0005371271593117292,
+              0.0005371314397736682
+            ],
+            [
+              0.9193610918939163,
+              0.9206389267042314
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            0,
+            4,
+            5
+          ],
+          "root_inside": false,
+          "circle_empty": false,
+          "root_bary_lower": [
+            -0.016014926016218258,
+            0.5078203694431063,
+            0.5078203694431063
+          ],
+          "other_power_bounds": [
+            [
+              -2.0961881788410675,
+              -2.0944062206373486
+            ],
+            [
+              -2.0961881788410675,
+              -2.0944062206373486
+            ],
+            [
+              -2.5003857477077567,
+              -2.498240459496408
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            1,
+            2,
+            3
+          ],
+          "root_inside": true,
+          "circle_empty": true,
+          "root_bary_lower": [
+            0.12980529870850308,
+            0.4349337524346404,
+            0.43493375766516656
+          ],
+          "other_power_bounds": [
+            [
+              1.2199096842450021,
+              1.221244521468356
+            ],
+            [
+              1.4550956459663098,
+              1.4567627299954333
+            ],
+            [
+              1.4550956709208405,
+              1.4567627549551008
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            1,
+            2,
+            4
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.4617015359482996,
+            0.2689359107567937,
+            0.26893591550911516
+          ],
+          "other_power_bounds": [
+            [
+              -0.7720983139433469,
+              -0.7704643479940332
+            ],
+            [
+              0.9189360148923408,
+              0.9210639819016071
+            ],
+            [
+              -0.0009410257927325579,
+              0.000941015333281067
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            1,
+            2,
+            5
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.4617721812186157,
+            0.2689805619907387,
+            0.2689805641500404
+          ],
+          "other_power_bounds": [
+            [
+              -0.7717010482910507,
+              -0.770861566332248
+            ],
+            [
+              0.9194597284048072,
+              0.9205402682321169
+            ],
+            [
+              -0.0005493927501553364,
+              0.0005493730752922827
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            1,
+            3,
+            4
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.2689540758140222,
+            0.26895828919629505,
+            0.4617600816180439
+          ],
+          "other_power_bounds": [
+            [
+              -0.0006583977893648717,
+              0.0006583763509476078
+            ],
+            [
+              -0.771910027215947,
+              -0.7706525734618144
+            ],
+            [
+              0.919155821215841,
+              0.9208441832018786
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            1,
+            3,
+            5
+          ],
+          "root_inside": false,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.5077463105448938,
+            -0.01602234589154214,
+            0.5077460672995354
+          ],
+          "other_power_bounds": [
+            [
+              -2.0964861957601464,
+              -2.0941082245651494
+            ],
+            [
+              -2.096474402852797,
+              -2.094120010316033
+            ],
+            [
+              -2.5004359125380153,
+              -2.4981903060779453
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            1,
+            4,
+            5
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.4617532653693061,
+            0.2689628007898972,
+            0.26896280406086986
+          ],
+          "other_power_bounds": [
+            [
+              -0.7717907810263873,
+              -0.7707718522935582
+            ],
+            [
+              -0.0007243900469034175,
+              0.0007243797789341924
+            ],
+            [
+              0.9193591973914697,
+              0.9206407869869363
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            2,
+            3,
+            4
+          ],
+          "root_inside": false,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.5077463105448938,
+            0.5077460672995354,
+            -0.01602234589154214
+          ],
+          "other_power_bounds": [
+            [
+              -2.0964861957601464,
+              -2.0941082245651494
+            ],
+            [
+              -2.096474402852797,
+              -2.094120010316033
+            ],
+            [
+              -2.5004359125380153,
+              -2.4981903060779453
+            ]
+          ],
+          "self_stable": false,
+          "self_unstable": true
+        },
+        {
+          "triple": [
+            2,
+            3,
+            5
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.2689540758140222,
+            0.4617600816180439,
+            0.26895828919629505
+          ],
+          "other_power_bounds": [
+            [
+              -0.0006583977893648717,
+              0.0006583763509476078
+            ],
+            [
+              -0.771910027215947,
+              -0.7706525734618144
+            ],
+            [
+              0.919155821215841,
+              0.9208441832018786
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            2,
+            4,
+            5
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.4617532653693061,
+            0.26896280406086986,
+            0.2689628007898972
+          ],
+          "other_power_bounds": [
+            [
+              -0.7717907810263873,
+              -0.7707718522935582
+            ],
+            [
+              -0.0007243900469034175,
+              0.0007243797789341924
+            ],
+            [
+              0.9193591973914697,
+              0.9206407869869363
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        },
+        {
+          "triple": [
+            3,
+            4,
+            5
+          ],
+          "root_inside": true,
+          "circle_empty": false,
+          "root_bary_lower": [
+            0.3332261245406044,
+            0.33324188841810704,
+            0.33324188841810704
+          ],
+          "other_power_bounds": [
+            [
+              -0.5642678244322208,
+              -0.5632530583370547
+            ],
+            [
+              -0.5643350187267491,
+              -0.56318582479357
+            ],
+            [
+              -0.5643350187267491,
+              -0.56318582479357
+            ]
+          ],
+          "self_stable": true,
+          "self_unstable": false
+        }
+      ]
+    },
+    "neighbor_area_lower": 0.799956091034656,
+    "computed_ratio_lower": 2.385461203556176,
+    "claimed_ratio_lower": 2.38,
+    "reference_R": 1.1547005383792517,
+    "radius_interval": [
+      1.1546094708701014,
+      1.154791612824284
+    ],
+    "claimed_band_epsilon": 0.001,
+    "event_probability_p0_interval": [
+      2.2299641832473726e-73,
+      2.2299641832473732e-73
+    ],
+    "typical_state_q_interval": [
+      7.393954639202091e-76,
+      7.393954639202094e-76
+    ],
+    "lambda_all_upper": 8.377580409572781,
+    "variance_lower": 3.9e-151,
+    "normalization": "q_A,q_B >= p0/(36 * (8*pi/3)); independently obtained from a marked-state intensity bound",
+    "exact_R_half_width": 2.5e-06,
+    "angular_window_half_width": 2.5e-06,
+    "exact_R_angular_probability_interval": [
+      3.8763863501441685e-19,
+      3.8763863501441695e-19
+    ],
+    "exact_R_exterior_probability_interval": [
+      7.19197666408042e-45,
+      7.191976664080423e-45
+    ],
+    "exact_R_q_lower": 2.7e-63,
+    "exact_R_variance_lower": 5.3e-126,
+    "caveat": "stationary state-uniform Palm measure; q is not the fixed-window probability p0",
+    "certified": true
+  },
+  "scaling_audit": [
+    {
+      "a": 0.5,
+      "h": 0.4,
+      "ratio": 2.385640646055102,
+      "radius": 0.5773502691896257,
+      "expected_radius": 0.5773502691896258,
+      "point_scale_error": 0.0
+    },
+    {
+      "a": 1.0,
+      "h": 0.8,
+      "ratio": 2.385640646055102,
+      "radius": 1.1547005383792515,
+      "expected_radius": 1.1547005383792517,
+      "point_scale_error": 0.0
+    },
+    {
+      "a": 2.0,
+      "h": 1.6,
+      "ratio": 2.385640646055102,
+      "radius": 2.309401076758503,
+      "expected_radius": 2.3094010767585034,
+      "point_scale_error": 0.0
+    }
+  ],
+  "poisson": {
+    "rho": 1.0,
+    "delta": 1e-05,
+    "guard_area": 36.0,
+    "disc_area": 3.141592653589794e-10,
+    "probability_lower_bound": 2.2299641832473924e-73,
+    "log_probability": -167.28672626454633,
+    "note": "fixed-window event probability, not a Palm state probability; valid guard claim only for the recorded a=1 normalized construction"
+  },
+  "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+  "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+  "numpy": "2.0.1",
+  "scipy": "1.14.1",
+  "eta": 0.001,
+  "trials": 100,
+  "seed": 20270177
+}
+Single-tracer smoke baseline:
+{
+  "metadata": {
+    "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+    "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+    "numpy": "2.0.1",
+    "scipy": "1.14.1",
+    "M": 32,
+    "rho": 1.0,
+    "L": 5.656854249492381,
+    "samples": 2,
+    "seed0": 20270101,
+    "starts": 20000,
+    "r_mode": 0.5641895835477563,
+    "eps": [
+      0.04,
+      0.08,
+      0.12
+    ],
+    "elapsed_s": 0.7975130081176758
+  },
+  "n_rows": 54,
+  "n_failures": 0,
+  "samples": [
+    {
+      "sample": 0,
+      "seed": 20270101,
+      "n_states": 27,
+      "n_stable": 27,
+      "n_simplex": 91,
+      "area_sum": 32.0,
+      "area_error": -2.220446049250313e-16,
+      "mean_radius_state": 0.7947625927468918,
+      "mean_radius_volume": 0.9681082255370758,
+      "mean_phi_state": 1.1089281441709244,
+      "mean_phi_volume": 1.5137953025883735,
+      "start_l1_error": 0.03332809100611321,
+      "start_max_abs_error": 0.0048099419794833675,
+      "starts": 20000
+    },
+    {
+      "sample": 1,
+      "seed": 20270102,
+      "n_states": 27,
+      "n_stable": 27,
+      "n_simplex": 87,
+      "area_sum": 32.00000000000001,
+      "area_error": 0.0,
+      "mean_radius_state": 0.7967738322849135,
+      "mean_radius_volume": 1.0555417362836554,
+      "mean_phi_state": 1.1766069435707875,
+      "mean_phi_volume": 1.8500401471965011
+    }
+  ]
+}
+Assertions:
+{"baseline_max_area_error": 2.220446049250313e-16, "jacobian_max_rel_error": 3.1162835000809203e-10, "layer_max_diff": 1.7763568394002505e-15, "lp_execution": "skipped; recorded evidence reused", "motif_ratio": 2.385640646055102, "reproducibility_harness": "pass", "shape_C_lower": 0.02647073382535961}
+Hashes:
+eaa3f48576ce0028bfd2640e01f55ab51b7face2a2d3e64dc90499130dfd1068  src/angle_density.py
+0ec4bd0569f190abcc3f59e406bcbad79da251faae3b04e57d1e98f93049343d  src/audit_terminal_lp.py
+3ba2fbb253f0aee844135d86e0c8d560fc42514796509b2bf6014346147e58d6  src/certify_marked_tv.py
+6f51a40a1a75fffdb91af06660405e6b4abb16f9783f44156cef1a3218ecc8d7  src/certify_marked_tv_taylor.py
+b62ce408b246aba552a358b7365bde87b5161147a7f5ea7179c9596a7029ddf4  src/compare_lune_baseline.py
+b94007085f7d3ebf074ea900e94dec0fd32a40fc4121b798379729a583afdef9  src/compare_sampling_laws.py
+319b244cb21717ea7ec202743685db5e466f965557ee06e631ecea6af4285c78  src/create_manifest.py
+f547cefade608f30f6b964b364659141a0f50b74381c3752cae011e0772a2824  src/dimensions.py
+37f3a6b647608ad6d4a59ea50e039151a014ffd039f7e83b44e508c78f9a8cdf  src/geometric_family.py
+7ec40c1c51f8673e7fa37b561d950dca7fd64e79487104ef07d818e0582ef355  src/independent_lp_recheck.py
+520ac5ee54af3cbf15541ed18eb0f12e4376c7f28f2ca6323088c0a119cd3f21  src/independent_verify.py
+e0c0b41726a8cafcd86e792a849d55b9757e448f69969b2a36265da1dfe6274a  src/interval_geometry.py
+e8c5ea4a9fd8b097a2cf9077b8597b930704abe76a5002b30fe8b585a606ab61  src/lp_calippso.py
+a0c085ef422afeedb97932276cf0fad64aa48d32f04e4812bf56cec711e630cd  src/lune_singleton.py
+0ed693691982536b19f3148d2695e6abed11da1ad8ff75743f5d5b22303791ee  src/replay_retry_details.py
+748cdccad0609a26d644a80a54f45fe9339593693c3209b9b472e269b0bd27b6  src/rlg_delaunay.py
+d82d828b317dd8c003eaabe456505e4dcb41912aa8dafa503a706104b14037e4  src/run_baseline.py
+d4f738be81d88af184cfe7233c7371b3ac2ac7a06942bceb8134f4b0bdf9627e  src/run_multibody.py
+292cd7167e091286f17758de611c5a66a1af5304333b313a8aedc84201e79ac2  src/shape_isolation.py
+b6859169ac81ca7f9a5aaff8e7281e80dd4505deec56e3d0ee0848b4395aa385  src/terminal_sensitivity.py
+30015fda9e35490cb9aa5f4759bfc8f9d82117e695f6e7102f46d56a56d287b2  src/verify_dimensions.py
+71aa6b6f4f993245b610d35cbe0bc6371eb826d4d021a4932cca975fd0667678  src/verify_lune_geometry.py
+25764303f93381ff6fac8fc5b8027d49fdae3bbe5f1cdf0924a4f54c1c711264  src/verify_marked_tv_derivatives.py
+aaa88dcaa38dcc1e46f469d685ecfe266aebf92ab9248b622a8bb5b48f7da12f  src/verify_sampling_laws.py
+9199b43dc46609d594cdd245f8e83413864a5e2d89858cd8c4cd92a215e4d915  src/verify_shape_isolation.py
+482def3fc1a30b832ee667619c897a6a10d473cde037b2aa843c5b8bf41f5385  README.md
+be8f10664f203a9ebcae0a10b1d3aec4ec50ca5772b4611ef6c83951b0175237  submission/solution.md
+94262b2ab14b6c88f00de5a533276cbb624f5f5426438efd90842a83cdf96188  submission/general_dimensions.md
+80c7d4df3fc270bac94f800773a91580558263ef9237c412c1c056572b16ae52  results/independent_verify.json
+2c79860872b820875001bcf2a9e23436f116f06d9af5d17ef8c60fcec02f4bab  results/angle_density.json
+8abdae8b2d1774c347eb3d493fee9af5f41e1a02f65be812c6a267816355c426  results/results_tables.md

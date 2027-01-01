@@ -1,0 +1,15 @@
+{
+  "coarse_dt": 0.04,
+  "energy_endpoint_absolute_difference": 7.727067337648386e-07,
+  "energy_window_relative_L2": 5.894357707219508e-07,
+  "fine_dt": 0.02,
+  "low_energy_window_relative_L2": 6.434703670594272e-07,
+  "samples": 51,
+  "target_mode_endpoint_relative_L2": 1.1012310435625908e-05,
+  "target_mode_window_relative_L2": 5.2620478611209195e-06,
+  "target_rhs_window_relative_L2": 2.013253642872639e-05,
+  "times": [
+    0.0,
+    20.0
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "generated_utc": "2027-01-01T17:23:51.569900+00:00",
+  "method": "independent tensor Gauss-Legendre integration over (t,v); separate Gamma integral quadrature",
+  "nodes_per_dimension": 256,
+  "shape_mass": 0.9999999999999999,
+  "state_probability": 0.5261607543505886,
+  "start_probability": 0.23979358863943923,
+  "kappa_positive_part_quadrature": 0.07899075911538833,
+  "gamma_checks": [
+    {
+      "G": 0.0,
+      "integral_z2": 2.0,
+      "closed": 2.0
+    },
+    {
+      "G": 0.4,
+      "integral_z2": 1.395994764208178,
+      "closed": 1.3959947642081816
+    },
+    {
+      "G": 1.0,
+      "integral_z2": 0.8729260799933032,
+      "closed": 0.8729260799933029
+    },
+    {
+      "G": 1.6917371873753821,
+      "integral_z2": 0.5492123728458211,
+      "closed": 0.5492123728458211
+    }
+  ],
+  "qualification": "numerical cross-check; the TV constant in the main result is an interval-certified lower bound"
+}

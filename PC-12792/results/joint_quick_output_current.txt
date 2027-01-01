@@ -1,0 +1,10 @@
+joint marked Poisson likelihood
+runtime_s=108.464
+background_integrals_Hz={"baksan": 0.034468305691412515, "imb": 0.0, "kamiokande": 0.18688931067123402}
+all: cooling logL=-130.85208915 amp=23.203897 tau=2.098484 mean=11.567721 alpha=2.000000
+all: pulse logL=-126.81957533 delta_TS=8.065028 delta_AIC=-2.065028 f=0.241168 tp=8.0421108933551
+early: cooling logL=-75.09848286 amp=16.950729 tau=1.361629 mean=12.262585 alpha=2.000000
+early: pulse logL=-74.15829908 delta_TS=1.880368 delta_AIC=4.119632 f=0.094536 tp=5.035618813405289
+late: cooling logL=-25.68989513 amp=17.169631 tau=2.216102 mean=8.000000 alpha=3.000000
+late: pulse logL=-24.08211991 delta_TS=3.215550 delta_AIC=2.784450 f=0.999665 tp=9.681550551641278
+coverage={"result_file": "results/validation_window.json", "status": "see validation.py; fixed-shape overlap-window calibration"}

@@ -1,0 +1,84 @@
+{
+  "method": "single-thread C++ exact pairwise boundary scan; independent with-replacement isotropic axes",
+  "groups": [
+    {
+      "n": 64,
+      "repetitions": 2000,
+      "seed": 4766601,
+      "threshold": 25,
+      "exceed_count": 223,
+      "fraction": 0.1115,
+      "clopper_pearson_95": [
+        0.09803279523007397,
+        0.1261175737394264
+      ],
+      "mean_max": 22.2355,
+      "median_max": 22,
+      "histogram": {
+        "18": 1,
+        "19": 79,
+        "20": 231,
+        "21": 459,
+        "22": 434,
+        "23": 350,
+        "24": 223,
+        "25": 122,
+        "26": 59,
+        "27": 27,
+        "28": 10,
+        "29": 3,
+        "31": 1,
+        "32": 1
+      }
+    },
+    {
+      "n": 141,
+      "repetitions": 2000,
+      "seed": 4766602,
+      "threshold": 46,
+      "exceed_count": 265,
+      "fraction": 0.1325,
+      "clopper_pearson_95": [
+        0.1179383631511911,
+        0.14814803187518794
+      ],
+      "mean_max": 42.426,
+      "median_max": 42,
+      "histogram": {
+        "36": 1,
+        "37": 11,
+        "38": 66,
+        "39": 174,
+        "40": 249,
+        "41": 330,
+        "42": 276,
+        "43": 271,
+        "44": 208,
+        "45": 149,
+        "46": 108,
+        "47": 70,
+        "48": 41,
+        "49": 24,
+        "50": 13,
+        "51": 4,
+        "52": 1,
+        "53": 2,
+        "54": 1,
+        "55": 1
+      }
+    }
+  ],
+  "additional_thresholds": [
+    {
+      "n": 141,
+      "threshold": 47,
+      "exceed_count": 157,
+      "fraction": 0.0785,
+      "clopper_pearson_95": [
+        0.06708725791426617,
+        0.09116569620763082
+      ],
+      "note": "Astropy-geometry corrected observed scan maximum"
+    }
+  ]
+}

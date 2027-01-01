@@ -1,0 +1,239 @@
+{
+  "cooling": {
+    "alpha": 2.3,
+    "loglike": -116.79196075626318,
+    "mean_c": 15.0,
+    "mean_p": 12.0,
+    "parameters": {
+      "F_c_1e52erg": 9.637443224541906,
+      "F_p_1e52erg": 0.0,
+      "beta_Baksan": 3.999999969698295,
+      "beta_KII": 1.4240977332046687,
+      "clock_offsets_s": {
+        "baksan": 6.778112130523101,
+        "imb": 2.2005230644209104,
+        "kamiokande": 3.737434340833957
+      },
+      "pulse_sigma_s": 1.0,
+      "pulse_t_s": 10.0,
+      "tau_s": 2.69129090000625
+    },
+    "parts": {
+      "baksan": {
+        "beta_background": 3.999999969698295,
+        "clock_offset_s": 6.778112130523101,
+        "loglike": -32.44815146416321,
+        "mu_background": 2.515772676746766,
+        "mu_cooling": 2.161892554872696,
+        "mu_pulse": 0.0
+      },
+      "imb": {
+        "beta_background": 1.0,
+        "clock_offset_s": 2.2005230644209104,
+        "loglike": -33.26451443305578,
+        "mu_background": 0.0,
+        "mu_cooling": 8.000054515536796,
+        "mu_pulse": 0.0
+      },
+      "kamiokande": {
+        "beta_background": 1.4240977332046687,
+        "clock_offset_s": 3.737434340833957,
+        "loglike": -51.036693368234275,
+        "mu_background": 3.459932367932137,
+        "mu_cooling": 8.52547453269322,
+        "mu_pulse": 0.0
+      }
+    },
+    "pulse": false,
+    "raw": [
+      2.265655847773979,
+      0.9900209669822568,
+      2.2005230644209104,
+      3.737434340833957,
+      6.778112130523101,
+      0.35353844350310354,
+      1.3862943535444643
+    ],
+    "records": [
+      {
+        "fun": 116.7919607577258,
+        "message": "Optimization terminated successfully.",
+        "nfev": 1319,
+        "start": 0,
+        "success": true
+      },
+      {
+        "fun": 116.79196075626318,
+        "message": "Optimization terminated successfully.",
+        "nfev": 1229,
+        "start": 1,
+        "success": true
+      },
+      {
+        "fun": 116.79196181974234,
+        "message": "Optimization terminated successfully.",
+        "nfev": 936,
+        "start": 2,
+        "success": true
+      }
+    ],
+    "windows_s": {
+      "baksan": [
+        -5.247,
+        13.0
+      ],
+      "imb": [
+        0.0,
+        5.582
+      ],
+      "kamiokande": [
+        0.0,
+        13.0
+      ]
+    }
+  },
+  "coverage": {
+    "coverage_95pct": 1.0,
+    "failures": [],
+    "mean_hat": 7.857454972868025,
+    "mean_interval_width": 4.8915143442819735,
+    "replicates": 30,
+    "sd_hat": 0.8192124443803804,
+    "seed": 20270101,
+    "shape": {
+      "alpha": 2.3,
+      "delta": {
+        "baksan": 5.547,
+        "imb": 0.25,
+        "kamiokande": 0.3
+      },
+      "fc": 8.0,
+      "mean": 15.0,
+      "tau": 3.5
+    },
+    "true_fc": 8.0,
+    "valid_intervals": 30
+  },
+  "delta_AIC": -1.6767776911896135,
+  "delta_TS": 7.6767776911896135,
+  "failures": [],
+  "metadata": {
+    "numpy": "2.0.1",
+    "optimizer": "scipy.optimize.minimize Powell with explicit box bounds",
+    "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+    "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+    "source": "2308.01403 Appendix A--C, Tables II--VI",
+    "utc": "2027-01-01T12:48:03Z",
+    "windows_s": {
+      "baksan": [
+        -5.247,
+        13.0
+      ],
+      "imb": [
+        0.0,
+        5.582
+      ],
+      "kamiokande": [
+        0.0,
+        13.0
+      ]
+    }
+  },
+  "pulse": {
+    "alpha": 2.3,
+    "loglike": -112.95357191066837,
+    "mean_c": 15.0,
+    "mean_p": 12.0,
+    "parameters": {
+      "F_c_1e52erg": 62.81073185023846,
+      "F_p_1e52erg": 17.25607338858814,
+      "beta_Baksan": 0.7754586598435685,
+      "beta_KII": 1.7584395614661246,
+      "clock_offsets_s": {
+        "baksan": 5.880498523179937,
+        "imb": 8.610519032166929,
+        "kamiokande": 11.800863404395262
+      },
+      "pulse_sigma_s": 2.948323106294863,
+      "pulse_t_s": 8.773364272327793,
+      "tau_s": 0.20000000677604754
+    },
+    "parts": {
+      "baksan": {
+        "beta_background": 0.7754586598435685,
+        "clock_offset_s": 5.880498523179937,
+        "loglike": -29.13785991692571,
+        "mu_background": 0.48771943078996116,
+        "mu_cooling": 1.0491834175532588,
+        "mu_pulse": 5.0713184314941415
+      },
+      "imb": {
+        "beta_background": 1.0,
+        "clock_offset_s": 8.610519032166929,
+        "loglike": -34.04596550531696,
+        "mu_background": 0.0,
+        "mu_cooling": 2.7107203721582197e-17,
+        "mu_pulse": 8.039953817191215
+      },
+      "kamiokande": {
+        "beta_background": 1.7584395614661246,
+        "clock_offset_s": 11.800863404395262,
+        "loglike": -49.76176971644623,
+        "mu_background": 4.272236247492604,
+        "mu_cooling": 5.322726977366934e-24,
+        "mu_pulse": 7.1249447758658295
+      }
+    },
+    "pulse": true,
+    "raw": [
+      4.140125948209241,
+      -1.6094378785538632,
+      8.610519032166929,
+      11.800863404395262,
+      5.880498523179937,
+      2.8481641620094376,
+      8.773364272327793,
+      1.0812365701851738,
+      0.5644268029731191,
+      -0.25430060553168915
+    ],
+    "records": [
+      {
+        "fun": 113.77550048756726,
+        "message": "Optimization terminated successfully.",
+        "nfev": 1160,
+        "start": 0,
+        "success": true
+      },
+      {
+        "fun": 112.95357191066837,
+        "message": "Optimization terminated successfully.",
+        "nfev": 5400,
+        "start": 1,
+        "success": true
+      },
+      {
+        "fun": 113.31139429447481,
+        "message": "Optimization terminated successfully.",
+        "nfev": 319,
+        "start": 2,
+        "success": true
+      }
+    ],
+    "windows_s": {
+      "baksan": [
+        -5.247,
+        13.0
+      ],
+      "imb": [
+        0.0,
+        5.582
+      ],
+      "kamiokande": [
+        0.0,
+        13.0
+      ]
+    }
+  },
+  "runtime_s": 6.79764461517334
+}

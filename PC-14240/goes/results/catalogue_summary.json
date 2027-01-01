@@ -1,0 +1,27 @@
+{
+  "input": "pinned repository _data/afino_master_record.csv",
+  "html_cross_check": "all rows match date, class, instrument, start, end, waveband, detection, flags and rounded period",
+  "all_rows": 854,
+  "date_first": "20110209",
+  "date_last": "20220525",
+  "instrument": {
+    "GOES": 854
+  },
+  "wavebands": {
+    "1-8A": 854
+  },
+  "detections": {
+    "No": 587,
+    "Yes": 267
+  },
+  "2011_2018_goes_1_8_by_reported_class": {
+    "M": {
+      "No": 490,
+      "Yes": 216
+    },
+    "X": {
+      "Yes": 24,
+      "No": 22
+    }
+  }
+}

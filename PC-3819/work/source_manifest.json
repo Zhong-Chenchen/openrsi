@@ -1,0 +1,127 @@
+{
+  "generated_utc": "2027-01-01T13:21:35Z",
+  "inputs": [
+    {
+      "id": "2112.00052",
+      "url": "https://arxiv.org/pdf/2112.00052",
+      "sha256": "a3832752459e0fff2b1c5cc43f32fa73fc078afda213d806e1a3993de4efefc3",
+      "http": "200",
+      "role": "primary 118-source H-beta TeX/PDF",
+      "filename": "2112.00052.pdf",
+      "package_path": "source_cache/2112.00052.pdf",
+      "kind": "pdf",
+      "downloadable": true
+    },
+    {
+      "id": "2112.00052.source",
+      "url": "https://arxiv.org/e-print/2112.00052",
+      "sha256": "a3b70b1f0f722e6f83e5052ab05334e1d9bdd9fc509f0837720f7173c10b285a",
+      "http": "200",
+      "role": "primary TeX source archive",
+      "filename": "2112.00052.source",
+      "package_path": "source_cache/2112.00052.source",
+      "kind": "tar",
+      "downloadable": true
+    },
+    {
+      "id": "2512.13345",
+      "url": "https://arxiv.org/pdf/2512.13345",
+      "sha256": "46dd62f70b251f893460896fd345c3a43a91ae40a9a8c155fdeb33dfbcac412f",
+      "http": "200",
+      "role": "primary 113-source Average Scheme TeX/PDF",
+      "filename": "2512.13345.pdf",
+      "package_path": "source_cache/2512.13345.pdf",
+      "kind": "pdf",
+      "downloadable": true
+    },
+    {
+      "id": "2512.13345.source",
+      "url": "https://arxiv.org/e-print/2512.13345",
+      "sha256": "a22a13a2a205d44a4954dd0bfba7ec4ebce065517984ddcac2b4ab86c32e6ef0",
+      "http": "200",
+      "role": "primary TeX source archive",
+      "filename": "2512.13345.source",
+      "package_path": "source_cache/2512.13345.source",
+      "kind": "tar",
+      "downloadable": true
+    },
+    {
+      "id": "2412.19665",
+      "url": "https://arxiv.org/pdf/2412.19665",
+      "sha256": "58cdb0c4b59ec1d03c0676cc23ae746ce3d4d8b365b985b13d872a7c44d40423",
+      "http": "200",
+      "role": "reference homogeneous H-alpha/H-beta sample",
+      "filename": "2412.19665.pdf",
+      "package_path": "source_cache/2412.19665.pdf",
+      "kind": "pdf",
+      "downloadable": true
+    },
+    {
+      "id": "2305.08179",
+      "url": "https://arxiv.org/pdf/2305.08179",
+      "sha256": "ff93ab220b1ac0f552407f3467185b8431e93a11073d9e7034149d365a328ba3",
+      "http": "200",
+      "role": "reference Mg-II RM/X-ray offset methodology",
+      "filename": "2305.08179.pdf",
+      "package_path": "source_cache/2305.08179.pdf",
+      "kind": "pdf",
+      "downloadable": true
+    },
+    {
+      "id": "1711.03114",
+      "url": "https://arxiv.org/pdf/1711.03114",
+      "sha256": "1fa26d2d91437ad55ea58c64e2a5a348d9ca813271fc9ae106251471f03f7ca5",
+      "http": "200",
+      "role": "Grier Table 1 RMID/SDSS identifier/RA/DEC/redshift audit",
+      "filename": "grier_1711.03114.pdf",
+      "package_path": "source_cache/grier_1711.03114.pdf",
+      "kind": "pdf",
+      "text_filename": "grier_1711.03114.txt",
+      "text_sha256": "780c6aa3e2a2ec5d232a64021c1216b9161cbf06d30f4d051372df5788cfb7a7",
+      "downloadable": true
+    },
+    {
+      "id": "2305.01014",
+      "url": "https://arxiv.org/abs/2305.01014",
+      "sha256": "8cf95264639b0229a53e98b9bae7867f9e8604a682b927b1aea1637c82545779",
+      "http": "200 cached round13",
+      "role": "SDSS-RM final-data methodology and multi-year context",
+      "filename": "2305.01014.txt",
+      "package_path": "source_cache/2305.01014.txt",
+      "kind": "cached_text",
+      "retrieval": "cached extracted text; the listed abs URL is metadata/HTML and is not downloaded by prepare_sources.py",
+      "downloadable": false
+    },
+    {
+      "id": "cds-table1",
+      "url": "https://cdsarc.cds.unistra.fr/ftp/J/ApJ/851/21/table1.dat",
+      "sha256": "10b6025426e910d150fa54bee993054e3198ce86a769bc77f7b692d68ce002a1",
+      "http": "404",
+      "role": "requested CDS mirror; unavailable HTML retained as failure evidence",
+      "filename": "cds_table1.dat",
+      "package_path": "source_cache/cds_table1.dat",
+      "kind": "failed_response",
+      "downloadable": false
+    }
+  ],
+  "note": "Package-relative provenance manifest mirrored for work artifacts; full source bytes remain optional local inputs and are rebuilt by submission/code/prepare_sources.py.",
+  "version": 2,
+  "source_builder": {
+    "entrypoint": "submission/code/prepare_sources.py",
+    "default_ids": [
+      "2112.00052.source",
+      "2512.13345.source",
+      "1711.03114"
+    ],
+    "archive_outputs": [
+      "tex/2112/main.tex",
+      "tex/2512/apssamp.tex"
+    ],
+    "grier_text_command": [
+      "pdftotext",
+      "-layout"
+    ],
+    "output_subdir": "submission/data/source_build",
+    "network_policy": "GET only when local bytes are absent; every downloaded or supplied file is hash-checked before use"
+  }
+}

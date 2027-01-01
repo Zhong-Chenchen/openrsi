@@ -1,0 +1,136 @@
+window k=[1.0,10]
+velocity 80 -4.4108 se=0.0889 n=14 logkx=0.10:0.97
+velocity 85 -4.1710 se=0.0613 n=14 logkx=0.10:0.97
+velocity 90 -4.1358 se=0.0555 n=14 logkx=0.10:0.97
+velocity 95 -4.1385 se=0.0502 n=14 logkx=0.10:0.97
+velocity 100 -4.1574 se=0.0569 n=14 logkx=0.10:0.97
+velocity 120 -4.1566 se=0.0396 n=14 logkx=0.10:0.97
+velocity 150 -4.0877 se=0.0474 n=14 logkx=0.10:0.97
+velocity mean -4.1796703405070055 sd 0.10535850901503746
+stretch 80 -3.2409 se=0.0935 n=14 logkx=0.10:0.97
+stretch 85 -2.9410 se=0.0633 n=14 logkx=0.10:0.97
+stretch 90 -2.5307 se=0.0068 n=14 logkx=0.10:0.97
+stretch 95 -2.5323 se=0.0133 n=14 logkx=0.10:0.97
+stretch 100 -2.5142 se=0.0095 n=14 logkx=0.10:0.97
+stretch 120 -2.2847 se=0.0397 n=14 logkx=0.10:0.97
+stretch 150 -2.2754 se=0.0213 n=14 logkx=0.10:0.97
+stretch mean -2.617038558776135 sd 0.35273256997668134
+window k=[1.0,20]
+velocity 80 -4.9934 se=0.0912 n=30 logkx=0.10:1.29
+velocity 85 -4.6536 se=0.0737 n=30 logkx=0.10:1.29
+velocity 90 -4.5809 se=0.0685 n=30 logkx=0.10:1.29
+velocity 95 -4.5768 se=0.0670 n=30 logkx=0.10:1.29
+velocity 100 -4.6037 se=0.0682 n=30 logkx=0.10:1.29
+velocity 120 -4.5528 se=0.0601 n=30 logkx=0.10:1.29
+velocity 150 -4.4972 se=0.0621 n=30 logkx=0.10:1.29
+velocity mean -4.636923885333239 sd 0.16421519747952323
+stretch 80 -3.9411 se=0.1072 n=30 logkx=0.10:1.29
+stretch 85 -3.3842 se=0.0678 n=30 logkx=0.10:1.29
+stretch 90 -2.7232 se=0.0373 n=30 logkx=0.10:1.29
+stretch 95 -2.7059 se=0.0364 n=30 logkx=0.10:1.29
+stretch 100 -2.7095 se=0.0395 n=30 logkx=0.10:1.29
+stretch 120 -2.4837 se=0.0456 n=30 logkx=0.10:1.29
+stretch 150 -2.5361 se=0.0499 n=30 logkx=0.10:1.29
+stretch mean -2.9262482223897823 sd 0.5360963379103342
+window k=[1.0,30]
+velocity 80 -5.4976 se=0.1046 n=46 logkx=0.10:1.47
+velocity 85 -5.0482 se=0.0823 n=46 logkx=0.10:1.47
+velocity 90 -4.9518 se=0.0769 n=46 logkx=0.10:1.47
+velocity 95 -4.9375 se=0.0749 n=46 logkx=0.10:1.47
+velocity 100 -4.9540 se=0.0736 n=46 logkx=0.10:1.47
+velocity 120 -4.8651 se=0.0653 n=46 logkx=0.10:1.47
+velocity 150 -4.8140 se=0.0667 n=46 logkx=0.10:1.47
+velocity mean -5.009746063112188 sd 0.22743356753961086
+stretch 80 -4.3322 se=0.0922 n=46 logkx=0.10:1.47
+stretch 85 -3.6542 se=0.0613 n=46 logkx=0.10:1.47
+stretch 90 -3.0369 se=0.0613 n=45 logkx=0.10:1.47
+stretch 95 -3.0206 se=0.0593 n=46 logkx=0.10:1.47
+stretch 100 -3.0408 se=0.0624 n=46 logkx=0.10:1.47
+stretch 120 -2.8472 se=0.0691 n=46 logkx=0.10:1.47
+stretch 150 -2.8895 se=0.0680 n=46 logkx=0.10:1.47
+stretch mean -3.2602225104362508 sd 0.5428143057119691
+window k=[2.0,20]
+velocity 80 -5.3088 se=0.0749 n=28 logkx=0.40:1.29
+velocity 85 -4.8951 se=0.0672 n=28 logkx=0.40:1.29
+velocity 90 -4.8043 se=0.0624 n=28 logkx=0.40:1.29
+velocity 95 -4.7913 se=0.0621 n=28 logkx=0.40:1.29
+velocity 100 -4.8289 se=0.0608 n=28 logkx=0.40:1.29
+velocity 120 -4.7406 se=0.0573 n=28 logkx=0.40:1.29
+velocity 150 -4.6958 se=0.0577 n=28 logkx=0.40:1.29
+velocity mean -4.866405027714388 sd 0.2051054018280208
+stretch 80 -4.3049 se=0.0919 n=28 logkx=0.40:1.29
+stretch 85 -3.6130 se=0.0585 n=28 logkx=0.40:1.29
+stretch 90 -2.8017 se=0.0445 n=28 logkx=0.40:1.29
+stretch 95 -2.7611 se=0.0464 n=28 logkx=0.40:1.29
+stretch 100 -2.7783 se=0.0493 n=28 logkx=0.40:1.29
+stretch 120 -2.5235 se=0.0601 n=28 logkx=0.40:1.29
+stretch 150 -2.6178 se=0.0628 n=28 logkx=0.40:1.29
+stretch mean -3.057169842255542 sd 0.65501336123942
+window k=[2.0,30]
+velocity 80 -5.8339 se=0.0942 n=44 logkx=0.40:1.47
+velocity 85 -5.3086 se=0.0758 n=44 logkx=0.40:1.47
+velocity 90 -5.1943 se=0.0710 n=44 logkx=0.40:1.47
+velocity 95 -5.1716 se=0.0695 n=44 logkx=0.40:1.47
+velocity 100 -5.1911 se=0.0665 n=44 logkx=0.40:1.47
+velocity 120 -5.0689 se=0.0607 n=44 logkx=0.40:1.47
+velocity 150 -5.0255 se=0.0611 n=44 logkx=0.40:1.47
+velocity mean -5.256276280413914 sd 0.2708209290717104
+stretch 80 -4.6604 se=0.0739 n=44 logkx=0.40:1.47
+stretch 85 -3.8680 se=0.0505 n=44 logkx=0.40:1.47
+stretch 90 -3.1803 se=0.0665 n=43 logkx=0.40:1.47
+stretch 95 -3.1485 se=0.0659 n=44 logkx=0.40:1.47
+stretch 100 -3.1816 se=0.0686 n=44 logkx=0.40:1.47
+stretch 120 -2.9813 se=0.0787 n=44 logkx=0.40:1.47
+stretch 150 -3.0443 se=0.0744 n=44 logkx=0.40:1.47
+stretch mean -3.43778067257554 sd 0.6135420041596285
+window k=[3.0,20]
+velocity 80 -5.4105 se=0.0732 n=27 logkx=0.50:1.29
+velocity 85 -5.0004 se=0.0616 n=27 logkx=0.50:1.29
+velocity 90 -4.8912 se=0.0605 n=27 logkx=0.50:1.29
+velocity 95 -4.8757 se=0.0607 n=27 logkx=0.50:1.29
+velocity 100 -4.9136 se=0.0589 n=27 logkx=0.50:1.29
+velocity 120 -4.8130 se=0.0574 n=27 logkx=0.50:1.29
+velocity 150 -4.7778 se=0.0554 n=27 logkx=0.50:1.29
+velocity mean -4.954593651128732 sd 0.21337304372280969
+stretch 80 -4.4338 se=0.0887 n=27 logkx=0.50:1.29
+stretch 85 -3.7044 se=0.0537 n=27 logkx=0.50:1.29
+stretch 90 -2.8366 se=0.0486 n=27 logkx=0.50:1.29
+stretch 95 -2.8001 se=0.0504 n=27 logkx=0.50:1.29
+stretch 100 -2.8182 se=0.0537 n=27 logkx=0.50:1.29
+stretch 120 -2.5697 se=0.0658 n=27 logkx=0.50:1.29
+stretch 150 -2.6785 se=0.0669 n=27 logkx=0.50:1.29
+stretch mean -3.1201839736623644 sd 0.6878911550198512
+window k=[3.0,30]
+velocity 80 -5.9530 se=0.0928 n=43 logkx=0.50:1.47
+velocity 85 -5.4168 se=0.0721 n=43 logkx=0.50:1.47
+velocity 90 -5.2891 se=0.0689 n=43 logkx=0.50:1.47
+velocity 95 -5.2639 se=0.0676 n=43 logkx=0.50:1.47
+velocity 100 -5.2814 se=0.0642 n=43 logkx=0.50:1.47
+velocity 120 -5.1483 se=0.0593 n=43 logkx=0.50:1.47
+velocity 150 -5.1105 se=0.0585 n=43 logkx=0.50:1.47
+velocity mean -5.351867008016089 sd 0.2834213325811364
+stretch 80 -4.7745 se=0.0682 n=43 logkx=0.50:1.47
+stretch 85 -3.9494 se=0.0457 n=43 logkx=0.50:1.47
+stretch 90 -3.2449 se=0.0688 n=42 logkx=0.50:1.47
+stretch 95 -3.2155 se=0.0678 n=43 logkx=0.50:1.47
+stretch 100 -3.2509 se=0.0706 n=43 logkx=0.50:1.47
+stretch 120 -3.0604 se=0.0812 n=43 logkx=0.50:1.47
+stretch 150 -3.1280 se=0.0753 n=43 logkx=0.50:1.47
+stretch mean -3.517645087396051 sd 0.6276710135023451
+window k=[5.0,30]
+velocity 80 -6.2570 se=0.0903 n=40 logkx=0.70:1.47
+velocity 85 -5.6664 se=0.0666 n=40 logkx=0.70:1.47
+velocity 90 -5.5315 se=0.0625 n=40 logkx=0.70:1.47
+velocity 95 -5.5022 se=0.0612 n=40 logkx=0.70:1.47
+velocity 100 -5.5107 se=0.0573 n=40 logkx=0.70:1.47
+velocity 120 -5.3623 se=0.0522 n=40 logkx=0.70:1.47
+velocity 150 -5.3225 se=0.0512 n=40 logkx=0.70:1.47
+velocity mean -5.59322553267732 sd 0.3139655642511165
+stretch 80 -5.0398 se=0.0534 n=40 logkx=0.70:1.47
+stretch 85 -4.1268 se=0.0356 n=40 logkx=0.70:1.47
+stretch 90 -3.4513 se=0.0712 n=39 logkx=0.70:1.47
+stretch 95 -3.4224 se=0.0696 n=40 logkx=0.70:1.47
+stretch 100 -3.4670 se=0.0724 n=40 logkx=0.70:1.47
+stretch 120 -3.3196 se=0.0810 n=40 logkx=0.70:1.47
+stretch 150 -3.3748 se=0.0734 n=40 logkx=0.70:1.47
+stretch mean -3.743115061542819 sd 0.633504966560568

@@ -1,0 +1,18 @@
+[
+  {
+    "sample": 0,
+    "seed": 20270101,
+    "n_states": 18,
+    "n_stable": 18,
+    "n_simplex": 52,
+    "area_sum": 16.000000000000004,
+    "area_error": 2.220446049250313e-16,
+    "mean_radius_state": 0.7848784262955393,
+    "mean_radius_volume": 0.9083340374312189,
+    "mean_phi_state": 1.0394936139463202,
+    "mean_phi_volume": 1.3591906380792615,
+    "start_l1_error": 0.06546212185120531,
+    "start_max_abs_error": 0.014066865584773297,
+    "starts": 1000
+  }
+]

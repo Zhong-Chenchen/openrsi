@@ -1,0 +1,15 @@
+SOURCE s1
+velocity 80 baseline -6.378 k_drop1 18.849 ell 0.05305
+velocity 85 baseline -5.618 k_drop1 25.76 ell 0.03882
+velocity 90 baseline -4.458 k_drop1 27.017 ell 0.03701
+velocity 95 baseline -3.9 k_drop1 27.645 ell 0.03617
+velocity 100 baseline -3.254 k_drop1 27.645 ell 0.03617
+velocity 120 baseline -3.081 k_drop1 30.16 ell 0.03316
+velocity 150 baseline -1.966 k_drop1 31.417 ell 0.03183
+stretch 80 baseline 2.078 k_drop1 12.567 ell 0.07957
+stretch 85 baseline 2.991 k_drop1 18.851 ell 0.05305
+stretch 90 baseline 4.257 k_drop1 36.446 ell 0.02744
+stretch 95 baseline 4.872 k_drop1 38.958 ell 0.02567
+stretch 100 baseline 5.604 k_drop1 38.958 ell 0.02567
+stretch 120 baseline 6.027 k_drop1 45.871 ell 0.0218
+stretch 150 baseline 7.466 k_drop1 47.756 ell 0.02094

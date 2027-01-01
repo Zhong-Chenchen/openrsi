@@ -1,0 +1,87 @@
+{
+  "schema": "pc3819-crossseason-independent-96quadrature/2",
+  "addition_RM551": {
+    "name": "add_RM551",
+    "added_extra_index": 11,
+    "old_2p": {
+      "nll": 3.2819482677599545,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+    },
+    "old_2p_om03": {
+      "nll": 4.543145846886446,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+    },
+    "old_rfe": {
+      "nll": -9.08267066946933,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+    },
+    "old_rfe_om03": {
+      "nll": -7.5780280906253985,
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH"
+    },
+    "effect_delta2lnL_om03": 0.48688999943487943
+  },
+  "removal_four_witness": {
+    "name": "remove_RM265_RM392_RM551_RM694",
+    "removed_extra_indices": [
+      3,
+      9,
+      11,
+      12
+    ],
+    "old_2p": {
+      "nll": -0.8294159802523202,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+    },
+    "old_2p_om03": {
+      "nll": 0.620050457267252,
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH"
+    },
+    "old_rfe": {
+      "nll": -17.62411994160535,
+      "success": true,
+      "message": "CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH"
+    },
+    "old_rfe_om03": {
+      "nll": -16.338304806868017,
+      "success": false,
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH"
+    },
+    "effect_delta2lnL_om03": -0.3273026055644772
+  },
+  "fit_success_summary": {
+    "addition_free_success": true,
+    "addition_fixed_om03_success": false,
+    "removal_free_success": true,
+    "removal_fixed_om03_success": false
+  },
+  "line_search_warnings": [
+    {
+      "case": "addition_RM551",
+      "fit": "old_rfe",
+      "constraint": "Omega_m=0.3",
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH"
+    },
+    {
+      "case": "removal_four_witness",
+      "fit": "old_2p",
+      "constraint": "Omega_m=0.3",
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH"
+    },
+    {
+      "case": "removal_four_witness",
+      "fit": "old_rfe",
+      "constraint": "Omega_m=0.3",
+      "message": "ABNORMAL_TERMINATION_IN_LNSRCH"
+    }
+  ],
+  "warning_count": 3,
+  "warning_interpretation": "Three fixed-Omega_m=0.3 L-BFGS-B fits report line-search warnings. Their objective values are retained for comparison, and no warning is relabeled as convergence.",
+  "runtime_seconds": 0.9349033832550049
+}

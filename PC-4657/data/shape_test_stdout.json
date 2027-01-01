@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "python": "3.10.15 (main, Oct  3 2024, 07:27:34) [GCC 11.2.0]",
+    "platform": "Linux-5.15.0-119-generic-x86_64-with-glibc2.35",
+    "numpy": "2.0.1",
+    "scipy": "1.14.1",
+    "M": 16,
+    "rho": 1.0,
+    "L": 4.0,
+    "samples": 1,
+    "seed0": 20270101,
+    "starts": 1000,
+    "r_mode": 0.5641895835477563,
+    "eps": [
+      0.04,
+      0.08,
+      0.12
+    ],
+    "elapsed_s": 0.12096691131591797
+  },
+  "n_rows": 18,
+  "n_failures": 0,
+  "samples": [
+    {
+      "sample": 0,
+      "seed": 20270101,
+      "n_states": 18,
+      "n_stable": 18,
+      "n_simplex": 52,
+      "area_sum": 16.000000000000004,
+      "area_error": 2.220446049250313e-16,
+      "mean_radius_state": 0.7848784262955393,
+      "mean_radius_volume": 0.9083340374312189,
+      "mean_phi_state": 1.0394936139463202,
+      "mean_phi_volume": 1.3591906380792615,
+      "start_l1_error": 0.06546212185120531,
+      "start_max_abs_error": 0.014066865584773297,
+      "starts": 1000
+    }
+  ]
+}

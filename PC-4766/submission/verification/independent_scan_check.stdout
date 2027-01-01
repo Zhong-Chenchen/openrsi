@@ -1,0 +1,16 @@
+{
+  "baseline": {
+    "n": 64,
+    "max_count": 25,
+    "candidate_count": 2948,
+    "witness_l_deg": 317.6765085598146,
+    "witness_b_deg": 38.468167287194724
+  },
+  "current": {
+    "n": 141,
+    "max_count": 46,
+    "candidate_count": 14669,
+    "witness_l_deg": 130.35999144045672,
+    "witness_b_deg": -52.44680731871038
+  }
+}

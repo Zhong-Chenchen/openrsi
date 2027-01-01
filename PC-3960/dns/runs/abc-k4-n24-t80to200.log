@@ -1,0 +1,11 @@
+start_utc 2027-01-01T08:15:26.350031+00:00
+parameters {"amp": 0.32, "dt": 0.04, "energy": 0.6, "force": "ABC", "initial_grid": null, "kf": 4, "n": 24, "nu": 0.025, "output": "dns/runs/abc-k4-n24-t80to200.npz", "phase_axis": null, "relative_phase": null, "restart": "dns/runs/abc-k4-n24-t80.npz", "seed": 3960, "shift": [0.0, 0.0, 0.0], "source_sign_every": 5, "steps": 3000, "stride": 10, "triads": true}
+step=0 t=80 E=0.420108 inject=0.294421 diss=0.294297 E_low=0.100464 wall_s=0.14
+step=500 t=100 E=0.443041 inject=0.314762 diss=0.318711 E_low=0.0952085 wall_s=12.87
+step=1000 t=120 E=0.439636 inject=0.309889 diss=0.312372 E_low=0.0990115 wall_s=25.42
+step=1500 t=140 E=0.422347 inject=0.294333 diss=0.297903 E_low=0.0993257 wall_s=37.81
+step=2000 t=160 E=0.417824 inject=0.287834 diss=0.287771 E_low=0.103536 wall_s=49.86
+step=2500 t=180 E=0.411899 inject=0.276799 diss=0.281709 E_low=0.109002 wall_s=61.13
+step=3000 t=200 E=0.435873 inject=0.306528 diss=0.308589 E_low=0.10455 wall_s=71.73
+finish_utc 2027-01-01T08:16:38.117884+00:00
+output dns/runs/abc-k4-n24-t80to200.npz seconds 71.768

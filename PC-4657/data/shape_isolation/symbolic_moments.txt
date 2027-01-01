@@ -1,0 +1,11 @@
+The elementary symbolic check integrated the inner v integral followed by t
+for the acute-angle substitution described in submission/solution.md:
+
+k=1: inner=t*cos(t)+sin(t), I1=3*pi/8.
+k=2: inner=t*cos(t)^2+t/2+(5/2)*sin(t)*cos(t), I2=3*pi^2/64+3/4.
+k=3: inner=t*cos(t)^3+(3/2)*t*cos(t)+(9/2)*sin(t)*cos(t)^2-sin(t)^3/3+sin(t), I3=53*pi/128.
+
+A later exploratory attempt to ask SymPy for I4 and I5 was interrupted before
+producing output because the three-moment exact lower bound was already proved.
+The completed independent direct integrations and their actual generation
+times are in results/shape_isolation_independent.json and independent_stdout.txt.

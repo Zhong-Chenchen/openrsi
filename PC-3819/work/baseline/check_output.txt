@@ -1,0 +1,14 @@
+[baseline] UTC
+2027-01-01T13:14:12Z
+[baseline] command
+python3 PC-3819/baseline_repro.py
+[baseline] py_compile=PASS
+[baseline] summary
+{'2112': 118, '2112_high': 59, '2112_low': 59, '2512': 113, '2512_all3': 100, '2512_missing3': 13}
+{'beta': 1.3606920501233746, 'gamma': 0.4204788345971145, 'k': 0.0, 'message': 'CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH', 'n': 118, 'neg2loglike': 17.99118651942361, 'om': 0.9999989999999861, 'sigma': 0.23263571525218585, 'success': True}
+{'beta': 1.5627767474309529, 'gamma': 0.44963017670554906, 'k': -0.2713868816285806, 'message': 'CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH', 'n': 118, 'neg2loglike': -2.9744131113830052, 'om': 0.9999989999999992, 'sigma': 0.20926929298325853, 'success': True}
+{'beta': 1.3897119631406873, 'gamma': 0.4533866123552283, 'k': 0.0, 'message': 'ABNORMAL_TERMINATION_IN_LNSRCH', 'n': 113, 'neg2loglike': -28.496900720624243, 'om': 0.9999982725194867, 'sigma': 0.16452716413162286, 'success': False}
+[baseline] sha
+3a70c6378377c7507129d026066cf1cbb2cb86df97e6c4d8f1db523d81ec712f  PC-3819/baseline_repro.py
+7fb37238934bbcfac75919374a50d46bd7f4068dca37dd6473d402ff6bd1cb61  PC-3819/baseline_repro.md
+ae68a25ba43539d3712106057a70db4d6c09e6e16ae0a1971f9fc0cca885cd44  PC-3819/work/baseline/baseline_summary.json

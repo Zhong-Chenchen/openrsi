@@ -1,0 +1,9 @@
+start_utc 2027-01-01T08:03:52.507263+00:00
+parameters {"amp": 0.32, "dt": 0.04, "energy": 0.6, "force": "ABC", "initial_grid": 24, "kf": 4, "n": 32, "nu": 0.025, "output": "dns/runs/abc-k4-n32-t80.npz", "phase_axis": null, "relative_phase": null, "restart": null, "seed": 3960, "shift": [0.0, 0.0, 0.0], "source_sign_every": 5, "steps": 2000, "stride": 10, "triads": true}
+step=0 t=0 E=0.6 inject=-0.00365078 diss=0.67348 E_low=0.0717178 wall_s=0.16
+step=500 t=20 E=0.491806 inject=0.383705 diss=0.380082 E_low=0.0788051 wall_s=31.25
+step=1000 t=40 E=0.432702 inject=0.304536 diss=0.311434 E_low=0.0908655 wall_s=62.64
+step=1500 t=60 E=0.428571 inject=0.298117 diss=0.303501 E_low=0.0988262 wall_s=93.47
+step=2000 t=80 E=0.417908 inject=0.287941 diss=0.290132 E_low=0.0972098 wall_s=124.18
+finish_utc 2027-01-01T08:05:56.767551+00:00
+output dns/runs/abc-k4-n32-t80.npz seconds 124.26

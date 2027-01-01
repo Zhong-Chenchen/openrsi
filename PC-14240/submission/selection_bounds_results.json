@@ -1,0 +1,126 @@
+{
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 14242,
+  "bounds": {
+    "1.0": {
+      "geometric_depth_ratio_interval": [
+        0.34389986351969554,
+        0.34389986351969554
+      ],
+      "log_contrast_interval": [
+        -1.0674047584044328,
+        -1.0674047584044328
+      ],
+      "percentile_95_for_lower_log_endpoint": [
+        -1.7480543194803568,
+        -0.37177378931728366
+      ],
+      "percentile_95_for_upper_log_endpoint": [
+        -1.7480543194803568,
+        -0.3717737893172838
+      ]
+    },
+    "1.25": {
+      "geometric_depth_ratio_interval": [
+        0.3007037117785887,
+        0.3942211285539257
+      ],
+      "log_contrast_interval": [
+        -1.201629845270726,
+        -0.9308432871358767
+      ],
+      "percentile_95_for_lower_log_endpoint": [
+        -1.8526557754071054,
+        -0.4740469269210313
+      ],
+      "percentile_95_for_upper_log_endpoint": [
+        -1.6325660515086837,
+        -0.2764313959118141
+      ]
+    },
+    "1.5": {
+      "geometric_depth_ratio_interval": [
+        0.2704292574160086,
+        0.44053111976650094
+      ],
+      "log_contrast_interval": [
+        -1.3077447401635898,
+        -0.8197741896392695
+      ],
+      "percentile_95_for_lower_log_endpoint": [
+        -1.9387019010928217,
+        -0.5634372679046757
+      ],
+      "percentile_95_for_upper_log_endpoint": [
+        -1.54177441219507,
+        -0.201258684640616
+      ]
+    },
+    "2.0": {
+      "geometric_depth_ratio_interval": [
+        0.22952309358915737,
+        0.5221180344295295
+      ],
+      "log_contrast_interval": [
+        -1.471751628883143,
+        -0.6498615970638814
+      ],
+      "percentile_95_for_lower_log_endpoint": [
+        -2.074847794568978,
+        -0.7055183239606219
+      ],
+      "percentile_95_for_upper_log_endpoint": [
+        -1.3943907245423408,
+        -0.0785225189569567
+      ]
+    },
+    "3.0": {
+      "geometric_depth_ratio_interval": [
+        0.18153469812230588,
+        0.6496856931922114
+      ],
+      "log_contrast_interval": [
+        -1.706308469321115,
+        -0.43126658197500145
+      ],
+      "percentile_95_for_lower_log_endpoint": [
+        -2.249715372530401,
+        -0.9066996082954372
+      ],
+      "percentile_95_for_upper_log_endpoint": [
+        -1.1836970542013703,
+        0.07940593974559126
+      ]
+    },
+    "5.0": {
+      "geometric_depth_ratio_interval": [
+        0.1378833899092826,
+        0.8203816403761043
+      ],
+      "log_contrast_interval": [
+        -1.9813469516966054,
+        -0.19798563190303953
+      ],
+      "percentile_95_for_lower_log_endpoint": [
+        -2.4419776452527695,
+        -1.166426428589202
+      ],
+      "percentile_95_for_upper_log_endpoint": [
+        -0.9185114084437045,
+        0.26506341734830857
+      ]
+    }
+  },
+  "goes_m_class_groups": {
+    "high_M_at_least_5": 8,
+    "low_M_less_than_5": 8
+  },
+  "high_geometric_mean_percent": 1.8376994857181115,
+  "limitations": "Exploratory post-hoc split, finite selected sample, unknown phase, unknown HEL1OS detection probabilities. Bootstrap endpoints are descriptive; no full-population identification without positivity and a justified selection-ratio bound.",
+  "low_geometric_mean_percent": 5.343705190545573,
+  "selection": "8-11 keV, P1, one published measurement per flare; detected sample only",
+  "sensitivity_bound_definition": "within each observed class group, inverse detection weights range from 1 to Gamma",
+  "smallest_gamma_allowing_nonnegative_contrast": 7.949915601355088,
+  "source": "https://arxiv.org/pdf/2610.39866v1",
+  "source_sha256": "85a67d5ba6ee2952a5052764be8e07c638a55c8c64388ee34e8f9701a36db99b"
+}

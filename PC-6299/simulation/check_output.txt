@@ -1,0 +1,11 @@
+triangular N=64 alpha=0.151565290582 E/N=-1.106102586715
+triangular N=64 alpha=0.227347935873 E/N=-1.106102586715
+triangular N=64 alpha=0.34102190381 E/N=-1.106102586715
+pair potential=0.432806994008; force=[ 0.41653154 -0.26886189]; finite-difference max error=1.16e-11
+small-r potential - 1/r - self=-2.1e-11
+1/r simultaneous length-scaling error=0
+PASS: lattice, Ewald alpha, periodicity, inversion, force, singularity, scaling
+N=64 gamma=10 seed=12345 lx=15.2370049098233 ly=13.1956333294952 alpha=0.303130581164232 E_initial/N=-1.106102586848 E_final=-66.3958613859513 final_energy_drift=1.27897692436818e-12 step=0.373260001765569
+N=64 Python total energy=-66.395861381233; C++ tracked energy=-66.395861385951; difference=4.72e-09
+paired blocks: S identity max error=6e-15, disk-bin J0 error=0.00816, energy drift=1.28e-12
+PASS: paired finite-cell observable checks

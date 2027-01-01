@@ -1,0 +1,8 @@
+RMS g_small-g_large over 0.5<=r<=5: 0.045713
+r=1.025 g_small=0.00000 g_large=0.00000 difference=+0.00000 approx_combined_block_SEM=0.00000
+r=1.525 g_small=1.06216 g_large=0.97268 difference=+0.08948 approx_combined_block_SEM=0.08828
+r=1.725 g_small=2.23732 g_large=2.16425 difference=+0.07307 approx_combined_block_SEM=0.10601
+r=2.625 g_small=0.54762 g_large=0.53206 difference=+0.01556 approx_combined_block_SEM=0.04191
+r=3.525 g_small=1.42878 g_large=1.35981 difference=+0.06897 approx_combined_block_SEM=0.02791
+r=4.525 g_small=0.79075 g_large=0.88398 difference=-0.09323 approx_combined_block_SEM=0.04151
+The SEM assumes roughly independent blocks; only two sizes do not define an infinite-size limit.

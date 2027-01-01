@@ -1,0 +1,50 @@
+{
+  "bracket": [
+    "5/2",
+    "51/20"
+  ],
+  "lower_conclusion": "No common weight vector in [1,5/2]^18 can make both low-band numerators nonnegative, including interior weights and independent missing-rank completions.",
+  "lower_corner_upweighted": [
+    3,
+    5,
+    7,
+    11,
+    16,
+    18
+  ],
+  "lower_gamma": "5/2",
+  "lower_max_scalar_integer_units": -5,
+  "lower_scalarization": "2*N_8-11 + N_11-14",
+  "lower_weight_units": [
+    2,
+    5
+  ],
+  "note": "The exact minimum is not claimed here. The lower certificate handles multi-objective interior points through multi-affine corner interpolation; the upper witness uses one shared event-weight vector and one completion in each band.",
+  "source_sha256": "85a67d5ba6ee2952a5052764be8e07c638a55c8c64388ee34e8f9701a36db99b",
+  "upper_gamma": "51/20",
+  "upper_missing_completion": {
+    "event_11": "below all reported depths",
+    "event_7": "above all reported depths"
+  },
+  "upper_upweighted": [
+    2,
+    3,
+    7,
+    11,
+    15,
+    16,
+    18
+  ],
+  "upper_witness": {
+    "11-14": {
+      "denominator": "155161/400",
+      "numerator": "9/400",
+      "tau": "9/155161"
+    },
+    "8-11": {
+      "denominator": "155161/400",
+      "numerator": "331/400",
+      "tau": "331/155161"
+    }
+  }
+}

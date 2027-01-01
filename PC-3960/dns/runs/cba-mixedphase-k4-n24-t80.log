@@ -1,0 +1,9 @@
+start_utc 2027-01-01T08:07:07.546390+00:00
+parameters {"amp": 0.32, "dt": 0.04, "energy": 0.6, "force": "CBA", "initial_grid": null, "kf": 4, "n": 24, "nu": 0.025, "output": "dns/runs/cba-mixedphase-k4-n24-t80.npz", "phase_axis": [1.5707963267948966, 1.5707963267948966, -1.5707963267948966], "relative_phase": null, "restart": null, "seed": 3960, "shift": [0.0, 0.0, 0.0], "source_sign_every": 5, "steps": 2000, "stride": 10, "triads": true}
+step=0 t=0 E=0.6 inject=0.00207314 diss=0.67348 E_low=0.0717178 wall_s=0.18
+step=500 t=20 E=0.224688 inject=0.242533 diss=0.24096 E_low=0.0278296 wall_s=11.97
+step=1000 t=40 E=0.237322 inject=0.240726 diss=0.239566 E_low=0.0411473 wall_s=23.57
+step=1500 t=60 E=0.226761 inject=0.241292 diss=0.242276 E_low=0.0291213 wall_s=34.62
+step=2000 t=80 E=0.241744 inject=0.228159 diss=0.225702 E_low=0.0535833 wall_s=45.53
+finish_utc 2027-01-01T08:07:53.111486+00:00
+output dns/runs/cba-mixedphase-k4-n24-t80.npz seconds 45.565

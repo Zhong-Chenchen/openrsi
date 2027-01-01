@@ -1,0 +1,18 @@
+max relative gain errors by Ritz order: {8: np.float64(3.125013651561481e-05), 14: np.float64(1.3494760864318778e-12), 22: np.float64(1.3322676295501878e-15)}
+matched-window checks: 35
+n=4 m=3 k*gain=0.132193534
+n=5 m=4 k*gain=0.134680542
+n=6 m=4 k*gain=0.135440916
+n=7 m=5 k*gain=0.135945325
+n=8 m=6 k*gain=0.135969413
+n=9 m=6 k*gain=0.135993702
+n=10 m=7 k*gain=0.136077346
+n=11 m=8 k*gain=0.136063728
+n=12 m=8 k*gain=0.136007934
+Wi=150 slope=0.0433872 range_factor=1.1584393 minimax_factor=1.0763082
+Wi=120 slope=-0.0620241 range_factor=1.1835348 minimax_factor=1.0879038
+Wi=100 slope=0.2351234 range_factor=1.3486791 minimax_factor=1.1613264
+Wi=95 slope=0.2680763 range_factor=1.3773213 minimax_factor=1.1735933
+Wi=90 slope=0.3343247 range_factor=1.4981339 minimax_factor=1.2239828
+Wi=85 slope=0.7969017 range_factor=2.4228304 minimax_factor=1.5565444
+Wi=80 slope=0.8109822 range_factor=2.4500126 minimax_factor=1.5652516
