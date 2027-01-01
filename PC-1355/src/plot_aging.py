@@ -31,10 +31,10 @@ def main():
         ax.grid(alpha=0.15)
     axes[0].set_ylabel(r"Global $\psi_6$")
     axes[1].set_ylabel(r"Fixed-axis $\psi_T$")
-    axes[2].set_ylabel("GB proxy fraction")
+    axes[2].set_ylabel("Linked defect fraction")
     axes[2].set_xlabel("Sweeps since heating / 1,000")
     axes[0].legend(ncol=2, fontsize=8, frameon=False)
-    axes[0].set_title("Two independent maps per protocol; finite-history trajectories")
+    axes[0].set_title("Finite histories for two independent pin maps per protocol")
     fig.savefig("results/aging-diagnostics.png", dpi=180)
     print("results/aging-diagnostics.png")
 

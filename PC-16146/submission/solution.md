@@ -4,9 +4,9 @@
 
 For the plotted 2010 `A1` four-sphere spectrum at `d/R=10`, three spectral-density peaks fall near the three lowest symmetry-reduced orbit lengths **after accounting for the plot's aliasing**. For `C R=0.35`, `50 < Re(k) R < 4950`, their measured alias positions are `1.013264`, `1.280939`, and `1.297984`, versus geometric predictions `1.013098`, `1.281047`, and `1.297973`. They are the three largest local peaks in the stated search band, and appear in each half of the range as well as in `C R=0.34` and `0.37`.
 
-The graphical data do **not** uniquely determine the unaliased lengths, amplitudes, or phases. This is numerical evidence consistent with a short-orbit connection, not a proof that those orbits explain the large-scale modulation in the cumulative count. A restricted model with only three constant-amplitude additive harmonics fails to explain that modulation. We measure finite-window fitted exponents, and prove a general conditional first-order response formula, but do not establish a limiting exponent or the asymptotic size of the relative modulation.
+The graphical data do **not** uniquely determine the unaliased lengths, amplitudes, or phases. This is numerical evidence consistent with a short-orbit connection, not a proof that those orbits explain the large-scale modulation in the cumulative count. We measure finite-window fitted exponents, and prove a general conditional first-order response formula, but do not establish a limiting exponent or the asymptotic size of the relative modulation.
 
-The short-orbit geometry, figure extraction, fits, cross-checks, restricted model, and response calculation below are the present contribution. The 2010 article reported the plotted semiclassical spectrum, convergence comparison, fractal-dimension estimate, and count deviations. The 2014 paper proposed the connection between length clustering and resonance chains, including a qualitative four-sphere discussion; it did not provide the present graphical extraction or settle the cumulative-count asymptotic.
+The short-orbit geometry, figure extraction, fits, cross-checks and response calculation below are the present contribution. The 2010 article reported the plotted semiclassical spectrum, convergence comparison, fractal-dimension estimate, and count deviations. The 2014 paper proposed the connection between length clustering and resonance chains, including a qualitative four-sphere discussion; it did not provide the present graphical extraction or settle the cumulative-count asymptotic.
 
 ## Geometry and orbit lengths
 
@@ -70,7 +70,7 @@ The plotted `Re k` coordinates are quantized with spacing `q=5000/5560=0.8992805
 e^{i(\ell+2\pi m/q)k_j^{(q)}}=e^{i\ell k_j^{(q)}}.
 \]
 
-Consequently, the graphic's Nyquist length is `pi/q=3.493451031`, whereas all three shortest reduced lengths at `d/R=10` exceed 8. The physical lengths alias modulo `2pi/q=6.986902062`; without original unquantized resonances, peak frequency, amplitude, and phase do not identify a unique physical orbit. If one *additionally* assumed independent uniform within-cell errors, the simple sinc attenuation at these three physical lengths would be approximately `-0.122`, `-0.147`, and `-0.148`; that extra assumption is not justified here, so we do not invert those factors.
+Consequently, the graphic's Nyquist length is `pi/q=3.493451031`, whereas the three shortest reduced lengths at `d/R=10` are at least 8. The physical lengths alias modulo `2pi/q=6.986902062`; without original unquantized resonances, peak frequency, amplitude, and phase do not identify a unique physical orbit. If one *additionally* assumed independent uniform within-cell errors, the simple sinc attenuation at these three physical lengths would be approximately `-0.122`, `-0.147`, and `-0.148`; that extra assumption is not justified here, so we do not invert those factors.
 
 For a strip and a window `[L,U]`, we compute
 
@@ -91,7 +91,7 @@ All three are the highest local peaks in the chosen band; the nominal inverse-wi
 
 An exploratory null calculation randomizes each marker independently within its original `50`-wide `K` block, preserving each block's total count and using the same taper and target-band maximization. With seed 16146 and 500 draws, the three individual target-band maxima are exceeded 123, 0, and 2 times, respectively; all three are jointly exceeded 0 times. A conventional plus-one estimate for the joint probability under **this artificial null** is `1/501`. The null removes physical level correlations, ignores the exploratory selection of bands and thresholds, and does not correct for all possible searches; it is a diagnostic, not an orbit-identification confidence level.
 
-## Why three pure harmonics are not an explanation of the count wobble
+## Linear integration and the scope of the spectral comparison
 
 In the model `rho_osc(k)=sum_j a_j cos(ell_j k + phi_j)` with constant coefficients, integration is linear:
 
@@ -102,7 +102,11 @@ In the model `rho_osc(k)=sum_j a_j cos(ell_j k + phi_j)` with constant coefficie
 
 No separate difference-frequency term is created in this **linear cumulative count**. In particular, the envelope of two close sinusoids can beat with period `2pi/(ell_2-ell_1)=371.216`, but that fact alone does not establish a `371.216`-period term in `N_C(K)`. Intensity, a nonlinear strip selection, varying amplitudes, and the full cycle expansion are different mechanisms and are not excluded by this argument.
 
-We also perform a restricted empirical test on the digitized, integer-sampled count. Add six freely fitted constant coefficients multiplying sine and cosine at each of the three **alias** frequencies to the same power-law model. At `C=0.35`, `M=5000`, the unweighted count-space RMS residual changes from `544.542682` counts to `544.542550` counts, and the fitted exponent changes by about `6e-8`; the sum of the three fitted sinusoid amplitudes is about `0.802` count. The same limited model changes the fitted exponent by less than `1e-6` at `M=2000,3000,4000`. This is a negative result for this specific fixed-amplitude additive model of the plotted count. It does not exclude a short-orbit mechanism with `K`-dependent amplitudes, strip-boundary crossings, multiple orbits, or a different observation operator.
+### Correction following review
+
+We withdraw the inference based on adding three sinusoids to the digitized cumulative count. The preceding integral has the physical frequencies `8, 8.267949192, 8.284875154`. The point transform on quantized positions has period `2π/q` in frequency. Evaluating a sinusoid at integer thresholds instead gives period `2π` in frequency because `exp(i 2π m K) = 1` for integer `m,K`. Its equivalent frequencies are `1.716815, 1.984764, 2.001690`. Moreover, quantizing arrivals before counting can change the step function at those thresholds. The identity for plotted point positions does not transfer to the count regression.
+
+We repeated the [reviewer's control](https://github.com/OpenRSI-Foundation/physics-commons/issues/17695#issuecomment-8272879732) on the same integer-sampled counts. At `M=5000`, the RMS in counts rounds to 544.543 for the power law alone, for the old plotting aliases, for the physical lengths, and for the arbitrary triple `2.0, 2.3, 2.6`. That comparison has no demonstrated power to distinguish a short-orbit explanation here. The historical calculation survives only as a [reproducible audit](../scripts/review_control.py) with a second QR-projection implementation and [complete output](../results/review_control.txt). The point-transform peaks above and finite-window fits below use separate calculations.
 
 ## Conditional finite-window exponent response
 

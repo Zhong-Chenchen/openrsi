@@ -1,0 +1,17 @@
+offset=0.0 E=291.475928191 max_force_component=9.6067e-08 angle=13.197202 max_distance/a=0.4013983 linked_pairs=8/8
+offset=0.2 E=292.941625122 max_force_component=2.1935e-07 angle=13.186703 max_distance/a=0.3168873 linked_pairs=8/8
+offset=0.4 E=292.941625122 max_force_component=1.1383e-07 angle=13.186701 max_distance/a=0.3170673 linked_pairs=8/8
+offset=0.6 E=290.985199647 max_force_component=9.3934e-08 angle=13.210438 max_distance/a=0.4059467 linked_pairs=8/8
+offset=0.8 E=289.521097712 max_force_component=6.7685e-08 angle=13.191574 max_distance/a=1.0436826 linked_pairs=8/8
+135510 near observed 0.0484791 nulls 0.0502338 0.0345570 0.0597072 0.0344677
+135510 high observed 0.0794963 nulls 0.0628682 0.0430413 0.0753766 0.0422322
+135511 near observed 0.0429636 nulls 0.0586357 0.0364594 0.0737308 0.0363314
+135511 high observed 0.0726480 nulls 0.0702535 0.0477414 0.0874130 0.0480712
+Pooled high-near at least as large as observed in 500 randomizations: 37 10 79 14
+Observed frames checked=32, independently recomputed randomized graphs= 640
+All 16000 rows aggregated. PASS
+1024 observed 0.0279094 fixed-centre null means 0.0422188 0.0517312
+4356 observed 0.0457213 fixed-centre null means 0.0544348 0.0667190
+9216 observed 0.0544886 fixed-centre null means 0.0492569 0.0626798
+Large-small at least as large as observed in 500 randomizations: 32 77
+All 32000 size rows aggregated, 12 outer-size frames and 24 randomized graphs replayed. PASS

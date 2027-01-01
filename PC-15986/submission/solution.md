@@ -2,7 +2,7 @@
 
 ## Scope and result
 
-The problem asks for independently measured `H`, encounter cross section `a0`, and characteristic travel length `ell`, and a held-out test of both exponents and prefactors. We provide a rigorous conditional exponent bound; independent finite-scale measurements on a real road sample; a separate observed taxi-distance proxy; and a held-out US metropolitan GDP comparison. These do not supply a matched-city encounter measurement or an absolute SST prefactor. Accordingly, **the whole problem remains open**.
+The problem asks for independently measured `H`, encounter cross section `a0`, and characteristic travel length `ell`, and a held-out test of exponents and prefactors. We study the extra restriction imposed by connected individual paths, examine finite-scale road and taxi proxies and compare held-out metropolitan GDP under different mean models and block sizes. A matched-city encounter measurement and an absolute SST prefactor remain open.
 
 Our contribution should not be confused with the original SST derivation, with the original paper's earlier US GDP comparison, or with [PC-6727 #16189](https://github.com/OpenRSI-Foundation/physics-commons/issues/16189), which already analyzed the same 381-metro data using a spatial probability model. [Prior-work review](prior_work.md) distinguishes these from the present calculations.
 
@@ -37,7 +37,11 @@ This yields `L²` and is invariant under a change from metres to kilometres. One
 
 The missing prefactor inputs are structurally consequential. If `H`, `a0`, `ell`, `epsilon`, `s_*`, `lambda_blk`, `b` and `xi` are held fixed while `gbar` is multiplied by `c>0`, then `G` is multiplied by `c`, `A0` by `c^alpha`, and `Y0` by `c^(1-alpha)`. Thus geometry alone does not identify an absolute output level. Fitting `gbar` or `Y0` to the GDP being predicted would not be an independent prefactor prediction.
 
-## 2. A path-independent conditional exponent interval
+## 2. Bettencourt's upper bound and the added connected-path assumption
+
+[Bettencourt (2013), Supplementary Text, p. 8](https://cdanfort.w3.uvm.edu/csc-reading-group/bettencourt-cities-science-supplement-2013.pdf#page=8) gives the planar upper bound `H ≤ 2`, hence `δ ≤ 1/4` and `β_Y = 1 + δ ≤ 5/4`. The same page discusses `H < 1` for spatially separate clusters. A chain of local interactions can keep the city connected even when the set explored by one person is disconnected.
+
+We restrict the model to connected individual paths with at least two points and interpret the common `H` as their Hausdorff dimension. This excludes the separate-cluster regime. The additional restriction supplies the lower endpoint `7/6` in the following projection argument.
 
 Let `S` be a connected non-singleton subset of the Euclidean plane, representing a path. Choose two different points in `S` and orthogonally project onto the line joining them. A Lipschitz map cannot increase Hausdorff dimension, and the projection of a connected set containing two distinct points contains an interval. Hence
 
@@ -51,7 +55,7 @@ For common `H`, the SST mapping `beta_Y=1+H/[2(2+H)]` is strictly increasing. Th
 \boxed{\frac{7}{6}\leq\beta_Y\leq\frac54}.
 \]
 
-This is an exact consequence of the stated assumptions and requires no estimated geometry or GDP. It is a statement about the common asymptotic exponent when the prefactor is independent of `N`. It need not bound an ordinary regression slope when `H` or `Y0` varies with population, when GDP does not obey the proposed output relation, when a finite-size correction changes with `N`, or when a log-mean slope is substituted for an arithmetic-mean exponent.
+The upper endpoint comes from Bettencourt. The lower endpoint requires the added connected-path assumption in this argument. For example, the separate-cluster model can allow `H=1/2`, which gives `β_Y=11/10` directly from the same mapping. The new analysis evaluates the conditional lower endpoint on the held-out population design and tests its sensitivity to finite depth, mean definition, spatial grouping and operational proxies. It is a statement about the common asymptotic exponent when the prefactor is independent of `N`. It need not bound an ordinary regression slope when `H` or `Y0` varies with population, when GDP does not obey the proposed output relation, when a finite-size correction changes with `N`, or when a log-mean slope is substituted for an arithmetic-mean exponent.
 
 A nonconstant finite polygonal route has actual Hausdorff dimension exactly one: it is a finite union of line segments, and at least one segment is nondegenerate. A finite-window box-count regression or an across-route length-versus-displacement slope is a different estimand, even if it is numerically close to one.
 

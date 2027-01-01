@@ -1,0 +1,18 @@
+Implanted RP at inverse coupling 0.0140, 5.6a gap, 3 degree jump
+seed=135517690 draws=500 centres fixed, normals uniform, jumps permuted
+small-rp-135530 D=664 observed=0.0391566 mean_null 0.0491265 0.0707349
+small-rp-135531 D=573 observed=0.0314136 mean_null 0.0513368 0.0535288
+small-rp-135532 D=456 observed=0.0131579 mean_null 0.0261930 0.0309298
+matched-rp-135510 D=2104 observed=0.0484791 mean_null 0.0502338 0.0597072
+matched-rp-135511 D=2281 observed=0.0429636 mean_null 0.0586357 0.0737308
+large-rp-135530 D=4270 observed=0.0632319 mean_null 0.0536393 0.0662108
+large-rp-135531 D=4461 observed=0.0452813 mean_null 0.0494203 0.0605559
+large-rp-135532 D=4331 observed=0.0549527 mean_null 0.0447112 0.0612727
+small fixed_centres obs=0.0279094 null=0.0422188 excess=-0.0143094 q025=0.0210631 q975=0.0659334 ge=448/500
+small fixed_shuffle_all obs=0.0279094 null=0.0517312 excess=-0.0238218 q025=0.0276073 q975=0.0781284 ge=486/500
+matched fixed_centres obs=0.0457213 null=0.0544348 excess=-0.0087134 q025=0.0364225 q975=0.0732966 ge=417/500
+matched fixed_shuffle_all obs=0.0457213 null=0.0667190 excess=-0.0209977 q025=0.0482696 q975=0.0866333 ge=493/500
+large fixed_centres obs=0.0544886 null=0.0492569 excess=+0.0052317 q025=0.0400723 q975=0.0587510 ge=67/500
+large fixed_shuffle_all obs=0.0544886 null=0.0626798 excess=-0.0081912 q025=0.0520775 q975=0.0742293 ge=467/500
+large-small fixed_centres obs=0.0265792 null=0.0070382 excess=+0.0195411 q025=-0.0178004 q975=0.0300571 ge=32/500
+large-small fixed_shuffle_all obs=0.0265792 null=0.0109486 excess=+0.0156306 q025=-0.0177202 q975=0.0384763 ge=77/500

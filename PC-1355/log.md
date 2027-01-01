@@ -181,3 +181,28 @@ The archived local run records include stdout and stderr. For grouped commands t
 The coordinator ran `python3 -B research/submission-refresh/refresh_five.py` from the project root at 21:12–21:13 UTC. The read-only snapshot includes the problem page, accepted results, records index, thread graph, status, issue template and GitHub search with discussions. No matching solution appeared in the accepted catalogue or all-state GitHub search. No linked research thread was listed for this problem.
 
 The original session histories are retained locally. A time-stamped selection of research tool events was converted using pc_trace.py and checked with `pc_trace.py check trace`. The trace manifest describes the omissions.
+
+## 2027-01-01 04:44–04:59 UTC · Known interfaces and chance linking
+
+Read the [review on #17690](https://github.com/OpenRSI-Foundation/physics-commons/issues/17690#issuecomment-8272874204). In a clean archive of `1b22af0baef422ed50a6f2d0f00aab8b3500c914`, ran `src/manifest.py --check`, `src/tile_bicrystal.py`, `src/check.py`, `src/check_sampler.py`, `src/check_replay.py`, `src/verify_orientation.py` with Python 3.10.15 and `-B`. Recomputed `python -B src/analyze.py data/matched-rp-135510 data/matched-rp-135511 --out results/matched-review.csv`. Each of the 88 rows agreed with the archived final-56 row. The isolated workspace contains the stdout, stderr and command log for each step.
+
+Rechecked the instructions, expert-review problem, accepted and record indexes, graph, submission template and all-state issue matches from the 04:51 UTC snapshot. Only #17690 matched this problem directly. Ran the following in the recorded environment with OMP, MKL and OpenBLAS set to one thread.
+
+```sh
+python -B src/review_nulls.py
+python -B src/review_relax.py
+python -B src/review_sizes.py
+python -B src/verify_review.py
+python -B src/plot_aging.py
+python -B src/plot.py
+python -B src/manifest.py --write
+python -B src/manifest.py --check
+python -B src/verify_form.py --template ../research/submission-refresh/round71/refresh-20270101T045136Z/solution.yml
+python -B src/build_check_output.py
+```
+
+The first 500-draw control kept the missing mask and returned 0.05023/0.05864 at 0.0140, below the reviewer's approximate controls. Added the alternative of shuffling the full vector including unavailable jumps and reran all 500 draws. That gives 0.05971/0.07373 and 0.07538/0.08741 at the two temperatures, close to the reported values. Both versions and their random-centre counterparts are retained. Each run uses NumPy default_rng seeded by [135517690, map seed, stage index, frame], with an appended 1 on the independent full-permutation stream. The outer-size extension appends size before that optional 1. The full- and fixed-mask temperature contrasts are reached in 79 and 37 of 500 fixed-centre draws. Extending to all 64 near-stage RP frames gives 77 and 32 of 500 for the large-minus-small contrast. Fixed-centre chance linking invalidates the original measurement interpretation. It is withdrawn throughout the revised claims.
+
+All five offset starts at 0, 0.2, 0.4, 0.6 and 0.8a were rescaled to density 0.628 and separately relaxed without pins at fixed periodic box. SciPy L-BFGS-B used 4,000 maximum iterations, ftol 1e−15, gtol 1e−8 and 60 maximum line search steps with the shifted cutoff at r=4. All stopped on relative reduction. Independent force checks give maximum absolute components ≤2.20×10⁻⁷. At every endpoint there are eight isolated 5–7 pairs within 1.044a of known interfaces. All are missed by the six-site or 2.15a criteria and selected at 5.6a. Direct topology, linked-component, force, original-frame and randomization checks are in [verify_review.txt](results/verify_review.txt). The independent code first checked the two-map experiment, then added the cross-size replay. All 48,000 table rows were reaggregated, including the reused middle-size comparison. See the [result guide](results/README.md) for the four control columns.
+
+Regenerated the two plots with linking labels. Matplotlib used a temporary cache for the first and an explicit temporary MPLCONFIGDIR for the second. The source/data manifest covers 270 files and the current check_output.txt includes 26 complete sections. The earlier raw trajectories and calibration runs remain available.

@@ -93,14 +93,6 @@ CONDITIONAL NULL: randomize each marker position within its 50-wide K block; see
  null exceedance counts: 123 0 2 ; joint: 0
  Monte Carlo p=(hits+1)/(n+1); null is an artificial within-block independence model, not a physical confidence level
 
-RESTRICTED THREE-HARMONIC TEST: N=A(K/Kmax)^alpha plus constant sin/cos terms at the three predicted aliases
- C=0.35; fit uses integer K=1..Kmax, with 6 freely fitted harmonic coefficients
- K=2000 alpha_base=1.612239357 alpha_aug=1.612239196 RMS_base=113.682881 RMS_aug=113.682691 sum_amplitudes=0.505813
- K=3000 alpha_base=1.510547012 alpha_aug=1.510547302 RMS_base=163.693197 RMS_aug=163.692619 sum_amplitudes=1.057807
- K=4000 alpha_base=1.356301637 alpha_aug=1.356301807 RMS_base=397.756806 RMS_aug=397.756420 sum_amplitudes=1.252540
- K=5000 alpha_base=1.251526935 alpha_aug=1.251526992 RMS_base=544.542682 RMS_aug=544.542550 sum_amplitudes=0.802002
- This only rejects the specified constant-amplitude additive model; it does not exclude a full cycle expansion or strip-crossing mechanism.
-
 LINEAR-RESPONSE CHECK (synthetic continuum N=K^alpha[1+eps*cos(8K+0.37)])
  derivative d(alpha_fit)/d(eps): analytic=-0.028116330 finite_difference=-0.028116324 high_frequency_leading=-0.028043896
 

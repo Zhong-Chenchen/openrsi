@@ -1,4 +1,4 @@
-# Geometric false negatives and finite-history grain-boundary proxies in pinned two-dimensional crystals
+# Grain-boundary detection in pinned two-dimensional crystals and relaxed bicrystal controls
 
 ## Abstract
 
@@ -7,15 +7,14 @@ We construct periodic triangular bicrystals at the target number density with a
 particles. Although all defects lie within 0.787 lattice spacings of an
 interface, the defective-vertex graph consists entirely of isolated 5–7 pairs;
 a detector requiring at least six directly adjacent defective vertices therefore
-identifies none of them. We also analyze saved Monte Carlo trajectories for
-commensurate and random pinning at 1,024, 4,356 and 9,216 particles with a
-separately specified orientation-sensitive proxy. In two 4,356-particle random
-pin maps, heating from Γ⁻¹=0.0140 to 0.0162 changes the map-paired proxy fraction
-by +0.03035 ± 0.00067 and the global orientational order by −0.03964 ± 0.00499;
-the stated uncertainty is the standard error over **two** maps. This is an
-association under a specific finite simulation history, not an equilibrium or
-causal result. The equilibrium size scaling and the mechanism of melting remain
-open.
+identifies none of them. The same failure occurs in five fixed-cell,
+unpinned Gaussian-core relaxations of known interfaces. At each relaxed
+endpoint all 16 defects lie within 1.044 lattice spacings of the prescribed
+lines. A longer-range orientation rule recovers all 16, yet on the finite
+random-pinning histories its output overlaps with chance linking at fixed
+dislocation locations. We withdraw its interpretation as a measured
+grain-boundary fraction. Equilibrium size dependence and causal control
+of melting remain open.
 
 ## 1. Question and reference
 
@@ -29,7 +28,7 @@ and large defect bunches; they identified larger-system grain boundaries as a
 future question. Those phase conclusions and transition estimates are **the
 reference authors' results**, not results established here. Dutta et al. [2]
 report slow cooperative dynamics in related systems. The present construction,
-proxy measurements and calculations below are our contributions.
+relaxation tests and conditional linking controls below are our contributions.
 
 ## 2. Reproducible periodic counterexample
 
@@ -143,7 +142,7 @@ The fact that implanted RP low-T ψ6 happens to be similar to one reference
 figure is not proof of equilibrium. Reference results and present values must
 not be interchanged.
 
-## 4. Boundary proxy and uncertainty
+## 4. Defect-linking statistic and its validation
 
 A defect has Delaunay degree `q≠6`. Match adjacent q=5 and q=7 vertices at
 separation ≤1.5a by maximum cardinality, then minimum total distance. The
@@ -154,7 +153,7 @@ pairs. A pair's local orientation jump is one sixth the complex phase difference
 between averages of ψ6 in disks of radius 1.8a at ±2a along its normal. Disks
 must contain at least four q=6 sites each, individual |ψ6,i|≥0.5 and mean
 |ψ6|≥0.6. Retain arrays with at least two measurable jumps and absolute median
-jump ≥3°. The proxy fraction is twice the number of selected dislocations,
+jump ≥3°. The linking fraction is twice the number of selected dislocations,
 divided by all q≠6 sites, pooled over frames **within** a pin map. It is
 undefined when no defects occur. Exact code and all matching, periodic and
 threshold conventions are in [methods.md](../methods.md).
@@ -166,23 +165,102 @@ not a reliable confidence interval. Cross-size samples also share nominal RNG
 seed labels, and no independence across sizes is assumed. No false-positive
 rate of this classifier in a noisy liquid has been established.
 
-## 5. Results: history, temperature, size and sensitivity
+### 4.1 Registered interfaces after energy relaxation
+
+We revisited all five registrations from the original calibration, with
+offsets 0, 0.2, 0.4, 0.6 and 0.8a. After overlap removal, each periodic
+box was isotropically scaled to density 0.628 and held fixed. All particle
+coordinates were free. We minimized the shifted Gaussian-core energy in §3
+with L-BFGS-B, using a periodic pair list and analytic gradients. These
+zero-temperature, unpinned controls test whether the known interfaces survive
+a local relaxation. The starts share one geometry and two starts admit
+nearly identical final energies. They provide no sample of thermal pin maps.
+
+We registered the interfaces at x=0 and x=Lx/2 **before** relaxation and
+measured the shortest periodic distance to either line. Bulk orientation on
+each side comes from the mean complex ψ6 at distances above 3a from both lines.
+All five runs ended by the relative energy criterion. An independent direct
+pair sum found maximum absolute force components below 2.20×10⁻⁷. The
+following table uses the preassigned lines throughout.
+
+| Offset/a | N | Final energy | Bulk angle (degrees) | Furthest defect/a | Linked sites at 5.6a | Six-site rule |
+|---:|---:|---:|---:|---:|---:|---:|
+| 0.0 | 593 | 291.475928 | 13.197202 | 0.401398 | 16/16 | 0/16 |
+| 0.2 | 596 | 292.941625 | 13.186703 | 0.316887 | 16/16 | 0/16 |
+| 0.4 | 596 | 292.941625 | 13.186701 | 0.317067 | 16/16 | 0/16 |
+| 0.6 | 592 | 290.985200 | 13.210438 | 0.405947 | 16/16 | 0/16 |
+| 0.8 | 589 | 289.521098 | 13.191574 | 1.043683 | 16/16 | 0/16 |
+
+In every relaxed configuration the bulk orientation moduli exceed 0.995
+and eight isolated 5–7 pairs account for all 16 defective sites. The
+six-adjacent-site failure therefore survives relaxation in this family.
+The 2.15a link rule selects zero sites in all five. The 5.6a rule selects
+all 16, but these positive controls contain no remote defects from which to
+estimate specificity in a noisy state. [Full results](../results/review_relax.csv)
+and [relaxed coordinates](../results/review_relax.npz).
+
+### 4.2 Chance linking at fixed dislocation locations
+
+Following [the request on #17690](https://github.com/OpenRSI-Foundation/physics-commons/issues/17690#issuecomment-8272874204),
+we re-extracted every matched 5–7 midpoint from the eight saved frames at
+each of the two temperatures for each implanted RP map at N=4,356. We checked
+the 32 original match counts, numerators and denominators. In every frame
+each of 500 draws replaces the signed normals by independent uniform angles
+on [0,2π) and permutes the signed jumps. One version shuffles **all** jumps,
+including missing entries, and a second permutes only the finite entries,
+keeping their availability mask fixed. Both use the original centres.
+Repeating each with independent uniform locations in the periodic box tests
+the effect of clustering alone under random marks. Each draw pools twice
+the selected pair count over the actual defect denominator within each map.
+Columns after the observed value give means over randomizations.
+
+| Map | Γ⁻¹ | Observed | Fixed centres, all | Fixed centres, mask held | Uniform centres, all | Uniform centres, mask held |
+|---:|---:|---:|---:|---:|---:|---:|
+| 135510 | 0.0140 | 0.04848 | 0.05971 | 0.05023 | 0.03447 | 0.03456 |
+| 135511 | 0.0140 | 0.04296 | 0.07373 | 0.05864 | 0.03633 | 0.03646 |
+| 135510 | 0.0162 | 0.07950 | 0.07538 | 0.06287 | 0.04223 | 0.04304 |
+| 135511 | 0.0162 | 0.07265 | 0.08741 | 0.07025 | 0.04807 | 0.04774 |
+
+The two-map mean increase is 0.0303508. At fixed centres, 79/500 draws
+with full shuffling and 37/500 draws with the mask held give at least this
+increase. With uniform centres the corresponding counts are 14/500 and
+10/500. The fixed-centre controls preserve the strong spatial clustering
+that uniform positions erase. Jump availability matters because a component
+needs two valid values. Randomizing the marks breaks correlations within and
+across frames. The tail counts describe this algorithm conditional on the
+saved frames. They have no interpretation as equilibrium sampling errors or
+as tests of independent pin maps.
+
+We withdraw the interpretation of the RP and CP linking fractions, their
+changes and their size trend as measured grain-boundary fractions. The
+legacy data fields `gb_fraction` and `gb_pairs` below and in the tables
+record classifier output only. [Randomization summaries](../results/review_nulls.txt)
+and [frame counts for every draw](../results/review_null_draws.csv).
+
+## 5. Finite-history observables and classifier sensitivity
 
 For the *same two RP pin maps* at N=4,356 and Γ⁻¹=0.0056, the fluid and
 implanted paths respectively give ψ6=0.2459±0.0062 and 0.7645±0.0050; the
 proxy fractions are 0.2642±0.0096 and 0.0417±0.0018. Both the mobile initial
 state and cooling schedule differ, so this is a combined history comparison.
 
-For implanted RP at Γ⁻¹=0.0140 the primary proxy gives the following map means:
+For implanted RP at Γ⁻¹=0.0140 we checked all eight maps and 64 frames under both fixed-centre controls. The last three columns report classifier output.
 
-| N | maps | defect density | ψ6 | proxy fraction |
-|---:|---:|---:|---:|---:|
-| 1,024 | 3 | 0.06889 | 0.65838 | 0.02791 ± 0.00771 |
-| 4,356 | 2 | 0.06292 | 0.65720 | 0.04572 ± 0.00276 |
-| 9,216 | 3 | 0.05905 | 0.66871 | 0.05449 ± 0.00519 |
+| N | maps | defect density | ψ6 | linked fraction | shuffle all | mask held |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1,024 | 3 | 0.06889 | 0.65838 | 0.02791 ± 0.00771 | 0.05173 | 0.04222 |
+| 4,356 | 2 | 0.06292 | 0.65720 | 0.04572 ± 0.00276 | 0.06672 | 0.05443 |
+| 9,216 | 3 | 0.05905 | 0.66871 | 0.05449 ± 0.00519 | 0.06268 | 0.04926 |
 
-This is an upward trend across these finite histories and this definition,
-not an equilibrium scaling law. Replacing the linking range 5.6a by 2.15a
+The large-minus-small raw contrast is 0.0265792. The mean conditional
+contrasts are 0.0109486 (shuffle all) and 0.0070382 (mask held), with
+77/500 and 32/500 draws reaching the observed contrast. Both central 95%
+randomization ranges include the raw difference. The mean linking fraction
+falls below the full-shuffle mean at all three sizes. The observed trend
+therefore supplies no calibrated estimate of grain-boundary scaling.
+[Size checks](../results/review_sizes.txt) · [All counts](../results/review_size_draws.csv).
+
+Replacing the linking range 5.6a by 2.15a
 changes the three fractions to 0, 0, and 0.00290±0.00145; a 5° rather than
 3° jump threshold gives 0.02791, 0.04430, and 0.04527. The original article's
 2.15a pertains to a different opposite-sign dislocation-pair criterion, not a
@@ -242,6 +320,14 @@ The raw blocks and per-map changes are in `results/aging-blocks.csv` and
    156 map groups and 66 ensemble groups. A fresh complete reanalysis agrees
    with every archived value exactly in the recorded environment. Original
    analysis files are retained.
+
+5. A fresh full-tile mesh, dense matching, direct orientation disks and an
+   all-pairs graph traversal check all 32 matched RP frames plus 12 selected
+   frames at the outer sizes. They reproduce 640 randomized graphs in the
+   matched comparison and 24 at the outer sizes. All randomization rows are
+   reaggregated independently. Direct forces, bulk angles, connectivity and
+   the link rules are also checked on the five relaxed controls.
+   [Verification output](../results/verify_review.txt).
 
 Further independent runs starting from equilibrated fluids and crystals,
 autocorrelation and stationarity tests, calibrated classification of

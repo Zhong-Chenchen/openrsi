@@ -17,6 +17,8 @@ def main():
         "results/final-coverage-audit.log", "results/reanalysis-audit.log", "results/manifest-check.log",
         "results/aging-report.log", "results/form-audit.log",
         "results/duplicate-final.log", "results/duplicate-final.json",
+        "results/review_relax.txt", "results/review_nulls.txt",
+        "results/review_sizes.txt", "results/verify_review.txt",
     ]
     result = ["PC-1355: no checking program for this problem\n",
               "The following are complete local verification outputs, not an official verdict.\n"]

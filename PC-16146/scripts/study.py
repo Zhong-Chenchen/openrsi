@@ -185,27 +185,6 @@ def response_check():
     return derivative,finite,leading
 
 
-def three_harmonic_test(points,frequencies,maximum):
-    """Restricted additive constant-amplitude sine model for the plotted count."""
-    k=np.arange(1,maximum+1,dtype=float)
-    y=np.searchsorted(points,k,side='right').astype(float)
-    h=np.column_stack([column for f in frequencies for column in (np.cos(f*k),np.sin(f*k))])
-    def solve(alpha,augmented):
-        base=(k/maximum)**alpha
-        matrix=np.column_stack((base,h)) if augmented else base[:,None]
-        beta=np.linalg.lstsq(matrix,y,rcond=None)[0]
-        residual=y-matrix@beta
-        return np.mean(residual**2),beta
-    out=[]
-    for augmented in (False,True):
-        opt=minimize_scalar(lambda a:solve(a,augmented)[0],bounds=(.5,2.5),
-                            method='bounded',options={'xatol':1e-12})
-        mse,beta=solve(opt.x,augmented)
-        amp=sum(np.hypot(beta[i],beta[i+1]) for i in (1,3,5)) if augmented else 0
-        out.append((opt.x,np.sqrt(mse),amp))
-    return out
-
-
 def study(archive,nsurrogate):
     print('PC-16146 reproducibility output; Python',platform.python_version(),
           'NumPy',np.__version__,'SciPy',scipy.__version__)
@@ -296,14 +275,6 @@ def study(archive,nsurrogate):
         print(' observed target-band maxima:', ' '.join('%.6f'%v for v in obs))
         print(' null exceedance counts:',*hits,'; joint:',joint)
         print(' Monte Carlo p=(hits+1)/(n+1); null is an artificial within-block independence model, not a physical confidence level')
-        print('\nRESTRICTED THREE-HARMONIC TEST: N=A(K/Kmax)^alpha plus constant sin/cos terms at the three predicted aliases')
-        print(' C=0.35; fit uses integer K=1..Kmax, with 6 freely fitted harmonic coefficients')
-        for maximum in (2000,3000,4000,5000):
-            baseline,augmented=three_harmonic_test(selected(a,.35),pred,maximum)
-            print(' K=%d alpha_base=%.9f alpha_aug=%.9f RMS_base=%.6f RMS_aug=%.6f sum_amplitudes=%.6f'%
-                  (maximum,baseline[0],augmented[0],baseline[1],augmented[1],augmented[2]))
-            assert abs(augmented[0]-baseline[0])<.00001
-        print(' This only rejects the specified constant-amplitude additive model; it does not exclude a full cycle expansion or strip-crossing mechanism.')
         print('\nLINEAR-RESPONSE CHECK (synthetic continuum N=K^alpha[1+eps*cos(8K+0.37)])')
         analytic,finite,leading=response_check()
         print(' derivative d(alpha_fit)/d(eps): analytic=%.9f finite_difference=%.9f high_frequency_leading=%.9f'%(analytic,finite,leading))

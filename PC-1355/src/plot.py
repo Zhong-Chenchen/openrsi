@@ -42,7 +42,7 @@ def main():
         ax[0,1].errorbar(xx,yy,yerr=err,fmt=style,capsize=3,label=f'{stage} ({counts})')
     ax[0,1].set_xscale('log')
     ax[0,1].set_xticks([1024,4356,9216],['1024','4356','9216'])
-    ax[0,1].set_ylabel('Fraction of defective sites in proxy')
+    ax[0,1].set_ylabel('Linked defect fraction')
     ax[0,1].set_xlabel('Particle count N')
     ax[0,1].set_title('Implanted RP, map mean ± SEM')
     ax[0,1].legend(frameon=False,title='Maps by N')
@@ -51,7 +51,7 @@ def main():
         ax[1,0].plot([float(r['offset_a']) for r in rows],
                      [float(r['gb_fraction']) for r in rows],style,label=f'{gap:g}a gap')
     ax[1,0].set_xlabel('Relative grain offset / a')
-    ax[1,0].set_ylabel('Fraction of defective sites in proxy')
+    ax[1,0].set_ylabel('Linked defect fraction')
     ax[1,0].set_ylim(-0.04,1.05)
     ax[1,0].set_title('Known-angle bicrystal calibration')
     ax[1,0].legend(frameon=False)

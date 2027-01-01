@@ -7,4 +7,4 @@ The full data, independent checks and commands are linked from the repository
 [README](../README.md). There is no official checking program for PC-1355.
 
 The equilibrium size dependence and causal role of grain boundaries in melting
-are not solved.
+remain open. Sections 4 and 5 include the relaxed controls and chance-linking tests. The recorded link fractions are algorithm outputs only.

@@ -1,0 +1,18 @@
+Five existing registrations, density 0.628, zero-temperature fixed-cell relaxation
+Free coordinates, periodic Gaussian-core cutoff 4, no pins, L-BFGS-B maxiter=4000
+offset=0.0 N=593 steps=633 success=True max_abs_gradient=9.6067e-08 CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH
+initial energy=295.40732 angle_deg=13.1735628 min_bulk_order=0.999999996 defects=16 pairs=8 max_distance_a=0.984332464 within_2a=16 largest=2 adjacent_6=0 linked_56=6 linked_215=0
+relaxed energy=291.475928 angle_deg=13.1972015 min_bulk_order=0.996498784 defects=16 pairs=8 max_distance_a=0.401398327 within_2a=16 largest=2 adjacent_6=0 linked_56=16 linked_215=0
+offset=0.2 N=596 steps=684 success=True max_abs_gradient=2.1935e-07 CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH
+initial energy=296.040701 angle_deg=13.1735603 min_bulk_order=0.999999996 defects=16 pairs=8 max_distance_a=0.986819203 within_2a=16 largest=2 adjacent_6=0 linked_56=8 linked_215=0
+relaxed energy=292.941625 angle_deg=13.1867034 min_bulk_order=0.996957236 defects=16 pairs=8 max_distance_a=0.316887284 within_2a=16 largest=2 adjacent_6=0 linked_56=16 linked_215=0
+offset=0.4 N=596 steps=736 success=True max_abs_gradient=1.1383e-07 CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH
+initial energy=295.756442 angle_deg=13.1735628 min_bulk_order=0.999999996 defects=16 pairs=8 max_distance_a=1.08843445 within_2a=16 largest=2 adjacent_6=0 linked_56=14 linked_215=0
+relaxed energy=292.941625 angle_deg=13.1867011 min_bulk_order=0.996957225 defects=16 pairs=8 max_distance_a=0.317067308 within_2a=16 largest=2 adjacent_6=0 linked_56=16 linked_215=0
+offset=0.6 N=592 steps=455 success=True max_abs_gradient=9.3934e-08 CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH
+initial energy=295.417044 angle_deg=13.1735473 min_bulk_order=0.999999996 defects=16 pairs=8 max_distance_a=0.786803706 within_2a=16 largest=2 adjacent_6=0 linked_56=16 linked_215=0
+relaxed energy=290.9852 angle_deg=13.2104382 min_bulk_order=0.996888268 defects=16 pairs=8 max_distance_a=0.405946721 within_2a=16 largest=2 adjacent_6=0 linked_56=16 linked_215=0
+offset=0.8 N=589 steps=431 success=True max_abs_gradient=6.7685e-08 CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH
+initial energy=295.16294 angle_deg=13.1735572 min_bulk_order=0.999999996 defects=22 pairs=11 max_distance_a=0.888460901 within_2a=22 largest=2 adjacent_6=0 linked_56=8 linked_215=0
+relaxed energy=289.521098 angle_deg=13.1915743 min_bulk_order=0.995837616 defects=16 pairs=8 max_distance_a=1.0436826 within_2a=16 largest=2 adjacent_6=0 linked_56=16 linked_215=0
+Completed all five registered starts. Verify force residuals separately.

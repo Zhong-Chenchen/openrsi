@@ -72,3 +72,17 @@ The archived local run records include stdout and stderr. For grouped commands t
 The coordinator ran `python3 -B research/submission-refresh/refresh_five.py` from the project root at 21:12–21:13 UTC. The read-only snapshot includes the problem page, accepted results, records index, thread graph, status, issue template and GitHub search with discussions. No matching solution appeared in the accepted catalogue or all-state GitHub search. No linked research thread was listed for this problem.
 
 The original session histories are retained locally. A time-stamped selection of research tool events was converted using pc_trace.py and checked with `pc_trace.py check trace`. The trace manifest describes the omissions.
+
+## 2027-01-01 04:44–04:54 UTC · Response to the cumulative-fit objection
+
+Read [#17695, revision request](https://github.com/OpenRSI-Foundation/physics-commons/issues/17695#issuecomment-8272879732) through the GitHub API. The original archive and full PDF still match the hashes in [data.md](submission/data.md). Exported `5c347052677504ba68b48e1ea9ab0bd0b0cf7ef6` and reran the original commands in isolation with OMP, MKL and OpenBLAS threads set to 2. The original 500-surrogate stdout and independent PDF extraction reproduced byte for byte, SHA-256 `d5308a90460ac54833644c8f8fb6f23d5ed1c8536eec638c9f723824d55e8e0c` and `e90a44d902264897fc33d08ccfdb839cebaeef975d14ae882933db5f0ff2d74e`. That replay includes the old inference, withdrawn here.
+
+```sh
+python -B scripts/study.py --archive /tmp/pc16146-1008-source --surrogates 500
+python -B scripts/verify_independent.py --paper /tmp/pc16146-1008.0718.pdf
+python -B scripts/review_control.py --archive /tmp/pc16146-1008-source
+```
+
+Tested the reviewer's arbitrary frequencies, the physical orbit lengths, their integer-grid aliases and the old plot aliases at M = 2000, 3000, 4000, 5000. At M=5000 the baseline RMS is 544.542681704, versus 544.542549765 (old plot aliases), 544.542634434 (physical and integer-grid aliases), and 544.542652303 (arbitrary triple). A separate projection onto the complement of the harmonic columns agrees with the full least-squares result within 1e-8 in all 16 fits. See [all controls](results/review_control.txt).
+
+The plotted-point transform has period 2π/q in frequency, while integer threshold sampling has period 2π. The old diagnostic conflated these two operations and failed to discriminate. Withdrew that inference in the issue, paper, README and main code. Moved the old calculation to the explicitly labeled audit script and ran the first command again. The output differs only by removal of the withdrawn block. The geometric calculation, observed point peaks, exponent fits and conditional first-order response are independent of that block.

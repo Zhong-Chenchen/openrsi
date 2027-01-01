@@ -1,0 +1,23 @@
+WITHDRAWN diagnostic. No inference about the source of the count oscillations.
+C=0.35, right-continuous counts at integer K. Frequencies in radians per K.
+old_plot_alias 1.013097938 1.281047131 1.297973092
+physical 8.000000000 8.267949192 8.284875154
+integer_grid_alias 1.716814693 1.984763885 2.001689846
+arbitrary 2.000000000 2.300000000 2.600000000
+M=2000 old_plot_alias     base=113.682881044 RMS=113.682691488 QR=113.682691488 delta_alpha=-1.60961142e-07
+M=2000 physical           base=113.682881044 RMS=113.682867017 QR=113.682867017 delta_alpha=-6.175642e-08
+M=2000 integer_grid_alias base=113.682881044 RMS=113.682867017 QR=113.682867017 delta_alpha=-6.17564184e-08
+M=2000 arbitrary          base=113.682881044 RMS=113.682870380 QR=113.682870380 delta_alpha=-4.48922586e-08
+M=3000 old_plot_alias     base=163.693197427 RMS=163.692618616 QR=163.692618616 delta_alpha=+2.89585947e-07
+M=3000 physical           base=163.693197427 RMS=163.693007773 QR=163.693007773 delta_alpha=+1.26634438e-07
+M=3000 integer_grid_alias base=163.693197427 RMS=163.693007773 QR=163.693007773 delta_alpha=+1.26634422e-07
+M=3000 arbitrary          base=163.693197427 RMS=163.693098720 QR=163.693098720 delta_alpha=+7.99295503e-08
+M=4000 old_plot_alias     base=397.756805950 RMS=397.756419851 QR=397.756419851 delta_alpha=+1.69818361e-07
+M=4000 physical           base=397.756805950 RMS=397.756639910 QR=397.756639910 delta_alpha=+8.25961568e-08
+M=4000 integer_grid_alias base=397.756805950 RMS=397.756639910 QR=397.756639910 delta_alpha=+8.25952287e-08
+M=4000 arbitrary          base=397.756805950 RMS=397.756634361 QR=397.756634361 delta_alpha=+7.50215614e-08
+M=5000 old_plot_alias     base=544.542681704 RMS=544.542549765 QR=544.542549765 delta_alpha=+5.70949235e-08
+M=5000 physical           base=544.542681704 RMS=544.542634434 QR=544.542634434 delta_alpha=+2.8465605e-08
+M=5000 integer_grid_alias base=544.542681704 RMS=544.542634434 QR=544.542634434 delta_alpha=+2.84656054e-08
+M=5000 arbitrary          base=544.542681704 RMS=544.542652303 QR=544.542652303 delta_alpha=+2.0187346e-08
+PASS: all fits checked by QR. The physical and integer-grid versions agree.

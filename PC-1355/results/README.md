@@ -33,3 +33,10 @@
 
 The main table columns are defined in [methods.md](../methods.md) and the
 paper. Plots are descriptive and do not constitute independent data.
+
+## Review controls
+
+* `review_relax.csv` contains all five initial and final measurements. The relaxed positions and boxes are the arrays `xy0` through `xy4` and `box0` through `box4` in `review_relax.npz`, in increasing order of registration offset. The linked and adjacent columns count sites. `review_relax.txt` records stopping criteria and residuals.
+* `review_null_draws.csv` contains all 32 × 500 matched frame/draw records. The last four columns count selected pairs under fixed and randomized centres. Columns ending in `shuffle_all` permute missing entries with the observed jumps. The other two keep the finite mask fixed. The shared random marks are applied to both geometries. `review_nulls.txt` gives the aggregate scores and randomization quantiles.
+* `review_size_draws.csv` contains 64 × 500 frame/draw records at Γ⁻¹=0.0140. The middle-size rows reuse the corresponding draws above. `review_sizes.txt` gives each map, each size, and the large-minus-small contrast. For each draw within a map, divide twice the sum of selected pairs by the sum of defects over the eight frames. Then average equally across maps. This is an algorithmic linking fraction.
+* `verify_review.txt` records independent direct force, topology, dense assignment, orientation, linking and aggregation checks. All inputs are the saved RP trajectories and the existing geometric construction.

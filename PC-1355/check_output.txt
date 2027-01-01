@@ -341,7 +341,7 @@ All coverage and independent aggregation checks passed
 Fresh full reanalysis agrees with all archived final rows
 
 ===== results/manifest-check.log =====
-All 266 raw-data and source file hashes verified
+All 270 raw-data and source file hashes verified
 
 ===== results/aging-report.log =====
 Aging blocks and paired late-minus-early differences
@@ -425,3 +425,99 @@ Read-only duplicate refresh completed
     }
   }
 }
+
+===== results/review_relax.txt =====
+Five existing registrations, density 0.628, zero-temperature fixed-cell relaxation
+Free coordinates, periodic Gaussian-core cutoff 4, no pins, L-BFGS-B maxiter=4000
+offset=0.0 N=593 steps=633 success=True max_abs_gradient=9.6067e-08 CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH
+initial energy=295.40732 angle_deg=13.1735628 min_bulk_order=0.999999996 defects=16 pairs=8 max_distance_a=0.984332464 within_2a=16 largest=2 adjacent_6=0 linked_56=6 linked_215=0
+relaxed energy=291.475928 angle_deg=13.1972015 min_bulk_order=0.996498784 defects=16 pairs=8 max_distance_a=0.401398327 within_2a=16 largest=2 adjacent_6=0 linked_56=16 linked_215=0
+offset=0.2 N=596 steps=684 success=True max_abs_gradient=2.1935e-07 CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH
+initial energy=296.040701 angle_deg=13.1735603 min_bulk_order=0.999999996 defects=16 pairs=8 max_distance_a=0.986819203 within_2a=16 largest=2 adjacent_6=0 linked_56=8 linked_215=0
+relaxed energy=292.941625 angle_deg=13.1867034 min_bulk_order=0.996957236 defects=16 pairs=8 max_distance_a=0.316887284 within_2a=16 largest=2 adjacent_6=0 linked_56=16 linked_215=0
+offset=0.4 N=596 steps=736 success=True max_abs_gradient=1.1383e-07 CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH
+initial energy=295.756442 angle_deg=13.1735628 min_bulk_order=0.999999996 defects=16 pairs=8 max_distance_a=1.08843445 within_2a=16 largest=2 adjacent_6=0 linked_56=14 linked_215=0
+relaxed energy=292.941625 angle_deg=13.1867011 min_bulk_order=0.996957225 defects=16 pairs=8 max_distance_a=0.317067308 within_2a=16 largest=2 adjacent_6=0 linked_56=16 linked_215=0
+offset=0.6 N=592 steps=455 success=True max_abs_gradient=9.3934e-08 CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH
+initial energy=295.417044 angle_deg=13.1735473 min_bulk_order=0.999999996 defects=16 pairs=8 max_distance_a=0.786803706 within_2a=16 largest=2 adjacent_6=0 linked_56=16 linked_215=0
+relaxed energy=290.9852 angle_deg=13.2104382 min_bulk_order=0.996888268 defects=16 pairs=8 max_distance_a=0.405946721 within_2a=16 largest=2 adjacent_6=0 linked_56=16 linked_215=0
+offset=0.8 N=589 steps=431 success=True max_abs_gradient=6.7685e-08 CONVERGENCE: REL_REDUCTION_OF_F_<=_FACTR*EPSMCH
+initial energy=295.16294 angle_deg=13.1735572 min_bulk_order=0.999999996 defects=22 pairs=11 max_distance_a=0.888460901 within_2a=22 largest=2 adjacent_6=0 linked_56=8 linked_215=0
+relaxed energy=289.521098 angle_deg=13.1915743 min_bulk_order=0.995837616 defects=16 pairs=8 max_distance_a=1.0436826 within_2a=16 largest=2 adjacent_6=0 linked_56=16 linked_215=0
+Completed all five registered starts. Verify force residuals separately.
+
+===== results/review_nulls.txt =====
+seed=135517690 replicates=500 gap=5.6a jump=3deg maps=(135510, 135511)
+Nulls condition on each saved frame. Replicates do not resample map histories.
+135510 near observed_pairs=51 defects=2104
+fixed_centres observed=0.0484791 random_mean=0.0502338 random_sd=0.0126245 q025=0.0256654 q975=0.0750951 at_least_observed=282/500
+uniform_centres observed=0.0484791 random_mean=0.0345570 random_sd=0.0097608 q025=0.0161597 q975=0.0546816 at_least_observed=45/500
+fixed_shuffle_all observed=0.0484791 random_mean=0.0597072 random_sd=0.0129976 q025=0.0361217 q975=0.0865019 at_least_observed=400/500
+uniform_shuffle_all observed=0.0484791 random_mean=0.0344677 random_sd=0.0100117 q025=0.0156606 q975=0.0537310 at_least_observed=45/500
+135510 high observed_pairs=101 defects=2541
+fixed_centres observed=0.0794963 random_mean=0.0628682 random_sd=0.0124829 q025=0.0405155 q975=0.0905155 at_least_observed=56/500
+uniform_centres observed=0.0794963 random_mean=0.0430413 random_sd=0.0102668 q025=0.0259740 q975=0.0641677 at_least_observed=1/500
+fixed_shuffle_all observed=0.0794963 random_mean=0.0753766 random_sd=0.0138150 q025=0.0503739 q975=0.1019481 at_least_observed=189/500
+uniform_shuffle_all observed=0.0794963 random_mean=0.0422322 random_sd=0.0103086 q025=0.0231995 q975=0.0633806 at_least_observed=0/500
+135511 near observed_pairs=49 defects=2281
+fixed_centres observed=0.0429636 random_mean=0.0586357 random_sd=0.0127782 q025=0.0324419 q975=0.0832968 at_least_observed=453/500
+uniform_centres observed=0.0429636 random_mean=0.0364594 random_sd=0.0101302 q025=0.0188295 q975=0.0565761 at_least_observed=127/500
+fixed_shuffle_all observed=0.0429636 random_mean=0.0737308 random_sd=0.0145182 q025=0.0464708 q975=0.1012933 at_least_observed=495/500
+uniform_shuffle_all observed=0.0429636 random_mean=0.0363314 random_sd=0.0104223 q025=0.0188295 q975=0.0574529 at_least_observed=138/500
+135511 high observed_pairs=100 defects=2753
+fixed_centres observed=0.0726480 random_mean=0.0702535 random_sd=0.0128802 q025=0.0450418 q975=0.0973483 at_least_observed=222/500
+uniform_centres observed=0.0726480 random_mean=0.0477414 random_sd=0.0107183 q025=0.0279513 q975=0.0715765 at_least_observed=11/500
+fixed_shuffle_all observed=0.0726480 random_mean=0.0874130 random_sd=0.0141252 q025=0.0599165 q975=0.1169633 at_least_observed=426/500
+uniform_shuffle_all observed=0.0726480 random_mean=0.0480712 random_sd=0.0100017 q025=0.0294043 q975=0.0682891 at_least_observed=5/500
+135510 high-near fixed_centres observed=0.0310172 random_mean=0.0126343 random_sd=0.0179399 q025=-0.0207636 q975=0.0477598 at_least_observed=78/500
+135510 high-near uniform_centres observed=0.0310172 random_mean=0.0084843 random_sd=0.0143415 q025=-0.0201361 q975=0.0358562 at_least_observed=28/500
+135510 high-near fixed_shuffle_all observed=0.0310172 random_mean=0.0156694 random_sd=0.0192657 q025=-0.0258449 q975=0.0512167 at_least_observed=110/500
+135510 high-near uniform_shuffle_all observed=0.0310172 random_mean=0.0077645 random_sd=0.0148284 q025=-0.0197392 q975=0.0371688 at_least_observed=25/500
+135511 high-near fixed_centres observed=0.0296844 random_mean=0.0116179 random_sd=0.0176025 q025=-0.0221318 q975=0.0469737 at_least_observed=71/500
+135511 high-near uniform_centres observed=0.0296844 random_mean=0.0112819 random_sd=0.0147836 q025=-0.0173171 q975=0.0386531 at_least_observed=47/500
+135511 high-near fixed_shuffle_all observed=0.0296844 random_mean=0.0136822 random_sd=0.0204881 q025=-0.0243688 q975=0.0513175 at_least_observed=101/500
+135511 high-near uniform_shuffle_all observed=0.0296844 random_mean=0.0117398 random_sd=0.0142088 q025=-0.0167791 q975=0.0378508 at_least_observed=49/500
+map mean high-near fixed_centres observed=0.0303508 random_mean=0.0121261 random_sd=0.0126538 q025=-0.0122073 q975=0.0386170 at_least_observed=37/500
+map mean high-near uniform_centres observed=0.0303508 random_mean=0.0098831 random_sd=0.0104237 q025=-0.0113307 q975=0.0287823 at_least_observed=10/500
+map mean high-near fixed_shuffle_all observed=0.0303508 random_mean=0.0146758 random_sd=0.0144531 q025=-0.0116877 q975=0.0423374 at_least_observed=79/500
+map mean high-near uniform_shuffle_all observed=0.0303508 random_mean=0.0097521 random_sd=0.0103077 q025=-0.0096239 q975=0.0309224 at_least_observed=14/500
+PASS: all 32 observed frame numerators, denominators and match counts reproduced.
+
+===== results/review_sizes.txt =====
+Implanted RP at inverse coupling 0.0140, 5.6a gap, 3 degree jump
+seed=135517690 draws=500 centres fixed, normals uniform, jumps permuted
+small-rp-135530 D=664 observed=0.0391566 mean_null 0.0491265 0.0707349
+small-rp-135531 D=573 observed=0.0314136 mean_null 0.0513368 0.0535288
+small-rp-135532 D=456 observed=0.0131579 mean_null 0.0261930 0.0309298
+matched-rp-135510 D=2104 observed=0.0484791 mean_null 0.0502338 0.0597072
+matched-rp-135511 D=2281 observed=0.0429636 mean_null 0.0586357 0.0737308
+large-rp-135530 D=4270 observed=0.0632319 mean_null 0.0536393 0.0662108
+large-rp-135531 D=4461 observed=0.0452813 mean_null 0.0494203 0.0605559
+large-rp-135532 D=4331 observed=0.0549527 mean_null 0.0447112 0.0612727
+small fixed_centres obs=0.0279094 null=0.0422188 excess=-0.0143094 q025=0.0210631 q975=0.0659334 ge=448/500
+small fixed_shuffle_all obs=0.0279094 null=0.0517312 excess=-0.0238218 q025=0.0276073 q975=0.0781284 ge=486/500
+matched fixed_centres obs=0.0457213 null=0.0544348 excess=-0.0087134 q025=0.0364225 q975=0.0732966 ge=417/500
+matched fixed_shuffle_all obs=0.0457213 null=0.0667190 excess=-0.0209977 q025=0.0482696 q975=0.0866333 ge=493/500
+large fixed_centres obs=0.0544886 null=0.0492569 excess=+0.0052317 q025=0.0400723 q975=0.0587510 ge=67/500
+large fixed_shuffle_all obs=0.0544886 null=0.0626798 excess=-0.0081912 q025=0.0520775 q975=0.0742293 ge=467/500
+large-small fixed_centres obs=0.0265792 null=0.0070382 excess=+0.0195411 q025=-0.0178004 q975=0.0300571 ge=32/500
+large-small fixed_shuffle_all obs=0.0265792 null=0.0109486 excess=+0.0156306 q025=-0.0177202 q975=0.0384763 ge=77/500
+
+===== results/verify_review.txt =====
+offset=0.0 E=291.475928191 max_force_component=9.6067e-08 angle=13.197202 max_distance/a=0.4013983 linked_pairs=8/8
+offset=0.2 E=292.941625122 max_force_component=2.1935e-07 angle=13.186703 max_distance/a=0.3168873 linked_pairs=8/8
+offset=0.4 E=292.941625122 max_force_component=1.1383e-07 angle=13.186701 max_distance/a=0.3170673 linked_pairs=8/8
+offset=0.6 E=290.985199647 max_force_component=9.3934e-08 angle=13.210438 max_distance/a=0.4059467 linked_pairs=8/8
+offset=0.8 E=289.521097712 max_force_component=6.7685e-08 angle=13.191574 max_distance/a=1.0436826 linked_pairs=8/8
+135510 near observed 0.0484791 nulls 0.0502338 0.0345570 0.0597072 0.0344677
+135510 high observed 0.0794963 nulls 0.0628682 0.0430413 0.0753766 0.0422322
+135511 near observed 0.0429636 nulls 0.0586357 0.0364594 0.0737308 0.0363314
+135511 high observed 0.0726480 nulls 0.0702535 0.0477414 0.0874130 0.0480712
+Pooled high-near at least as large as observed in 500 randomizations: 37 10 79 14
+Observed frames checked=32, independently recomputed randomized graphs= 640
+All 16000 rows aggregated. PASS
+1024 observed 0.0279094 fixed-centre null means 0.0422188 0.0517312
+4356 observed 0.0457213 fixed-centre null means 0.0544348 0.0667190
+9216 observed 0.0544886 fixed-centre null means 0.0492569 0.0626798
+Large-small at least as large as observed in 500 randomizations: 32 77
+All 32000 size rows aggregated, 12 outer-size frames and 24 randomized graphs replayed. PASS
