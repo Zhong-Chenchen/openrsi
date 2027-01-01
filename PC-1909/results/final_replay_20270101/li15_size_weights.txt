@@ -1,0 +1,21 @@
+default matched 784 measured 775 {'absent': 16, 'clean': 674, 'electronic_false': 2, 'error': 9, 'ionic_limit': 98, 'partial': 1}
+fa matched 798 measured 789 {'absent': 2, 'clean': 675, 'error': 9, 'ionic_limit': 114}
+k matched 799 measured 790 {'absent': 1, 'clean': 678, 'error': 9, 'ionic_limit': 112}
+k2 matched 800 measured 791 {'clean': 690, 'error': 9, 'ionic_limit': 100, 'partial': 1}
+p matched 800 measured 791 {'clean': 781, 'error': 9, 'ionic_limit': 8, 'partial': 2}
+units 1 IDs 388 comparator_possible 388 free 0 p_credits 385 p_charge 142433
+units 2 IDs 403 comparator_possible 389 free 23 p_credits 396 p_charge 287946
+units None IDs 9 comparator_possible 9 free 9 p_credits 0 p_charge 18000
+allocation 383 389 control_cost_coefficients 171361 308320 difference_q_le_1 10928 20374 difference_q_ge_1 28928 2374 first_tie None
+allocation 384 388 control_cost_coefficients 172810 306340 difference_q_le_1 12377 18394 difference_q_ge_1 30377 394 first_tie None
+allocation 385 387 control_cost_coefficients 174339 304397 difference_q_le_1 13906 16451 difference_q_ge_1 31906 -1549 first_tie 31906/1549
+allocation 386 386 control_cost_coefficients 175925 302460 difference_q_le_1 15492 14514 difference_q_ge_1 33492 -3486 first_tie 5582/581
+allocation 387 385 control_cost_coefficients 177514 300528 difference_q_le_1 17081 12582 difference_q_ge_1 35081 -5418 first_tie 35081/5418
+allocation 388 384 control_cost_coefficients 179461 298630 difference_q_le_1 19028 10684 difference_q_ge_1 37028 -7316 first_tie 9257/1829
+strict_lead_for_0_less_q_less 9257/1829 5.061235647895025
+q 1 optimistic_minimum_for_tie 478042 p_upper 448379 gap 29663
+q 2 optimistic_minimum_for_tie 776721 p_upper 754325 gap 22396
+q 4 optimistic_minimum_for_tie 1373981 p_upper 1366217 gap 7764
+q 5 optimistic_minimum_for_tie 1672611 p_upper 1672163 gap 448
+q 6 optimistic_minimum_for_tie 1971241 p_upper 1978109 gap -6868
+q 8 optimistic_minimum_for_tie 2568501 p_upper 2590001 gap -21500

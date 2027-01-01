@@ -1,0 +1,27 @@
+.cache/data/38521619.zip d4c64660e9e1fa45c82bd8868a96ec10162195eed69636445972c05550d8d0d6
+.cache/13890/verify.py ebd59ee92efeaf88d37fdbeaf26aaf0b187f19e3c68d414fccc912b037317872
+.cache/13890/check.txt 36efd31b2b41b984437a1d9577c619f8a8f74aa8e40629b91b6625b9c2013c7b
+.cache/13890/proof.md b63b09007347352073935051e28a58f966c6bf9d455329bc75b384e9e32c62e5
+.cache/13890/README.md e8584053e7b0d5758bcc8bc7ad259e0862bd1eca287c3020cb3dc10c670adfcc
+.cache/13890/log.md 3ee0c4e75b3d948fe7ca36a5aff7831b850a1d58f2bb13572ae163e66d2397f8
+line 01  identical at printed precision  common test 463 formulae 157
+line 02  identical at printed precision  graphs 20000
+line 03  identical at printed precision  graphs 40000
+line 04  identical at printed precision  graphs 60000
+line 05  threshold |delta| = 6.106226635e-16
+line 06  identical at printed precision  coverage 20000
+line 07  identical at printed precision  coverage 55000
+line 08  identical at printed precision  size 20000
+line 09  identical at printed precision  2 0 1 11
+line 10  identical at printed precision  4 0 1 6
+line 11  identical at printed precision  4 1 2 8
+line 12  identical at printed precision  4 1 3 3
+line 13  identical at printed precision  4 2 3 3
+line 14  identical at printed precision  common 0 1 5
+line 15  identical at printed precision  size 55000
+line 16  identical at printed precision  2 0 1 13
+line 17  identical at printed precision  4 0 1 9
+line 18  identical at printed precision  4 0 2 3
+line 19  identical at printed precision  4 1 2 11
+line 20  identical at printed precision  4 2 3 2
+line 21  identical at printed precision  common 0 1 5

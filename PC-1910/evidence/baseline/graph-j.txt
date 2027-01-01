@@ -1,0 +1,8 @@
+processed 10000 directed edges 1791498
+processed 20000 directed edges 3230228
+processed 30000 directed edges 4979066
+processed 40000 directed edges 6694654
+processed 50000 directed edges 8692674
+processed 60000 directed edges 10464558
+processed 70000 directed edges 12447298
+records 75993 sites 785620 species 89 directed edges 13747584 stored coefficients 5766492

@@ -1,0 +1,32 @@
+default matched 784 measured 775 {'absent': 16, 'clean': 674, 'electronic_false': 2, 'error': 9, 'ionic_limit': 98, 'partial': 1}
+fa matched 798 measured 789 {'absent': 2, 'clean': 675, 'error': 9, 'ionic_limit': 114}
+k matched 799 measured 790 {'absent': 1, 'clean': 678, 'error': 9, 'ionic_limit': 112}
+k2 matched 800 measured 791 {'clean': 690, 'error': 9, 'ionic_limit': 100, 'partial': 1}
+p matched 800 measured 791 {'clean': 781, 'error': 9, 'ionic_limit': 8, 'partial': 2}
+controls default cap_p 2000 n 800 p_success 781 p_cost_upper 448379 free 28 possible 702 oracle 650 margin 131 cost_at_oracle 446938 next_cost 448613 tie_cost None
+controls fa cap_p 2000 n 800 p_success 781 p_cost_upper 448379 free 11 possible 686 oracle 640 margin 141 cost_at_oracle 448043 next_cost 449710 tie_cost None
+controls k cap_p 2000 n 800 p_success 781 p_cost_upper 448379 free 10 possible 688 oracle 629 margin 152 cost_at_oracle 447668 next_cost 449277 tie_cost None
+controls k2 cap_p 2000 n 800 p_success 781 p_cost_upper 448379 free 10 possible 700 oracle 619 margin 162 cost_at_oracle 447220 next_cost 448753 tie_cost None
+controls default+fa+k+k2 cap_p 1068 n 800 p_success 703 p_cost_upper 405701 free 32 possible 786 oracle 735 margin -32 cost_at_oracle 404457 next_cost 405886 tie_cost 361280
+controls default+fa+k+k2 cap_p 1429 n 800 p_success 753 p_cost_upper 430902 free 32 possible 786 oracle 752 margin 1 cost_at_oracle 429396 next_cost 430914 tie_cost 430914
+controls default+fa+k+k2 cap_p 2000 n 800 p_success 781 p_cost_upper 448379 free 32 possible 786 oracle 764 margin 17 cost_at_oracle 448000 next_cost 449591 tie_cost 478042
+id_block 0
+controls default+fa+k+k2 cap_p 2000 n 100 p_success 100 p_cost_upper 41658 free 0 possible 99 oracle 90 margin 10 cost_at_oracle 40607 next_cost 41925 tie_cost None
+id_block 1
+controls default+fa+k+k2 cap_p 2000 n 100 p_success 99 p_cost_upper 51940 free 1 possible 97 oracle 91 margin 8 cost_at_oracle 51099 next_cost 52628 tie_cost None
+id_block 2
+controls default+fa+k+k2 cap_p 2000 n 100 p_success 97 p_cost_upper 60616 free 4 possible 98 oracle 96 margin 1 cost_at_oracle 59874 next_cost 61751 tie_cost 61751
+id_block 3
+controls default+fa+k+k2 cap_p 2000 n 100 p_success 98 p_cost_upper 53321 free 8 possible 98 oracle 95 margin 3 cost_at_oracle 52180 next_cost 53692 tie_cost 57179
+id_block 4
+controls default+fa+k+k2 cap_p 2000 n 100 p_success 98 p_cost_upper 66790 free 5 possible 99 oracle 99 margin -1 cost_at_oracle 63225 next_cost None tie_cost 61367
+id_block 5
+controls default+fa+k+k2 cap_p 2000 n 100 p_success 98 p_cost_upper 61138 free 6 possible 97 oracle 97 margin 1 cost_at_oracle 60957 next_cost None tie_cost None
+id_block 6
+controls default+fa+k+k2 cap_p 2000 n 100 p_success 95 p_cost_upper 55077 free 5 possible 100 oracle 97 margin -2 cost_at_oracle 54782 next_cost 56368 tie_cost 51857
+id_block 7
+controls default+fa+k+k2 cap_p 2000 n 100 p_success 96 p_cost_upper 57839 free 3 possible 98 oracle 92 margin 4 cost_at_oracle 57448 next_cost 58944 tie_cost 63485
+formula_units 1
+controls default+fa+k+k2 cap_p 2000 n 388 p_success 385 p_cost_upper 142433 free 0 possible 388 oracle 357 margin 28 cost_at_oracle 142231 next_cost 143166 tie_cost 174339
+formula_units 2
+controls default+fa+k+k2 cap_p 2000 n 403 p_success 396 p_cost_upper 287946 free 23 possible 389 oracle 378 margin 18 cost_at_oracle 287524 next_cost 289328 tie_cost None

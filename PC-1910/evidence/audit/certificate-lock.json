@@ -1,0 +1,10 @@
+{
+  "path": "evidence/audit/certificate-lock.csv",
+  "sha256": "5cdecc2b576110fa73c00090553ede2281211f4d76f13a07742cd53c8601a739",
+  "rows": 18484,
+  "tasks": [
+    "U4",
+    "M4"
+  ],
+  "source": "locked coverage and prediction CSVs; labels joined from JARVIS archive/unary or Matbench snapshot"
+}

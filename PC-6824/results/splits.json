@@ -1,0 +1,168 @@
+{
+  "pool": 803669,
+  "id": 200918,
+  "h": 13863,
+  "pool_ids_sha256": "a6d149b9cae94d171d84f59b76a8759ed49f27f3be3b4473a7c309e3a79fd690",
+  "id_ids_sha256": "fe00d7ce0330bd94884aff7a75f34b59b1f5ce8564f454a4037a4a3436797853",
+  "h_ids_sha256": "9593c9772f35de552e1a9d55620b08b31225f46bea5d557aa866b3119a95efb0",
+  "sizes": [
+    {
+      "fraction": 0.0001,
+      "paper_n": 80,
+      "csv_n": 80,
+      "delta": 0,
+      "sampling_seeds": 10,
+      "ids_sha256": [
+        "346158c0162fd38b0c437afdd04d4bf4c8952f75e040b08a25becc85b37fb9bb",
+        "ae02d11849e90b0a5b1a573b705535775760954f79726ad778819a461bd73802",
+        "4776a7aeb06231fad18c37132c0d0a506b7429265a039a3e4b9804fce3bcd7fe",
+        "d223045b0100f7e65758006cc6638d873646581c09f91ea5970eacd36710a734",
+        "d32338f15ba52a066be604a8dcb54c4a6ad746cb35e273a2449af509d5acad45",
+        "9c249599c1c759099526cc3fc0f73798d94193e95172d00004a575cddb033676",
+        "86495efebaeb9df224a8cc9d009ebe7cc7e262adf8134cc8fc0c9116c0c04e77",
+        "3231486acbca9cde17f008511035c5f48561533c0253f1841f04ca15202fb1f0",
+        "df95a05ae2e0c0e1d5f61dbbf39fe6a9dd8106a42851799b770fdc874bf6aa90",
+        "d7af8fb13527fb15c7006df017055a24102bfb43622ad66600abc8cb35016780"
+      ]
+    },
+    {
+      "fraction": 0.0003,
+      "paper_n": 241,
+      "csv_n": 241,
+      "delta": 0,
+      "sampling_seeds": 10,
+      "ids_sha256": [
+        "5a68a385cfc83cb68692930af297f17f840de7ddfee68c7150afe57f7fa4e5b7",
+        "41213934ccc72fe3b72a52294fa660861f441a49bdd07bcd8677663f1e159a26",
+        "9e13f877c481809a4176f0e5dd056e8f69370e42512ea5b7e4513ab5e1b6e2fe",
+        "2799fc8fea65e2f2226f5b484ef0955d6ce7828a23635cf189694f2d98b7f9c2",
+        "823a166b3ec4d48c047e4b949ece842eeff8ddf643f1f6ec9e3b8c4f4f20d8f2",
+        "7d07853cf98b7e531a4afb733cf2ef432fcd94a66d86f36f8f599a18722693b0",
+        "316ce18483ef7f1b60804b41de08dd40857536986a66b3be9f1fce130dcac513",
+        "a77922f36df8e5c5f3eb62dabc243cdbb0053f7f764781a443540c0b19c619a4",
+        "fdb431928880d6c1c266f8d118eb6238dbe03f8e300ea451b29eceb79caa2ae8",
+        "f768e106522bbac7874ce2cd153be3c09ca58f10fa3be6a51fa355f38b66a1a3"
+      ]
+    },
+    {
+      "fraction": 0.001,
+      "paper_n": 803,
+      "csv_n": 803,
+      "delta": 0,
+      "sampling_seeds": 10,
+      "ids_sha256": [
+        "ac9b7eaf258a3e7281dd5afc7e80694915a4e99a86857336311fca0716266710",
+        "ed13d80a55c29ffdfc66d6a969ee394003bdd7ed7524b58e1bda995509bfad50",
+        "151716ed9ed9d65688d39762f613a37beace630303dbca443802e91c3c06a3ad",
+        "a78cf1a2d1f5ef1a33d465414007d8af9092bce354aee3b61a902e244032e9b8",
+        "ab16c95c2208c96756da08b004f981c13a9a43e137b17ac63089f7ca701a1422",
+        "0f6fc3f6cec6fc27f758840d14fa15649d677ba61089b68a79d39366b798af71",
+        "4bb0a0eeec4fcc7180aa4ba9950ab07b010cda6c69e53276af2c2e158ba9dbac",
+        "a3fe2435ce7c0e26ab4144971b58b03167735e66ef85d20b7912873c64370d5a",
+        "dd966e64c4b1e7826308f82ed00214c0486382acc9c4afa36e3a5ae11fd98da4",
+        "8039b66308436d06a0f88417a5469ea0cd4962884d185cf54a48803747681a88"
+      ]
+    },
+    {
+      "fraction": 0.003,
+      "paper_n": 2411,
+      "csv_n": 2411,
+      "delta": 0,
+      "sampling_seeds": 8,
+      "ids_sha256": [
+        "59e73c1202a5ae5d846bb134ad8d7af9119cfe0e48f7516f6fed5baa2e8ee656",
+        "8e7591614671ac8ccf6db83cf9df3493679d9c52d78ac42f026c70b0f32112d2",
+        "190216a6dc9c02e89be56c99cef0d4908c7586db4d65e4deacf6560029c6bfae",
+        "35ae6130708296a1cea568c8382106cb7b2a6e03613cf799c60a2de1e7b05213",
+        "5cdc93707139ef92eb3026b7c1d0e45e88dbef9f24df591d5113c0381f90d838",
+        "9e1e2ff9043b783c8e1dcd3499b0c2be5f620595c2409ac93b9367629eaaf5e7",
+        "406ca5cd51e3b85b5c28487803129bd3aab94085dbb9571a3ec37f12d16dc883",
+        "5001e86465d0d29eb75d4631b0e245058aa9fad13a6e92516acd0388a377b4c3"
+      ]
+    },
+    {
+      "fraction": 0.01,
+      "paper_n": 8036,
+      "csv_n": 8036,
+      "delta": 0,
+      "sampling_seeds": 8,
+      "ids_sha256": [
+        "637b1594b317c2596371e3b9dad4ddcf67f168286cb99af741f5c3ec2a7006c6",
+        "f4353e1f3292f6e18bc0a097c57ea3955f6de219d4f4f7446d530cda4f6ef614",
+        "cf2b47c83f4e9392659db62632b2d44ec686500afdde57c6c5994abd0d78f1e3",
+        "07605cd97f68a0046693e36a275d9985b5bad3217d946686dd80876706ee3fe9",
+        "ac49f4669646e45c908c81bd4daa1baf022c6e036ec047b13057df6520c5c774",
+        "45508dccc7264839699b7d31a9d43929d11994f5196ed4b4da5601dec944d948",
+        "c9971bf749a894d0be61a17a8b01a92e024dce13488b34e11c9ecbea195491d3",
+        "37c643f84ca0a54473fa7f81c167fc8f1a5a260375a3b728f2cea06083e384e1"
+      ]
+    },
+    {
+      "fraction": 0.03,
+      "paper_n": 24110,
+      "csv_n": 24110,
+      "delta": 0,
+      "sampling_seeds": 4,
+      "ids_sha256": [
+        "7ce572503e5d8f5701185f44e9d8910da217ef764a9b83b1e21188364d767c31",
+        "4b23762f40acddb796b53a410e652976b02c99abec13ce6ae2da632580cef271",
+        "e7665785df1084f242eddd22247cd07a3eb2f0c9c958c5c91bdea93e79b69a67",
+        "b7bcba4c0fc73c46f513cbcc440d4a8607551154ca7f40e04abd8d26ea777ebe"
+      ]
+    },
+    {
+      "fraction": 0.1,
+      "paper_n": 80366,
+      "csv_n": 80366,
+      "delta": 0,
+      "sampling_seeds": 4,
+      "ids_sha256": [
+        "b04614f0810067dd24c5a50b4ff3e8eaaaba961c504923c0feae889df5b52c5a",
+        "a3c95357b939c6bf4f84d7a8df598835f04dd75b0a2012ed84927c374e13e31f",
+        "db89ef6d43d770a14810678d04bc85835b641cd3bac17100916ae0a3bb3cc106",
+        "53c4ee5572052ac36464db5b51ed9844c2751e493243d9c6d7f330d161c9f958"
+      ]
+    },
+    {
+      "fraction": 0.33,
+      "paper_n": 265210,
+      "csv_n": 265210,
+      "delta": 0,
+      "sampling_seeds": 2,
+      "ids_sha256": [
+        "c1279baabcdab214c11b8034a8c16fe5029ee3fda70258dfee2a38d6f9fe86e2",
+        "c2bf39f806267a25a493d455fcbc55628aae636270433019169646e879b3a0f9"
+      ]
+    },
+    {
+      "fraction": 0.5,
+      "paper_n": 401834,
+      "csv_n": 401834,
+      "delta": 0,
+      "sampling_seeds": 1,
+      "ids_sha256": [
+        "f77e62cbfcd4fc2c34644d2be974d30d70c0cbc1ca19422fc8bb089c4c5bd014"
+      ]
+    },
+    {
+      "fraction": 0.8,
+      "paper_n": 642935,
+      "csv_n": 642935,
+      "delta": 0,
+      "sampling_seeds": 1,
+      "ids_sha256": [
+        "4cf33ba320a634892ca5119fa3ba01ee60e1647ca5fbc839ea8dc32b61ffe7d2"
+      ]
+    },
+    {
+      "fraction": 1.0,
+      "paper_n": 803669,
+      "csv_n": 803669,
+      "delta": 0,
+      "sampling_seeds": 1,
+      "ids_sha256": [
+        "a6d149b9cae94d171d84f59b76a8759ed49f27f3be3b4473a7c309e3a79fd690"
+      ]
+    }
+  ]
+}

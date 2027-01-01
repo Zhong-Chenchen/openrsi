@@ -1,0 +1,8 @@
+# Equal-budget Li1Si1 volume audit
+pwd
+python3 -m py_compile PC-1909/verification/volume_equal_budget/analyze_volume.py
+python3 -B PC-1909/verification/volume_equal_budget/analyze_volume.py > PC-1909/verification/volume_equal_budget/replay.txt
+sha256sum PC-1909/sources/raw/Li1Si1_02_summary.txt PC-1909/sources/raw/Li1Si1_03_summary.txt PC-1909/sources/raw/Li1Si1_04_summary.txt PC-1909/sources/raw/2012.02920.pdf
+cmp PC-1909/verification/volume_equal_budget/replay.txt PC-1909/verification/volume_equal_budget/report.txt
+python3 -B PC-1909/verification/volume_equal_budget/analyze_volume.py > /tmp/volume_equal_budget_replay_2.txt
+cmp /tmp/volume_equal_budget_replay_2.txt PC-1909/verification/volume_equal_budget/report.txt

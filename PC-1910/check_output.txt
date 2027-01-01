@@ -1,0 +1,80 @@
+PC-1910 paired validation, standard-library replay
+Python 3.10.15
+
+$ python -B scripts/pairwise_validation.py
+U5 test_rows 463 test_formulas 157 common_fixed_formulas 5 LL_rows 11 HH_rows 9 max_composition_spread 2.38418579e-07
+U5 20000 LL graph n 11 mae 0.06597999 hits 9 / 11
+U5 20000 LL composition n 11 mae 0.06567943 hits 9 / 11
+U5 20000 HH graph n 9 mae 0.12847976 hits 3 / 9
+U5 20000 HH composition n 9 mae 0.18109711 hits 3 / 9
+U5 55000 LL graph n 11 mae 0.03430656 hits 11 / 11
+U5 55000 LL composition n 11 mae 0.07539384 hits 10 / 11
+U5 55000 HH graph n 9 mae 0.06904791 hits 5 / 9
+U5 55000 HH composition n 9 mae 0.13212844 hits 6 / 9
+J5 test_rows 463 test_formulas 157 common_fixed_formulas 5 LL_rows 11 HH_rows 9 max_composition_spread 2.38418579e-07
+J5 20000 LL graph n 11 mae 0.07033778 hits 9 / 11
+J5 20000 LL composition n 11 mae 0.06438694 hits 9 / 11
+J5 20000 HH graph n 9 mae 0.12771784 hits 4 / 9
+J5 20000 HH composition n 9 mae 0.17995375 hits 3 / 9
+J5 55000 LL graph n 11 mae 0.03988149 hits 11 / 11
+J5 55000 LL composition n 11 mae 0.07366264 hits 10 / 11
+J5 55000 HH graph n 9 mae 0.05987187 hits 6 / 9
+J5 55000 HH composition n 9 mae 0.13591900 hits 6 / 9
+M5 test_rows 3265 test_formulas 976 common_fixed_formulas 50 LL_rows 87 HH_rows 67 max_composition_spread 2.38418579e-07
+M5 20000 LL graph n 87 mae 0.07586804 hits 60 / 87
+M5 20000 LL composition n 87 mae 0.09765895 hits 53 / 87
+M5 20000 HH graph n 67 mae 0.14709847 hits 37 / 67
+M5 20000 HH composition n 67 mae 0.18026250 hits 26 / 67
+M5 55000 LL graph n 87 mae 0.04882536 hits 76 / 87
+M5 55000 LL composition n 87 mae 0.05813185 hits 81 / 87
+M5 55000 HH graph n 67 mae 0.10961765 hits 43 / 67
+M5 55000 HH composition n 67 mae 0.13929913 hits 48 / 67
+evidence/pairwise/per-formula.csv PASS a1d9ab84ae44017e08eb2fee300fee9860411c151bdf18d253b39fa0f129a1f9
+evidence/pairwise/summary.csv PASS 5ca12cb5b39db28b855362901da42aaa2ae8cc358c631cd5fee88e738c9c034f
+J5 HH 20000 composition_minus_graph_mae formulas=5 pairs=0 0.059027 [0.011094,0.118916]
+J5 HH 55000 composition_minus_graph_mae formulas=5 pairs=0 0.092753 [-0.030210,0.254250]
+J5 HH change composition_minus_graph_mae formulas=5 pairs=0 0.033726 [-0.056057,0.137260]
+J5 HHxHH 20000 zero_minus_graph_gap_mae formulas=3 pairs=5 0.007882 [-0.003025,0.026684]
+J5 HHxHH 55000 zero_minus_graph_gap_mae formulas=3 pairs=5 -0.004585 [-0.010287,0.000010]
+J5 HHxHH change zero_minus_graph_gap_mae formulas=3 pairs=5 -0.012467 [-0.036972,0.000025]
+J5 LLxHH 20000 zero_minus_graph_gap_mae formulas=5 pairs=21 -0.078130 [-0.206952,-0.005083]
+J5 LLxHH 55000 zero_minus_graph_gap_mae formulas=5 pairs=21 0.004295 [-0.028161,0.048314]
+J5 LLxHH change zero_minus_graph_gap_mae formulas=5 pairs=21 0.082425 [0.005668,0.198656]
+M5 HH 20000 composition_minus_graph_mae formulas=50 pairs=0 0.027970 [0.003793,0.053204]
+M5 HH 55000 composition_minus_graph_mae formulas=50 pairs=0 0.028261 [0.004333,0.054200]
+M5 HH change composition_minus_graph_mae formulas=50 pairs=0 0.000291 [-0.020394,0.020335]
+M5 HHxHH 20000 zero_minus_graph_gap_mae formulas=5 pairs=59 -0.065820 [-0.180740,-0.004524]
+M5 HHxHH 55000 zero_minus_graph_gap_mae formulas=5 pairs=59 -0.060568 [-0.146510,-0.004092]
+M5 HHxHH change zero_minus_graph_gap_mae formulas=5 pairs=59 0.005252 [-0.033390,0.043622]
+M5 LLxHH 20000 zero_minus_graph_gap_mae formulas=50 pairs=162 0.013473 [-0.006496,0.034342]
+M5 LLxHH 55000 zero_minus_graph_gap_mae formulas=50 pairs=162 0.035448 [0.011150,0.061562]
+M5 LLxHH change zero_minus_graph_gap_mae formulas=50 pairs=162 0.021975 [0.009560,0.034436]
+U5 HH 20000 composition_minus_graph_mae formulas=5 pairs=0 0.058106 [0.012112,0.117335]
+U5 HH 55000 composition_minus_graph_mae formulas=5 pairs=0 0.084075 [-0.033073,0.243465]
+U5 HH change composition_minus_graph_mae formulas=5 pairs=0 0.025969 [-0.067212,0.129439]
+U5 HHxHH 20000 zero_minus_graph_gap_mae formulas=3 pairs=5 0.008577 [-0.002968,0.028717]
+U5 HHxHH 55000 zero_minus_graph_gap_mae formulas=3 pairs=5 -0.000950 [-0.003475,0.000613]
+U5 HHxHH change zero_minus_graph_gap_mae formulas=3 pairs=5 -0.009528 [-0.028104,0.000027]
+U5 LLxHH 20000 zero_minus_graph_gap_mae formulas=5 pairs=21 -0.078568 [-0.210992,-0.002940]
+U5 LLxHH 55000 zero_minus_graph_gap_mae formulas=5 pairs=21 0.001338 [-0.029546,0.040991]
+U5 LLxHH change zero_minus_graph_gap_mae formulas=5 pairs=21 0.079907 [0.005173,0.196109]
+PASS: locked inputs, aligned rows, nested coverage, ensemble, deterministic bootstrap
+
+$ python -B scripts/independent_pair_check.py
+U5 20000 formulas 5 pairs 21 independent_estimate -0.078568243950 PASS
+U5 55000 formulas 5 pairs 21 independent_estimate 0.001338360523 PASS
+U5 change formulas 5 pairs 21 independent_estimate 0.079906604473 PASS
+J5 20000 formulas 5 pairs 21 independent_estimate -0.078130495157 PASS
+J5 55000 formulas 5 pairs 21 independent_estimate 0.004294677797 PASS
+J5 change formulas 5 pairs 21 independent_estimate 0.082425172954 PASS
+M5 20000 formulas 50 pairs 162 independent_estimate 0.013472854807 PASS
+M5 55000 formulas 50 pairs 162 independent_estimate 0.035447664885 PASS
+M5 change formulas 50 pairs 162 independent_estimate 0.021974810078 PASS
+
+$ python -B scripts/overlap_sensitivity.py
+M5 test overlapping J5 test: 525 rows, 66 formulas
+M5 excluding J5 test formulas 20000 formulas 46 pairs 76 gain 0.017643 95% interval [-0.003324,0.039886] leave-one-out [0.013474,0.021023]
+M5 excluding J5 test formulas 55000 formulas 46 pairs 76 gain 0.039108 95% interval [0.013218,0.066883] leave-one-out [0.032623,0.042622]
+M5 excluding J5 test formulas change formulas 46 pairs 76 gain 0.021465 95% interval [0.008525,0.034870] leave-one-out [0.019148,0.024240]
+
+All standalone checks passed. Official checker: none (expert review).

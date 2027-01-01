@@ -1,0 +1,8 @@
+M5 20000 ridge normal equation relative residual 6.82531600658678e-16
+saved evidence/estimates/M5-20000-frozen.csv 3265
+M5 55000 ridge normal equation relative residual 2.3315414549277436e-15
+saved evidence/estimates/M5-55000-frozen.csv 3265
+M4 20000 ridge normal equation relative residual 4.508258443186078e-16
+saved evidence/estimates/M4-20000-frozen.csv 14420
+M4 55000 ridge normal equation relative residual 9.285464829260885e-16
+saved evidence/estimates/M4-55000-frozen.csv 14420

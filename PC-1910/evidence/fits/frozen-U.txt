@@ -1,0 +1,8 @@
+U5 20000 ridge normal equation relative residual 5.616765532919518e-16
+saved evidence/estimates/U5-20000-frozen.csv 463
+U5 55000 ridge normal equation relative residual 8.37334900638795e-16
+saved evidence/estimates/U5-55000-frozen.csv 463
+U4 20000 ridge normal equation relative residual 5.400052256568575e-16
+saved evidence/estimates/U4-20000-frozen.csv 4064
+U4 55000 ridge normal equation relative residual 6.144099417459298e-16
+saved evidence/estimates/U4-55000-frozen.csv 4064

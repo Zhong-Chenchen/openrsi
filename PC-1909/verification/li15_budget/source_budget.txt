@@ -1,0 +1,34 @@
+default matched 784 measured 775 {'absent': 16, 'clean': 674, 'electronic_false': 2, 'error': 9, 'ionic_limit': 98, 'partial': 1}
+fa matched 798 measured 789 {'absent': 2, 'clean': 675, 'error': 9, 'ionic_limit': 114}
+k matched 799 measured 790 {'absent': 1, 'clean': 678, 'error': 9, 'ionic_limit': 112}
+k2 matched 800 measured 791 {'clean': 690, 'error': 9, 'ionic_limit': 100, 'partial': 1}
+p matched 800 measured 791 {'clean': 781, 'error': 9, 'ionic_limit': 8, 'partial': 2}
+transition default to fa [(('absent', 'clean'), 3), (('absent', 'ionic_limit'), 13), (('clean', 'absent'), 1), (('clean', 'clean'), 658), (('clean', 'ionic_limit'), 15), (('electronic_false', 'ionic_limit'), 2), (('error', 'error'), 9), (('ionic_limit', 'absent'), 1), (('ionic_limit', 'clean'), 13), (('ionic_limit', 'ionic_limit'), 84), (('partial', 'clean'), 1)]
+transition default to k [(('absent', 'clean'), 7), (('absent', 'ionic_limit'), 9), (('clean', 'absent'), 1), (('clean', 'clean'), 611), (('clean', 'ionic_limit'), 62), (('electronic_false', 'clean'), 1), (('electronic_false', 'ionic_limit'), 1), (('error', 'error'), 9), (('ionic_limit', 'clean'), 59), (('ionic_limit', 'ionic_limit'), 39), (('partial', 'ionic_limit'), 1)]
+transition default to k2 [(('absent', 'clean'), 7), (('absent', 'ionic_limit'), 9), (('clean', 'clean'), 621), (('clean', 'ionic_limit'), 52), (('clean', 'partial'), 1), (('electronic_false', 'clean'), 1), (('electronic_false', 'ionic_limit'), 1), (('error', 'error'), 9), (('ionic_limit', 'clean'), 60), (('ionic_limit', 'ionic_limit'), 38), (('partial', 'clean'), 1)]
+transition default to p [(('absent', 'clean'), 14), (('absent', 'ionic_limit'), 2), (('clean', 'clean'), 671), (('clean', 'ionic_limit'), 1), (('clean', 'partial'), 2), (('electronic_false', 'clean'), 1), (('electronic_false', 'ionic_limit'), 1), (('error', 'error'), 9), (('ionic_limit', 'clean'), 94), (('ionic_limit', 'ionic_limit'), 4), (('partial', 'clean'), 1)]
+both_clean 671 steps_p_minus_default median -314 mean -381.24590163934425 faster/equal/slower 657 1 13
+both_clean_energy_eV_atom mae 0.002737488902659032 median_abs 2.879473684210526e-06 lower_by_ge_0.01 26 higher_by_ge_0.01 16 max_abs 0.27937386315789475
+units 1 default_to_p [(('clean', 'clean'), 369), (('clean', 'ionic_limit'), 1), (('clean', 'partial'), 2), (('ionic_limit', 'clean'), 16)]
+units 2 default_to_p [(('absent', 'clean'), 14), (('absent', 'ionic_limit'), 2), (('clean', 'clean'), 302), (('electronic_false', 'clean'), 1), (('electronic_false', 'ionic_limit'), 1), (('ionic_limit', 'clean'), 78), (('ionic_limit', 'ionic_limit'), 4), (('partial', 'clean'), 1)]
+all n 800 clean_p 781 upper_controls [702, 686, 688, 700] margin 79 positive [(73, 77), (79, 2000)] beats_full_at 1068
+cap 250 clean_p 230 clean_controls [75, 78, 71, 67] upper_controls [103, 89, 81, 77] margin 127
+cap 500 clean_p 456 clean_controls [228, 238, 229, 210] upper_controls [256, 249, 239, 220] margin 200
+cap 1000 clean_p 678 clean_controls [463, 474, 451, 445] upper_controls [491, 485, 461, 455] margin 187
+cap 1500 clean_p 756 clean_controls [592, 599, 598, 599] upper_controls [620, 610, 608, 609] margin 136
+cap 2000 clean_p 781 clean_controls [674, 675, 678, 690] upper_controls [702, 686, 688, 700] margin 79
+boundary 1067 702 1068 703 vs 702
+positive_vs default [(73, 77), (79, 2000)]
+positive_vs fa [(51, 2000)]
+positive_vs k [(51, 2000)]
+positive_vs k2 [(51, 2000)]
+block0 n 100 clean_p 100 upper_controls [91, 91, 89, 89] margin 9 positive [(29, 2000)] beats_full_at 1000
+block1 n 100 clean_p 99 upper_controls [85, 84, 89, 85] margin 10 positive [(54, 2000)] beats_full_at 1151
+block2 n 100 clean_p 97 upper_controls [86, 83, 85, 90] margin 7 positive [(64, 2000)] beats_full_at 1237
+block3 n 100 clean_p 98 upper_controls [89, 87, 89, 89] margin 9 positive [(141, 2000)] beats_full_at 1110
+block4 n 100 clean_p 98 upper_controls [83, 77, 82, 90] margin 8 positive [(133, 2000)] beats_full_at 1425
+block5 n 100 clean_p 98 upper_controls [85, 83, 84, 90] margin 8 positive [(131, 2000)] beats_full_at 1208
+block6 n 100 clean_p 95 upper_controls [93, 91, 84, 82] margin 2 positive [(97, 105), (131, 2000)] beats_full_at 1429
+block7 n 100 clean_p 96 upper_controls [90, 90, 86, 85] margin 6 positive [(112, 2000)] beats_full_at 1044
+units1 n 388 clean_p 385 upper_controls [372, 373, 370, 373] margin 12 positive [(29, 2000)] beats_full_at 1026
+units2 n 403 clean_p 396 upper_controls [321, 304, 309, 318] margin 75 positive [(165, 168), (171, 171), (174, 2000)] beats_full_at 1055

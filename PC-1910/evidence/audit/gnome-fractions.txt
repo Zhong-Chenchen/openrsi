@@ -1,0 +1,3 @@
+rows 554054 fraction vectors 554054 native strings 554054
+>=5 rows 182184
+Every normalized composition occurs once. Supported bin pairs: 0.

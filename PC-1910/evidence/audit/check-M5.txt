@@ -1,0 +1,17 @@
+M5 crystals 3265 unique formulas 976
+float64 expanded replay max absolute differences 20000 graph {1910: 1.704765480781134e-06, 1911: 1.0585708132282434e-06, 1912: 2.4937456020168725e-06, 'ensemble': 6.969054675565189e-07}
+float64 expanded replay max absolute differences 20000 composition {1910: 6.062695505626436e-07, 1911: 5.526276702916277e-07, 1912: 5.774424747251317e-07, 'ensemble': 4.263743247356899e-07}
+float64 expanded replay max absolute differences 55000 graph {1910: 1.1464318334653e-06, 1911: 1.4388480678029225e-06, 1912: 1.291820036719571e-06, 'ensemble': 9.587508276176493e-07}
+float64 expanded replay max absolute differences 55000 composition {1910: 5.937801139666021e-07, 1911: 5.147352029055696e-07, 1912: 6.430800447709828e-07, 'ensemble': 3.6257586044641243e-07}
+max composition spread 2.384185791015625e-07 minimum composition hit margin 4.847579053023077e-06
+20000 graph support 116 high hits 105 / 222 MAE 0.13700945276805337
+20000 composition support 116 high hits 79 / 222 MAE 0.1598877712473268
+20000 frozen support 116 high hits 116 / 222 MAE 0.14954884459824716
+55000 graph support 152 high hits 195 / 254 MAE 0.09196699582712978
+55000 composition support 152 high hits 184 / 254 MAE 0.13675236847665279
+55000 frozen support 152 high hits 95 / 254 MAE 0.16625619841393863
+checked bin table rows 162 max MAE difference 1.6653345369377348e-16
+HH rows 67 persistent graph 32 formulas 20 composition 24 intersection 19 frozen 35
+HL rows 27 persistent graph 15 formulas 9 composition 10 intersection 10 frozen 19
+LL rows 87 persistent graph 58 formulas 35 composition 51 intersection 45 frozen 36
+PASS

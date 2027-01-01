@@ -1,0 +1,15 @@
+Li15Si4_02_summary.txt 21a7e66d2be50e1589b34eb86f9c782b18bc50ed00b5f7d94d2baa507760891f
+counts (4916, 4299, 548, 69) published (4916, 4299, 548, 69) mean 812.51314259 published 812.51 difference +0.00314259
+statuses {'clean': 4299, 'electronic_false': 2, 'error': 53, 'ionic_limit': 548, 'partial': 14}
+Li15Si4_02_fa_summary.txt 078292e87c1f691ab444e84feb9b690e5baa1da30bb9d642ebbd209e9a9eba42
+counts (798, 675, 114, 9) published (798, 675, 114, 9) mean 787.60148148 published 787.6 difference +0.00148148
+statuses {'clean': 675, 'error': 9, 'ionic_limit': 114}
+Li15Si4_02_k_summary.txt e270530d179490b3394d7583988ce47be946edd2abd103e59f46aac953812109
+counts (799, 678, 112, 9) published (799, 678, 112, 9) mean 820.58554572 published 820.59 difference -0.00445428
+statuses {'clean': 678, 'error': 9, 'ionic_limit': 112}
+Li15Si4_02_k2_summary.txt a2fb9cee78e3ed3f7b03c83717cf187ceb3be35f58af974d18fffd8c5694e5a2
+counts (800, 690, 100, 10) published (800, 690, 100, 10) mean 853.68695652 published 853.69 difference -0.00304348
+statuses {'clean': 690, 'error': 9, 'ionic_limit': 100, 'partial': 1}
+Li15Si4_02_p_summary.txt 9992c6f4c9d389f754bbbadf023aaf580f1e3318100bde2fb69c7cd118544af7
+counts (800, 781, 8, 11) published (800, 781, 8, 11) mean 525.45326504 published 525.45 difference +0.00326504
+statuses {'clean': 781, 'error': 9, 'ionic_limit': 8, 'partial': 2}

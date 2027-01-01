@@ -1,0 +1,6 @@
+rows 132752 unique IDs 132752 sites 3869658 max cell 444 species 84
+distinct species -> rows {1: 687, 2: 19735, 3: 61629, 4: 37291, 5: 11268, 6: 1909, 7: 212, 8: 19, 9: 2}
+4 20000 train formulas 16958 next 2500 formulas 2395 shared train/next 471 train/test 0 test rows 14420 test formulas 4111 missing from train [] test species missing []
+4 55000 train formulas 41131 next 2500 formulas 2403 shared train/next 862 train/test 0 test rows 14420 test formulas 4111 missing from train [] test species missing []
+5 20000 train formulas 17502 next 2500 formulas 2406 shared train/next 392 train/test 0 test rows 3265 test formulas 976 missing from train [] test species missing []
+5 55000 train formulas 43598 next 2500 formulas 2387 shared train/next 655 train/test 0 test rows 3265 test formulas 976 missing from train [] test species missing []

@@ -1,0 +1,58 @@
+{
+  "utc": "2026-12-29T17:47:56.863204+00:00",
+  "torch": "2.6.0+cu124",
+  "seed": 6824,
+  "rows": [
+    0,
+    1
+  ],
+  "atoms": 9,
+  "bonds": 140,
+  "arcs": 2384,
+  "lengths": 26,
+  "cosines": 280,
+  "original_output": [
+    -0.1814253330230713,
+    -0.7796997427940369
+  ],
+  "shared_output": [
+    -0.1814253330230713,
+    -0.7796997427940369
+  ],
+  "max_output_abs": 0.0,
+  "gradient_tensors": 102,
+  "gradient_rel_l2": 8.515664238159247e-09,
+  "max_gradient_abs": 4.0978193283081055e-08,
+  "max_gradient_tensor": "edge_embedding.1.layer.0.bias",
+  "timings": [
+    {
+      "shared": false,
+      "forward_cpu_s": 0.10843603799999979,
+      "backward_cpu_s": 0.11489531000000053,
+      "wall_s": 0.22446212358772755,
+      "process_peak_KiB": 528452
+    },
+    {
+      "shared": true,
+      "forward_cpu_s": 0.07026682699999931,
+      "backward_cpu_s": 0.08429404800000029,
+      "wall_s": 0.15464123338460922,
+      "process_peak_KiB": 528452
+    },
+    {
+      "shared": true,
+      "forward_cpu_s": 0.06342270100000036,
+      "backward_cpu_s": 0.09651121599999968,
+      "wall_s": 0.15998191572725773,
+      "process_peak_KiB": 528452
+    },
+    {
+      "shared": false,
+      "forward_cpu_s": 0.0800443340000001,
+      "backward_cpu_s": 0.09376838799999998,
+      "wall_s": 0.173831669613719,
+      "process_peak_KiB": 528452
+    }
+  ],
+  "rss_KiB": 528452
+}

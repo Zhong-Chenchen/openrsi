@@ -1,0 +1,32 @@
+J5
+assignment pairs 21 max dual defect per atom 1.942890293094024e-16
+local pair cache sha256 28087359bdef23fd54d84fe612a9f694d6b6a598465814a7cc1152f9ad118314
+evidence/geometry/J5-formulas.csv 5
+20 W min mean max 0.313682352142581 0.4148222497699708 0.7958139766151868 gains over direct 15 mean gain 0.011355082042756799 gains over sum 21 mean gain 0.5303295326950485 mean elementwise tail bound 0.11800540883443802
+55 W min mean max 0.3024437282978783 0.40496134156272845 0.7434117239371992 gains over direct 20 mean gain 0.021215990249999112 gains over sum 21 mean gain 0.3713271598038263 mean elementwise tail bound 0.14077492554150464
+M5
+verified 50 formulas 162 pairs
+assignment pairs 162 max dual defect per atom 4.996003610813204e-16
+local pair cache sha256 57313b92a0266ef03485fe8c41b15d8ad448d492b2cf0dcbebbc22f322f70b3f
+evidence/geometry/M5-formulas.csv 50
+20 W min mean max 0.1046767757999933 0.4326732653971451 0.7312588519844442 gains over direct 153 mean gain 0.09314352004990809 gains over sum 162 mean gain 0.2656479585086337 mean elementwise tail bound 0.12756752195405263
+55 W min mean max 0.1046767757999933 0.4067095128390022 0.6749473915327793 gains over direct 155 mean gain 0.11910727260805101 gains over sum 161 mean gain 0.22364466788518048 mean elementwise tail bound 0.12263913725531152
+J4
+verified 50 formulas 4871 pairs
+assignment pairs 5341 max dual defect per atom 1.3322676295501878e-15
+local pair cache sha256 1fc2f3a6c0b490238f99170597054fa3b8c3ef5533de207a2efbe3464fa9cf17
+evidence/geometry/J4-formulas.csv 82
+20 W min mean max 0.01781687602747525 0.5933083720721084 1.7074730081593394 gains over direct 4920 mean gain 0.09708082107537427 gains over sum 5324 mean gain 0.4993430136384376 mean elementwise tail bound 0.22173152676111196
+55 W min mean max 0.01781687602747525 0.5836965284522085 1.6685356458486897 gains over direct 4991 mean gain 0.10669266469527412 gains over sum 5314 mean gain 0.4702097532714953 mean elementwise tail bound 0.21747135952883936
+M4
+verified 50 formulas 116 pairs
+verified 100 formulas 196 pairs
+verified 150 formulas 96074 pairs
+verified 200 formulas 96567 pairs
+verified 250 formulas 97344 pairs
+verified 300 formulas 97689 pairs
+assignment pairs 97734 max dual defect per atom 8.881784197001252e-16
+local pair cache sha256 ae43dbdf71efb31e8a66e0d57bc02dfad78f3e190d8ca991fd88867d0e05027d
+evidence/geometry/M4-formulas.csv 335
+20 W min mean max 0.02878914647571903 0.3823479580575858 1.346500287002173 gains over direct 97402 mean gain 0.09777663564390428 gains over sum 97700 mean gain 0.29576337982251655 mean elementwise tail bound 0.2044030313160958
+55 W min mean max 0.02878914647571903 0.3670824783312639 1.3091758990558502 gains over direct 97536 mean gain 0.1130421153702261 gains over sum 97682 mean gain 0.26612763762716724 mean elementwise tail bound 0.19409419438350906

@@ -1,0 +1,16 @@
+all energies eV/atom. archive rows 75993 elemental references 89
+finite native formation energies 75993
+number of distinct encut values 75 kpoint_length_unit values 36
+archive minus public reference count 75993 invalid 0 abs quantiles 50/90/99/max [2.66435831 5.30430031 6.76110856 9.52347875] exceedances {'5.1e-06': 75776, '0.0001': 75709, '0.001': 75683, '0.01': 75511, '0.1': 74031}
+J5 test minus public reference count 463 invalid 0 abs quantiles 50/90/99/max [4.63296917 5.45074489 6.11103129 6.30217931] exceedances {'5.1e-06': 463, '0.0001': 463, '0.001': 463, '0.01': 463, '0.1': 463}
+J5 within-formula reference span count 157 invalid 0 abs quantiles 50/90/99/max [0.01306607 0.16921425 0.31704712 0.637338  ] exceedances {'5.1e-06': 153, '0.0001': 137, '0.001': 125, '0.01': 94, '0.1': 22}
+J5 20000 rank of training compositions 89 largest absolute fitted-public difference 7.916402942058309
+J5 test minus 20000-fit count 463 invalid 0 abs quantiles 50/90/99/max [0.53731059 0.98302736 1.39514268 1.43715531] exceedances {'5.1e-06': 463, '0.0001': 463, '0.001': 463, '0.01': 461, '0.1': 447}
+J5 55000 rank of training compositions 89 largest absolute fitted-public difference 8.497312619231066
+J5 test minus 55000-fit count 463 invalid 0 abs quantiles 50/90/99/max [0.5005372 0.9736671 1.3361475 1.4092339] exceedances {'5.1e-06': 463, '0.0001': 463, '0.001': 463, '0.01': 462, '0.1': 448}
+J4 test minus public reference count 4064 invalid 0 abs quantiles 50/90/99/max [4.67400752 5.55729933 6.27969517 7.68097349] exceedances {'5.1e-06': 4064, '0.0001': 4064, '0.001': 4064, '0.01': 4062, '0.1': 4060}
+J4 within-formula reference span count 1238 invalid 0 abs quantiles 50/90/99/max [0.02175394 0.26338669 0.64715428 2.26315759] exceedances {'5.1e-06': 1183, '0.0001': 1100, '0.001': 1035, '0.01': 864, '0.1': 396}
+J4 20000 rank of training compositions 89 largest absolute fitted-public difference 7.976553634106159
+J4 test minus 20000-fit count 4064 invalid 0 abs quantiles 50/90/99/max [0.60495822 1.09837532 1.60276401 2.14181609] exceedances {'5.1e-06': 4064, '0.0001': 4064, '0.001': 4062, '0.01': 4032, '0.1': 3811}
+J4 55000 rank of training compositions 89 largest absolute fitted-public difference 7.900631153717814
+J4 test minus 55000-fit count 4064 invalid 0 abs quantiles 50/90/99/max [0.60047613 1.07975112 1.57039903 2.14483746] exceedances {'5.1e-06': 4064, '0.0001': 4064, '0.001': 4059, '0.01': 4033, '0.1': 3813}

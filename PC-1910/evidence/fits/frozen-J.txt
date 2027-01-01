@@ -1,0 +1,8 @@
+J5 20000 ridge normal equation relative residual 7.041369963186519e-16
+saved evidence/estimates/J5-20000-frozen.csv 463
+J5 55000 ridge normal equation relative residual 7.388830342627695e-16
+saved evidence/estimates/J5-55000-frozen.csv 463
+J4 20000 ridge normal equation relative residual 5.755065048239924e-16
+saved evidence/estimates/J4-20000-frozen.csv 4064
+J4 55000 ridge normal equation relative residual 6.336880633918847e-16
+saved evidence/estimates/J4-55000-frozen.csv 4064

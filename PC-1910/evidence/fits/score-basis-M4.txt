@@ -1,0 +1,4 @@
+evidence/results/M4-basis/bins.csv 144
+evidence/results/M4-basis/persistence.csv 24
+evidence/results/M4-basis/change.csv 48
+scored M4 models ['initial', 'initial_1910', 'initial_1911', 'initial_1912', 'trained', 'trained_1910', 'trained_1911', 'trained_1912'] rows 14420

@@ -1,0 +1,24 @@
+PyTorch 2.6.0+cu124 NumPy 2.0.1
+M4 20000 1910 initial active 284 relative residual 1.2347722625143182e-15
+pooled head replay max abs 1.7996656174190662e-06
+M4 20000 1910 trained active 284 relative residual 3.6828359485204557e-16
+M4 20000 1911 initial active 284 relative residual 1.2556101574088736e-15
+pooled head replay max abs 1.3345055984714804e-06
+M4 20000 1911 trained active 284 relative residual 3.1973441918508717e-16
+M4 20000 1912 initial active 284 relative residual 1.2180883456602355e-15
+pooled head replay max abs 1.247481864030675e-06
+M4 20000 1912 trained active 284 relative residual 2.918009908270087e-16
+saved evidence/estimates/M4-20000-initial.csv 14420
+saved evidence/estimates/M4-20000-trained.csv 14420
+M4 55000 1910 initial active 284 relative residual 1.2087251770321166e-15
+pooled head replay max abs 1.2442976267124095e-06
+M4 55000 1910 trained active 284 relative residual 3.317683308546632e-16
+M4 55000 1911 initial active 284 relative residual 1.2304188527324594e-15
+pooled head replay max abs 1.8344774064260605e-06
+M4 55000 1911 trained active 284 relative residual 3.5246154907326413e-16
+M4 55000 1912 initial active 284 relative residual 1.8626686998736606e-15
+pooled head replay max abs 1.3327302976762212e-06
+M4 55000 1912 trained active 284 relative residual 3.1434955816918297e-16
+saved evidence/estimates/M4-55000-initial.csv 14420
+saved evidence/estimates/M4-55000-trained.csv 14420
+locked evidence/estimates/M4-basis-lock.json 5216a8718d0a6d9c120653c1deb7fe6a6edf028de983858018cf98f03d4bbf02

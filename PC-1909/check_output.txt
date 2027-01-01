@@ -1,0 +1,117 @@
+PC-1909 independent volume and sequential-budget verification
+INPUT SHA256
+07e40745a5c0ad45350def2c1ea7b7470b2df4ea77539a9486660c9202829b1a Li1Si1_02_summary.txt MATCH
+d1d8a079cffef483bcaa87acd7f39c57f8758f13b0b09616260b3482177d5f0a Li1Si1_03_summary.txt MATCH
+9621b8ec0646e716faad1c19e3b7dbf9bb9cd581c9faac33c3e1119c761d7a48 Li1Si1_04_summary.txt MATCH
+8ff007d3e67c50143dc0b4f17631881965a1c27d06835a5bd3737ca61bc42dd5 Li2Si1_02_summary.txt MATCH
+23855102c0eb188cdaa84669a0717ddb9fa85beab792d55dc746515c323c725e Li2O1_01_summary.txt MATCH
+6c4cc26cc42e3d81c334a26f8272adbddc19361716c70d375f7f78a7cde09b1d SiO2_03_summary.txt MATCH
+6856d4207befb7af00d9747eeb66b2c2cff6c8608e44fbdcf39a3d7b0c0ad986 SiO2_04_summary.txt MATCH
+
+SAME-COMPOSITION INPUT AUDIT
+Li1Si1_02: planned=5000 recorded=4999 target=320 recorded_volume=304.022411..335.977749 slots_1_2000={'clean': 1955, 'error': 12, 'ionic': 21, 'missing': 1, 'partial': 11}
+Li1Si1_03: planned=3000 recorded=2998 target=400 recorded_volume=380.010862..419.981778 slots_1_2000={'clean': 1923, 'error': 19, 'ionic': 47, 'missing': 1, 'partial': 10}
+Li1Si1_04: planned=2000 recorded=2000 target=560 recorded_volume=532.033558..587.952093 slots_1_2000={'clean': 1912, 'error': 14, 'ionic': 60, 'partial': 14}
+Independent CSV parser and cumulative count match all 18,000 prior clean/strict/liberal curve entries across 2,000 caps.
+
+ORDER-INDEPENDENT FINITE-POOL BOUND
+02 clean=1955 clean_steps=1058294 reserved_nonclean_steps=90000 total_upper_cost=1148294 liberal_max_successes=1979
+03 clean=1923 clean_steps=1113740 reserved_nonclean_steps=154000 total_upper_cost=1267740 liberal_max_successes=1953
+04 clean=1912 clean_steps=1187163 reserved_nonclean_steps=176000 total_upper_cost=1363163 liberal_max_successes=1940
+At B=1148294, 02 guarantees 1955 observed clean completions; 03 has at most 1953 liberal successes at any budget.
+At B=1148294, 02 guarantees 1955 observed clean completions; 04 has at most 1940 liberal successes at any budget.
+The guarantee is independent of start order and charges every unresolved start 2000 steps.
+
+SEQUENTIAL FIXED-BUDGET REPLAY
+Seeds 0..999; independent SHA-256 orders per batch; 2000 planned slots per batch; cap=2000 steps per start.
+Lower: clean rows cost their step count; every other slot costs 2000 and earns zero.
+Upper: clean rows cost their step count; ionic rows cost 2000 and earn zero;
+       missing/partial/error/electronic rows cost zero and earn one.
+A prefix completes within B; a partially funded next start earns no credit.
+Quantiles describe permutation variation in this finite archive, not population confidence intervals.
+B=250000
+  02 lower mean=425.112 median=425.0 q025=396 q975=456 min=385 max=477
+  02 upper mean=449.257 median=449.0 q025=422 q975=479 min=405 max=507
+  03 lower mean=377.940 median=377.0 q025=348 q975=409 min=313 max=428
+  03 upper mean=403.149 median=403.0 q025=376 q975=431 min=336 max=444
+  04 lower mean=351.384 median=351.0 q025=324 q975=380 min=309 max=394
+  04 upper mean=371.493 median=371.0 q025=346 q975=400 min=331 max=415
+  02_lower-minus-03_upper mean=21.963 median=22.0 q025=-19 q975=62 min=-42 max=123 strictly_positive=852/1000
+  02_lower-minus-04_upper mean=53.619 median=54.0 q025=13 q975=92 min=-5 max=112 strictly_positive=994/1000
+B=500000
+  02 lower mean=851.245 median=852.0 q025=816 q975=884 min=801 max=910
+  02 upper mean=898.798 median=898.0 q025=868 q975=933 min=837 max=953
+  03 lower mean=757.513 median=758.0 q025=722 q975=794 min=688 max=817
+  03 upper mean=807.570 median=807.0 q025=774 q975=844 min=742 max=876
+  04 lower mean=701.542 median=701.0 q025=668 q975=737 min=644 max=763
+  04 upper mean=742.213 median=742.0 q025=709 q975=776 min=686 max=793
+  02_lower-minus-03_upper mean=43.675 median=43.0 q025=-5 q975=91 min=-37 max=147 strictly_positive=956/1000
+  02_lower-minus-04_upper mean=109.032 median=110.0 q025=62 q975=154 min=27 max=190 strictly_positive=1000/1000
+B=750000
+  02 lower mean=1276.408 median=1276.0 q025=1241 q975=1312 min=1220 max=1342
+  02 upper mean=1347.866 median=1347.0 q025=1313 q975=1381 min=1300 max=1413
+  03 lower mean=1136.037 median=1136.0 q025=1101 q975=1174 min=1066 max=1191
+  03 upper mean=1211.594 median=1212.0 q025=1176 q975=1247 min=1158 max=1265
+  04 lower mean=1052.267 median=1052.0 q025=1017 q975=1088 min=988 max=1114
+  04 upper mean=1113.193 median=1113.0 q025=1079 q975=1148 min=1068 max=1175
+  02_lower-minus-03_upper mean=64.814 median=65.0 q025=16 q975=117 min=-13 max=150 strictly_positive=994/1000
+  02_lower-minus-04_upper mean=163.215 median=163.0 q025=113 q975=214 min=84 max=242 strictly_positive=1000/1000
+B=1000000
+  02 lower mean=1701.964 median=1702.0 q025=1678 q975=1726 min=1662 max=1746
+  02 upper mean=1798.008 median=1798.0 q025=1779 q975=1817 min=1766 max=1824
+  03 lower mean=1515.850 median=1516.0 q025=1482 q975=1546 min=1462 max=1568
+  03 upper mean=1616.180 median=1616.0 q025=1588 q975=1643 min=1571 max=1656
+  04 lower mean=1401.512 median=1402.0 q025=1369 q975=1431 min=1345 max=1444
+  04 upper mean=1483.120 median=1484.0 q025=1449 q975=1511 min=1436 max=1529
+  02_lower-minus-03_upper mean=85.784 median=86.0 q025=48 q975=123 min=25 max=149 strictly_positive=1000/1000
+  02_lower-minus-04_upper mean=218.844 median=218.0 q025=180 q975=259 min=164 max=280 strictly_positive=1000/1000
+B=1250000
+  02 lower mean=1955.000 median=1955.0 q025=1955 q975=1955 min=1955 max=1955
+  02 upper mean=1979.000 median=1979.0 q025=1979 q975=1979 min=1979 max=1979
+  03 lower mean=1895.307 median=1895.0 q025=1886 q975=1904 min=1881 max=1909
+  03 upper mean=1953.000 median=1953.0 q025=1953 q975=1953 min=1953 max=1953
+  04 lower mean=1752.144 median=1752.0 q025=1732 q975=1772 min=1723 max=1788
+  04 upper mean=1854.575 median=1855.0 q025=1840 q975=1869 min=1828 max=1875
+  02_lower-minus-03_upper mean=2.000 median=2.0 q025=2 q975=2 min=2 max=2 strictly_positive=1000/1000
+  02_lower-minus-04_upper mean=100.425 median=100.0 q025=86 q975=115 min=80 max=127 strictly_positive=1000/1000
+seed=0 B=500000, (complete_prefix, success_credit, charged_steps):
+  02 lower=(873, 852, 499087) upper=(912, 901, 499813)
+  03 lower=(764, 728, 499853) upper=(797, 771, 499509)
+  04 lower=(762, 726, 499973) upper=(794, 768, 499628)
+
+INITIAL SPACE GROUP STRATIFICATION, 2,000-SLOT POOLS
+Non-clean records are charged 2,000 steps and receive no success credit.
+02 P1 n=371 clean=361 clean_mean_steps=899.787 charged_steps_per_start=929.442 clean_per_1000_charged_steps=1.046914
+02 other_known n=1616 clean=1594 clean_mean_steps=460.145 charged_steps_per_start=481.108 clean_per_1000_charged_steps=2.050237
+02 unknown n=13 clean=0 clean_mean_steps=0.000 charged_steps_per_start=2000.000 clean_per_1000_charged_steps=0.000000
+03 P1 n=379 clean=355 clean_mean_steps=904.318 charged_steps_per_start=973.702 clean_per_1000_charged_steps=0.961974
+03 other_known n=1601 clean=1568 clean_mean_steps=505.553 charged_steps_per_start=536.357 clean_per_1000_charged_steps=1.826001
+03 unknown n=20 clean=0 clean_mean_steps=0.000 charged_steps_per_start=2000.000 clean_per_1000_charged_steps=0.000000
+04 P1 n=389 clean=356 clean_mean_steps=944.685 charged_steps_per_start=1034.211 clean_per_1000_charged_steps=0.884894
+04 other_known n=1597 clean=1556 clean_mean_steps=546.822 charged_steps_per_start=584.130 clean_per_1000_charged_steps=1.667998
+04 unknown n=14 clean=0 clean_mean_steps=0.000 charged_steps_per_start=2000.000 clean_per_1000_charged_steps=0.000000
+
+COMPOSITION AND CELL-SIZE AUDIT
+Groups select known 15-18 atom starts. Unknown size means absent size or missing job.
+Lower assigns all unknown size to the group as failures; upper assigns them as successes.
+Upper additionally credits every known non-ionic status as a success.
+Li1Si1_02 atoms=[16] selected=4970 counts={'clean': 4853, 'ionic': 93, 'partial': 24} unknown_size=30 lower=4853/5000=0.97060000 upper=4907/5000=0.98140000
+Li2Si1_02 atoms=[15, 18] selected=838 counts={'clean': 813, 'ionic': 17, 'partial': 8} unknown_size=43 lower=813/881=0.92281498 upper=864/881=0.98070375
+Li2O1_01 atoms=[15, 18] selected=850 counts={'clean': 806, 'electronic': 1, 'ionic': 19, 'partial': 24} unknown_size=132 lower=806/982=0.82077393 upper=963/982=0.98065173
+SiO2_03 atoms=[15, 18] selected=1491 counts={'clean': 8, 'electronic': 119, 'ionic': 113, 'partial': 1251} unknown_size=959 lower=8/2450=0.00326531 upper=2337/2450=0.95387755
+SiO2_04 atoms=[15, 18] selected=1632 counts={'clean': 9, 'electronic': 128, 'ionic': 237, 'partial': 1258} unknown_size=473 lower=9/2105=0.00427553 upper=1868/2105=0.88741093
+Li2Si_02 lower > SiO2_04 liberal upper by 3.540406 percentage points.
+
+REPORTED WHOLE-BATCH CORE-HOURS, TABLE 1
+The inputs are the rounded aggregate numbers printed by Cheon et al.;
+these are ratios for different whole batches, not an equal-budget replay.
+02 clean=4853 reported_core_hours=414000 clean_per_100000_core_hours=1172.222222
+03 clean=2875 reported_core_hours=511000 clean_per_100000_core_hours=562.622309
+04 clean=1912 reported_core_hours=231000 clean_per_100000_core_hours=827.705628
+
+VERIFICATION PASS
+Independent seed-zero direct replay, B=500000
+02 lower=(873, 852, 499087) upper=(912, 901, 499813) MATCH
+03 lower=(764, 728, 499853) upper=(797, 771, 499509) MATCH
+04 lower=(762, 726, 499973) upper=(794, 768, 499628) MATCH
+INDEPENDENT REPLAY PASS

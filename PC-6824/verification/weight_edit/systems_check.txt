@@ -1,0 +1,22 @@
+complement rows 13607 systems 5723 max size 49
+base_change crystal -0.022925254 system -0.014693535 erase 39
+edit_change crystal 0.071210183 system 0.109763011 erase 438
+base_early_change crystal -0.032580332 system -0.020489235 erase 88
+edit_early_change crystal -0.009156525 system -0.004302453 erase 8
+edit_same_change crystal -0.015375394 system -0.016626363 erase 25
+difference crystal 0.094135437 system 0.124456547 erase 558
+edit_same_gain crystal 0.083035079 system 0.117989252 erase 1398
+edit_early_gain crystal 0.074486467 system 0.133382218 erase 374
+base_early_gain crystal 0.025748571 system 0.033598593 erase 518
+disjoint rows 11879 systems 5564 max size 49
+base_change crystal -0.020486676 system -0.014677859 erase 39
+edit_change crystal 0.083493965 system 0.110670685 erase 607
+base_early_change crystal -0.029765921 system -0.020124341 erase 89
+edit_early_change crystal -0.009072266 system -0.003748890 erase 11
+edit_same_change crystal -0.015506704 system -0.016751926 erase 33
+difference crystal 0.103980641 system 0.125348544 erase 659
+edit_same_gain crystal 0.094066071 system 0.118853123 erase 1692
+edit_early_gain crystal 0.094331409 system 0.134612366 erase 569
+base_early_gain crystal 0.028376594 system 0.033699307 erase 626
+Minimum absolute remaining sum at an adjacent decision 0.01402583318
+PASS all shifts, 40 model summaries, 18 contrasts and deletion boundaries

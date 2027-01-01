@@ -1,0 +1,9 @@
+{
+  "evidence/coverage/M5.csv": "9d4cdde13066bd77ba45ec03cc044294d685f9433da8360463aedc64e97787b7",
+  "evidence/estimates/M5-20000-graph.csv": "47743e870ff7334d327b368d98ac9ec9543fd113bd64a1ab1bca9ac74725a85d",
+  "evidence/estimates/M5-20000-composition.csv": "f75492c359f889bc61680b7ed513badfa12ede04845bab6d71449168fe2ab08c",
+  "evidence/estimates/M5-20000-frozen.csv": "36faaafe01fd6122f152239ebc2aa4f10c5ee719567ea0dd484809f244d35f28",
+  "evidence/estimates/M5-55000-graph.csv": "4451804b0bcd167940f5db7d1527f7498052fda1504af23c11877bbf186b59fd",
+  "evidence/estimates/M5-55000-composition.csv": "2f8bd78a1e1ebb076ba38220dd0de3385d45ca7ede5ad0d892ede970d132505f",
+  "evidence/estimates/M5-55000-frozen.csv": "e7c7a260ce1abc7c5e3da1625251eb166a3e1a271ef847b5d2222f845eee1e07"
+}

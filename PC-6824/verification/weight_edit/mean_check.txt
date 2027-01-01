@@ -1,0 +1,8 @@
+PASS all 84 means and MAEs with archive-order ID joins, max discrepancy 1.1102230246251565e-16
+edited_bias_change 0.298439142 [0.293203296, 0.303536581]
+edited_mae_change 0.071210183 [0.064996542, 0.077140961]
+base_bias_change 0.030450459 [0.025137021, 0.035490345]
+base_mae_change -0.022925254 [-0.027616094, -0.018357054]
+mae_change_difference 0.094135437 [0.088148673, 0.099786852]
+within_transferred_gain 0.083035079 [0.079440527, 0.086457368]
+early_transferred_gain 0.074486467 [0.066942007, 0.081412073]

@@ -1,0 +1,20 @@
+J5 fixed_formulas 5 low_rows 11 high_rows 9 pairs 21
+U5 fixed_formulas 5 low_rows 11 high_rows 9 pairs 21
+M5 fixed_formulas 50 low_rows 87 high_rows 67 pairs 162
+frontier_rows 204
+J5 ensemble_nonempty 0
+J5 allseed_nonempty 0
+J5 frozen_nonempty 0
+J5 all_three_seed_frontier_count 0
+U5 ensemble_nonempty 0
+U5 allseed_nonempty 0
+U5 frozen_nonempty 0
+U5 all_three_seed_frontier_count 0
+M5 ensemble_nonempty 4
+M5 allseed_nonempty 2
+M5 frozen_nonempty 0
+M5 all_three_seed_frontier_count 2
+NONEMPTY {'task': 'M5', 'formula': 'Ba2CaCo8O14Y', 'low_id': 'MProw-85246', 'high_id': 'MProw-73546', 'elements': '5', 'low_p20': '0.0769230769231', 'low_p55': '0.0384615384615', 'high_p20': '0.692307692308', 'high_p55': '0.653846153846', 'jarvis_overlap': 'False', 'df_gap': '0.3439668396153841', 'constant_minimax': '0.17198341980769205', 'graph_ensemble_maxerr': '0.1653328963767810', 'graph_ensemble_lower': '0.1653328963767810', 'graph_ensemble_upper': '0.17198341980769205', 'graph_allseed_maxerr': '0.1778547990969146', 'graph_allseed_lower': '0.1778547990969146', 'graph_allseed_upper': '0.17198341980769205', 'frozen_maxerr': '0.2812825317709533', 'frozen_lower': '0.2812825317709533', 'frozen_upper': '0.17198341980769205', 'ensemble_nonempty': 'True', 'allseed_nonempty': 'False', 'frozen_nonempty': 'False'}
+NONEMPTY {'task': 'M5', 'formula': 'F2Fe2K2O7P2', 'low_id': 'MProw-111061', 'high_id': 'MProw-97231', 'elements': '5', 'low_p20': '0.4', 'low_p55': '0.4', 'high_p20': '0.733333333333', 'high_p55': '0.6', 'jarvis_overlap': 'False', 'df_gap': '0.3014724435000005', 'constant_minimax': '0.15073622175000025', 'graph_ensemble_maxerr': '0.1105841041159466', 'graph_ensemble_lower': '0.1105841041159466', 'graph_ensemble_upper': '0.15073622175000025', 'graph_allseed_maxerr': '0.1247084181062215', 'graph_allseed_lower': '0.1247084181062215', 'graph_allseed_upper': '0.15073622175000025', 'frozen_maxerr': '0.4037420521329271', 'frozen_lower': '0.4037420521329271', 'frozen_upper': '0.15073622175000025', 'ensemble_nonempty': 'True', 'allseed_nonempty': 'True', 'frozen_nonempty': 'False'}
+NONEMPTY {'task': 'M5', 'formula': 'Al2Ca2FeO13Si3', 'low_id': 'MProw-124920', 'high_id': 'MProw-117256', 'elements': '5', 'low_p20': '0.476190476190', 'low_p55': '0.238095238095', 'high_p20': '0.666666666667', 'high_p55': '0.523809523810', 'jarvis_overlap': 'False', 'df_gap': '0.2801983633333336', 'constant_minimax': '0.1400991816666668', 'graph_ensemble_maxerr': '0.1335129657744193', 'graph_ensemble_lower': '0.1335129657744193', 'graph_ensemble_upper': '0.1400991816666668', 'graph_allseed_maxerr': '0.1511493443805798', 'graph_allseed_lower': '0.1511493443805798', 'graph_allseed_upper': '0.1400991816666668', 'frozen_maxerr': '0.3015802949474013', 'frozen_lower': '0.3015802949474013', 'frozen_upper': '0.1400991816666668', 'ensemble_nonempty': 'True', 'allseed_nonempty': 'False', 'frozen_nonempty': 'False'}
+NONEMPTY {'task': 'M5', 'formula': 'AlCaMgNaO12Si4', 'low_id': 'MProw-121499', 'high_id': 'MProw-127038', 'elements': '6', 'low_p20': '0.45', 'low_p55': '0.45', 'high_p20': '0.6', 'high_p55': '0.5', 'jarvis_overlap': 'False', 'df_gap': '0.2934842790000007', 'constant_minimax': '0.14674213950000035', 'graph_ensemble_maxerr': '0.1059718115617265', 'graph_ensemble_lower': '0.1059718115617265', 'graph_ensemble_upper': '0.14674213950000035', 'graph_allseed_maxerr': '0.1140870236843255', 'graph_allseed_lower': '0.1140870236843255', 'graph_allseed_upper': '0.14674213950000035', 'frozen_maxerr': '0.4159141924625222', 'frozen_lower': '0.4159141924625222', 'frozen_upper': '0.14674213950000035', 'ensemble_nonempty': 'True', 'allseed_nonempty': 'True', 'frozen_nonempty': 'False'}

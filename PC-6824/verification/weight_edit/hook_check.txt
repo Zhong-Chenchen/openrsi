@@ -1,0 +1,12 @@
+PASS 66048 ID comparisons by bytes, 768 original H forecasts, ordered IDs and checkpoint hashes
+66048 H edits, unequal float32 values 43263 max discrepancy 7.152557373e-07 mean 7.180143405e-08
+bias max between implementations 1.156295184e-07
+mae max between implementations 5.46569936e-08
+drift_mean max between implementations 1.156295184e-07
+anchored_mae max between implementations 2.54092356e-08
+80-803 joint counts direct/hook 17 17 different []
+803-8036 joint counts direct/hook 39 39 different []
+80-8036 joint counts direct/hook 28 28 different []
+Joint decisions differing across 258 tests 0
+Anchor-benefit decisions differing across 258 tests 0
+PASS all 258 hook scores and paired comparison

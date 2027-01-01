@@ -1,0 +1,10 @@
+M5 rows 3265 formulas 976 dev sites 64863 test sites 157212
+threshold 0.3334180525505748 dev ties 0
+20000 training sites 523487 missing centers 0 test ties 0 minimum threshold margin 1.5232108022678048e-06 p quantiles [0.         0.25       0.58333333 0.82142857 0.9530454 ] binary support 116
+55000 training sites 1430337 missing centers 0 test ties 0 minimum threshold margin 1.835128760618865e-07 p quantiles [0.         0.125      0.41666667 0.70833333 0.88888889] binary support 152
+common 50 formulas [87 27 67] LL HL HH
+M4 rows 14420 formulas 4111 dev sites 52493 test sites 545528
+threshold 0.3298791778352607 dev ties 1
+20000 training sites 419625 missing centers 0 test ties 0 minimum threshold margin 1.385335934300791e-07 p quantiles [0.16666667 0.40625    0.64285714 0.91666667 1.        ] binary support 629
+55000 training sites 1151423 missing centers 0 test ties 0 minimum threshold margin 7.731500423213689e-07 p quantiles [0.1     0.3     0.53125 0.8125  1.     ] binary support 781
+common 335 formulas [1030  395 1672] LL HL HH

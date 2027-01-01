@@ -1,0 +1,5 @@
+composition max same-formula variation 0.0
+composition_1910 max same-formula variation 0.0
+composition_1911 max same-formula variation 0.0
+composition_1912 max same-formula variation 0.0
+locked evidence/estimates/M4-lock.json rows 14420

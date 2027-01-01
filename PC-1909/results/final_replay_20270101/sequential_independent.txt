@@ -1,0 +1,5 @@
+Independent seed-zero direct replay, B=500000
+02 lower=(873, 852, 499087) upper=(912, 901, 499813) MATCH
+03 lower=(764, 728, 499853) upper=(797, 771, 499509) MATCH
+04 lower=(762, 726, 499973) upper=(794, 768, 499628) MATCH
+INDEPENDENT REPLAY PASS

@@ -1,0 +1,41 @@
+AIRSS composition success 31917/57655 0.553585985604024
+stratified UniMat composition success 761527469/932339005 0.8167924595195929
+N n x 25738 309 231 lower 17904 tails at lower-1 and lower 0.024988924807 0.025074860281
+N n x 31917 157 137 lower 25862 tails at lower-1 and lower 0.024950859078 0.025006989723
+N n x 25738 309 78 lower 5283 tails at lower-1 and lower 0.024994714173 0.025097013503
+95% lower for previously converged minus failed, UniMat rates 12773921/821479746 0.015549891597692538
+95% design-based overall lower 43766 of 57655 net vs first AIRSS 11849
+97.5% design-based failed-stratum lower 17904 of 25738 0.6956251456989665
+event cap 1/4 upper 14618 tails above upper-1 and upper 0.025150685935 0.024592748547
+95% joint coverage, allowance 0 net lower 3286 of 25738 fraction 0.1276711477193255
+event cap 121/400 upper 17657 tails above upper-1 and upper 0.025263599409 0.024734954743
+95% joint coverage, allowance 1/10 net lower 247 of 25738 fraction 0.009596705260704018
+dependent retry example: identical marginal success 31917/57655 retry rescues 25738 of 25738
+PASS
+alternative hypergeometric identity 17904 PASS
+alternative hypergeometric identity 25862 PASS
+alternative hypergeometric identity 5283 PASS
+residual success-rate contrast exceeds 1.55 percentage points 12773921/821479746 PASS
+upper-tail geometric certificate 14618 PASS
+upper-tail geometric certificate 17657 PASS
+looser concentration bound at 14740 0.0249152510440907676549764484337 PASS
+N n x 25738 309 231 lower 17789 tails at lower-1 and lower 0.016642861961 0.016703450235
+N n x 31917 157 137 lower 25686 tails at lower-1 and lower 0.016636416251 0.016675685858
+Two design bounds at one-sided 1/60. Recoveries >= 17789 losses <= 6231
+Simultaneous gain thresholds, j=5, rate=1/32, crossing=1800
+Probability advantage strictly above 0 pp, recovered count >= 11117
+Probability advantage strictly above 5 pp, recovered count >= 8630
+Probability advantage strictly above 10 pp, recovered count >= 5866
+Probability advantage strictly above 15 pp, recovered count >= 2777
+Probability advantage strictly above 18 pp, recovered count >= 743
+Probability advantage strictly above 19 pp, recovered count >= 31
+Probability advantage strictly above 20 pp, recovered count >= 0
+PASS exact adjacent-integer verification
+log series endpoint checked 0 11117
+log series endpoint checked 5 8630
+log series endpoint checked 10 5866
+log series endpoint checked 15 2777
+log series endpoint checked 18 743
+log series endpoint checked 19 31
+log series endpoint checked 20 0
+256 paired outcomes x 4 margins, crossing probability 205/1024 PASS

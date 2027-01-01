@@ -1,0 +1,14 @@
+M5 a8f8d76adf202be477d19b295c3e23db2bfef9a8f8cf17550f9a3f462abfed61 torch.Size([844706, 252])
+M5-20000-1914 complete
+M5-20000-1917 complete
+M5-20000-1918 complete
+M5-20000-1913 complete
+M5-20000-1916 complete
+M5-20000-1915 complete
+M5-55000-1914 complete
+M5-55000-1917 complete
+M5-55000-1915 complete
+M5-55000-1918 complete
+M5-55000-1913 complete
+M5-55000-1916 complete
+PASS 12 fits

@@ -1,0 +1,121 @@
+{
+  "utc": "2026-12-29T17:42:09.614963+00:00",
+  "python": "3.10.15",
+  "torch": "2.6.0+cu124",
+  "numpy": "2.0.1",
+  "seed": 6824,
+  "per_group": 128,
+  "counterexamples": {
+    "self_images": {
+      "classes": [
+        2,
+        3
+      ],
+      "line_edges": 132,
+      "representative_incoming": 33,
+      "messages": [
+        0.3474829436260642,
+        0.36056859625815296
+      ]
+    },
+    "chain": {
+      "classes": [
+        6,
+        7,
+        9,
+        10
+      ]
+    },
+    "one_ulp": {
+      "classes": [
+        2
+      ]
+    }
+  },
+  "non_H": {
+    "totals": {
+      "atoms": 815,
+      "bonds": 11298,
+      "lines": 165750,
+      "initial": 7917,
+      "bond_types": 9355,
+      "angle_types": 119596,
+      "unchanged_bonds": 64,
+      "unchanged_lines": 64
+    },
+    "strict_splits": {
+      "0": 23,
+      "1": 100,
+      "2": 5
+    },
+    "retained_bonds": 0.8280226588776775,
+    "retained_angles": 0.7215444947209653,
+    "unique_lengths_cosines": {
+      "1": [
+        2357,
+        26136
+      ],
+      "16": [
+        2357,
+        24844
+      ],
+      "32": [
+        2351,
+        24341
+      ],
+      "64": [
+        2351,
+        23887
+      ],
+      "128": [
+        2334,
+        23485
+      ]
+    },
+    "quotient_cpu_s": 0.2953668520000017
+  },
+  "H": {
+    "totals": {
+      "atoms": 2107,
+      "bonds": 27960,
+      "lines": 376236,
+      "initial": 25460,
+      "bond_types": 26886,
+      "angle_types": 353529,
+      "unchanged_bonds": 95,
+      "unchanged_lines": 95
+    },
+    "strict_splits": {
+      "0": 43,
+      "1": 73,
+      "2": 7,
+      "3": 5
+    },
+    "retained_bonds": 0.961587982832618,
+    "retained_angles": 0.9396469237393551,
+    "unique_lengths_cosines": {
+      "1": [
+        8392,
+        109011
+      ],
+      "16": [
+        8391,
+        108164
+      ],
+      "32": [
+        8391,
+        107935
+      ],
+      "64": [
+        8389,
+        107628
+      ],
+      "128": [
+        8385,
+        107220
+      ]
+    },
+    "quotient_cpu_s": 0.4471943490000001
+  },
+  "rss_KiB": 443844
+}

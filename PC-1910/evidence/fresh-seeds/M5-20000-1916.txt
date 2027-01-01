@@ -1,0 +1,9 @@
+M5-20000-1916 ab4ffd9bcdb14468ad8e823db20f27454eaaad1e2e083d2ddec0a1c72ad04c77 2.6.0+cu124 2.0.1
+seed 1916 epoch 1 online train Huber 0.04737694473862648
+seed 1916 epoch 8 online train Huber 0.012461505647003652
+seed 1916 epoch 16 online train Huber 0.0090583689853549
+seed 1916 epoch 24 online train Huber 0.007508461428433657
+seed 1916 epoch 32 online train Huber 0.006615364348515868
+seed 1916 epoch 40 online train Huber 0.006128232175856829
+seed 1916 epoch 48 online train Huber 0.005916013089939952
+PASS 5009bae2333074d398946d95e9ceceda44dd01cb8335f693d4c481e5edf8b7ce

@@ -1,0 +1,15 @@
+evidence/results/J5/costs.csv 2
+evidence/results/J5/scales.csv 18
+evidence/results/J5/formula_scales.csv 90
+J5 20000 pairs 21 graph gap macro mean 0.1602528761092727 K median of formula means, maximum 0.25109247712908095 0.886843192403535
+J5 55000 pairs 21 graph gap macro mean 0.07782770315538891 K median of formula means, maximum 0.17584523814811112 0.3107897034399209
+evidence/results/J4/costs.csv 2
+evidence/results/J4/scales.csv 18
+evidence/results/J4/formula_scales.csv 1476
+J4 20000 pairs 5341 graph gap macro mean 0.07676344790748578 K median of formula means, maximum 0.06203214138705715 1.4775729601717515
+J4 55000 pairs 5341 graph gap macro mean 0.05469529871912772 K median of formula means, maximum 0.06139560437653488 1.5717304652714919
+evidence/results/M5/costs.csv 2
+evidence/results/M5/scales.csv 18
+evidence/results/M5/formula_scales.csv 900
+M5 20000 pairs 162 graph gap macro mean 0.14327225409086852 K median of formula means, maximum 0.17323898849706693 1.3320226997172873
+M5 55000 pairs 162 graph gap macro mean 0.12129744401309116 K median of formula means, maximum 0.13463401539717196 1.2172707279692658

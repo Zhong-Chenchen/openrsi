@@ -1,0 +1,6 @@
+composition,initial_trials,target_volume_A3,completed,converged,ionic_right_censored,electronic_false,malformed_partial,job_error,all_failure_count,all_failure_rate
+Li1Si1_02,5000,320.0,4999,4853,93,0,24,29,147,0.0294
+Li1Si1_03,3000,400.0,2998,2875,77,0,19,27,125,0.041666666666666664
+Li1Si1_04,2000,560.0,2000,1912,60,0,14,14,88,0.044
+volume_ratio_560_to_320 7/4 1.75
+failure_rate_ratio_560_to_320 1.4965986394557822

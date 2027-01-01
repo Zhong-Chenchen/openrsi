@@ -1,0 +1,19 @@
+J5 crystals 463 unique formulas 157
+float64 expanded replay max absolute differences 20000 graph {1910: 7.229780640827244e-07, 1911: 6.782734867094575e-07, 1912: 5.876282438421754e-07, 'ensemble': 2.7956592596467544e-07}
+float64 expanded replay max absolute differences 20000 composition {1910: 5.941681870957893e-07, 1911: 4.340901633703709e-07, 1912: 4.25103845014263e-07, 'ensemble': 3.193563573589131e-07}
+float64 expanded replay max absolute differences 55000 graph {1910: 5.313407318574548e-07, 1911: 5.783171674877963e-07, 1912: 7.278432052615358e-07, 'ensemble': 3.850091330193095e-07}
+float64 expanded replay max absolute differences 55000 composition {1910: 6.126793969940536e-07, 1911: 4.104622610690001e-07, 1912: 7.383697995244631e-07, 'ensemble': 3.5285044619470796e-07}
+max composition spread 2.384185791015625e-07 minimum composition hit margin 5.8609313965000964e-05
+20000 graph support 11 high hits 14 / 19 MAE 0.07838481022259645
+20000 composition support 11 high hits 11 / 19 MAE 0.10943887578562682
+20000 frozen support 11 high hits 2 / 19 MAE 0.36903947319031727
+55000 graph support 13 high hits 14 / 18 MAE 0.07595670448769024
+55000 composition support 13 high hits 10 / 18 MAE 0.13945309572780573
+55000 frozen support 13 high hits 2 / 18 MAE 0.2970532683232199
+checked bin table rows 126 max MAE difference 1.2836953722228372e-16
+HH rows 9 persistent graph 3 formulas 2 composition 3 intersection 2 frozen 0
+HH persistent graph IDs ['JVASP-103835', 'JVASP-44786', 'JVASP-147142']
+HL rows 3 persistent graph 3 formulas 1 composition 3 intersection 3 frozen 0
+LL rows 11 persistent graph 9 formulas 3 composition 9 intersection 9 frozen 0
+verified original successes have disjoint formulas and fall in Q2
+PASS

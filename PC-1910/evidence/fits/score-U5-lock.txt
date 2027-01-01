@@ -1,0 +1,5 @@
+composition max same-formula variation 2.384185791015625e-07
+composition_1910 max same-formula variation 2.384185791015625e-07
+composition_1911 max same-formula variation 2.384185791015625e-07
+composition_1912 max same-formula variation 2.384185791015625e-07
+locked evidence/estimates/U5-lock.json rows 463

@@ -1,0 +1,1 @@
+PASS mean 41589 network outputs, 0 differ at float32 precision, maximum error 0.0

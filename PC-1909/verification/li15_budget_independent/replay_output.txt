@@ -1,0 +1,362 @@
+INPUT SHA256
+af9e690441a3cdf8f80003e1315e0cfa566cb5630a82c316d4145714740d477f research/cache/join-night.txt
+cae17271b661c96589e45a181fe8ea8ba681c9eeb42540cbd05cc2d828da968d datasets/physics-commons-git/tasks/PC-001909/environment/task/task.md
+bf3f514a681ff2d4f84e854743829ccfb11b1118b0a848c5efba9d2e13c93e72 PC-1909/sources/text/2012.02920.txt
+f7148dd68459f32f1e308fa002c37393da36051f8fda74e7797e5b9d44313ff8 research/verification/PC-1909/protocol.md
+21a7e66d2be50e1589b34eb86f9c782b18bc50ed00b5f7d94d2baa507760891f PC-1909/sources/raw/Li15Si4_02_summary.txt
+078292e87c1f691ab444e84feb9b690e5baa1da30bb9d642ebbd209e9a9eba42 PC-1909/sources/raw/Li15Si4_02_fa_summary.txt
+e270530d179490b3394d7583988ce47be946edd2abd103e59f46aac953812109 PC-1909/sources/raw/Li15Si4_02_k_summary.txt
+a2fb9cee78e3ed3f7b03c83717cf187ceb3be35f58af974d18fffd8c5694e5a2 PC-1909/sources/raw/Li15Si4_02_k2_summary.txt
+9992c6f4c9d389f754bbbadf023aaf580f1e3318100bde2fb69c7cd118544af7 PC-1909/sources/raw/Li15Si4_02_p_summary.txt
+
+TABLE 1 BASELINES
+default: attempted=5000 completed=4916 missing=84 clean=4299 ionic=548 other=69 clean_mean=812.51314259 Table1_mean=812.51 ionic_steps={2000: 548}
+  other_status n=2: Float overflow (*******) encountered in vasprun XML is malformed. Parsing has stopped but partial datais available. <path> is an unconverged VASP run. Electronic convergence reached: False. Ionic convergence reached: True.
+  other_status n=14: XML is malformed. Parsing has stopped but partial datais available.
+  other_status n=53: error
+Li+CG: attempted=800 completed=798 missing=2 clean=675 ionic=114 other=9 clean_mean=787.60148148 Table1_mean=787.60 ionic_steps={2000: 114}
+  other_status n=9: error
+k=0.5: attempted=800 completed=799 missing=1 clean=678 ionic=112 other=9 clean_mean=820.58554572 Table1_mean=820.59 ionic_steps={2000: 112}
+  other_status n=9: error
+k=1.0: attempted=800 completed=800 missing=0 clean=690 ionic=100 other=10 clean_mean=853.68695652 Table1_mean=853.69 ionic_steps={2000: 100}
+  other_status n=1: XML is malformed. Parsing has stopped but partial datais available.
+  other_status n=9: error
+POTIM=0.8: attempted=800 completed=800 missing=0 clean=781 ionic=8 other=11 clean_mean=525.45326504 Table1_mean=525.45 ionic_steps={2000: 8}
+  other_status n=2: XML is malformed. Parsing has stopped but partial datais available.
+  other_status n=9: error
+
+PAIRING AND MISSING IDS
+default: intersection=784 missing_from_arm=16 IDs=Li15Si4_02_200021,Li15Si4_02_200038,Li15Si4_02_300007,Li15Si4_02_300011,Li15Si4_02_300020,Li15Si4_02_300025,Li15Si4_02_300033,Li15Si4_02_400047,Li15Si4_02_400070,Li15Si4_02_400072,Li15Si4_02_400074,Li15Si4_02_400094,Li15Si4_02_500070,Li15Si4_02_500091,Li15Si4_02_600086,Li15Si4_02_700086
+Li+CG: intersection=798 missing_from_arm=2 IDs=Li15Si4_02_500044,Li15Si4_02_500048
+k=0.5: intersection=799 missing_from_arm=1 IDs=Li15Si4_02_600077
+k=1.0: intersection=800 missing_from_arm=0 IDs=-
+POTIM=0.8: intersection=800 missing_from_arm=0 IDs=-
+POTIM and k=1.0 have identical ID sets; eight ID blocks have 100 IDs each.
+
+ALL PAIRWISE TEXTUAL INITIAL-FIELD CHECKS
+default vs Li+CG: common_IDs=782
+  initial_space_group: exact_match=773 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  initial_volume: exact_match=773 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  formula_units: exact_match=773 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+default vs k=0.5: common_IDs=783
+  initial_space_group: exact_match=774 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  initial_volume: exact_match=774 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  formula_units: exact_match=774 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+default vs k=1.0: common_IDs=784
+  initial_space_group: exact_match=775 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  initial_volume: exact_match=775 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  formula_units: exact_match=775 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+default vs POTIM=0.8: common_IDs=784
+  initial_space_group: exact_match=775 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  initial_volume: exact_match=775 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  formula_units: exact_match=775 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+Li+CG vs k=0.5: common_IDs=797
+  initial_space_group: exact_match=788 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  initial_volume: exact_match=788 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  formula_units: exact_match=788 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+Li+CG vs k=1.0: common_IDs=798
+  initial_space_group: exact_match=789 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  initial_volume: exact_match=789 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  formula_units: exact_match=789 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+Li+CG vs POTIM=0.8: common_IDs=798
+  initial_space_group: exact_match=789 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  initial_volume: exact_match=789 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  formula_units: exact_match=789 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+k=0.5 vs k=1.0: common_IDs=799
+  initial_space_group: exact_match=790 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  initial_volume: exact_match=790 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  formula_units: exact_match=790 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+k=0.5 vs POTIM=0.8: common_IDs=799
+  initial_space_group: exact_match=790 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  initial_volume: exact_match=790 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  formula_units: exact_match=790 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+k=1.0 vs POTIM=0.8: common_IDs=800
+  initial_space_group: exact_match=791 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  initial_volume: exact_match=791 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  formula_units: exact_match=791 unavailable=9 different=0 unavailable_IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+
+GROUPS
+all: n=800
+ID_0xxxxx: n=100
+ID_1xxxxx: n=100
+ID_2xxxxx: n=100
+ID_3xxxxx: n=100
+ID_4xxxxx: n=100
+ID_5xxxxx: n=100
+ID_6xxxxx: n=100
+ID_7xxxxx: n=100
+formula_units_1: n=388
+formula_units_2: n=403
+formula_units_unrecorded: n=9 IDs=Li15Si4_02_100028,Li15Si4_02_200064,Li15Si4_02_200079,Li15Si4_02_300086,Li15Si4_02_300087,Li15Si4_02_500030,Li15Si4_02_500065,Li15Si4_02_600026,Li15Si4_02_700034
+  Li15Si4_02_100028: available_formula_units={'default': 'None', 'Li+CG': 'None', 'k=0.5': 'None', 'k=1.0': 'None', 'POTIM=0.8': 'None'}
+  Li15Si4_02_200064: available_formula_units={'default': 'None', 'Li+CG': 'None', 'k=0.5': 'None', 'k=1.0': 'None', 'POTIM=0.8': 'None'}
+  Li15Si4_02_200079: available_formula_units={'default': 'None', 'Li+CG': 'None', 'k=0.5': 'None', 'k=1.0': 'None', 'POTIM=0.8': 'None'}
+  Li15Si4_02_300086: available_formula_units={'default': 'None', 'Li+CG': 'None', 'k=0.5': 'None', 'k=1.0': 'None', 'POTIM=0.8': 'None'}
+  Li15Si4_02_300087: available_formula_units={'default': 'None', 'Li+CG': 'None', 'k=0.5': 'None', 'k=1.0': 'None', 'POTIM=0.8': 'None'}
+  Li15Si4_02_500030: available_formula_units={'default': 'None', 'Li+CG': 'None', 'k=0.5': 'None', 'k=1.0': 'None', 'POTIM=0.8': 'None'}
+  Li15Si4_02_500065: available_formula_units={'default': 'None', 'Li+CG': 'None', 'k=0.5': 'None', 'k=1.0': 'None', 'POTIM=0.8': 'None'}
+  Li15Si4_02_600026: available_formula_units={'default': 'None', 'Li+CG': 'None', 'k=0.5': 'None', 'k=1.0': 'None', 'POTIM=0.8': 'None'}
+  Li15Si4_02_700034: available_formula_units={'default': 'None', 'Li+CG': 'None', 'k=0.5': 'None', 'k=1.0': 'None', 'POTIM=0.8': 'None'}
+
+OBSERVED DEFAULT TO POTIM TERMINAL TRANSITIONS
+clean clean=671 ionic=1 other=2 missing=0
+ionic clean=94 ionic=4 other=0 missing=0
+other clean=2 ionic=1 other=9 missing=0
+missing clean=14 ionic=2 other=0 missing=0
+
+COMMON CLEAN TERMINATIONS, POTIM MINUS DEFAULT
+steps n=671 min=-1845 median=-314 mean=-381.24590164 max=734
+steps fewer/equal/more: 657 1 13
+energy eV/atom n=671 min=-0.11225127 median=6.5E-7 mean=0.00002863 max=0.2793738631578947368421052632
+energy lower/equal/higher: 266 0 405
+energy difference <=-0.01 / >=+0.01 eV/atom: 26 16
+  Li15Si4_02_000006 formula_units=1 energy_delta_eV_atom=-0.011331183158 step_delta=-1072
+  Li15Si4_02_000026 formula_units=1 energy_delta_eV_atom=-0.035562873684 step_delta=176
+  Li15Si4_02_000045 formula_units=2 energy_delta_eV_atom=-0.021907420789 step_delta=734
+  Li15Si4_02_000096 formula_units=2 energy_delta_eV_atom=-0.042794516316 step_delta=-3
+  Li15Si4_02_100010 formula_units=1 energy_delta_eV_atom=-0.044863217368 step_delta=-523
+  Li15Si4_02_100024 formula_units=1 energy_delta_eV_atom=0.026114727895 step_delta=-750
+  Li15Si4_02_100064 formula_units=1 energy_delta_eV_atom=0.015422895263 step_delta=-265
+  Li15Si4_02_100075 formula_units=1 energy_delta_eV_atom=-0.018300197895 step_delta=-181
+  Li15Si4_02_200013 formula_units=2 energy_delta_eV_atom=-0.011710322632 step_delta=-777
+  Li15Si4_02_200050 formula_units=2 energy_delta_eV_atom=-0.031939729474 step_delta=-439
+  Li15Si4_02_200080 formula_units=1 energy_delta_eV_atom=-0.011390865263 step_delta=38
+  Li15Si4_02_200083 formula_units=1 energy_delta_eV_atom=-0.022833017895 step_delta=222
+  Li15Si4_02_400005 formula_units=1 energy_delta_eV_atom=0.079881097895 step_delta=-338
+  Li15Si4_02_400010 formula_units=2 energy_delta_eV_atom=-0.011999964211 step_delta=-584
+  Li15Si4_02_400015 formula_units=1 energy_delta_eV_atom=-0.020505315789 step_delta=316
+  Li15Si4_02_400019 formula_units=1 energy_delta_eV_atom=-0.011866206842 step_delta=27
+  Li15Si4_02_400035 formula_units=1 energy_delta_eV_atom=0.016662940000 step_delta=-329
+  Li15Si4_02_400054 formula_units=2 energy_delta_eV_atom=-0.027376725789 step_delta=-779
+  Li15Si4_02_400073 formula_units=2 energy_delta_eV_atom=0.045910749474 step_delta=-139
+  Li15Si4_02_400080 formula_units=2 energy_delta_eV_atom=-0.017678449737 step_delta=512
+  Li15Si4_02_400083 formula_units=1 energy_delta_eV_atom=-0.041578557368 step_delta=318
+  Li15Si4_02_400099 formula_units=1 energy_delta_eV_atom=-0.073666190000 step_delta=389
+  Li15Si4_02_500006 formula_units=2 energy_delta_eV_atom=-0.014441703947 step_delta=513
+  Li15Si4_02_500007 formula_units=2 energy_delta_eV_atom=0.019112291053 step_delta=-302
+  Li15Si4_02_500040 formula_units=2 energy_delta_eV_atom=-0.013655175526 step_delta=-63
+  Li15Si4_02_500090 formula_units=2 energy_delta_eV_atom=-0.015014239737 step_delta=-305
+  Li15Si4_02_500099 formula_units=2 energy_delta_eV_atom=-0.075178390000 step_delta=-752
+  Li15Si4_02_600009 formula_units=2 energy_delta_eV_atom=0.020076671053 step_delta=-668
+  Li15Si4_02_600034 formula_units=2 energy_delta_eV_atom=-0.025304167105 step_delta=347
+  Li15Si4_02_600038 formula_units=1 energy_delta_eV_atom=0.039559883684 step_delta=-1653
+  Li15Si4_02_600043 formula_units=1 energy_delta_eV_atom=0.020624095263 step_delta=-817
+  Li15Si4_02_600046 formula_units=1 energy_delta_eV_atom=0.279373863158 step_delta=-541
+  Li15Si4_02_600058 formula_units=1 energy_delta_eV_atom=0.035879204211 step_delta=-1077
+  Li15Si4_02_600060 formula_units=1 energy_delta_eV_atom=-0.032026677895 step_delta=-199
+  Li15Si4_02_600067 formula_units=1 energy_delta_eV_atom=0.021480364211 step_delta=-555
+  Li15Si4_02_600081 formula_units=1 energy_delta_eV_atom=0.022724729474 step_delta=-642
+  Li15Si4_02_700003 formula_units=2 energy_delta_eV_atom=-0.023105831053 step_delta=-19
+  Li15Si4_02_700007 formula_units=1 energy_delta_eV_atom=-0.112251270000 step_delta=-325
+  Li15Si4_02_700021 formula_units=2 energy_delta_eV_atom=-0.086718225526 step_delta=327
+  Li15Si4_02_700022 formula_units=2 energy_delta_eV_atom=0.013128091842 step_delta=-637
+  Li15Si4_02_700059 formula_units=2 energy_delta_eV_atom=0.149236277632 step_delta=-1845
+  Li15Si4_02_700073 formula_units=1 energy_delta_eV_atom=0.047376688421 step_delta=-1342
+
+SHARED TOTAL IONIC STEP BUDGET
+POTIM clean_successes=781 clean_step_sum=410379 nonclean_charged_2000=19 total_step_upper=448379
+One fastest comparator candidate per ID; missing/other cost zero, ionic-false provides no candidate. Unselected IDs cost zero.
+candidate_IDs=786 unavailable_IDs=14 IDs=Li15Si4_02_000063,Li15Si4_02_100025,Li15Si4_02_100047,Li15Si4_02_100062,Li15Si4_02_200031,Li15Si4_02_200090,Li15Si4_02_300006,Li15Si4_02_300017,Li15Si4_02_400012,Li15Si4_02_500020,Li15Si4_02_500064,Li15Si4_02_500089,Li15Si4_02_700079,Li15Si4_02_700090
+zero_cost_candidates=32 positive_cost_candidates=754
+best_successes_under_budget=764 minimum_cost_for_best=448000 slack=379 minimum_cost_for_next=449591
+minimum_cost_for_781_successes=478042
+optimal selected arm counts: {'Li+CG': 150, 'default': 133, 'k=0.5': 223, 'k=1.0': 258}
+optimal selected evidence counts: {'observed_clean': 732, 'optimistic_unknown': 32}
+  candidate_rank=764 cost_id_arm_kind=(1590, 'Li15Si4_02_200055', 'k=0.5', 'observed_clean') prefix_cost=448000
+  candidate_rank=765 cost_id_arm_kind=(1591, 'Li15Si4_02_600021', 'k=1.0', 'observed_clean') prefix_cost=449591
+  candidate_rank=781 cost_id_arm_kind=(1898, 'Li15Si4_02_300061', 'k=0.5', 'observed_clean') prefix_cost=478042
+  candidate_rank=782 cost_id_arm_kind=(1932, 'Li15Si4_02_000091', 'k=0.5', 'observed_clean') prefix_cost=479974
+
+BUDGET BOUNDS
+POTIM lower=count(clean step<=cap). Competitor upper=group size minus clean terminations later than cap minus ionic-false records reaching cap.
+All other records and missing IDs are credited at step 1 in competitor upper.
+
+GROUP all n=800
+  cap=250: POTIM_observed=230; default observed=75 upper=103 margin=127; Li+CG observed=78 upper=89 margin=141; k=0.5 observed=71 upper=81 margin=149; k=1.0 observed=67 upper=77 margin=153
+  cap=500: POTIM_observed=456; default observed=228 upper=256 margin=200; Li+CG observed=238 upper=249 margin=207; k=0.5 observed=229 upper=239 margin=217; k=1.0 observed=210 upper=220 margin=236
+  cap=1000: POTIM_observed=678; default observed=463 upper=491 margin=187; Li+CG observed=474 upper=485 margin=193; k=0.5 observed=451 upper=461 margin=217; k=1.0 observed=445 upper=455 margin=223
+  cap=1500: POTIM_observed=756; default observed=592 upper=620 margin=136; Li+CG observed=599 upper=610 margin=146; k=0.5 observed=598 upper=608 margin=148; k=1.0 observed=599 upper=609 margin=147
+  cap=2000: POTIM_observed=781; default observed=674 upper=702 margin=79; Li+CG observed=675 upper=686 margin=95; k=0.5 observed=678 upper=688 margin=93; k=1.0 observed=690 upper=700 margin=81
+  default: first_strict=73 stable_strict=79 positive_caps=1927 zero_caps=2 negative_caps=71 gap_min=-28 gap_max=208 upper_at_2000=702
+    sign_intervals: 1-71:- 72-72:0 73-77:+ 78-78:0 79-2000:+
+  Li+CG: first_strict=51 stable_strict=51 positive_caps=1950 zero_caps=0 negative_caps=50 gap_min=-11 gap_max=218 upper_at_2000=686
+    sign_intervals: 1-50:- 51-2000:+
+  k=0.5: first_strict=51 stable_strict=51 positive_caps=1950 zero_caps=1 negative_caps=49 gap_min=-10 gap_max=239 upper_at_2000=688
+    sign_intervals: 1-49:- 50-50:0 51-2000:+
+  k=1.0: first_strict=51 stable_strict=51 positive_caps=1950 zero_caps=1 negative_caps=49 gap_min=-10 gap_max=263 upper_at_2000=700
+    sign_intervals: 1-49:- 50-50:0 51-2000:+
+  ALL FOUR: first_strict=73 stable_strict=79 positive_caps=1927 zero_caps=2 negative_caps=71 max_competitor_upper_2000=702 min_POTIM_cap_beating_all_2000=1068
+    all_four_sign_intervals: 1-71:- 72-72:0 73-77:+ 78-78:0 79-2000:+
+
+GROUP ID_0xxxxx n=100
+  cap=250: POTIM_observed=40; default observed=23 upper=23 margin=17; Li+CG observed=23 upper=23 margin=17; k=0.5 observed=16 upper=16 margin=24; k=1.0 observed=16 upper=16 margin=24
+  cap=500: POTIM_observed=70; default observed=41 upper=41 margin=29; Li+CG observed=40 upper=40 margin=30; k=0.5 observed=40 upper=40 margin=30; k=1.0 observed=41 upper=41 margin=29
+  cap=1000: POTIM_observed=92; default observed=71 upper=71 margin=21; Li+CG observed=71 upper=71 margin=21; k=0.5 observed=62 upper=62 margin=30; k=1.0 observed=66 upper=66 margin=26
+  cap=1500: POTIM_observed=100; default observed=82 upper=82 margin=18; Li+CG observed=81 upper=81 margin=19; k=0.5 observed=72 upper=72 margin=28; k=1.0 observed=83 upper=83 margin=17
+  cap=2000: POTIM_observed=100; default observed=91 upper=91 margin=9; Li+CG observed=91 upper=91 margin=9; k=0.5 observed=89 upper=89 margin=11; k=1.0 observed=89 upper=89 margin=11
+  default: first_strict=29 stable_strict=29 positive_caps=1972 zero_caps=28 negative_caps=0 gap_min=0 gap_max=31 upper_at_2000=91
+    sign_intervals: 1-28:0 29-2000:+
+  Li+CG: first_strict=29 stable_strict=29 positive_caps=1972 zero_caps=28 negative_caps=0 gap_min=0 gap_max=30 upper_at_2000=91
+    sign_intervals: 1-28:0 29-2000:+
+  k=0.5: first_strict=29 stable_strict=29 positive_caps=1972 zero_caps=28 negative_caps=0 gap_min=0 gap_max=34 upper_at_2000=89
+    sign_intervals: 1-28:0 29-2000:+
+  k=1.0: first_strict=29 stable_strict=29 positive_caps=1972 zero_caps=28 negative_caps=0 gap_min=0 gap_max=34 upper_at_2000=89
+    sign_intervals: 1-28:0 29-2000:+
+  ALL FOUR: first_strict=29 stable_strict=29 positive_caps=1972 zero_caps=28 negative_caps=0 max_competitor_upper_2000=91 min_POTIM_cap_beating_all_2000=1000
+    all_four_sign_intervals: 1-28:0 29-2000:+
+
+GROUP ID_1xxxxx n=100
+  cap=250: POTIM_observed=31; default observed=13 upper=14 margin=17; Li+CG observed=13 upper=14 margin=17; k=0.5 observed=11 upper=12 margin=19; k=1.0 observed=8 upper=9 margin=22
+  cap=500: POTIM_observed=60; default observed=31 upper=32 margin=28; Li+CG observed=31 upper=32 margin=28; k=0.5 observed=32 upper=33 margin=27; k=1.0 observed=25 upper=26 margin=34
+  cap=1000: POTIM_observed=87; default observed=62 upper=63 margin=24; Li+CG observed=62 upper=63 margin=24; k=0.5 observed=61 upper=62 margin=25; k=1.0 observed=56 upper=57 margin=30
+  cap=1500: POTIM_observed=94; default observed=78 upper=79 margin=15; Li+CG observed=78 upper=79 margin=15; k=0.5 observed=80 upper=81 margin=13; k=1.0 observed=74 upper=75 margin=19
+  cap=2000: POTIM_observed=99; default observed=84 upper=85 margin=14; Li+CG observed=83 upper=84 margin=15; k=0.5 observed=88 upper=89 margin=10; k=1.0 observed=84 upper=85 margin=14
+  default: first_strict=54 stable_strict=54 positive_caps=1947 zero_caps=0 negative_caps=53 gap_min=-1 gap_max=33 upper_at_2000=85
+    sign_intervals: 1-53:- 54-2000:+
+  Li+CG: first_strict=54 stable_strict=54 positive_caps=1947 zero_caps=0 negative_caps=53 gap_min=-1 gap_max=33 upper_at_2000=84
+    sign_intervals: 1-53:- 54-2000:+
+  k=0.5: first_strict=54 stable_strict=54 positive_caps=1947 zero_caps=0 negative_caps=53 gap_min=-1 gap_max=33 upper_at_2000=89
+    sign_intervals: 1-53:- 54-2000:+
+  k=1.0: first_strict=54 stable_strict=54 positive_caps=1947 zero_caps=0 negative_caps=53 gap_min=-1 gap_max=40 upper_at_2000=85
+    sign_intervals: 1-53:- 54-2000:+
+  ALL FOUR: first_strict=54 stable_strict=54 positive_caps=1947 zero_caps=0 negative_caps=53 max_competitor_upper_2000=89 min_POTIM_cap_beating_all_2000=1151
+    all_four_sign_intervals: 1-53:- 54-2000:+
+
+GROUP ID_2xxxxx n=100
+  cap=250: POTIM_observed=26; default observed=11 upper=15 margin=11; Li+CG observed=12 upper=14 margin=12; k=0.5 observed=13 upper=15 margin=11; k=1.0 observed=12 upper=14 margin=12
+  cap=500: POTIM_observed=52; default observed=26 upper=30 margin=22; Li+CG observed=27 upper=29 margin=23; k=0.5 observed=31 upper=33 margin=19; k=1.0 observed=26 upper=28 margin=24
+  cap=1000: POTIM_observed=82; default observed=54 upper=58 margin=24; Li+CG observed=55 upper=57 margin=25; k=0.5 observed=58 upper=60 margin=22; k=1.0 observed=58 upper=60 margin=22
+  cap=1500: POTIM_observed=92; default observed=69 upper=73 margin=19; Li+CG observed=69 upper=71 margin=21; k=0.5 observed=72 upper=74 margin=18; k=1.0 observed=80 upper=82 margin=10
+  cap=2000: POTIM_observed=97; default observed=82 upper=86 margin=11; Li+CG observed=81 upper=83 margin=14; k=0.5 observed=83 upper=85 margin=12; k=1.0 observed=88 upper=90 margin=7
+  default: first_strict=64 stable_strict=64 positive_caps=1937 zero_caps=6 negative_caps=57 gap_min=-4 gap_max=29 upper_at_2000=86
+    sign_intervals: 1-57:- 58-63:0 64-2000:+
+  Li+CG: first_strict=51 stable_strict=51 positive_caps=1950 zero_caps=6 negative_caps=44 gap_min=-2 gap_max=33 upper_at_2000=83
+    sign_intervals: 1-44:- 45-50:0 51-2000:+
+  k=0.5: first_strict=51 stable_strict=51 positive_caps=1950 zero_caps=6 negative_caps=44 gap_min=-2 gap_max=26 upper_at_2000=85
+    sign_intervals: 1-44:- 45-50:0 51-2000:+
+  k=1.0: first_strict=51 stable_strict=51 positive_caps=1950 zero_caps=6 negative_caps=44 gap_min=-2 gap_max=29 upper_at_2000=90
+    sign_intervals: 1-44:- 45-50:0 51-2000:+
+  ALL FOUR: first_strict=64 stable_strict=64 positive_caps=1937 zero_caps=6 negative_caps=57 max_competitor_upper_2000=90 min_POTIM_cap_beating_all_2000=1237
+    all_four_sign_intervals: 1-57:- 58-63:0 64-2000:+
+
+GROUP ID_3xxxxx n=100
+  cap=250: POTIM_observed=34; default observed=8 upper=16 margin=18; Li+CG observed=10 upper=12 margin=22; k=0.5 observed=7 upper=9 margin=25; k=1.0 observed=11 upper=13 margin=21
+  cap=500: POTIM_observed=59; default observed=33 upper=41 margin=18; Li+CG observed=34 upper=36 margin=23; k=0.5 observed=27 upper=29 margin=30; k=1.0 observed=25 upper=27 margin=32
+  cap=1000: POTIM_observed=85; default observed=57 upper=65 margin=20; Li+CG observed=58 upper=60 margin=25; k=0.5 observed=57 upper=59 margin=26; k=1.0 observed=50 upper=52 margin=33
+  cap=1500: POTIM_observed=97; default observed=72 upper=80 margin=17; Li+CG observed=74 upper=76 margin=21; k=0.5 observed=78 upper=80 margin=17; k=1.0 observed=73 upper=75 margin=22
+  cap=2000: POTIM_observed=98; default observed=81 upper=89 margin=9; Li+CG observed=85 upper=87 margin=11; k=0.5 observed=87 upper=89 margin=9; k=1.0 observed=87 upper=89 margin=9
+  default: first_strict=141 stable_strict=141 positive_caps=1860 zero_caps=2 negative_caps=138 gap_min=-8 gap_max=26 upper_at_2000=89
+    sign_intervals: 1-138:- 139-140:0 141-2000:+
+  Li+CG: first_strict=50 stable_strict=112 positive_caps=1929 zero_caps=15 negative_caps=56 gap_min=-2 gap_max=31 upper_at_2000=87
+    sign_intervals: 1-43:- 44-49:0 50-89:+ 90-98:0 99-111:- 112-2000:+
+  k=0.5: first_strict=50 stable_strict=112 positive_caps=1941 zero_caps=16 negative_caps=43 gap_min=-2 gap_max=34 upper_at_2000=89
+    sign_intervals: 1-43:- 44-49:0 50-101:+ 102-111:0 112-2000:+
+  k=1.0: first_strict=50 stable_strict=112 positive_caps=1929 zero_caps=28 negative_caps=43 gap_min=-2 gap_max=36 upper_at_2000=89
+    sign_intervals: 1-43:- 44-49:0 50-83:+ 84-85:0 86-91:+ 92-111:0 112-2000:+
+  ALL FOUR: first_strict=141 stable_strict=141 positive_caps=1860 zero_caps=2 negative_caps=138 max_competitor_upper_2000=89 min_POTIM_cap_beating_all_2000=1110
+    all_four_sign_intervals: 1-138:- 139-140:0 141-2000:+
+
+GROUP ID_4xxxxx n=100
+  cap=250: POTIM_observed=27; default observed=3 upper=8 margin=19; Li+CG observed=3 upper=3 margin=24; k=0.5 observed=6 upper=6 margin=21; k=1.0 observed=8 upper=8 margin=19
+  cap=500: POTIM_observed=48; default observed=28 upper=33 margin=15; Li+CG observed=31 upper=31 margin=17; k=0.5 observed=27 upper=27 margin=21; k=1.0 observed=23 upper=23 margin=25
+  cap=1000: POTIM_observed=76; default observed=52 upper=57 margin=19; Li+CG observed=53 upper=53 margin=23; k=0.5 observed=51 upper=51 margin=25; k=1.0 observed=53 upper=53 margin=23
+  cap=1500: POTIM_observed=92; default observed=71 upper=76 margin=16; Li+CG observed=68 upper=68 margin=24; k=0.5 observed=73 upper=73 margin=19; k=1.0 observed=74 upper=74 margin=18
+  cap=2000: POTIM_observed=98; default observed=78 upper=83 margin=15; Li+CG observed=77 upper=77 margin=21; k=0.5 observed=82 upper=82 margin=16; k=1.0 observed=90 upper=90 margin=8
+  default: first_strict=133 stable_strict=133 positive_caps=1868 zero_caps=0 negative_caps=132 gap_min=-5 gap_max=25 upper_at_2000=83
+    sign_intervals: 1-132:- 133-2000:+
+  Li+CG: first_strict=81 stable_strict=81 positive_caps=1920 zero_caps=80 negative_caps=0 gap_min=0 gap_max=29 upper_at_2000=77
+    sign_intervals: 1-80:0 81-2000:+
+  k=0.5: first_strict=81 stable_strict=81 positive_caps=1920 zero_caps=80 negative_caps=0 gap_min=0 gap_max=30 upper_at_2000=82
+    sign_intervals: 1-80:0 81-2000:+
+  k=1.0: first_strict=81 stable_strict=81 positive_caps=1920 zero_caps=80 negative_caps=0 gap_min=0 gap_max=35 upper_at_2000=90
+    sign_intervals: 1-80:0 81-2000:+
+  ALL FOUR: first_strict=133 stable_strict=133 positive_caps=1868 zero_caps=0 negative_caps=132 max_competitor_upper_2000=90 min_POTIM_cap_beating_all_2000=1425
+    all_four_sign_intervals: 1-132:- 133-2000:+
+
+GROUP ID_5xxxxx n=100
+  cap=250: POTIM_observed=20; default observed=5 upper=9 margin=11; Li+CG observed=5 upper=9 margin=11; k=0.5 observed=9 upper=11 margin=9; k=1.0 observed=7 upper=9 margin=11
+  cap=500: POTIM_observed=52; default observed=19 upper=23 margin=29; Li+CG observed=21 upper=25 margin=27; k=0.5 observed=25 upper=27 margin=25; k=1.0 observed=26 upper=28 margin=24
+  cap=1000: POTIM_observed=86; default observed=52 upper=56 margin=30; Li+CG observed=55 upper=59 margin=27; k=0.5 observed=55 upper=57 margin=29; k=1.0 observed=54 upper=56 margin=30
+  cap=1500: POTIM_observed=93; default observed=67 upper=71 margin=22; Li+CG observed=70 upper=74 margin=19; k=0.5 observed=74 upper=76 margin=17; k=1.0 observed=69 upper=71 margin=22
+  cap=2000: POTIM_observed=98; default observed=81 upper=85 margin=13; Li+CG observed=79 upper=83 margin=15; k=0.5 observed=82 upper=84 margin=14; k=1.0 observed=88 upper=90 margin=8
+  default: first_strict=131 stable_strict=131 positive_caps=1870 zero_caps=3 negative_caps=127 gap_min=-4 gap_max=32 upper_at_2000=85
+    sign_intervals: 1-127:- 128-130:0 131-2000:+
+  Li+CG: first_strict=131 stable_strict=131 positive_caps=1870 zero_caps=3 negative_caps=127 gap_min=-4 gap_max=29 upper_at_2000=83
+    sign_intervals: 1-127:- 128-130:0 131-2000:+
+  k=0.5: first_strict=115 stable_strict=115 positive_caps=1886 zero_caps=47 negative_caps=67 gap_min=-2 gap_max=30 upper_at_2000=84
+    sign_intervals: 1-60:- 61-92:0 93-99:- 100-114:0 115-2000:+
+  k=1.0: first_strict=100 stable_strict=115 positive_caps=1900 zero_caps=40 negative_caps=60 gap_min=-2 gap_max=32 upper_at_2000=90
+    sign_intervals: 1-60:- 61-99:0 100-113:+ 114-114:0 115-2000:+
+  ALL FOUR: first_strict=131 stable_strict=131 positive_caps=1870 zero_caps=3 negative_caps=127 max_competitor_upper_2000=90 min_POTIM_cap_beating_all_2000=1208
+    all_four_sign_intervals: 1-127:- 128-130:0 131-2000:+
+
+GROUP ID_6xxxxx n=100
+  cap=250: POTIM_observed=30; default observed=5 upper=8 margin=22; Li+CG observed=5 upper=6 margin=24; k=0.5 observed=3 upper=5 margin=25; k=1.0 observed=3 upper=5 margin=25
+  cap=500: POTIM_observed=61; default observed=29 upper=32 margin=29; Li+CG observed=33 upper=34 margin=27; k=0.5 observed=26 upper=28 margin=33; k=1.0 observed=23 upper=25 margin=36
+  cap=1000: POTIM_observed=82; default observed=61 upper=64 margin=18; Li+CG observed=65 upper=66 margin=16; k=0.5 observed=53 upper=55 margin=27; k=1.0 observed=58 upper=60 margin=22
+  cap=1500: POTIM_observed=94; default observed=79 upper=82 margin=12; Li+CG observed=83 upper=84 margin=10; k=0.5 observed=76 upper=78 margin=16; k=1.0 observed=71 upper=73 margin=21
+  cap=2000: POTIM_observed=95; default observed=90 upper=93 margin=2; Li+CG observed=90 upper=91 margin=4; k=0.5 observed=82 upper=84 margin=11; k=1.0 observed=80 upper=82 margin=13
+  default: first_strict=97 stable_strict=131 positive_caps=1879 zero_caps=62 negative_caps=59 gap_min=-3 gap_max=37 upper_at_2000=93
+    sign_intervals: 1-59:- 60-96:0 97-105:+ 106-130:0 131-2000:+
+  Li+CG: first_strict=54 stable_strict=54 positive_caps=1947 zero_caps=1 negative_caps=52 gap_min=-1 gap_max=39 upper_at_2000=91
+    sign_intervals: 1-52:- 53-53:0 54-2000:+
+  k=0.5: first_strict=60 stable_strict=60 positive_caps=1941 zero_caps=6 negative_caps=53 gap_min=-2 gap_max=40 upper_at_2000=84
+    sign_intervals: 1-53:- 54-59:0 60-2000:+
+  k=1.0: first_strict=60 stable_strict=60 positive_caps=1941 zero_caps=6 negative_caps=53 gap_min=-2 gap_max=41 upper_at_2000=82
+    sign_intervals: 1-53:- 54-59:0 60-2000:+
+  ALL FOUR: first_strict=97 stable_strict=131 positive_caps=1879 zero_caps=62 negative_caps=59 max_competitor_upper_2000=93 min_POTIM_cap_beating_all_2000=1429
+    all_four_sign_intervals: 1-59:- 60-96:0 97-105:+ 106-130:0 131-2000:+
+
+GROUP ID_7xxxxx n=100
+  cap=250: POTIM_observed=22; default observed=7 upper=10 margin=12; Li+CG observed=7 upper=8 margin=14; k=0.5 observed=6 upper=7 margin=15; k=1.0 observed=2 upper=3 margin=19
+  cap=500: POTIM_observed=54; default observed=21 upper=24 margin=30; Li+CG observed=21 upper=22 margin=32; k=0.5 observed=21 upper=22 margin=32; k=1.0 observed=21 upper=22 margin=32
+  cap=1000: POTIM_observed=88; default observed=54 upper=57 margin=31; Li+CG observed=55 upper=56 margin=32; k=0.5 observed=54 upper=55 margin=33; k=1.0 observed=50 upper=51 margin=37
+  cap=1500: POTIM_observed=94; default observed=74 upper=77 margin=17; Li+CG observed=76 upper=77 margin=17; k=0.5 observed=73 upper=74 margin=20; k=1.0 observed=75 upper=76 margin=18
+  cap=2000: POTIM_observed=96; default observed=87 upper=90 margin=6; Li+CG observed=89 upper=90 margin=6; k=0.5 observed=85 upper=86 margin=10; k=1.0 observed=84 upper=85 margin=11
+  default: first_strict=112 stable_strict=112 positive_caps=1889 zero_caps=8 negative_caps=103 gap_min=-3 gap_max=39 upper_at_2000=90
+    sign_intervals: 1-103:- 104-111:0 112-2000:+
+  Li+CG: first_strict=98 stable_strict=98 positive_caps=1903 zero_caps=8 negative_caps=89 gap_min=-1 gap_max=42 upper_at_2000=90
+    sign_intervals: 1-89:- 90-97:0 98-2000:+
+  k=0.5: first_strict=98 stable_strict=98 positive_caps=1903 zero_caps=8 negative_caps=89 gap_min=-1 gap_max=37 upper_at_2000=86
+    sign_intervals: 1-89:- 90-97:0 98-2000:+
+  k=1.0: first_strict=98 stable_strict=98 positive_caps=1903 zero_caps=8 negative_caps=89 gap_min=-1 gap_max=44 upper_at_2000=85
+    sign_intervals: 1-89:- 90-97:0 98-2000:+
+  ALL FOUR: first_strict=112 stable_strict=112 positive_caps=1889 zero_caps=8 negative_caps=103 max_competitor_upper_2000=90 min_POTIM_cap_beating_all_2000=1044
+    all_four_sign_intervals: 1-103:- 104-111:0 112-2000:+
+
+GROUP formula_units_1 n=388
+  cap=250: POTIM_observed=174; default observed=65 upper=65 margin=109; Li+CG observed=68 upper=68 margin=106; k=0.5 observed=58 upper=58 margin=116; k=1.0 observed=62 upper=62 margin=112
+  cap=500: POTIM_observed=296; default observed=174 upper=174 margin=122; Li+CG observed=182 upper=182 margin=114; k=0.5 observed=173 upper=173 margin=123; k=1.0 observed=161 upper=161 margin=135
+  cap=1000: POTIM_observed=371; default observed=295 upper=295 margin=76; Li+CG observed=302 upper=302 margin=69; k=0.5 observed=289 upper=289 margin=82; k=1.0 observed=292 upper=292 margin=79
+  cap=1500: POTIM_observed=384; default observed=352 upper=352 margin=32; Li+CG observed=355 upper=355 margin=29; k=0.5 observed=348 upper=348 margin=36; k=1.0 observed=356 upper=356 margin=28
+  cap=2000: POTIM_observed=385; default observed=372 upper=372 margin=13; Li+CG observed=373 upper=373 margin=12; k=0.5 observed=370 upper=370 margin=15; k=1.0 observed=373 upper=373 margin=12
+  default: first_strict=29 stable_strict=29 positive_caps=1972 zero_caps=28 negative_caps=0 gap_min=0 gap_max=129 upper_at_2000=372
+    sign_intervals: 1-28:0 29-2000:+
+  Li+CG: first_strict=29 stable_strict=29 positive_caps=1972 zero_caps=28 negative_caps=0 gap_min=0 gap_max=123 upper_at_2000=373
+    sign_intervals: 1-28:0 29-2000:+
+  k=0.5: first_strict=29 stable_strict=29 positive_caps=1972 zero_caps=28 negative_caps=0 gap_min=0 gap_max=136 upper_at_2000=370
+    sign_intervals: 1-28:0 29-2000:+
+  k=1.0: first_strict=29 stable_strict=29 positive_caps=1972 zero_caps=28 negative_caps=0 gap_min=0 gap_max=141 upper_at_2000=373
+    sign_intervals: 1-28:0 29-2000:+
+  ALL FOUR: first_strict=29 stable_strict=29 positive_caps=1972 zero_caps=28 negative_caps=0 max_competitor_upper_2000=373 min_POTIM_cap_beating_all_2000=1026
+    all_four_sign_intervals: 1-28:0 29-2000:+
+
+GROUP formula_units_2 n=403
+  cap=250: POTIM_observed=56; default observed=10 upper=29 margin=27; Li+CG observed=10 upper=12 margin=44; k=0.5 observed=13 upper=14 margin=42; k=1.0 observed=5 upper=6 margin=50
+  cap=500: POTIM_observed=160; default observed=54 upper=73 margin=87; Li+CG observed=56 upper=58 margin=102; k=0.5 observed=56 upper=57 margin=103; k=1.0 observed=49 upper=50 margin=110
+  cap=1000: POTIM_observed=307; default observed=168 upper=187 margin=120; Li+CG observed=172 upper=174 margin=133; k=0.5 observed=162 upper=163 margin=144; k=1.0 observed=153 upper=154 margin=153
+  cap=1500: POTIM_observed=372; default observed=240 upper=259 margin=113; Li+CG observed=244 upper=246 margin=126; k=0.5 observed=250 upper=251 margin=121; k=1.0 observed=243 upper=244 margin=128
+  cap=2000: POTIM_observed=396; default observed=302 upper=321 margin=75; Li+CG observed=302 upper=304 margin=92; k=0.5 observed=308 upper=309 margin=87; k=1.0 observed=317 upper=318 margin=78
+  default: first_strict=165 stable_strict=174 positive_caps=1832 zero_caps=13 negative_caps=155 gap_min=-19 gap_max=140 upper_at_2000=321
+    sign_intervals: 1-155:- 156-164:0 165-168:+ 169-170:0 171-171:+ 172-173:0 174-2000:+
+  Li+CG: first_strict=85 stable_strict=85 positive_caps=1916 zero_caps=21 negative_caps=63 gap_min=-2 gap_max=153 upper_at_2000=304
+    sign_intervals: 1-63:- 64-84:0 85-2000:+
+  k=0.5: first_strict=64 stable_strict=64 positive_caps=1937 zero_caps=19 negative_caps=44 gap_min=-1 gap_max=155 upper_at_2000=309
+    sign_intervals: 1-44:- 45-63:0 64-2000:+
+  k=1.0: first_strict=64 stable_strict=64 positive_caps=1937 zero_caps=19 negative_caps=44 gap_min=-1 gap_max=164 upper_at_2000=318
+    sign_intervals: 1-44:- 45-63:0 64-2000:+
+  ALL FOUR: first_strict=165 stable_strict=174 positive_caps=1832 zero_caps=13 negative_caps=155 max_competitor_upper_2000=321 min_POTIM_cap_beating_all_2000=1055
+    all_four_sign_intervals: 1-155:- 156-164:0 165-168:+ 169-170:0 171-171:+ 172-173:0 174-2000:+
+
+For the all-ID group, every sorted-count value was also checked by direct iteration.
+Full per-cap output: research/verification/PC-1909-independent/budget_curves.csv

@@ -1,0 +1,8 @@
+U5 20000 training rows, absolute shift mean and max 0.00312637493015076 0.55654 counts above 1e-3/1e-2/1e-1 [1353, 497, 237]
+prefix target SHA-256 0f2fabba0ffcfe7d7864da6cb604a65ab6081295921f0dcf4903c151ada9d746
+U5 55000 training rows, absolute shift mean and max 0.003198801350398698 0.5565499999999993 counts above 1e-3/1e-2/1e-1 [3717, 1435, 672]
+prefix target SHA-256 2047bcea0d1f350393bc9769f2e234e8538a928f50ee82c3ca82adb30e5b0fb7
+U4 20000 training rows, absolute shift mean and max 0.003298181336132828 0.5565499999999993 counts above 1e-3/1e-2/1e-1 [1259, 511, 281]
+prefix target SHA-256 fbd99b5f43250de8883fc290ae6d7d51b849581beaa1dc342876c6daeafb802c
+U4 55000 training rows, absolute shift mean and max 0.003112812495202059 0.5565499999999993 counts above 1e-3/1e-2/1e-1 [3506, 1347, 701]
+prefix target SHA-256 2bcb8272f4503682abf7b16683ef1c87f63f28c143d0727ef49bde0949140099

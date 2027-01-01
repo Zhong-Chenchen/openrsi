@@ -1,0 +1,3 @@
+small_exhaustive_reverse_suffix PASS
+cost_vectors 6 scenarios 2821 permutations_checked 338520
+stopping_identity_checks 338520 expectation_checks 2821 tail_checks 15867

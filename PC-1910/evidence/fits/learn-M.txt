@@ -1,0 +1,205 @@
+PyTorch 2.6.0+cu124 NumPy 2.0.1 CPU threads 1
+task M5 graph packed inputs (844706, 252)
+M5-20000-graph-1910 c73777c9862ac31d3d4e4a8d157d7cfc1601ace403a8db9dfce832d020135125
+seed 1910 epoch 1 online train Huber 0.046752594035863876
+seed 1910 epoch 8 online train Huber 0.012561996424198151
+seed 1910 epoch 16 online train Huber 0.008848927304148674
+seed 1910 epoch 24 online train Huber 0.007436654172837735
+seed 1910 epoch 32 online train Huber 0.00654968433007598
+seed 1910 epoch 40 online train Huber 0.006081038231402635
+seed 1910 epoch 48 online train Huber 0.005875824227929116
+M5-20000-graph-1911 c73777c9862ac31d3d4e4a8d157d7cfc1601ace403a8db9dfce832d020135125
+seed 1911 epoch 1 online train Huber 0.04466138773560524
+seed 1911 epoch 8 online train Huber 0.01236978705227375
+seed 1911 epoch 16 online train Huber 0.009194428130984306
+seed 1911 epoch 24 online train Huber 0.007638063488900662
+seed 1911 epoch 32 online train Huber 0.006595836245641112
+seed 1911 epoch 40 online train Huber 0.00608697729408741
+seed 1911 epoch 48 online train Huber 0.005875753694027663
+M5-20000-graph-1912 c73777c9862ac31d3d4e4a8d157d7cfc1601ace403a8db9dfce832d020135125
+seed 1912 epoch 1 online train Huber 0.04524612458944321
+seed 1912 epoch 8 online train Huber 0.012451675689220428
+seed 1912 epoch 16 online train Huber 0.009191848337650299
+seed 1912 epoch 24 online train Huber 0.0076353812083601955
+seed 1912 epoch 32 online train Huber 0.006703878925740719
+seed 1912 epoch 40 online train Huber 0.006164539541304112
+seed 1912 epoch 48 online train Huber 0.0059638188585639
+saved evidence/estimates/M5-20000-graph.csv 3265
+M5-55000-graph-1910 c73777c9862ac31d3d4e4a8d157d7cfc1601ace403a8db9dfce832d020135125
+seed 1910 epoch 1 online train Huber 0.03155066176680001
+seed 1910 epoch 8 online train Huber 0.008200468710606748
+seed 1910 epoch 16 online train Huber 0.005872524593838237
+seed 1910 epoch 24 online train Huber 0.004770074482397599
+seed 1910 epoch 32 online train Huber 0.004184020737287673
+seed 1910 epoch 40 online train Huber 0.0038501452495259317
+seed 1910 epoch 48 online train Huber 0.0037034411277283323
+M5-55000-graph-1911 c73777c9862ac31d3d4e4a8d157d7cfc1601ace403a8db9dfce832d020135125
+seed 1911 epoch 1 online train Huber 0.030392184018817815
+seed 1911 epoch 8 online train Huber 0.008352720966799693
+seed 1911 epoch 16 online train Huber 0.0058948531492189924
+seed 1911 epoch 24 online train Huber 0.004816195202076977
+seed 1911 epoch 32 online train Huber 0.004215083991397511
+seed 1911 epoch 40 online train Huber 0.003866074497049505
+seed 1911 epoch 48 online train Huber 0.0037128265000879765
+M5-55000-graph-1912 c73777c9862ac31d3d4e4a8d157d7cfc1601ace403a8db9dfce832d020135125
+seed 1912 epoch 1 online train Huber 0.03159801911928437
+seed 1912 epoch 8 online train Huber 0.008760581335560841
+seed 1912 epoch 16 online train Huber 0.006078390532393347
+seed 1912 epoch 24 online train Huber 0.004908571070703593
+seed 1912 epoch 32 online train Huber 0.0042754611263559625
+seed 1912 epoch 40 online train Huber 0.003911042747511105
+seed 1912 epoch 48 online train Huber 0.0037672164299609985
+saved evidence/estimates/M5-55000-graph.csv 3265
+task M5 composition packed inputs (189011, 252)
+M5-20000-composition-1910 f29b4629668f951fb77507f9b565a0b9611de53cb73103bef0f5dc419994bff3
+seed 1910 epoch 1 online train Huber 0.056890396612882616
+seed 1910 epoch 8 online train Huber 0.01947434824705124
+seed 1910 epoch 16 online train Huber 0.015429538932442664
+seed 1910 epoch 24 online train Huber 0.013730149199068547
+seed 1910 epoch 32 online train Huber 0.012863596741855145
+seed 1910 epoch 40 online train Huber 0.012387467934191227
+seed 1910 epoch 48 online train Huber 0.012166773594915867
+M5-20000-composition-1911 f29b4629668f951fb77507f9b565a0b9611de53cb73103bef0f5dc419994bff3
+seed 1911 epoch 1 online train Huber 0.05424735345840454
+seed 1911 epoch 8 online train Huber 0.018594545018672942
+seed 1911 epoch 16 online train Huber 0.015158918476104736
+seed 1911 epoch 24 online train Huber 0.013494310083985328
+seed 1911 epoch 32 online train Huber 0.012591193971037865
+seed 1911 epoch 40 online train Huber 0.01212348571419716
+seed 1911 epoch 48 online train Huber 0.011882138772308827
+M5-20000-composition-1912 f29b4629668f951fb77507f9b565a0b9611de53cb73103bef0f5dc419994bff3
+seed 1912 epoch 1 online train Huber 0.05488113544583321
+seed 1912 epoch 8 online train Huber 0.01844979655146599
+seed 1912 epoch 16 online train Huber 0.014787592980265617
+seed 1912 epoch 24 online train Huber 0.013364193135499955
+seed 1912 epoch 32 online train Huber 0.012722105158120394
+seed 1912 epoch 40 online train Huber 0.01226663289964199
+seed 1912 epoch 48 online train Huber 0.012095798018574714
+saved evidence/estimates/M5-20000-composition.csv 3265
+M5-55000-composition-1910 f29b4629668f951fb77507f9b565a0b9611de53cb73103bef0f5dc419994bff3
+seed 1910 epoch 1 online train Huber 0.04375552627281709
+seed 1910 epoch 8 online train Huber 0.014333242539384148
+seed 1910 epoch 16 online train Huber 0.012232192921096629
+seed 1910 epoch 24 online train Huber 0.010600087229501117
+seed 1910 epoch 32 online train Huber 0.009995861550488256
+seed 1910 epoch 40 online train Huber 0.009649962379918857
+seed 1910 epoch 48 online train Huber 0.009504903591085564
+M5-55000-composition-1911 f29b4629668f951fb77507f9b565a0b9611de53cb73103bef0f5dc419994bff3
+seed 1911 epoch 1 online train Huber 0.04200865992036733
+seed 1911 epoch 8 online train Huber 0.013797807065194304
+seed 1911 epoch 16 online train Huber 0.01108291576125405
+seed 1911 epoch 24 online train Huber 0.01009347492822192
+seed 1911 epoch 32 online train Huber 0.009576015902446075
+seed 1911 epoch 40 online train Huber 0.009291826445947993
+seed 1911 epoch 48 online train Huber 0.009177717895263976
+M5-55000-composition-1912 f29b4629668f951fb77507f9b565a0b9611de53cb73103bef0f5dc419994bff3
+seed 1912 epoch 1 online train Huber 0.0430902525503527
+seed 1912 epoch 8 online train Huber 0.013657735660130328
+seed 1912 epoch 16 online train Huber 0.011433488523147323
+seed 1912 epoch 24 online train Huber 0.010280885979939591
+seed 1912 epoch 32 online train Huber 0.00972574156820774
+seed 1912 epoch 40 online train Huber 0.009425111213868315
+seed 1912 epoch 48 online train Huber 0.009303621123663404
+saved evidence/estimates/M5-55000-composition.csv 3265
+task M4 graph packed inputs (931878, 252)
+M4-20000-graph-1910 7ff26fe93704a9a75a10680db5389a9faeebf74ede2997f1fa9dcf24b2fb4193
+seed 1910 epoch 1 online train Huber 0.04405488059222698
+seed 1910 epoch 8 online train Huber 0.012233016258478165
+seed 1910 epoch 16 online train Huber 0.008743400117009878
+seed 1910 epoch 24 online train Huber 0.007222094330191612
+seed 1910 epoch 32 online train Huber 0.00631229577511549
+seed 1910 epoch 40 online train Huber 0.005836695921421051
+seed 1910 epoch 48 online train Huber 0.005637984274327755
+M4-20000-graph-1911 7ff26fe93704a9a75a10680db5389a9faeebf74ede2997f1fa9dcf24b2fb4193
+seed 1911 epoch 1 online train Huber 0.04217589453756809
+seed 1911 epoch 8 online train Huber 0.012213798490166664
+seed 1911 epoch 16 online train Huber 0.0090317631021142
+seed 1911 epoch 24 online train Huber 0.007337054374814033
+seed 1911 epoch 32 online train Huber 0.006408916318416596
+seed 1911 epoch 40 online train Huber 0.005930270905792713
+seed 1911 epoch 48 online train Huber 0.005705584967695176
+M4-20000-graph-1912 7ff26fe93704a9a75a10680db5389a9faeebf74ede2997f1fa9dcf24b2fb4193
+seed 1912 epoch 1 online train Huber 0.04303015052378178
+seed 1912 epoch 8 online train Huber 0.012258881628513336
+seed 1912 epoch 16 online train Huber 0.009280495144426823
+seed 1912 epoch 24 online train Huber 0.007638980494439602
+seed 1912 epoch 32 online train Huber 0.0066429933801293375
+seed 1912 epoch 40 online train Huber 0.006089010648429394
+seed 1912 epoch 48 online train Huber 0.0058810606203973294
+saved evidence/estimates/M4-20000-graph.csv 14420
+M4-55000-graph-1910 7ff26fe93704a9a75a10680db5389a9faeebf74ede2997f1fa9dcf24b2fb4193
+seed 1910 epoch 1 online train Huber 0.031186214986308053
+seed 1910 epoch 8 online train Huber 0.008322340965135532
+seed 1910 epoch 16 online train Huber 0.0061591613831845195
+seed 1910 epoch 24 online train Huber 0.005112393964352933
+seed 1910 epoch 32 online train Huber 0.004455299001390284
+seed 1910 epoch 40 online train Huber 0.004077415461635048
+seed 1910 epoch 48 online train Huber 0.003913698885962367
+M4-55000-graph-1911 7ff26fe93704a9a75a10680db5389a9faeebf74ede2997f1fa9dcf24b2fb4193
+seed 1911 epoch 1 online train Huber 0.030480330051075328
+seed 1911 epoch 8 online train Huber 0.00864823928956281
+seed 1911 epoch 16 online train Huber 0.006300925770232623
+seed 1911 epoch 24 online train Huber 0.005232625884833661
+seed 1911 epoch 32 online train Huber 0.004556157477267763
+seed 1911 epoch 40 online train Huber 0.004194498201324181
+seed 1911 epoch 48 online train Huber 0.004030229414457624
+M4-55000-graph-1912 7ff26fe93704a9a75a10680db5389a9faeebf74ede2997f1fa9dcf24b2fb4193
+seed 1912 epoch 1 online train Huber 0.03127266830693592
+seed 1912 epoch 8 online train Huber 0.008623002299937335
+seed 1912 epoch 16 online train Huber 0.006265625501627272
+seed 1912 epoch 24 online train Huber 0.005179392526163297
+seed 1912 epoch 32 online train Huber 0.004475116937675259
+seed 1912 epoch 40 online train Huber 0.004111759456247091
+seed 1912 epoch 48 online train Huber 0.003953900157050653
+saved evidence/estimates/M4-55000-graph.csv 14420
+task M4 composition packed inputs (208461, 252)
+M4-20000-composition-1910 d42bd5f27d0fd390c040e070e17a278578c94a3f600a175eec8bb0b32517d650
+seed 1910 epoch 1 online train Huber 0.051503381234407425
+seed 1910 epoch 8 online train Huber 0.021982967948913575
+seed 1910 epoch 16 online train Huber 0.016053197480738163
+seed 1910 epoch 24 online train Huber 0.014678987410664559
+seed 1910 epoch 32 online train Huber 0.013959623336791993
+seed 1910 epoch 40 online train Huber 0.013554876381158829
+seed 1910 epoch 48 online train Huber 0.013393645006418228
+M4-20000-composition-1911 d42bd5f27d0fd390c040e070e17a278578c94a3f600a175eec8bb0b32517d650
+seed 1911 epoch 1 online train Huber 0.04910225412249565
+seed 1911 epoch 8 online train Huber 0.02001625474393368
+seed 1911 epoch 16 online train Huber 0.01616347021907568
+seed 1911 epoch 24 online train Huber 0.014369836622476578
+seed 1911 epoch 32 online train Huber 0.013667577137053013
+seed 1911 epoch 40 online train Huber 0.01332481822296977
+seed 1911 epoch 48 online train Huber 0.013140983301773667
+M4-20000-composition-1912 d42bd5f27d0fd390c040e070e17a278578c94a3f600a175eec8bb0b32517d650
+seed 1912 epoch 1 online train Huber 0.04991144647598267
+seed 1912 epoch 8 online train Huber 0.021016072499752046
+seed 1912 epoch 16 online train Huber 0.01545154531598091
+seed 1912 epoch 24 online train Huber 0.014210652282834054
+seed 1912 epoch 32 online train Huber 0.013664159497618676
+seed 1912 epoch 40 online train Huber 0.013335278591513634
+seed 1912 epoch 48 online train Huber 0.013165612740814686
+saved evidence/estimates/M4-20000-composition.csv 14420
+M4-55000-composition-1910 d42bd5f27d0fd390c040e070e17a278578c94a3f600a175eec8bb0b32517d650
+seed 1910 epoch 1 online train Huber 0.04293489044796337
+seed 1910 epoch 8 online train Huber 0.015212400128895586
+seed 1910 epoch 16 online train Huber 0.01319459436210719
+seed 1910 epoch 24 online train Huber 0.01214803091341799
+seed 1910 epoch 32 online train Huber 0.011523156142505733
+seed 1910 epoch 40 online train Huber 0.011161191396957095
+seed 1910 epoch 48 online train Huber 0.011013569465144113
+M4-55000-composition-1911 d42bd5f27d0fd390c040e070e17a278578c94a3f600a175eec8bb0b32517d650
+seed 1911 epoch 1 online train Huber 0.04223148071278225
+seed 1911 epoch 8 online train Huber 0.015160819286108016
+seed 1911 epoch 16 online train Huber 0.013054824382608587
+seed 1911 epoch 24 online train Huber 0.01195020953701301
+seed 1911 epoch 32 online train Huber 0.0113761570522731
+seed 1911 epoch 40 online train Huber 0.011070725154334849
+seed 1911 epoch 48 online train Huber 0.010942059040340511
+M4-55000-composition-1912 d42bd5f27d0fd390c040e070e17a278578c94a3f600a175eec8bb0b32517d650
+seed 1912 epoch 1 online train Huber 0.04246185188618573
+seed 1912 epoch 8 online train Huber 0.015148776172236963
+seed 1912 epoch 16 online train Huber 0.013420021895657885
+seed 1912 epoch 24 online train Huber 0.01230107406472618
+seed 1912 epoch 32 online train Huber 0.011711584675312043
+seed 1912 epoch 40 online train Huber 0.011384273479201576
+seed 1912 epoch 48 online train Huber 0.01124820945371281
+saved evidence/estimates/M4-55000-composition.csv 14420

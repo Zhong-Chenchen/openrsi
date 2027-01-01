@@ -1,0 +1,16 @@
+{
+  "path": "evidence/audit/large-gap-lock.csv",
+  "sha256": "8708b75d3df611186bf6ebfd40d0c308004ebb678bfabac03531a83382c06b16",
+  "rows": 4191,
+  "tasks": [
+    "J5",
+    "U5",
+    "M5"
+  ],
+  "models": [
+    "graph ensemble",
+    "graph seeds",
+    "composition",
+    "frozen"
+  ]
+}

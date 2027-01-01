@@ -1,0 +1,81 @@
+Cheon Li1Si1 initial-volume equal-budget audit
+Source: public Cheon et al. v3 summaries cached under PC-1909/sources/raw.
+All counts are deterministic text parses.
+
+FULL PLANNED-BATCH STATUS SUMMARY
+batch planned rows missing clean ionic_right_censored electronic_false error partial
+target_volume_A3 cores known_nfu_and_volume nfu_values volume_A3_per_formula_unit_range
+02 5000 4999 1 4853 93 0 29 24
+02_meta target=320 cores=8 known=4970 nfu=[8] ratio=38.002801..41.997219 volume=304.022411..335.977749
+03 3000 2998 2 2875 77 0 27 19
+03_meta target=400 cores=8 known=2971 nfu=[8] ratio=47.501358..52.497722 volume=380.010862..419.981778
+04 2000 2000 0 1912 60 0 14 14
+04_meta target=560 cores=8 known=1986 nfu=[8] ratio=66.504195..73.494012 volume=532.033558..587.952093
+
+FULL-CAP SUCCESS BOUNDS
+Partial/missing rows may succeed. Error/electronic/ionic rows are known non-successes.
+batch lower upper lower_rate upper_rate unknown_credits liberal_upper liberal_rate
+02 4853 4878 0.970600 0.975600 25 4907 0.981400
+03 2875 2896 0.958333 0.965333 21 2923 0.974333
+04 1912 1926 0.956000 0.963000 14 1940 0.970000
+
+STRICT EQUAL-BUDGET COMPARISON
+Use planned suffix slots 1..2000 in each batch. At cap t, each condition has B=2000*t.
+lower counts clean exits by t. Strict upper adds partial/missing slots only.
+Liberal upper additionally credits explicit error/electronic rows.
+cap budget lower02 upper02 lower03 upper03 lower04 upper04
+250 500000 508 520 443 454 375 389
+500 1000000 1094 1106 1028 1039 939 953
+1000 2000000 1699 1711 1627 1638 1580 1594
+1500 3000000 1899 1911 1835 1846 1826 1840
+2000 4000000 1955 1967 1923 1934 1912 1926
+02_lower_gt_03_strict_upper [[75, 82], [84, 2000]]
+02_lower_gt_03_liberal_upper [[112, 2000]]
+02_lower_gt_04_strict_upper [[66, 2000]]
+02_lower_gt_04_liberal_upper [[89, 2000]]
+
+200-SLOT WINDOW SENSITIVITY AT CAP 2000
+The common suffix range 1..2000 is partitioned before counting outcomes.
+strict_gt tests lower02 > strict upper of the comparator.
+1-200 02=(194, 1, 197) 03=(193, 2, 198) 04=(195, 1, 197) strict_gt=(03:False,04:False)
+201-400 02=(196, 0, 197) 03=(194, 2, 197) 04=(191, 0, 192) strict_gt=(03:False,04:True)
+401-600 02=(197, 2, 199) 03=(191, 2, 196) 04=(190, 3, 193) strict_gt=(03:True,04:True)
+601-800 02=(195, 1, 199) 03=(194, 0, 198) 04=(187, 3, 193) strict_gt=(03:True,04:True)
+801-1000 02=(194, 2, 198) 03=(191, 0, 194) 04=(191, 1, 193) strict_gt=(03:True,04:True)
+1001-1200 02=(194, 2, 198) 03=(195, 1, 197) 04=(190, 3, 194) strict_gt=(03:False,04:True)
+1201-1400 02=(195, 2, 198) 03=(190, 1, 191) 04=(192, 0, 192) strict_gt=(03:True,04:True)
+1401-1600 02=(200, 0, 200) 03=(194, 1, 198) 04=(193, 1, 195) strict_gt=(03:True,04:True)
+1601-1800 02=(194, 2, 196) 03=(186, 1, 188) 04=(192, 1, 196) strict_gt=(03:True,04:True)
+1801-2000 02=(196, 0, 197) 03=(195, 1, 196) 04=(191, 1, 195) strict_gt=(03:False,04:True)
+
+ARCHIVED-PATH EQUAL-TOTAL-STEP SENSITIVITY
+For each batch, the oracle chooses cheapest known clean paths and credits unresolved
+rows for free. This supplies a cost bound with advance outcome knowledge, not an operational schedule.
+budget lower02 strict_upper02 liberal_upper02 lower03 strict_upper03 liberal_upper03 lower04 strict_upper04 liberal_upper04
+0 02=(0, 25, 54) 03=(0, 21, 48) 04=(0, 14, 28) strict_rates=(02:0.000000,03:0.000000,04:0.000000)
+500000 02=(2184, 2209, 2238) 03=(1663, 1684, 1711) 04=(1301, 1315, 1329) strict_rates=(02:0.436800,03:0.554333,04:0.650500)
+1000000 02=(3194, 3219, 3248) 03=(2361, 2382, 2409) 04=(1798, 1812, 1826) strict_rates=(02:0.638800,03:0.787000,04:0.899000)
+1500000 02=(3890, 3915, 3944) 03=(2777, 2798, 2825) 04=(1912, 1926, 1940) strict_rates=(02:0.778000,03:0.925667,04:0.956000)
+2000000 02=(4397, 4422, 4451) 03=(2875, 2896, 2923) 04=(1912, 1926, 1940) strict_rates=(02:0.879400,03:0.958333,04:0.956000)
+2500000 02=(4763, 4788, 4817) 03=(2875, 2896, 2923) 04=(1912, 1926, 1940) strict_rates=(02:0.952600,03:0.958333,04:0.956000)
+3000000 02=(4853, 4878, 4907) 03=(2875, 2896, 2923) 04=(1912, 1926, 1940) strict_rates=(02:0.970600,03:0.958333,04:0.956000)
+3500000 02=(4853, 4878, 4907) 03=(2875, 2896, 2923) 04=(1912, 1926, 1940) strict_rates=(02:0.970600,03:0.958333,04:0.956000)
+4000000 02=(4853, 4878, 4907) 03=(2875, 2896, 2923) 04=(1912, 1926, 1940) strict_rates=(02:0.970600,03:0.958333,04:0.956000)
+
+PRICE SENSITIVITY AT B=4,000,000
+q multiplies every Li1Si1_02 clean-path ionic-step cost relative to Li1Si1_04.
+The threshold is exact for the archived-path oracle and the stated upper policy.
+strict upper04=1926/2000 need02=4816/5000 q<2000000/1294559=1.544927655
+liberal upper04=1940/2000 need02=4851/5000 q<2000000/1327817=1.506231657
+
+START METADATA IDENTITY CHECK
+Equal suffixes are labels only and are not treated as paired structures.
+02-03 shared_rows=2997 exact_nfu_and_volume=0
+02-04 shared_rows=1999 exact_nfu_and_volume=0
+03-04 shared_rows=1999 exact_nfu_and_volume=0
+
+SOURCE SHA256
+Li1Si1_02_summary.txt 07e40745a5c0ad45350def2c1ea7b7470b2df4ea77539a9486660c9202829b1a
+Li1Si1_03_summary.txt d1d8a079cffef483bcaa87acd7f39c57f8758f13b0b09616260b3482177d5f0a
+Li1Si1_04_summary.txt 9621b8ec0646e716faad1c19e3b7dbf9bb9cd581c9faac33c3e1119c761d7a48
+2012.02920.pdf b1808cc1b9bd70ea438ec911c3c2da90b7650161b90502c1ce7e49248cb06a4f

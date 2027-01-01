@@ -1,0 +1,28 @@
+{
+  "checkpoints": {
+    "80": "7cff5c26c3deea5d16d5f576ee755f8c9cbb1f2f1ee6bee079e8d7b82a656344",
+    "80-long": "efe469ce56d52817aa113845920fdbefa8d953ee3c350a933bc77bf400f70ddb",
+    "803": "ecc4a1fc91ce53cf3c0a3393cb9529de3cffd8f318216a60adc4ffbd8c34085a",
+    "803-seed42": "6ff6888b86e3dca04a1f079c9f4554564f4cda10a544a0fb580d3fc32c85dbb0",
+    "8036": "61a02f41dcadcfc73670e39dd8c47c2dc34be6bbba7bcdc82edf6b8584e193fb"
+  },
+  "files": {
+    "evidence/design.md": "a0d39ea09aa952288e553a43248d41a9a7f8fdc93ebd0967bb61422d2ba9088e",
+    "evidence/feature-plan.md": "bdfd1393e29a1730a41fbdb91b5c447d25b0f8c9b2930a76d58a9fdcadf6cf72",
+    "evidence/fraction-plan.md": "6a3a0c0d59f86804b3b99608918f07b0ca50d454b8691cd89afc86fd76b524fe",
+    "evidence/scoring-plan.md": "b9cca996ed8be7784dbb47d5346cc5f07904fd07f8464f85158f6f7fcb7cd7de",
+    "results/population.json": "5658c043200e598e41514faf67c23d65c5249de9ac060eeacc8e177aa0285171",
+    "results/splits.json": "7144f92be9af0aaa46933418b79f6db17a746ee87f54440abcadbeb66e5974ca",
+    "scripts/freeze_scores.py": "ebebc6c87575ed372c425a541b4e86fc7eb7d40423bbf8138f6c882f6368436c",
+    "scripts/predict_all_h.py": "1acf95667cac7c03f3b14e7150209c395dbdfae3bde5f9e02080ea443910c240",
+    "scripts/score_frozen.py": "1b71e88ae35249710717fb2323b62fc9ba513b07823e43c077df4a5485d7813f",
+    "scripts/swap_embeddings.py": "68155e93adc75cfa66f9395f7d429e7075cf5f9ef3a24f0d459893128c21a3dd",
+    "scripts/train.py": "409067ba7550cfb739a77d4f775e1838f485f6a7ba05001d476895df91c981b6"
+  },
+  "source": "1b27be26250a2ed4b812a150b4d6a97cfd41401624c25a1b8da7f976ef7a0a30",
+  "tables": {
+    "all.csv": "e713a1c834bb0580f2909edb33708d49d14524bf5f566dfc7d7c354d7c9272c4",
+    "id.csv": "7bff78186f836b80cdc78c36547c1b61bb50d9932aa6971bc949c0ff41966ea7",
+    "probe.csv": "fac89d95ed1ccaf793c4c6481ec2d3ea9be8609e8e5a5badba3d81ff27a1267f"
+  }
+}

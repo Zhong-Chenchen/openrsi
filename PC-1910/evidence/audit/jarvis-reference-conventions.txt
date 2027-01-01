@@ -1,0 +1,43 @@
+all energies eV/atom. archive rows 75993 elemental references 89
+finite native formation energies 75993
+number of distinct encut values 75 kpoint_length_unit values 36
+if field were cell energy count 75993 invalid 0 abs quantiles 50/90/99/max [2.66435831 5.30430031 6.76110856 9.52347875] exceedances {'5.1e-06': 75776, '0.0001': 75709, '0.001': 75683, '0.01': 75511, '0.1': 74031}
+if field is already per atom count 75993 invalid 0 abs quantiles 50/90/99/max [3.70190476e-06 3.36097333e-04 1.34035067e-01 5.56550000e-01] exceedances {'5.1e-06': 28153, '0.0001': 12016, '0.001': 5230, '0.01': 2032, '0.1': 929}
+per-atom outliers > 1.01e-05 13000 [('intercalated ion', 7145), ('3D-bulk', 3871), ('2D-bulk', 1211), ('0D-bulk', 406), ('1D-bulk', 298), ('intercalated molecule', 47), ('na', 22)]
+per-atom outliers > 0.001 5230 [('3D-bulk', 2211), ('intercalated ion', 1727), ('2D-bulk', 901), ('0D-bulk', 198), ('1D-bulk', 177), ('na', 11), ('intercalated molecule', 5)]
+per-atom outliers > 0.01 2032 [('3D-bulk', 796), ('2D-bulk', 634), ('intercalated ion', 531), ('1D-bulk', 36), ('0D-bulk', 32), ('intercalated molecule', 2), ('na', 1)]
+per-atom outliers > 0.1 929 [('3D-bulk', 462), ('2D-bulk', 237), ('intercalated ion', 225), ('1D-bulk', 3), ('0D-bulk', 1), ('intercalated molecule', 1)]
+largest discrepancies [('JVASP-16490', 0.5565499999999997), ('JVASP-25084', 0.5565499999999997), ('JVASP-21209', 0.55654), ('JVASP-1044', 0.55654), ('JVASP-25351', 0.55654), ('JVASP-16087', 0.55654), ('JVASP-79561', 0.55654), ('JVASP-14830', 0.55654), ('JVASP-25259', 0.48717000000000077), ('JVASP-14593', 0.487169999999999)]
+unary median discrepancy Ac 3 0.011809999999999987
+unary median discrepancy C 52 0.0007099999999997664
+unary median discrepancy Er 9 0.003589999999999982
+unary median discrepancy H 21 0.001540000000000319
+unary median discrepancy Li 13 0.0006300000000000194
+unary median discrepancy Np 3 0.40212999999999965
+unary median discrepancy Pu 7 0.487169999999999
+unary median discrepancy Rb 19 0.0011899999999998023
+unary median discrepancy S 20 0.01695000000000002
+unary median discrepancy W 8 0.55654
+J5 test minus public reference count 463 invalid 0 abs quantiles 50/90/99/max [8.26870370e-06 9.84028389e-02 1.44789014e-01 1.44789014e-01] exceedances {'5.1e-06': 280, '0.0001': 213, '0.001': 144, '0.01': 114, '0.1': 38}
+HH persistent reference discrepancy JVASP-103835 0.0020908541666671
+HH persistent reference discrepancy JVASP-44786 0.00011074233716490411
+HH persistent reference discrepancy JVASP-147142 7.423371650716604e-07
+J5 matched 20000 minus public reference count 38 invalid 0 abs quantiles 50/90/99/max [7.73903994e-05 2.16813462e-03 3.51436250e-03 3.51806250e-03] exceedances {'5.1e-06': 25, '0.0001': 19, '0.001': 8, '0.01': 0, '0.1': 0}
+matched >1.01e-5 21 ['JVASP-85366', 'JVASP-86163', 'JVASP-42335', 'JVASP-86765', 'JVASP-101832', 'JVASP-103854', 'JVASP-104012', 'JVASP-104165', 'JVASP-103835', 'JVASP-103838', 'JVASP-103841', 'JVASP-104132']
+J5 matched 55000 minus public reference count 40 invalid 0 abs quantiles 50/90/99/max [5.06705678e-06 3.70890000e-04 2.09695417e-03 2.10085417e-03] exceedances {'5.1e-06': 20, '0.0001': 18, '0.001': 2, '0.01': 0, '0.1': 0}
+matched >1.01e-5 18 ['JVASP-85366', 'JVASP-86163', 'JVASP-98614', 'JVASP-42335', 'JVASP-86765', 'JVASP-99362', 'JVASP-97013', 'JVASP-103854', 'JVASP-103835', 'JVASP-103901', 'JVASP-42706', 'JVASP-43954']
+J5 within-formula reference span count 157 invalid 0 abs quantiles 50/90/99/max [1.0000e-05 3.2200e-04 3.5012e-03 1.4197e-01] exceedances {'5.1e-06': 90, '0.0001': 33, '0.001': 11, '0.01': 1, '0.1': 1}
+J5 20000 rank of training compositions 89 largest absolute fitted-public difference 0.3639965863794128
+J5 test minus 20000-fit count 463 invalid 0 abs quantiles 50/90/99/max [0.00065637 0.03687454 0.0560393  0.08748339] exceedances {'5.1e-06': 458, '0.0001': 392, '0.001': 174, '0.01': 115, '0.1': 0}
+J5 55000 rank of training compositions 89 largest absolute fitted-public difference 0.3721454122851764
+J5 test minus 55000-fit count 463 invalid 0 abs quantiles 50/90/99/max [0.00050511 0.03197026 0.04853912 0.09503598] exceedances {'5.1e-06': 463, '0.0001': 424, '0.001': 148, '0.01': 115, '0.1': 0}
+J4 test minus public reference count 4064 invalid 0 abs quantiles 50/90/99/max [5.23972222e-06 1.70042490e-03 1.41955508e-01 1.91165189e-01] exceedances {'5.1e-06': 2055, '0.0001': 1028, '0.001': 426, '0.01': 276, '0.1': 95}
+J4 matched 20000 minus public reference count 918 invalid 0 abs quantiles 50/90/99/max [2.84994449e-06 1.43267373e-04 2.10976923e-03 9.68823714e-03] exceedances {'5.1e-06': 388, '0.0001': 112, '0.001': 17, '0.01': 0, '0.1': 0}
+matched >1.01e-5 285 ['JVASP-43523', 'JVASP-48745', 'JVASP-52783', 'JVASP-47967', 'JVASP-47969', 'JVASP-98841', 'JVASP-48105', 'JVASP-48807', 'JVASP-48396', 'JVASP-48174', 'JVASP-48112', 'JVASP-42735']
+J4 matched 55000 minus public reference count 890 invalid 0 abs quantiles 50/90/99/max [3.71666667e-06 1.62767672e-04 1.03184722e-03 4.83721786e-03] exceedances {'5.1e-06': 389, '0.0001': 135, '0.001': 12, '0.01': 0, '0.1': 0}
+matched >1.01e-5 290 ['JVASP-43523', 'JVASP-48745', 'JVASP-42721', 'JVASP-50691', 'JVASP-47967', 'JVASP-47969', 'JVASP-98841', 'JVASP-48105', 'JVASP-48807', 'JVASP-48174', 'JVASP-98637', 'JVASP-47982']
+J4 within-formula reference span count 1238 invalid 0 abs quantiles 50/90/99/max [1.0000e-05 2.0000e-04 9.8789e-03 9.2760e-02] exceedances {'5.1e-06': 733, '0.0001': 268, '0.001': 37, '0.01': 11, '0.1': 0}
+J4 20000 rank of training compositions 89 largest absolute fitted-public difference 0.4012762950352382
+J4 test minus 20000-fit count 4064 invalid 0 abs quantiles 50/90/99/max [0.00023335 0.00294546 0.05511437 0.07443459] exceedances {'5.1e-06': 4014, '0.0001': 3015, '0.001': 544, '0.01': 295, '0.1': 0}
+J4 55000 rank of training compositions 89 largest absolute fitted-public difference 0.37563338022700954
+J4 test minus 55000-fit count 4064 invalid 0 abs quantiles 50/90/99/max [0.00019653 0.00284733 0.05221965 0.07062588] exceedances {'5.1e-06': 3914, '0.0001': 2712, '0.001': 539, '0.01': 295, '0.1': 0}

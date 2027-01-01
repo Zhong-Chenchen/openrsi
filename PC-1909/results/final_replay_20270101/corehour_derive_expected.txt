@@ -1,0 +1,51 @@
+PC-1909 finite archived core-hour bound
+INPUT STATUS COUNTS
+Li1Si1_02 {'clean': 4853, 'error': 29, 'ionic': 93, 'missing': 1, 'partial': 24}
+Li1Si1_03 {'clean': 2875, 'error': 27, 'ionic': 77, 'missing': 2, 'partial': 19}
+planned02 5000 planned03 3000 budget_core_hours 414500
+02_displayed_table_core_hours 414000 displayed_time_hours_times_8 414400
+03_displayed_table_core_hours 511000 displayed_time_hours_times_8 510400
+SHA256 Li1Si1_02_summary.txt 07e40745a5c0ad45350def2c1ea7b7470b2df4ea77539a9486660c9202829b1a
+SHA256 Li1Si1_03_summary.txt d1d8a079cffef483bcaa87acd7f39c57f8758f13b0b09616260b3482177d5f0a
+
+02_FIXED_3000_SLOT_RESULT
+nonclean_planned 147 minimum_clean 2853
+expected_clean exact=14559/5 decimal=2911.800000000000
+full_archive_fits_if_total_core_hours_leq 414500
+headroom_from_414400_displayed_product 100
+headroom_from_414000_displayed_total 500
+
+03_REVERSE_SUFFIX_BOUND
+scoreable_opportunities_M 2923 explicit_ionic_failures 77
+T_min 510500 T_min_minus_B 96000
+T_over_T_minus_B exact=1021/192 decimal=5.317708333333
+expected_scoreable_success_upper exact=495642689/187136 decimal=2648.569430788304
+expected_scoreable_failure_lower exact=51355839/187136 decimal=274.430569211696
+reverse_stopping_identity K=min{k: reverse_suffix_cost_k >= T-B}; verified by small_exhaustive.py
+
+WINNING_PROBABILITY_BOUNDS
+independent_permutations_lower exact=15010987503193813975065325646720253803389633225835983291708148235433770388559126155513612169193755859210343688404252081019955416628721528149983997786156508607109616948672377510176385657930044850678048816543125376911228163589/15352780944310901293948850288877860743384236808115578452580576488358052032201186546461059755882086439336267354577560292586764085949540724284382818378344242001213654762043238757764852457742434381549119072963304170921633986560 decimal=0.977737359612
+no_independence_lower exact=488917/561408 decimal=0.870876439238
+independence_model separate uniform permutations for the two batch archives
+02_lower_used_without_independence 2853
+
+SENSITIVITY_T_MIN
+extra_unrecorded_core_hours 0 T 510500 upper_decimal 2648.569430788304 upper_exact 495642689/187136
+extra_unrecorded_core_hours 500 T 511000 upper_decimal 2647.407887555552 upper_exact 373504247/141083
+extra_unrecorded_core_hours 1000 T 511500 upper_decimal 2646.248552681682 upper_exact 1501100369/567256
+extra_unrecorded_core_hours 5000 T 515500 upper_decimal 2637.055684604028 upper_exact 778785833/295324
+extra_unrecorded_core_hours 10000 T 520500 upper_decimal 2625.762999122422 upper_exact 47872911/18232
+extra_unrecorded_core_hours 50000 T 560500 upper_decimal 2542.675586314488 upper_exact 2170956757/853808
+SENSITIVITY_LOWER_ROUNDED_T
+T_min 500000 upper_decimal 2673.497996016032 upper_exact 111396641/41667
+T_min 510000 upper_decimal 2649.733106051382 upper_exact 21762258/8213
+T_min 510400 upper_decimal 2648.801898352279 upper_exact 1856886946/701029
+T_min 510500 upper_decimal 2648.569430788304 upper_exact 495642689/187136
+T_min 511000 upper_decimal 2647.407887555552 upper_exact 373504247/141083
+T_min 512000 upper_decimal 2645.091662282086 upper_exact 377044591/142545
+T_min 520000 upper_decimal 2626.882540958630 upper_exact 405172990/154241
+SENSITIVITY_BUDGET
+B 414000 upper_decimal 2647.137429739940 upper_exact 373466090/141083
+B 414400 upper_decimal 2648.282930670998 upper_exact 7441579697/2809964
+B 414500 upper_decimal 2648.569430788304 upper_exact 495642689/187136
+B 420000 upper_decimal 2664.320542131796 upper_exact 1410075661/529244

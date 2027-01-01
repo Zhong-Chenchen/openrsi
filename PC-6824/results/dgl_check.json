@@ -1,0 +1,42 @@
+{
+  "dgl": "1.1.2",
+  "torch": "2.6.0+cu124",
+  "checks": [
+    {
+      "dtype": "torch.float64",
+      "rows": [
+        0,
+        1,
+        2,
+        99,
+        294
+      ],
+      "atoms": 24,
+      "bonds": 372,
+      "triplets": 6344,
+      "max_prediction_error": 0.0,
+      "max_gradient_error": 2.4868887331386258e-18,
+      "tensors_checked": 102,
+      "unused_gradients": 4,
+      "parameters": 2046849
+    },
+    {
+      "dtype": "torch.float32",
+      "rows": [
+        0,
+        1,
+        2,
+        99,
+        294
+      ],
+      "atoms": 24,
+      "bonds": 372,
+      "triplets": 6344,
+      "max_prediction_error": 0.0,
+      "max_gradient_error": 1.3969838619232178e-09,
+      "tensors_checked": 102,
+      "unused_gradients": 4,
+      "parameters": 2046849
+    }
+  ]
+}

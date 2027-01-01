@@ -1,0 +1,4 @@
+.cache/data/38521619.zip d4c64660e9e1fa45c82bd8868a96ec10162195eed69636445972c05550d8d0d6
+.cache/data/matbench_mp_e_form.json.gz dedcb1d4ba2e3e50dbdd45ba5bc647a00e9c2bcf8f8bf556dc8e92caa39eb21f
+.cache/data/gnome.csv c37bffb9dd6c51d38d259a2d340ecf796194729f656d474828512390db1ff0c9
+.cache/data/unary.json c1072ce55297a814774e8d151cf5160b38eb88f13930be29917d2e95f1ecc583

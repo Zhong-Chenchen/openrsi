@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "verification/volume_equal_budget/failed_attempt.py", line 9, in <module>
+    assert float(first[5]) == target, (code, first[5], target)
+AssertionError: ('02', '321.84418542901994', 320.0)
+exit_code=1

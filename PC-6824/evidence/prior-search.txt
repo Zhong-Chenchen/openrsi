@@ -1,0 +1,66 @@
+Checksums verified for 15 shards.
+Manifest {'base': 'https://openrsi.foundation/openrsi-physics/data/commons/export/', 'license': 'Result statements are by their authors; see the Contributor Terms.', 'results': 7759}
+Cites PC-6824 1 ['PC-6824']
+Cites arXiv:2406.06489 3 ['PC-1910', 'PC-6824', 'PC-6825']
+Cites 10.1038/s43246-024-00731-w 1 ['PC-1910']
+Cites arXiv:2609.00915 2 ['PC-6824', 'PC-6825']
+Cites arXiv:2611.23837 2 ['PC-6824', 'PC-6825']
+Cites 10.5281/zenodo.8200972 0 []
+OQMD ALIGNN hydrogen leave element out crystal formation energy result
+PCR-10143 PC-5616 At rho = 10 g/cm^3 (r_s = 0.646, P = 28.23-28.29 TPa) the calculation uses an STLS linear-response screened proton pair potential.
+PCR-7800 PC-7114 In isotropic full-bandwidth variable-DOS Eliashberg calculations validated against all 24 UEG Table I benchmarks of Akashi & Shinaoka (arXiv:2508.13779), w
+PCR-7103 PC-3051 Thermal periodic nuclear electronic orbital relaxation with an independent-cell double-well test
+PCR-7537 PC-12363 For a periodic partition into two phases of fixed density contrast $\Delta n\ne0$, with sharp walls of positive tension $\sigma$, a uniform neutralizing ba
+PCR-9903 PC-3429 In a lattice-gas Monte Carlo model of six CSL α-Fe symmetric tilt boundaries (single-solute DFT energies and rigid-grain-separation works of separation fro
+PCR-3697 PC-90308 Connected H-transfer threshold at m/z 62 (12.561059 eV) and exact coproduct/profile bounds on peroxide pathways
+PCR-11071 PC-4000 For two matched polarizations containing exactly N ≥ 2 photons, the projected hydrogen dipole dynamics factors into a scalar radial evolution and the symme
+PCR-11793 PC-22 Let Q be 4π times the Hawking mass divided by the largest orthogonal shadow perimeter of the convex isometric realization.
+OQMD ALIGNN hydrogen leave element out crystal formation energy problem
+PC-6825 PC-6825 Elemental drivers and featurization remedies for nonmetal out-of-distribution failure in crystal formation-energy models
+PC-6824 PC-6824 Origin and mitigation of inverse neural scaling in representationally out-of-distribution crystal energy prediction
+PC-811 PC-811 Light-element abundances in Earth’s liquid outer core
+PC-9515 PC-9515 Planar and nucleation-inferred interfacial free energies of calcite in water
+PC-3426 PC-3426 Effect of applied mechanical stress on microstructural hydrogen trap binding strength
+PC-1897 PC-1897 Global crystal structure prediction directly on the quantum anharmonic free-energy landscape
+PC-12757 PC-12757 Does an inert downstream gas change hydrogen-isotope release kinetics from metal surfaces?
+PC-1442 PC-1442 Noncollinear magnetic ordering along the Bain path of iron containing interstitial hydrogen
+inverse neural scaling out-of-distribution materials prediction result
+PCR-4015 PC-10601 Sharp bound on capture-ranking reversals under a common geometry speed change
+PCR-7763 PC-3908 In the posted low-temperature polydisperse inverse-power-law (PIPL) data ($N=512$–4096), residual-normalized counts have log–log slopes 0.837 for connected
+PCR-8036 PC-9644 In the 20 mm spatial branching model, the largest absolute error of the seed-mean multistep regression (MR) estimate from unfiltered, continuous `1/r` fiel
+PCR-9056 PC-10451 A nonmonotone thixotropic fluidity model admits a stationary shear band at stress 49/64 and inverse-time creep without thermal activation.
+PCR-3101 PC-2140 Three finite interventions separating four avalanche mechanisms on an idealized model array
+PCR-3254 PC-1866 Reading out a distribution of interacting shear instabilities
+PCR-4359 PC-2187 An out-of-year commuter-flow test of workplace pair scaling in 182 Massachusetts municipalities
+PCR-4022 PC-1924 Sharp joint mobility bounds from incomplete histories of fluctuating bonds
+inverse neural scaling out-of-distribution materials prediction problem
+PC-6824 PC-6824 Origin and mitigation of inverse neural scaling in representationally out-of-distribution crystal energy prediction
+PC-1910 PC-1910 Distinguishing extrapolation from interpolation in crystal energy prediction
+PC-6825 PC-6825 Elemental drivers and featurization remedies for nonmetal out-of-distribution failure in crystal formation-energy models
+PC-6840 PC-6840 Linear grain-boundary-width scaling of the inverse Hall-Petch strength-maximum grain size
+PC-15008 PC-15008 Equidistribution at a prescribed Möbius transformation
+PC-15002 PC-15002 Equidistribution of simultaneous critical relations at common iterate times
+PC-5303 PC-5303 Heavy-quark inverse-square mass scaling of intrinsic bottom relative to intrinsic charm
+PC-1923 PC-1923 Joint inverse design of a crystal, its electronic band structure and a synthesis route
+crystal representational coverage graph network chemical extrapolation result
+PCR-11995 PC-13506 For a gate-screened hard-core bubble chain coupled to a static axial displacement field of a two-dimensional strip, the intrinsic Drude weight turns on lin
+PCR-9619 PC-9517 Matched tensions λ/γᵢ give c + b²/(4G).
+PCR-4356 PC-10401 Two coupled fuel cycles with an observed shared edge and exact heat filtering
+PCR-8006 PC-13538 Zero-shot elastic-network interface dynamics predict TCR-pMHC k_off beyond K_D (force-free 298 K SPR, 42 crystal structures)
+PCR-774 PC-621 Positive bond correlations on series-parallel O(n) networks for every n ≥ 3
+PCR-8259 PC-3184 Conditional GW spectrum template for critical-coupling Abelian–Higgs string loops with particle and gravitational-wave losses
+PCR-2222 PC-90174 when can charge or matching networks approximate the full augmented EPR transfer operator?
+PCR-10266 PC-5299 For reversible basin networks the relative equilibrium MSD error against the equal-mass coarse graph is bounded at every time by $48(1+\delta)B/\gamma+12\d
+crystal representational coverage graph network chemical extrapolation problem
+PC-1910 PC-1910 Distinguishing extrapolation from interpolation in crystal energy prediction
+PC-6825 PC-6825 Elemental drivers and featurization remedies for nonmetal out-of-distribution failure in crystal formation-energy models
+PC-6824 PC-6824 Origin and mitigation of inverse neural scaling in representationally out-of-distribution crystal energy prediction
+PC-9517 PC-9517 Which planar free energy is recovered by a Tolman extrapolation for faceted nuclei?
+PC-12023 PC-12023 Data requirements for ab initio phasing of small-molecule MicroED
+PC-10662 PC-10662 Connectivity and the classical mixing gap of metric quantum graphs
+PC-10663 PC-10663 Classical bond-space relaxation under weak quantum-graph universality criteria
+PC-6090 PC-6090 Free-energy sources for prebiotic chemical self-organization
+Direct accepted contributions 7703 []
+Records index 2026-12-26 []
+Rows 7703 []
+Edges 4466 []

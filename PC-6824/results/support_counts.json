@@ -1,0 +1,312 @@
+{
+  "source_n": 1004587,
+  "crystals_by_z": {
+    "3": 58023,
+    "4": 42111,
+    "5": 46445,
+    "6": 16660,
+    "7": 34805,
+    "8": 154520,
+    "9": 19356,
+    "11": 37315,
+    "12": 57529,
+    "13": 48310,
+    "14": 53266,
+    "15": 27945,
+    "16": 36203,
+    "17": 17034,
+    "19": 36171,
+    "20": 34453,
+    "21": 48778,
+    "22": 49668,
+    "23": 46361,
+    "24": 56448,
+    "25": 61948,
+    "26": 60673,
+    "27": 61909,
+    "28": 66269,
+    "29": 75247,
+    "30": 60726,
+    "31": 45222,
+    "32": 51071,
+    "33": 58791,
+    "34": 31010,
+    "35": 13656,
+    "36": 26,
+    "37": 34888,
+    "38": 35390,
+    "39": 43961,
+    "40": 39741,
+    "41": 35143,
+    "42": 36273,
+    "43": 30830,
+    "44": 38640,
+    "45": 44834,
+    "46": 47496,
+    "47": 46039,
+    "48": 40274,
+    "49": 46540,
+    "50": 49145,
+    "51": 43502,
+    "52": 50090,
+    "53": 11106,
+    "54": 65,
+    "55": 30767,
+    "56": 39404,
+    "57": 31057,
+    "58": 27348,
+    "59": 29227,
+    "60": 29224,
+    "61": 18431,
+    "62": 28121,
+    "63": 25930,
+    "64": 28792,
+    "65": 26672,
+    "66": 30544,
+    "67": 30668,
+    "68": 30502,
+    "69": 30460,
+    "70": 26347,
+    "71": 34000,
+    "72": 37027,
+    "73": 33844,
+    "74": 33450,
+    "75": 32667,
+    "76": 33383,
+    "77": 41512,
+    "78": 42471,
+    "79": 46871,
+    "80": 38066,
+    "81": 41064,
+    "82": 42946,
+    "83": 40403,
+    "89": 18559,
+    "90": 17008,
+    "91": 17312,
+    "92": 17851,
+    "93": 15007,
+    "94": 15968
+  },
+  "crystals_by_h_active_column": {
+    "1": 181367,
+    "19": 0,
+    "30": 556243,
+    "36": 0,
+    "46": 181367,
+    "64": 178881,
+    "73": 721768,
+    "78": 356527,
+    "86": 530895
+  },
+  "sampling": [
+    {
+      "n": 80,
+      "runs": 10,
+      "krypton_xenon_per_run": {
+        "36": {
+          "probability": 0.9979315314192747,
+          "log10": -0.000899
+        },
+        "54": {
+          "probability": 0.9948367481148409,
+          "log10": -0.002248
+        }
+      },
+      "missing_element_union_upper": 1.0,
+      "log10_common_union_upper": 2.5328390503107947,
+      "log10_active_channel_union_upper": -4.967871031881513
+    },
+    {
+      "n": 241,
+      "runs": 10,
+      "krypton_xenon_per_run": {
+        "36": {
+          "probability": 0.9937812022452746,
+          "log10": -0.002709
+        },
+        "54": {
+          "probability": 0.9845251450184437,
+          "log10": -0.006773
+        }
+      },
+      "missing_element_union_upper": 1.0,
+      "log10_common_union_upper": 1.7555329781544207,
+      "log10_active_channel_union_upper": -18.67897128907175
+    },
+    {
+      "n": 803,
+      "runs": 10,
+      "krypton_xenon_per_run": {
+        "36": {
+          "probability": 0.9794234083723183,
+          "log10": -0.00903
+        },
+        "54": {
+          "probability": 0.9493487008309014,
+          "log10": -0.022574
+        }
+      },
+      "missing_element_union_upper": 1.0,
+      "log10_common_union_upper": -0.9577962923541631,
+      "log10_active_channel_union_upper": -66.54007901913953
+    },
+    {
+      "n": 2411,
+      "runs": 8,
+      "krypton_xenon_per_run": {
+        "36": {
+          "probability": 0.9394360317083258,
+          "log10": -0.027133
+        },
+        "54": {
+          "probability": 0.8553950151974545,
+          "log10": -0.067833
+        }
+      },
+      "missing_element_union_upper": 1.0,
+      "log10_common_union_upper": -8.818111050874325,
+      "log10_active_channel_union_upper": -203.57766737725257
+    },
+    {
+      "n": 8036,
+      "runs": 8,
+      "krypton_xenon_per_run": {
+        "36": {
+          "probability": 0.8115405579310434,
+          "log10": -0.09069
+        },
+        "54": {
+          "probability": 0.5932956363672216,
+          "log10": -0.226729
+        }
+      },
+      "missing_element_union_upper": 1.0,
+      "log10_common_union_upper": -35.97554369608925,
+      "log10_active_channel_union_upper": -682.6145552449238
+    },
+    {
+      "n": 24110,
+      "runs": 4,
+      "krypton_xenon_per_run": {
+        "36": {
+          "probability": 0.5317320251576204,
+          "log10": -0.274307
+        },
+        "54": {
+          "probability": 0.20616672371524541,
+          "log10": -0.685781
+        }
+      },
+      "missing_element_union_upper": 1.0,
+      "log10_common_union_upper": -113.88165321871939,
+      "log10_active_channel_union_upper": -2051.811396011245
+    },
+    {
+      "n": 80366,
+      "runs": 4,
+      "krypton_xenon_per_run": {
+        "36": {
+          "probability": 0.11441501509324382,
+          "log10": -0.941517
+        },
+        "54": {
+          "probability": 0.004427513611104365,
+          "log10": -2.35384
+        }
+      },
+      "missing_element_union_upper": 0.4753701148173928,
+      "log10_common_union_upper": -385.4849475990235,
+      "log10_active_channel_union_upper": -6842.69124736835
+    },
+    {
+      "n": 265210,
+      "runs": 2,
+      "krypton_xenon_per_run": {
+        "36": {
+          "probability": 0.00034577019750379784,
+          "log10": -3.461212
+        },
+        "54": {
+          "probability": 2.222144687800527e-09,
+          "log10": -8.653228
+        }
+      },
+      "missing_element_union_upper": 0.0006915448392969713,
+      "log10_common_union_upper": -1278.2105962386177,
+      "log10_active_channel_union_upper": -22584.69796643278
+    },
+    {
+      "n": 401834,
+      "runs": 1,
+      "krypton_xenon_per_run": {
+        "36": {
+          "probability": 1.7055082614966732e-06,
+          "log10": -5.768146
+        },
+        "54": {
+          "probability": 3.7955021150767915e-15,
+          "log10": -14.420731
+        }
+      },
+      "missing_element_union_upper": 1.7055082652921754e-06,
+      "log10_common_union_upper": -1938.130662273365,
+      "log10_active_channel_union_upper": -34220.18757741204
+    },
+    {
+      "n": 642935,
+      "runs": 1,
+      "krypton_xenon_per_run": {
+        "36": {
+          "probability": 2.9082816561712007e-12,
+          "log10": -11.536364
+        },
+        "54": {
+          "probability": 1.4391859539212228e-29,
+          "log10": -28.841883
+        }
+      },
+      "missing_element_union_upper": 2.9082816561712007e-12,
+      "log10_common_union_upper": -3102.163403285625,
+      "log10_active_channel_union_upper": -54752.85827995132
+    },
+    {
+      "n": 803669,
+      "runs": 1,
+      "krypton_xenon_per_run": {
+        "36": {
+          "probability": 6.702727695881911e-19,
+          "log10": -18.173748
+        },
+        "54": {
+          "probability": 3.659626290083458e-46,
+          "log10": -45.436563
+        }
+      },
+      "missing_element_union_upper": 6.702727695881911e-19,
+      "log10_common_union_upper": -3878.185230627131,
+      "log10_active_channel_union_upper": -68441.3054149775
+    }
+  ],
+  "simultaneous_certificates": [
+    {
+      "drop_last": false,
+      "runs_1pct_up": 21,
+      "minimum_seen": 8036,
+      "channel_union_strict_upper": "1e-681",
+      "common_elements_union_strict_upper": "1e-35",
+      "runs_33pct_up": 5,
+      "rare_elements_sum_33pct_up": 0.0006932503504705449,
+      "all_elements_union_strict_upper_33pct_up": "0.000694"
+    },
+    {
+      "drop_last": true,
+      "runs_1pct_up": 21,
+      "minimum_seen": 8032,
+      "channel_union_strict_upper": "1e-681",
+      "common_elements_union_strict_upper": "1e-35",
+      "runs_33pct_up": 5,
+      "rare_elements_sum_33pct_up": 0.0006934943138382117,
+      "all_elements_union_strict_upper_33pct_up": "0.000694"
+    }
+  ]
+}

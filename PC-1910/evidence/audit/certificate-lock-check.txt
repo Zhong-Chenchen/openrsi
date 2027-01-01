@@ -1,0 +1,37 @@
+U4 train_element_limit 3 test_element_count 4 fixed_formulas 82 low_rows 371 high_rows 300 pairs 5341
+U4 tau 0.10 eligible_pairs 41 eligible_formulas 7 eligible_high_rows 17
+U4 tau 0.10 graph certified_pairs 0 formulas 0 high_rows 0
+U4 tau 0.10 composition certified_pairs 0 formulas 0 high_rows 0
+U4 tau 0.10 frozen certified_pairs 0 formulas 0 high_rows 0
+U4 tau 0.05 eligible_pairs 335 eligible_formulas 21 eligible_high_rows 113
+U4 tau 0.05 graph certified_pairs 2 formulas 1 high_rows 1
+  Co3Li7Mn2O12 JVASP-142152 JVASP-132981 gap 0.1021500000000000
+  Co3Li7Mn2O12 JVASP-142155 JVASP-132981 gap 0.1135700000000002
+U4 tau 0.05 composition certified_pairs 0 formulas 0 high_rows 0
+U4 tau 0.05 frozen certified_pairs 5 formulas 1 high_rows 5
+  CoLi3MnO5 JVASP-144110 JVASP-112763 gap 0.1300800000000004
+  CoLi3MnO5 JVASP-144110 JVASP-117123 gap 0.1467700000000001
+  CoLi3MnO5 JVASP-144110 JVASP-119584 gap 0.1462800000000000
+U4 constant_baseline_proof strict intervals disjoint whenever gap >= 2*tau
+M4 train_element_limit 3 test_element_count 4 fixed_formulas 335 low_rows 1030 high_rows 1672 pairs 97734
+M4 tau 0.10 eligible_pairs 91 eligible_formulas 32 eligible_high_rows 55
+M4 tau 0.10 graph certified_pairs 2 formulas 2 high_rows 2
+  FeMgO6Si2 MProw-120749 MProw-113160 gap 0.227368663500000
+  O7PrSi2Y MProw-129873 MProw-126494 gap 0.3405715668181828
+M4 tau 0.10 composition certified_pairs 0 formulas 0 high_rows 0
+M4 tau 0.10 frozen certified_pairs 4 formulas 3 high_rows 3
+  CoLi3MnO5 MProw-75988 MProw-83943 gap 0.201203966000000
+  CoLi5Mn2O8 MProw-76997 MProw-84957 gap 0.2046218487499995
+  Cu3La4MoO12 MProw-113069 MProw-103886 gap 0.2146889777500006
+NOTE primary graph certificate present
+M4 tau 0.05 eligible_pairs 3942 eligible_formulas 64 eligible_high_rows 600
+M4 tau 0.05 graph certified_pairs 25 formulas 3 high_rows 10
+  CoLi5Mn2O8 MProw-81938 MProw-85916 gap 0.1011204418750005
+  CoLi5Mn2O8 MProw-81938 MProw-85918 gap 0.1005376443749995
+  CoLi5Mn2O8 MProw-81938 MProw-85919 gap 0.1026090462500005
+M4 tau 0.05 composition certified_pairs 0 formulas 0 high_rows 0
+M4 tau 0.05 frozen certified_pairs 68 formulas 4 high_rows 17
+  Co3Li7Mn2O12 MProw-76000 MProw-80027 gap 0.1090315620833334
+  Co3Li7Mn2O12 MProw-76001 MProw-80005 gap 0.1055782837500014
+  Co3Li7Mn2O12 MProw-76001 MProw-80006 gap 0.1029562241666681
+M4 constant_baseline_proof strict intervals disjoint whenever gap >= 2*tau

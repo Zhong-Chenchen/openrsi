@@ -1,0 +1,118 @@
+Cheon SiO2 summary audit
+
+LOCAL SOURCE SHA-256
+SiO2_03_summary.txt 6c4cc26cc42e3d81c334a26f8272adbddc19361716c70d375f7f78a7cde09b1d
+SiO2_04_summary.txt 6856d4207befb7af00d9747eeb66b2c2cff6c8608e44fbdcf39a3d7b0c0ad986
+SiO2_05_summary.txt 4edfeee80d1090048ac92ae3e178a8e02ea9bf5c7e33524d7562859df51265c5
+SiO2_06_summary.txt bda127f86ae40fe663dd8be3db3e511780e2cdc29decdbe9ae10a0c3f0e4e357
+SiO2_07_summary.txt 03695b01d959d2d773da63081034c7721e2111259a307a1c75cdd7cea6f623b5
+SiO2_08_summary.txt 45f342457cf50fbe01845a7941f561c5e93d774321bf21aec9f6eb3fb3d4e4bc
+SiO2_09_summary.txt 2404cbdce1d81b5f97594aaefa64b8c90df062b409d5c023a3169f7b9621701b
+cheon_all_aggregate.csv 0dce19823cc04efa9e66b752b72ef1c72e0ebbfceafdef3639ed1bbca6c430e7
+2012.02920.pdf b1808cc1b9bd70ea438ec911c3c2da90b7650161b90502c1ce7e49248cb06a4f
+
+BASELINE REPRODUCTION AND PLANNED-TRIAL CONVERGENCE BOUNDS
+batch Nplanned Nrows missing conv ionic_false electronic_false unresolved error overflow(including overlaps) bounds_for_converged
+03 10000 9160 840 138 1091 708 7128 95 4444 [1.38%, 82.01%]
+04 10000 9620 380 152 1504 824 7065 75 4576 [1.52%, 76.72%]
+05 1000 992 8 443 535 0 9 5 0 [44.30%, 46.50%]
+06 6000 5995 5 5238 597 0 52 108 1 [87.30%, 90.05%]
+07 2000 1996 4 1384 600 0 12 0 0 [69.20%, 70.00%]
+08 2000 1922 78 1102 792 0 6 22 1 [55.10%, 60.40%]
+09 2000 1733 267 811 915 0 7 0 0 [40.55%, 54.25%]
+All seven status rows exactly reproduce the previous aggregate CSV. Unresolved, error, and absent rows are success-unknown in the bounds.
+
+INITIAL METADATA, AS RECORDED IN SUMMARY ROWS
+03 formula_units {1:807, 2:802, 3:776, 4:755, 5:720, 6:771, 7:790, 8:768, 9:750, 10:714, 11:640, 12:748}, missing=119, initial_volume_per_formula range=60.478..66.842 Å³; cap=2000, cores=8
+04 formula_units {1:886, 2:791, 3:817, 4:802, 5:815, 6:817, 7:788, 8:823, 9:787, 10:723, 11:720, 12:758}, missing=93, initial_volume_per_formula range=45.819..94.945 Å³; cap=2000, cores=8
+05 formula_units {2:84, 3:93, 4:78, 5:89, 6:92, 7:88, 8:71, 9:99, 10:100, 11:101, 12:92}, missing=5, initial_volume_per_formula range=45.817..94.944 Å³; cap=2000, cores=32
+06 formula_units {2:1909, 3:2009, 4:1969}, missing=108, initial_volume_per_formula range=45.817..94.955 Å³; cap=3000, cores=32
+07 formula_units {6:1996}, missing=0, initial_volume_per_formula range=45.830..94.905 Å³; cap=3000, cores=32
+08 formula_units {8:1900}, missing=22, initial_volume_per_formula range=45.826..94.945 Å³; cap=3000, cores=32
+09 formula_units {12:1733}, missing=0, initial_volume_per_formula range=45.826..94.953 Å³; cap=3000, cores=32
+The paper's Table 1 lists batch 05 as 2 formula units. Its summary contains valid nfu values 2 through 12.
+
+PAIR IDENTITY CHECK
+left-right shared_suffix both_have_initial_nfu_and_volume same_suffix_nfu_and_exact_volume any_suffix_nfu_and_exact_volume any_suffix_nfu_near_volume_and_same_sg
+03-04 8801 8598 0 0 0
+03-05 906 889 0 0 0
+03-06 5480 5320 0 0 0
+03-07 1812 1788 0 0 0
+03-08 1744 1702 0 0 0
+03-09 1579 1558 0 0 0
+04-05 956 937 0 0 0
+04-06 5761 5600 0 0 0
+04-07 1926 1904 0 0 0
+04-08 1856 1812 0 0 0
+04-09 1672 1653 0 0 0
+05-06 992 964 0 0 0
+05-07 990 985 0 0 0
+05-08 952 942 0 0 0
+05-09 858 853 0 0 0
+06-07 1995 1955 0 0 0
+06-08 1921 1860 0 0 0
+06-09 1732 1696 0 0 0
+07-08 1918 1896 0 0 0
+07-09 1729 1729 0 0 0
+08-09 1670 1649 0 0 0
+Near-volume comparison uses relative tolerance 1e-9 and matching initial space-group text. A match is only a candidate starting structure.
+
+EARLIEST VISIBLE SUMMARY EVIDENCE
+batch category rows numeric_steps min median <=1 <=5 <=10 <=100; categories overlap and step count is parsed output, not an SCF failure index
+03 explicit_electronic_false 708 708 2 30.5 0 142 218 579
+03 unresolved_malformed 7104 7104 1 41.0 29 789 1348 5511
+03 float_overflow_message 4444 4444 2 47.0 0 460 750 3345
+03 ionic_false 1091 1091 2000 2000 0 0 0 0
+04 explicit_electronic_false 824 824 2 37.0 0 152 231 616
+04 unresolved_malformed 7047 7047 1 44 23 777 1354 5343
+04 float_overflow_message 4576 4576 2 52.0 0 434 742 3287
+04 ionic_false 1504 1504 2000 2000.0 0 0 0 0
+05 unresolved_malformed 9 9 4 354 0 1 1 3
+05 ionic_false 535 535 2000 2000 0 0 0 0
+06 unresolved_malformed 52 52 7 514.5 0 0 1 10
+06 float_overflow_message 1 1 3000 3000 0 0 0 0
+06 ionic_false 597 597 3000 3000 0 0 0 0
+07 unresolved_malformed 12 12 233 958.0 0 0 0 0
+07 ionic_false 600 600 3000 3000.0 0 0 0 0
+08 unresolved_malformed 6 6 6 742.5 0 0 1 2
+08 float_overflow_message 1 1 3000 3000 0 0 0 0
+08 ionic_false 792 792 3000 3000.0 0 0 0 0
+09 unresolved_malformed 7 7 4 572 0 1 1 1
+09 ionic_false 915 915 3000 3000 0 0 0 0
+
+COMMON INITIAL-SIZE AND VOLUME WINDOW (POST-HOC DESCRIPTIVE SELECTION)
+nfu in {2,3,4}; 61 <= initial volume / nfu < 66 Å³
+batch observed converged ionic_false electronic_false unresolved error conv_by_2000 conv_after_2000 unknown_initial_metadata conservative_final_success_bounds
+03 1836 67 493 68 1208 0 67 0 959 [2.40%, 79.93%]
+04 246 8 64 11 163 0 8 0 473 [1.11%, 89.57%]
+05 27 21 5 0 1 0 21 0 13 [52.50%, 87.50%]
+06 576 518 51 0 7 0 454 64 113 [75.18%, 92.60%]
+Unknown initial metadata is the number of planned trials lacking a usable summary size or volume. Bounds pessimistically allow all those trials to belong to this stratum. Final success has the batch's own step cap.
+
+BATCHES 06-09 BY NORMALIZED INITIAL VOLUME, INCLUDING ALL RECORDED SIZES
+The 3000-step and 32-core settings match the paper's table. Ranges are lower-inclusive and upper-exclusive in Å³ per formula unit.
+V/nfu in [45, 55):
+06 1197 1131 64 0 2 0 1024 107 113 [86.34%, 95.11%]
+07 407 319 88 0 0 0 237 82 4 [77.62%, 78.59%]
+08 384 261 122 0 1 0 184 77 100 [53.93%, 74.79%]
+09 366 201 164 0 1 0 116 85 267 [31.75%, 74.09%]
+V/nfu in [55, 65):
+06 1235 1121 103 0 11 0 986 135 113 [83.16%, 92.36%]
+07 410 298 111 0 1 0 230 68 4 [71.98%, 73.19%]
+08 412 245 167 0 0 0 179 66 100 [47.85%, 67.38%]
+09 363 190 172 0 1 0 97 93 267 [30.16%, 72.70%]
+V/nfu in [65, 75):
+06 1172 1039 123 0 10 0 899 140 113 [80.86%, 90.43%]
+07 415 276 134 0 5 0 205 71 4 [65.87%, 68.02%]
+08 385 215 167 0 3 0 147 68 100 [44.33%, 65.57%]
+09 372 167 205 0 0 0 83 84 267 [26.13%, 67.92%]
+V/nfu in [75, 85):
+06 1229 1050 164 0 15 0 885 165 113 [78.24%, 87.78%]
+07 393 251 137 0 5 0 177 74 4 [63.22%, 65.49%]
+08 399 208 190 0 1 0 135 73 100 [41.68%, 61.92%]
+09 353 145 206 0 2 0 78 67 267 [23.39%, 66.77%]
+V/nfu in [85, 95):
+06 1054 897 143 0 14 0 750 147 113 [76.86%, 87.75%]
+07 371 240 130 0 1 0 164 76 4 [64.00%, 65.33%]
+08 320 173 146 0 1 0 108 65 100 [41.19%, 65.24%]
+09 279 108 168 0 3 0 52 56 267 [19.78%, 69.23%]

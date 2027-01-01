@@ -1,0 +1,4 @@
+80 108 tensors 20000 max pairs
+803 108 tensors 20000 max pairs
+8036 108 tensors 20000 max pairs
+14119 structures 233936 atoms 24781170 bytes c5320a9a556956e712f8f4cc19886cbc46d77806cdf3260e32dc1bb0c17a925a

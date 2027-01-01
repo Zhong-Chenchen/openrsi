@@ -1,0 +1,97 @@
+# Independent mathematical review of conditional analysis B
+
+Review opened 2026-12-29 17:22 UTC. The finite arguments below were developed from the written plan, task, prior protocol review and the two cached articles listed at the end. The constructions are analytic. They use no observed energies, fitted predictions or numerical experiments. They concern a conditional class of perturbations of forecasts per atom. Nothing in the task supplies this class as a law for DFT.
+
+## 1. Attribution, hypotheses and a check on the assignment proof
+
+For each center species $z$, let $T_z$ be the finite training descriptor set, $d(x)$ the distance to $T_z$, and $\rho$ Euclidean distance within this species. The measure $\mu_C$ puts mass $1/N_C$ at each site, summing multiplicities. Write $R(C)=\int d\,d\mu_C$, $D$ for direct like-center transport with cost $\rho$, and $W$ for transport with cost
+
+$$c(x,y)=\min\{\rho(x,y),d(x)+d(y)\}.$$
+
+Use the projected descriptors, identifying coincident vectors within each center species. The physical environments need only carry a pseudometric. For the main statements suppose each relevant $T_z$ is nonempty. Within each species, identifying all training vectors with a single point gives shortest-path metric $c$ on the quotient. A route avoiding the identified point costs at least the direct distance. A route visiting it pays at least the two endpoint distances, attained by going through nearest anchors. A scalar $h_z$ vanishing on training vectors is 1-Lipschitz in $\rho$ precisely when it is 1-Lipschitz in $c$ and zero at that identified point.
+
+This cost and duality have precedents. Bubenik and Elchesen, *Relative Optimal Transport*, arXiv:2411.05678v3, Eq. (6.1), Lemma 6.2, Definition 6.9, Lemma 6.15 and Theorem 7.6 give the quotient cost, its Lipschitz inequality, relative transport, the distance to zero and relative Kantorovich–Rubinstein duality. The finite set of distinct vectors with its Euclidean metric and nonempty training subset meets the hypotheses separately in each species. Their marginals are specified off the training set. With equal original species masses, full transport under $c$ has the same value. To see this, keep off-anchor to off-anchor flows, then pair off-anchor surplus and deficit through the identified point as far as possible. Replacing two such legs by a single edge never increases cost. Fill remaining imbalances from or to the original anchor mass and match excess anchor mass at zero cost. The reverse direction follows by forgetting anchor marginals. The extremum of a single change is $R$, attained for every crystal simultaneously by $h=d$. The paired extremum is $W$. Maximizers for different pairs may disagree.
+
+De, Bartók, Csányi and Ceriotti, *Comparing molecules and solids across structural and alchemical space*, arXiv:1601.04077v2, Sec. II.B, Eqs. (10)–(11), and II.D already discuss optimal assignment, its doubly stochastic formulation and replication to the least common multiple for periodic structures. Their local similarities and entropy-regularized variant differ from the cost above. The PC-1910-specific use is to quantify what a restricted perturbation invisible to the training environments could change within a held-out formula. A priority claim for transport duality or cell replication would be unwarranted.
+
+A constructive check avoids any issue with treating left and right copies as independent functions. Replicate both crystals to $m=\operatorname{lcm}(N_H,N_L)$ sites. Each species has the same copy count on both sides. Sum its minimum assignment costs and divide the combined sum by $m$. For one species use every left-to-right arc of cost $c$, including matched arcs, and the matched reverse arcs of cost $-c$. A negative directed simple cycle would improve the matching by alternating reassignment. Add a source with zero arcs to all vertices and take shortest distances $\ell$. Put $u_i=-\ell(x_i)$ and $v_j=-\ell(y_j)$ for left and right copies. Then $u_i-v_j\le c(x_i,y_j)$ with equality on chosen matches. Define on the full descriptor space of this species
+
+$$g(a)=\min_j\{c(a,y_j)+v_j\}.$$
+
+This function is 1-Lipschitz in $c$. It satisfies $g(x_i)=u_i$ by matched equality. For the right copy paired with $i$, $g(y_j)\le v_j$ by its own term and $g(y_j)\ge u_i-c(x_i,y_j)=v_j$ by Lipschitz continuity. Thus both sides arise from the same scalar even with duplicate vectors. Subtract $g$ at any training point, which leaves the difference invariant by species balance. Every transport plan, including a fractional one, has cost at least that difference by integrating the Lipschitz inequality. This proves optimality and invariance to further replication.
+
+An empty $T_z$ permits arbitrary constants on that species. A crystal containing it then has unbounded single perturbations. Formula-balanced contrasts still have finite extrema with direct cost in that block. Fix any one value there to zero when optimizing these contrasts. An expression such as $|\infty-\infty|$ cannot be used as a check. A species missing at one endpoint also prevents a finite-radius comparison across endpoints for affected crystals.
+
+## 2. Stronger finite checks using the coverage definition
+
+Let $p_{C,z}(t)$ count sites of species $z$ with $d>t$, divided by the **total** crystal atom count. Then $p_C(t)=\sum_z p_{C,z}(t)$. For any like-center pairing, $|d(x)-d(y)|\le c(x,y)$, since distance to a set is 1-Lipschitz and nonnegative. Writing the absolute difference as an integral of binary disagreements gives
+
+$$W\ \ge\ \sum_z\int_0^\infty |p_{H,z}(t)-p_{L,z}(t)|\,dt\ \ge\ \int_0^\infty |p_H(t)-p_L(t)|\,dt\ \ge\ |R(H)-R(L)|.$$
+
+Indeed, for each threshold the matched mass in disagreement bounds the absolute tail imbalance. Sorting replicated distances within species and matching equal ranks attains the first integral for the scalar cost $|d(x)-d(y)|$ because the two exceedance sets are nested suffixes. The first integral can therefore be checked without an assignment solver. The final inequality uses the integral of a nonnegative variable's tail.
+
+For any fixed finite threshold $\theta\ge0$ and finite support, $p_H(\theta)>p_L(\theta)$ implies $W>0$. The positive difference persists on a right neighborhood up to the next distinct distance. In particular, an exact zero on an LL × HH pair with common finite threshold merits an implementation or precision check. More quantitatively, for $s>0$,
+
+$$p_H(\theta)-p_L(\theta)\le \mu_H\{\theta<d\le\theta+s\}+ W/s.$$
+
+To prove it, every matched pair with $d_H>\theta+s$ and $d_L\le\theta$ costs at least $s$. Their mass is at least $p_H(\theta+s)-p_L(\theta)$ whenever the difference is positive. Interchanging which endpoint provides the margin gives the same bound with $\mu_L\{\theta-s<d\le\theta\}$. Thus a large coverage difference at small $W$ requires threshold-adjacent mass. This bound concerns variation in the **distance** threshold and differs from sweeping the cutoff on the crystal fraction in analysis A.
+
+For nested small and large training sets, write $S_n=R_n(H)+R_n(L)$. At fixed descriptors and pair,
+
+$$0\le W_s-W_l\le S_s-S_l,\qquad S_n-W_n=\max_\pi\int (d_n(x)+d_n(y)-\rho(x,y))_+\,d\pi.$$
+
+The first inequality follows by comparing entrywise costs and then evaluating the small-set cost at an optimal large-set coupling. The entrywise decrease is bounded by the sum of endpoint decreases, whose integral is coupling independent. The identity follows by subtracting the minimized cost from the sum of the radii. Consequently the gain over the sum cannot increase, while the gain $D-W_n$ over direct transport cannot decrease. This applies to the same two structures at both sizes. A shift in the evaluated cohort can change pooled trends.
+
+## 3. Exact joint condition and a three-crystal counterexample
+
+Use a finite collection of test crystals indexed by $i$, with signed residuals $r_i$ per atom and formula labels $f(i)$. Let $A h$ have entries $\int h\,d\mu_i$, and $B b$ have entries $b_{f(i)}$. On the finite support of all test vectors let $K$ consist of the unit-Lipschitz perturbations vanishing at the training anchors. The inequalities $|h(x)|\le d(x)$ and $|h(x)-h(y)|\le\rho(x,y)$ within species suffice. Assign zero at the anchors and extend by the minimum of the value at a specified point plus its distance to the argument. The inequalities imply equality at each specified point. Thus $K$ is a compact symmetric convex polytope. If a species lacks training anchors, fix a representative to zero as above and absorb its constant into $b$.
+
+For coefficients $\alpha$ satisfying $B^T\alpha=0$, set $\sigma=\sum_i\alpha_i\mu_i$ and let $Q(\alpha)$ be the sum over species of the optimal transport costs between the positive and negative parts of $\sigma$ with cost $c$. These masses balance within every species since the coefficients sum to zero within every formula. Relative duality on finite sets gives $Q(\alpha)=\max_{h\in K}\alpha^TAh$. For any given scale $k\ge0$, the best simultaneous uniform error after a formula shift is exactly
+
+$$E(k)=\min_{h\in kK,b}\|r-Ah-Bb\|_\infty
+=\max_{B^T\alpha=0,\ \|\alpha\|_1\le1}\big[\alpha^Tr-kQ(\alpha)\big].$$
+
+Proof. For $t\ge0$ the attainable vectors with slack $t$ form $C=kAK+\operatorname{im}B+[-t,t]^m$, where $m$ here is the number of test rows. This is a closed convex set, the sum of a compact set and a subspace. Membership implies $\alpha^Tr\le kQ(\alpha)+t\|\alpha\|_1$ for every such balanced coefficient vector. Conversely, if $r$ lies outside $C$, take its nearest Euclidean point $y$ in $C$ and put $\alpha=r-y$. Differentiating squared distance along the segment from $y$ to any $x\in C$ gives $\alpha^T(x-y)\le0$. Thus $\alpha$ annihilates the subspace and $\alpha^Tr>\sup_{x\in C}\alpha^Tx=kQ(\alpha)+t\|\alpha\|_1$. Normalizing proves the reverse implication. The maximum includes $\alpha=0$, so it is nonnegative and the displayed equality follows by minimizing $t$.
+
+All strict hits after this hypothetical adjustment exist exactly when $E(k)<\tau$. Exact joint representation needs $|\alpha^Tr|\le kQ(\alpha)$ for every balanced vector, including those with $Q=0$. The least scale is the supremum of $|\alpha^Tr|/Q(\alpha)$, taking a zero numerator at zero denominator to impose no constraint and a nonzero numerator there to imply infeasibility. A single pair gives the exact requirement $|r_i-r_j|/W_{ij}$ for those two rows by scaling a maximizing perturbation and choosing the shift. Its maximum over pairs is only a lower bound for the joint problem. A median of formula means summarizes pairwise requirements. Joint feasibility can also be checked directly with the finite linear inequalities for $h$, shifts and slack.
+
+Consider three same-formula crystals $A,B,M$ with $\mu_M=(\mu_A+\mu_B)/2$ and $w=W(A,B)>0$. Then both remaining pair costs equal $w/2$ by duality. For any $k_0>0$ assign hypothetical residuals $(0,0,k_0 w/2)$ in that order. Every pair fits at scale $k_0$. Any site-mean fit plus a formula offset has its middle-mixture prediction exactly the average of the endpoint predictions. The vector $\alpha=(-1/4,-1/4,1/2)$ has $Q=0$ and $\alpha^Tr=k_0 w/4$. The constant fit $k_0 w/4$ reaches this bound. Hence $E(k)=k_0 w/4$ for every $k$, even arbitrarily large. Three is minimal for failure of the complete family of pair checks within one formula since the two-row check is exact.
+
+This example can occur at the descriptor level in the specified periodic setting. In large periodic cells place one isolated homonuclear dimer per species for each of five species. Separate every dimer from all others and their periodic images by more than 4 Å. Use one common bond length for $A$ and another for $B$. Include both sets of isolated dimers with the same separations from other dimers in $M$. Equal contributions then give exactly the mixture above and the formulas agree after reduction. In the interval $(3.5,4)$ Å both radial weights are positive and strictly decreasing in the bond length because the taper and both Gaussian tails decrease. For fixed species the projected dimer vector is the two weights times a fixed unit vector in their respective blocks. The length-to-vector map is continuous and injective there. Use unary training dimers at the length of $A$ and unary development dimers at a strictly intermediate length. All development distances are identical across species, giving a common positive quantile. Then $p_A=0$, $p_B=1$, $p_M=1/2$. The two cross-bin pairs satisfy their individual constraints. This construction is a statement about a finite-cutoff descriptor and hypothetical residuals. No stability or DFT outcome is attributed to these configurations.
+
+## 4. The threshold cliff can reverse strict hits at a fixed tolerance
+
+Keep a common unary training length in $(3.5,4)$ Å. On one side of it the distance to the training vector increases continuously and strictly as one moves away in bond length, since both radial coordinates move monotonically. Choose a fixed interior development distance $\theta>0$. Two held-out five-species dimer cells can have constant site distances $\theta-\epsilon$ and $\theta+\epsilon$ for every sufficiently small $\epsilon>0$. Their poor fractions are 0 and 1. Their direct matching cost tends to zero by continuity of the inverse length map on this branch, hence $W$ also tends to zero.
+
+For any fixed strict tolerance $\tau>0$ choose a fixed positive scale $k$ and define $F(t)=\max(-t,t-\theta)$. This function is 1-Lipschitz and $F(0)=0$. Take the same base residual $\tau$ for this held-out formula in both hypothetical worlds. Add respectively $+kF(d)$ and $-kF(d)$ in the site mean. Both additions vanish on all training environments. For $0<\epsilon<\min(\theta/2,\tau/k)$ sufficiently small, the two residuals are $\tau-k\epsilon$ and $\tau+k\epsilon$ in one world, in the opposite order in the other. Both the sign of the absolute-error difference and which crystal succeeds reverse. The function and the baseline stay fixed as $\epsilon$ shrinks. The two absolute errors approach the decision boundary, as required by the small paired bound.
+
+## 5. Sharp distinction between vanishing sites and vanishing training totals
+
+Let $T$ have one row per training crystal, equal to its normalized descriptor masses on the union of train and test vectors. Work with the distinct vectors in each center species. A perturbation invisible in every training total only requires $Th=0$, a weaker condition than vanishing on every training site. For $s=\mu_H-\mu_L$, let $U$ be the supremum of $s^Th$ over unit-Lipschitz scalars with $Th=0$. Write $\mathcal D(q)$ for the sum of ordinary within-species transport costs with metric $\rho$ between the positive and negative parts of a signed vector $q$ balanced within each species. There is an exact finite characterization
+
+$$W\le U=\min_{\lambda:\ s-T^T\lambda\ \mathrm{balanced\ by\ species}}\mathcal D(s-T^T\lambda)\le D.$$
+
+The outside inequalities follow from inclusion of function classes, or from taking $\lambda=0$ for the upper bound. To prove the equality, for each pair of distinct vectors in the same species take one oriented incidence vector $a_e=e_x-e_y$ with length $c_e=\rho(x,y)>0$. Let $P$ be the orthogonal projection onto $\ker T$, and $V$ the convex hull of zero and all $\pm Pa_e/c_e$. Since $s$ is species-balanced, $Ps$ lies in the span of $V$. The least $q\ge0$ with $Ps\in qV$ is finite and attained. Every feasible $h$ has $h^Tv\le1$ on $V$, giving $U\le q$. If $q>0$, for any $0\le t<q$ let $y$ be the nearest point of $tV$ to $Ps$. As in the preceding proof, $v=Ps-y$ satisfies $v^TPs>t\max_{x\in V}v^Tx$. The maximum is positive because $v$ is nonzero in the span of the symmetric set $V$. Divide $v$ by this maximum to get a feasible $h\in\ker T$ with $s^Th>t$. This gives $U=q$, also immediate when $q=0$.
+
+Expanding the convex hull, $q$ is the minimum of $\sum_e c_e|b_e|$ with $P(s-\sum_e b_e a_e)=0$. The nullspace of $P$ is $\operatorname{im}T^T$. Thus the edge flow has divergence $s-T^T\lambda$. For fixed divergence one can remove cycles from the oriented nonnegative flow, then extract paths between surplus and deficit vertices, each time exhausting an edge or a remaining endpoint imbalance. Replacing each path by its direct edge cannot raise cost by the triangle inequality. The resulting minimum equals $\mathcal D$ because direct transport is itself a feasible flow. This proves the formula without an assumption about the rank of the training matrix.
+
+A fixed-threshold counterexample shows how large this distinction can be. For each of five species take a single unary training crystal of two separated homonuclear dimers, one at each of two lengths in $(3.5,4)$ Å. Write $u_z,v_z$ for the two descriptors, with $\rho(u_z,v_z)=b>0$ common across species. The only training constraint in the block is $h(u_z)+h(v_z)=0$. Any Lipschitz function may be shifted by a species constant to meet it, so $U=D$ on formula-balanced contrasts. Repeating those training measures leaves this argument valid at nested sizes.
+
+Along the branch starting at $u_z$ towards $v_z$ choose a development length sufficiently close to $u_z$ that $u_z$ is the unique nearest anchor, with fixed distance $\theta>0$. Choose nearby descriptors $a_{-,z},a_{+,z}$ at distances $\theta\mp\epsilon$ from $u_z$. Their separation $\delta$ is common across species and tends to zero. In the low crystal use one dimer each at $u_z,a_{-,z}$ per species. In the high crystal use $v_z,a_{+,z}$. Then $p_L=0$, $p_H=1/2$, and $0<W\le\delta/2$ by matching the two anchors at zero and the other dimers directly. In contrast the scalar
+
+$$h_z(x)=\left\langle x-(u_z+v_z)/2,\ (v_z-u_z)/b\right\rangle$$
+
+has unit Lipschitz constant and zero training mean. The high-minus-low gap is at least $(b-\delta)/2$. Direct matching costs at most $(b+\delta)/2$. Therefore $U\to b/2$ while $W\to0$ at fixed development threshold. This excludes a uniform multiplicative transfer of the pointwise-anchor bound to the training-total class, even on the requested binary support. Neither class imposes a local DFT energy decomposition. The construction gives an identifiability limit for the specified scalar perturbations.
+
+## Inspection record
+
+All commands used PC-1910/ as the working directory. The following times are UTC on 2026-12-29, rounded to each batch's observed tool return time. The reading scope comprised only these files and excerpts.
+
+- 17:22:42 — cat protocol.md, cat evidence/baseline/protocol-review.md, cat ../datasets/physics-commons-git/tasks/PC-001910/environment/task/task.md, wc -l .cache/ref/2411.05678.txt .cache/ref/1601.04077.txt
+- 17:22:52 — rg -n -i "abstract|theorem|proposition|corollary|duality|matching|example|relative metric" on each of .cache/ref/2411.05678.txt and .cache/ref/1601.04077.txt, date -u +%Y-%m-%dT%H:%M:%SZ
+- 17:23:24 — sed -n '1,21p;73,125p;445,516p;1356,1400p;1425,1467p;1723,1735p;1820,1856p' .cache/ref/2411.05678.txt, sed -n '1,34p;135,183p;220,308p' .cache/ref/1601.04077.txt
+- 17:23:40 — sed -n '1396,1412p;1820,1836p' .cache/ref/2411.05678.txt, sed -n '184,217p' .cache/ref/1601.04077.txt, date -u +%Y-%m-%dT%H:%M:%SZ
+- 17:25:34 — date -u +%Y-%m-%dT%H:%M:%SZ
+
+The report was written with a quoted heredoc to evidence/baseline/bound-review.md. The seal uses date -u. The requested own-session tool export command is python3 scripts/record_tools.py theory_review.
+Review sealed 2026-12-29T17:28:06Z.

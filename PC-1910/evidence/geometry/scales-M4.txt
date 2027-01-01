@@ -1,0 +1,5 @@
+evidence/results/M4/costs.csv 2
+evidence/results/M4/scales.csv 18
+evidence/results/M4/formula_scales.csv 6030
+M4 20000 pairs 97734 graph gap macro mean 0.07728447678380608 K median of formula means, maximum 0.08801537121344208 3.058695247881585
+M4 55000 pairs 97734 graph gap macro mean 0.05977424750280176 K median of formula means, maximum 0.07502791202729879 3.007399294185459

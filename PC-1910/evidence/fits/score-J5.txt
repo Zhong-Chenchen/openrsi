@@ -1,0 +1,11 @@
+composition max same-formula variation 7.947285984855057e-08
+composition_1910 max same-formula variation 2.384185791015625e-07
+composition_1911 max same-formula variation 2.384185791015625e-07
+composition_1912 max same-formula variation 2.384185791015625e-07
+evidence/results/J5/bins.csv 126
+evidence/results/J5/persistence.csv 27
+evidence/results/J5/change.csv 54
+evidence/results/J5/exposure.csv 81
+evidence/results/J5/oracles.csv 32
+evidence/results/J5/gaps.csv 30
+all joins and independent interval checks passed

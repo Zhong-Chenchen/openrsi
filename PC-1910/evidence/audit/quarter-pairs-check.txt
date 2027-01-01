@@ -1,0 +1,182 @@
+J5 fixed half split, nonempty intervals (ensemble, all seeds, frozen) 0 0 0
+U5 fixed half split, nonempty intervals (ensemble, all seeds, frozen) 0 0 0
+M5 fixed half split, nonempty intervals (ensemble, all seeds, frozen) 4 2 0
+All 204 frontier rows agree. Common all-seed interval open/closed 0.1247084181062216 0.14674213950000035
+Supremal common label perturbation for a nonempty interval 0.011016860696889375
+Strict tolerances. Listed hit errors are ensemble, all seeds and frozen.
+J5 1/4 20000 0.10 formulas 6 pairs 10 eligible 0 ensemble 0 allseed 0 frozen 0
+  20000 low unique crystals 8 MAE 0.04776397 hits 7
+  20000 high unique crystals 8 MAE 0.05501475 hits 6
+J5 1/4 20000 0.05 formulas 6 pairs 10 eligible 0 ensemble 0 allseed 0 frozen 0
+J5 1/4 55000 0.10 formulas 11 pairs 52 eligible 1 ensemble 0 allseed 0 frozen 0
+  55000 low unique crystals 18 MAE 0.05588744 hits 15
+  55000 high unique crystals 20 MAE 0.06221287 hits 15
+J5 1/4 55000 0.05 formulas 11 pairs 52 eligible 2 ensemble 0 allseed 0 frozen 0
+J5 1/4 both 0.10 formulas 2 pairs 2 eligible 0 ensemble 0 allseed 0 frozen 0
+  20000 low unique crystals 2 MAE 0.02745888 hits 2
+  20000 high unique crystals 2 MAE 0.01595636 hits 2
+  55000 low unique crystals 2 MAE 0.04008548 hits 2
+  55000 high unique crystals 2 MAE 0.02109246 hits 2
+J5 1/4 both 0.05 formulas 2 pairs 2 eligible 0 ensemble 0 allseed 0 frozen 0
+J5 2/4 20000 0.10 formulas 11 pairs 51 eligible 1 ensemble 0 allseed 0 frozen 0
+  20000 low unique crystals 19 MAE 0.06273542 hits 15
+  20000 high unique crystals 19 MAE 0.07838481 hits 14
+J5 2/4 20000 0.05 formulas 11 pairs 51 eligible 3 ensemble 0 allseed 0 frozen 0
+J5 2/4 55000 0.10 formulas 13 pairs 36 eligible 2 ensemble 0 allseed 0 frozen 0
+  55000 low unique crystals 22 MAE 0.04166023 hits 22
+  55000 high unique crystals 18 MAE 0.07595670 hits 14
+J5 2/4 55000 0.05 formulas 13 pairs 36 eligible 5 ensemble 0 allseed 0 frozen 0
+J5 2/4 both 0.10 formulas 5 pairs 21 eligible 1 ensemble 0 allseed 0 frozen 0
+  20000 low unique crystals 11 MAE 0.07033778 hits 9
+  20000 high unique crystals 9 MAE 0.12771784 hits 4
+  55000 low unique crystals 11 MAE 0.03988149 hits 11
+  55000 high unique crystals 9 MAE 0.05987187 hits 6
+J5 2/4 both 0.05 formulas 5 pairs 21 eligible 3 ensemble 0 allseed 0 frozen 0
+J5 3/4 20000 0.10 formulas 6 pairs 6 eligible 1 ensemble 0 allseed 0 frozen 0
+  20000 low unique crystals 6 MAE 0.05862861 hits 5
+  20000 high unique crystals 6 MAE 0.09617279 hits 5
+J5 3/4 20000 0.05 formulas 6 pairs 6 eligible 1 ensemble 0 allseed 0 frozen 0
+J5 3/4 55000 0.10 formulas 2 pairs 2 eligible 0 ensemble 0 allseed 0 frozen 0
+  55000 low unique crystals 2 MAE 0.04195724 hits 2
+  55000 high unique crystals 2 MAE 0.08676483 hits 1
+J5 3/4 55000 0.05 formulas 2 pairs 2 eligible 0 ensemble 0 allseed 0 frozen 0
+J5 3/4 both 0.10 formulas 1 pairs 1 eligible 0 ensemble 0 allseed 0 frozen 0
+  20000 low unique crystals 1 MAE 0.05555451 hits 1
+  20000 high unique crystals 1 MAE 0.08056364 hits 1
+  55000 low unique crystals 1 MAE 0.05886294 hits 1
+  55000 high unique crystals 1 MAE 0.10656385 hits 0
+J5 3/4 both 0.05 formulas 1 pairs 1 eligible 0 ensemble 0 allseed 0 frozen 0
+U5 1/4 20000 0.10 formulas 6 pairs 10 eligible 0 ensemble 0 allseed 0 frozen 0
+  20000 low unique crystals 8 MAE 0.04562584 hits 7
+  20000 high unique crystals 8 MAE 0.05053511 hits 7
+U5 1/4 20000 0.05 formulas 6 pairs 10 eligible 0 ensemble 0 allseed 0 frozen 0
+U5 1/4 55000 0.10 formulas 11 pairs 52 eligible 1 ensemble 0 allseed 0 frozen 0
+  55000 low unique crystals 18 MAE 0.05189482 hits 16
+  55000 high unique crystals 20 MAE 0.06172349 hits 15
+U5 1/4 55000 0.05 formulas 11 pairs 52 eligible 2 ensemble 0 allseed 0 frozen 0
+U5 1/4 both 0.10 formulas 2 pairs 2 eligible 0 ensemble 0 allseed 0 frozen 0
+  20000 low unique crystals 2 MAE 0.02613743 hits 2
+  20000 high unique crystals 2 MAE 0.01659279 hits 2
+  55000 low unique crystals 2 MAE 0.03090997 hits 2
+  55000 high unique crystals 2 MAE 0.01372567 hits 2
+U5 1/4 both 0.05 formulas 2 pairs 2 eligible 0 ensemble 0 allseed 0 frozen 0
+U5 2/4 20000 0.10 formulas 11 pairs 51 eligible 1 ensemble 0 allseed 0 frozen 0
+  20000 low unique crystals 19 MAE 0.06319519 hits 15
+  20000 high unique crystals 19 MAE 0.07939062 hits 13
+U5 2/4 20000 0.05 formulas 11 pairs 51 eligible 3 ensemble 0 allseed 0 frozen 0
+U5 2/4 55000 0.10 formulas 13 pairs 36 eligible 2 ensemble 0 allseed 0 frozen 0
+  55000 low unique crystals 22 MAE 0.03767299 hits 21
+  55000 high unique crystals 18 MAE 0.07989432 hits 13
+U5 2/4 55000 0.05 formulas 13 pairs 36 eligible 5 ensemble 0 allseed 0 frozen 0
+U5 2/4 both 0.10 formulas 5 pairs 21 eligible 1 ensemble 0 allseed 0 frozen 0
+  20000 low unique crystals 11 MAE 0.06597999 hits 9
+  20000 high unique crystals 9 MAE 0.12847976 hits 3
+  55000 low unique crystals 11 MAE 0.03430656 hits 11
+  55000 high unique crystals 9 MAE 0.06904791 hits 5
+U5 2/4 both 0.05 formulas 5 pairs 21 eligible 3 ensemble 0 allseed 0 frozen 0
+U5 3/4 20000 0.10 formulas 6 pairs 6 eligible 1 ensemble 0 allseed 0 frozen 0
+  20000 low unique crystals 6 MAE 0.05691580 hits 5
+  20000 high unique crystals 6 MAE 0.09374315 hits 5
+U5 3/4 20000 0.05 formulas 6 pairs 6 eligible 1 ensemble 0 allseed 0 frozen 0
+U5 3/4 55000 0.10 formulas 2 pairs 2 eligible 0 ensemble 0 allseed 0 frozen 0
+  55000 low unique crystals 2 MAE 0.04251645 hits 2
+  55000 high unique crystals 2 MAE 0.09558753 hits 1
+U5 3/4 55000 0.05 formulas 2 pairs 2 eligible 0 ensemble 0 allseed 0 frozen 0
+U5 3/4 both 0.10 formulas 1 pairs 1 eligible 0 ensemble 0 allseed 0 frozen 0
+  20000 low unique crystals 1 MAE 0.03213219 hits 1
+  20000 high unique crystals 1 MAE 0.06497587 hits 1
+  55000 low unique crystals 1 MAE 0.06104648 hits 1
+  55000 high unique crystals 1 MAE 0.11899510 hits 0
+U5 3/4 both 0.05 formulas 1 pairs 1 eligible 0 ensemble 0 allseed 0 frozen 0
+M5 1/4 20000 0.10 formulas 63 pairs 1259 eligible 17 ensemble 0 allseed 0 frozen 0
+  20000 low unique crystals 226 MAE 0.03675786 hits 216
+  20000 high unique crystals 161 MAE 0.06614257 hits 141
+M5 1/4 20000 0.05 formulas 63 pairs 1259 eligible 21 ensemble 0 allseed 0 frozen 0
+M5 1/4 55000 0.10 formulas 103 pairs 769 eligible 24 ensemble 3 allseed 2 frozen 1
+  55000 low unique crystals 266 MAE 0.03342064 hits 249
+  55000 high unique crystals 229 MAE 0.06858863 hits 187
+  Cs2H12NiO14S2 MProw-73507 MProw-66041 poor counts (20k,55k,N) 34,8,62 42,34,62 minimax 0.1456835688709680 worst errors 0.0611700918770967 0.1069996661441663 0.0607574709330014
+  Co2NO12P2V MProw-82179 MProw-68016 poor counts (20k,55k,N) 6,2,36 22,14,36 minimax 0.2272453869444445 worst errors 0.0584315576463105 0.0703683811733288 0.4698866245814366
+  CaCrMgNaO12Si4 MProw-125054 MProw-120054 poor counts (20k,55k,N) 8,4,20 36,22,60 minimax 0.1045976624166669 worst errors 0.0784331599391681 0.0902944842494708 0.3017882001271160
+M5 1/4 55000 0.05 formulas 103 pairs 769 eligible 31 ensemble 1 allseed 1 frozen 1
+  C4Cl2N8O2S4Te MProw-5588 MProw-8458 poor counts (20k,55k,N) 10,10,42 22,18,42 minimax 0.066716867499999845 worst errors 0.30341654043316032 0.43735952323594873 0.00827201330220020
+  FeH10NO11S2 MProw-70162 MProw-66050 poor counts (20k,55k,N) 32,16,100 72,48,100 minimax 0.0814150597999997 worst errors 0.0213697506550727 0.0290130132003405 0.1065996727930644
+M5 1/4 both 0.10 formulas 26 pairs 201 eligible 7 ensemble 0 allseed 0 frozen 0
+  20000 low unique crystals 114 MAE 0.02913231 hits 113
+  20000 high unique crystals 64 MAE 0.06454902 hits 56
+  55000 low unique crystals 114 MAE 0.01853734 hits 112
+  55000 high unique crystals 64 MAE 0.05741391 hits 57
+M5 1/4 both 0.05 formulas 26 pairs 201 eligible 9 ensemble 0 allseed 0 frozen 0
+M5 2/4 20000 0.10 formulas 116 pairs 735 eligible 32 ensemble 1 allseed 1 frozen 1
+  20000 low unique crystals 239 MAE 0.10686490 hits 138
+  20000 high unique crystals 222 MAE 0.13700945 hits 105
+  Cs2H12NiO14S2 MProw-67018 MProw-73507 poor counts (20k,55k,N) 22,12,62 34,8,62 minimax 0.12082956185483905 worst errors 0.1360889527685448 0.1604351057099308 0.0822338867085468
+  F2Fe2K2O7P2 MProw-111061 MProw-97231 poor counts (20k,55k,N) 24,24,60 44,36,60 minimax 0.1507362217500003 worst errors 0.0545036833039756 0.0959894697419638 0.4037420521329271
+M5 2/4 20000 0.05 formulas 116 pairs 735 eligible 44 ensemble 1 allseed 0 frozen 0
+  FeH10NO11S2 MProw-70162 MProw-66050 poor counts (20k,55k,N) 32,16,100 72,48,100 minimax 0.0814150597999997 worst errors 0.0423660430872221 0.070276290092591 0.12448409886933
+M5 2/4 55000 0.10 formulas 152 pairs 593 eligible 51 ensemble 5 allseed 3 frozen 5
+  55000 low unique crystals 242 MAE 0.06090724 hits 208
+  55000 high unique crystals 254 MAE 0.09196700 hits 195
+  C4I2N8PdS4 MProw-5607 MProw-3224 poor counts (20k,55k,N) 14,14,38 38,34,38 minimax 0.12289207592105250 worst errors 0.26812677981150065 0.32482967179707600 0.08301860139512685
+  C4ClH12NO4 MProw-33548 MProw-19212 poor counts (20k,55k,N) 88,40,88 80,68,88 minimax 0.130258821136363945 worst errors 0.25669362875712106 0.31470883620671620 0.08120754987982577
+  Cr2H20N2NiO14 MProw-63199 MProw-41070 poor counts (20k,55k,N) 42,28,78 60,40,78 minimax 0.351368915833332735 worst errors 0.28119442496485663 0.40743424131261463 0.08287326405963657
+  H4Na2NiO10Se2 MProw-54101 MProw-67036 poor counts (20k,55k,N) 11,7,19 17,17,19 minimax 0.26578712499999944 worst errors 0.02750606254279108 0.05753891582826268 0.50294139906957038
+  H12K2O14S2Zn MProw-75368 MProw-62053 poor counts (20k,55k,N) 40,28,62 54,34,62 minimax 0.25919644370967765 worst errors 0.0350035995188957 0.0637083619776970 0.3931973077470044
+  Cs2H12NiO14S2 MProw-73507 MProw-66041 poor counts (20k,55k,N) 34,8,62 42,34,62 minimax 0.1456835688709680 worst errors 0.0611700918770967 0.1069996661441663 0.0607574709330014
+  F2FeNbNiO4 MProw-98897 MProw-84924 poor counts (20k,55k,N) 9,8,18 18,17,18 minimax 0.1790728897222225 worst errors 0.0924836546368917 0.1269453118431087 0.0602587426349080
+  AlF2KMg3O10Si3 MProw-128086 MProw-124462 poor counts (20k,55k,N) 13,8,20 38,32,40 minimax 0.1143253569999998 worst errors 0.0541419353897728 0.0706623561000184 0.5692243319757133
+M5 2/4 55000 0.05 formulas 152 pairs 593 eligible 66 ensemble 2 allseed 0 frozen 0
+  H4Na2NiO10Se2 MProw-54101 MProw-67036 poor counts (20k,55k,N) 11,7,19 17,17,19 minimax 0.26578712499999944 worst errors 0.02750606254279108 0.05753891582826268 0.50294139906957038
+  H12K2O14S2Zn MProw-75368 MProw-62053 poor counts (20k,55k,N) 40,28,62 54,34,62 minimax 0.25919644370967765 worst errors 0.0350035995188957 0.0637083619776970 0.3931973077470044
+M5 2/4 both 0.10 formulas 50 pairs 162 eligible 19 ensemble 0 allseed 0 frozen 0
+  20000 low unique crystals 87 MAE 0.07586804 hits 60
+  20000 high unique crystals 67 MAE 0.14709847 hits 37
+  55000 low unique crystals 87 MAE 0.04882536 hits 76
+  55000 high unique crystals 67 MAE 0.10961765 hits 43
+M5 2/4 both 0.05 formulas 50 pairs 162 eligible 24 ensemble 0 allseed 0 frozen 0
+M5 3/4 20000 0.10 formulas 150 pairs 429 eligible 60 ensemble 3 allseed 2 frozen 3
+  20000 low unique crystals 255 MAE 0.12011324 hits 141
+  20000 high unique crystals 222 MAE 0.13686379 hits 141
+  H4Na2NiO10Se2 MProw-54101 MProw-67036 poor counts (20k,55k,N) 11,7,19 17,17,19 minimax 0.26578712499999944 worst errors 0.0058890100140214 0.04420952911714208 0.54052800106004178
+  CCl16H2O5Se4Ti2 MProw-64170 MProw-56726 poor counts (20k,55k,N) 38,34,60 48,40,60 minimax 0.17248302216666637 worst errors 0.02411848873602906 0.06119170358486536 0.29642639018940384
+  H2LaNO7S MProw-72977 MProw-82181 poor counts (20k,55k,N) 32,20,48 40,32,48 minimax 0.1239302354166666 worst errors 0.1339476074124448 0.1438891853238218 0.0701863631618895
+  F2FeNbNiO4 MProw-98897 MProw-84924 poor counts (20k,55k,N) 9,8,18 18,17,18 minimax 0.1790728897222225 worst errors 0.1105126291699727 0.1122060368644711 0.0911670385863701
+  BaBiLaO6Sr MProw-114231 MProw-104207 poor counts (20k,55k,N) 6,6,10 8,7,10 minimax 0.1108513465000005 worst errors 0.1181036766166175 0.1684703961804198 0.0844737487129845
+  AlF2KMg3O10Si3 MProw-128086 MProw-124462 poor counts (20k,55k,N) 13,8,20 38,32,40 minimax 0.1143253569999998 worst errors 0.0931907180531795 0.1018352988942438 0.5664189434740698
+M5 3/4 20000 0.05 formulas 150 pairs 429 eligible 83 ensemble 4 allseed 2 frozen 1
+  H4Na2NiO10Se2 MProw-54101 MProw-67036 poor counts (20k,55k,N) 11,7,19 17,17,19 minimax 0.26578712499999944 worst errors 0.0058890100140214 0.04420952911714208 0.54052800106004178
+  CCl16H2O5Se4Ti2 MProw-64170 MProw-56726 poor counts (20k,55k,N) 38,34,60 48,40,60 minimax 0.17248302216666637 worst errors 0.02411848873602906 0.06119170358486536 0.29642639018940384
+  BaK2N6NiO12 MProw-59727 MProw-63673 poor counts (20k,55k,N) 13,9,22 18,14,22 minimax 0.0746637899999998 worst errors 0.0482582405913310 0.0587668573566711 0.2237824907199333
+  CFe2H2O7P MProw-84358 MProw-79267 poor counts (20k,55k,N) 32,28,52 40,32,52 minimax 0.0614431314423074 worst errors 0.0832124737700387 0.1006051885883574 0.0275616591602416
+  CaFeLaO6V MProw-120535 MProw-117233 poor counts (20k,55k,N) 22,22,30 9,9,10 minimax 0.0515847671666658 worst errors 0.0393450499279396 0.0458921830557876 0.1203197360575098
+M5 3/4 55000 0.10 formulas 140 pairs 328 eligible 73 ensemble 8 allseed 3 frozen 3
+  55000 low unique crystals 198 MAE 0.07675602 hits 148
+  55000 high unique crystals 207 MAE 0.10512752 hits 146
+  C4I2N8PdS4 MProw-5607 MProw-3224 poor counts (20k,55k,N) 14,14,38 38,34,38 minimax 0.12289207592105250 worst errors 0.26812677981150065 0.32482967179707600 0.08301860139512685
+  C4ClH12NO4 MProw-33548 MProw-19212 poor counts (20k,55k,N) 88,40,88 80,68,88 minimax 0.130258821136363945 worst errors 0.25669362875712106 0.31470883620671620 0.08120754987982577
+  Co2H3NaO10Se2 MProw-52741 MProw-66965 poor counts (20k,55k,N) 14,13,18 15,15,18 minimax 0.278263574722221645 worst errors 0.0568392338323973 0.10400541421022069 0.52050832367623579
+  H4Na2NiO10Se2 MProw-54101 MProw-67036 poor counts (20k,55k,N) 11,7,19 17,17,19 minimax 0.26578712499999944 worst errors 0.02750606254279108 0.05753891582826268 0.50294139906957038
+  H3NaNi2O10S2 MProw-66003 MProw-75984 poor counts (20k,55k,N) 13,12,18 16,16,18 minimax 0.1737018416666665 worst errors 0.0727663947591486 0.1176822298218114 0.2066979264711557
+  H3NaNi2O10S2 MProw-66003 MProw-76265 poor counts (20k,55k,N) 13,12,18 18,15,18 minimax 0.1743497413888887 worst errors 0.0781893390171306 0.1227872429045615 0.2137693288576179
+  Cu4H5O20Rb2S4 MProw-72938 MProw-65003 poor counts (20k,55k,N) 27,21,35 32,30,35 minimax 0.1550668530000000 worst errors 0.0726034164803355 0.1159268935896087 0.3795701972979677
+  CF3H5O5S MProw-66031 MProw-73559 poor counts (20k,55k,N) 56,44,60 52,52,60 minimax 0.1192180580833333 worst errors 0.0585610249836170 0.0688559392292225 0.1784806714597763
+  F2FeNbNiO4 MProw-98897 MProw-84924 poor counts (20k,55k,N) 9,8,18 18,17,18 minimax 0.1790728897222225 worst errors 0.0924836546368917 0.1269453118431087 0.0602587426349080
+  AlF2KMg3O10Si3 MProw-128086 MProw-124462 poor counts (20k,55k,N) 13,8,20 38,32,40 minimax 0.1143253569999998 worst errors 0.0541419353897728 0.0706623561000184 0.5692243319757133
+M5 3/4 55000 0.05 formulas 140 pairs 328 eligible 96 ensemble 3 allseed 1 frozen 0
+  H4Na2NiO10Se2 MProw-54101 MProw-67036 poor counts (20k,55k,N) 11,7,19 17,17,19 minimax 0.26578712499999944 worst errors 0.02750606254279108 0.05753891582826268 0.50294139906957038
+  H2MnO6SiZn2 MProw-87967 MProw-84520 poor counts (20k,55k,N) 40,32,48 44,44,48 minimax 0.0619166598958334 worst errors 0.0362799396325107 0.0577427774875317 0.1245291176154649
+  CaFeLaO6V MProw-120535 MProw-117233 poor counts (20k,55k,N) 22,22,30 9,9,10 minimax 0.0515847671666658 worst errors 0.0268779220202638 0.0401494127530928 0.1096527470058694
+M5 3/4 both 0.10 formulas 57 pairs 98 eligible 39 ensemble 2 allseed 1 frozen 1
+  20000 low unique crystals 66 MAE 0.11059998 hits 43
+  20000 high unique crystals 75 MAE 0.18939033 hits 40
+  55000 low unique crystals 66 MAE 0.08387541 hits 48
+  55000 high unique crystals 75 MAE 0.13625185 hits 48
+  H4Na2NiO10Se2 MProw-54101 MProw-67036 poor counts (20k,55k,N) 11,7,19 17,17,19 minimax 0.26578712499999944 worst errors 0.02750606254279108 0.05753891582826268 0.54052800106004178
+  F2FeNbNiO4 MProw-98897 MProw-84924 poor counts (20k,55k,N) 9,8,18 18,17,18 minimax 0.1790728897222225 worst errors 0.1105126291699727 0.1269453118431087 0.0911670385863701
+  AlF2KMg3O10Si3 MProw-128086 MProw-124462 poor counts (20k,55k,N) 13,8,20 38,32,40 minimax 0.1143253569999998 worst errors 0.0931907180531795 0.1018352988942438 0.5692243319757133
+  Witness survives any independent label shifts up to 0.04 eV/atom
+M5 3/4 both 0.05 formulas 57 pairs 98 eligible 49 ensemble 2 allseed 1 frozen 0
+  H4Na2NiO10Se2 MProw-54101 MProw-67036 poor counts (20k,55k,N) 11,7,19 17,17,19 minimax 0.26578712499999944 worst errors 0.02750606254279108 0.05753891582826268 0.54052800106004178
+  CaFeLaO6V MProw-120535 MProw-117233 poor counts (20k,55k,N) 22,22,30 9,9,10 minimax 0.0515847671666658 worst errors 0.0393450499279396 0.0458921830557876 0.1203197360575098
+  Witness survives any independent label shifts up to 0.0015 eV/atom
+PASS

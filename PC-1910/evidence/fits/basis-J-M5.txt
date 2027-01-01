@@ -1,0 +1,70 @@
+PyTorch 2.6.0+cu124 NumPy 2.0.1
+J5 20000 1910 initial active 299 relative residual 1.7009010381945945e-15
+pooled head replay max abs 6.632034548204047e-07
+J5 20000 1910 trained active 299 relative residual 3.899662798357184e-16
+J5 20000 1911 initial active 299 relative residual 1.375515825923969e-15
+pooled head replay max abs 6.918965116398113e-07
+J5 20000 1911 trained active 299 relative residual 4.140416778482769e-16
+J5 20000 1912 initial active 299 relative residual 1.323743930488321e-15
+pooled head replay max abs 5.608454407557417e-07
+J5 20000 1912 trained active 299 relative residual 2.899130112415943e-16
+saved evidence/estimates/J5-20000-initial.csv 463
+saved evidence/estimates/J5-20000-trained.csv 463
+J5 55000 1910 initial active 299 relative residual 1.398274590351157e-15
+pooled head replay max abs 5.02935243673619e-07
+J5 55000 1910 trained active 299 relative residual 3.3328508686992943e-16
+J5 55000 1911 initial active 299 relative residual 1.2122219550091642e-15
+pooled head replay max abs 6.070992757400973e-07
+J5 55000 1911 trained active 299 relative residual 4.1945773087788384e-16
+J5 55000 1912 initial active 299 relative residual 1.1753349713644815e-15
+pooled head replay max abs 7.78833898706921e-07
+J5 55000 1912 trained active 299 relative residual 3.0459031001360423e-16
+saved evidence/estimates/J5-55000-initial.csv 463
+saved evidence/estimates/J5-55000-trained.csv 463
+locked evidence/estimates/J5-basis-lock.json 703f146a4bfea3aa7ebcfe5ca49845feae68479ff1762cdf87c534d8f8d9f2aa
+J4 20000 1910 initial active 299 relative residual 1.500068949614202e-15
+pooled head replay max abs 7.588023436255753e-07
+J4 20000 1910 trained active 299 relative residual 4.0001195597367037e-16
+J4 20000 1911 initial active 299 relative residual 1.612522485878356e-15
+pooled head replay max abs 7.663572603178181e-07
+J4 20000 1911 trained active 299 relative residual 3.9089734358236833e-16
+J4 20000 1912 initial active 299 relative residual 1.2219526869295735e-15
+pooled head replay max abs 6.194016881622133e-07
+J4 20000 1912 trained active 299 relative residual 3.3663938596658273e-16
+saved evidence/estimates/J4-20000-initial.csv 4064
+saved evidence/estimates/J4-20000-trained.csv 4064
+J4 55000 1910 initial active 299 relative residual 1.3348271835658528e-15
+pooled head replay max abs 6.608587468370786e-07
+J4 55000 1910 trained active 299 relative residual 3.2068034404529914e-16
+J4 55000 1911 initial active 299 relative residual 1.1394097332346843e-15
+pooled head replay max abs 7.203858736204438e-07
+J4 55000 1911 trained active 299 relative residual 3.822838691195845e-16
+J4 55000 1912 initial active 299 relative residual 1.2522288892855297e-15
+pooled head replay max abs 6.550667084326278e-07
+J4 55000 1912 trained active 299 relative residual 3.3357740059696533e-16
+saved evidence/estimates/J4-55000-initial.csv 4064
+saved evidence/estimates/J4-55000-trained.csv 4064
+locked evidence/estimates/J4-basis-lock.json ee53f083bfb4cfc45138ce2cee2eb8da868324370ad63e54f0d68d01ac2c7814
+M5 20000 1910 initial active 284 relative residual 9.879390613150069e-16
+pooled head replay max abs 1.6776785511929404e-06
+M5 20000 1910 trained active 284 relative residual 3.692567621606194e-16
+M5 20000 1911 initial active 284 relative residual 1.3836192809398287e-15
+pooled head replay max abs 1.0413604156767065e-06
+M5 20000 1911 trained active 284 relative residual 3.4829571274122503e-16
+M5 20000 1912 initial active 284 relative residual 1.289436108703353e-15
+pooled head replay max abs 2.50462955841968e-06
+M5 20000 1912 trained active 284 relative residual 2.2341492109846413e-16
+saved evidence/estimates/M5-20000-initial.csv 3265
+saved evidence/estimates/M5-20000-trained.csv 3265
+M5 55000 1910 initial active 284 relative residual 1.2161386469174956e-15
+pooled head replay max abs 1.054701608271813e-06
+M5 55000 1910 trained active 284 relative residual 3.5553481059778184e-16
+M5 55000 1911 initial active 284 relative residual 1.2983640544617996e-15
+pooled head replay max abs 1.4211085539450607e-06
+M5 55000 1911 trained active 284 relative residual 3.8538267116106178e-16
+M5 55000 1912 initial active 284 relative residual 2.1804097166064268e-15
+pooled head replay max abs 1.2684841923515933e-06
+M5 55000 1912 trained active 284 relative residual 3.8287679854519387e-16
+saved evidence/estimates/M5-55000-initial.csv 3265
+saved evidence/estimates/M5-55000-trained.csv 3265
+locked evidence/estimates/M5-basis-lock.json a612e50fd13d46f8b75d6aaaa42a5567bc701e91b15e88012f34d5bf9e7f8b1d

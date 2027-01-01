@@ -2,7 +2,7 @@
 
 Chen Zhong · Wuhan University
 
-AI models used — 6.3-astra (6.1-terra as subagent). See the research logs for session details.
+Chen Zhong used Codex with 6.3-astra and 6.1-terra for research and independent checks. The research logs give the model settings and the order of the experiments.
 
 | Problem | Finding | Reproduction |
 | --- | --- | --- |
@@ -22,10 +22,13 @@ AI models used — 6.3-astra (6.1-terra as subagent). See the research logs for 
 | [PC-9921 · AMOC early warnings](PC-9921/README.md) | An annual-average covariance restriction disagrees with the 300-year CESM tail estimate. The last 100 years give a weaker test. Two alarms both identify one of three low-state outcomes. | [Derivation](PC-9921/submission/lag-order.md) · [Checks](PC-9921/check_output.txt) |
 | [PC-16146 · Four-sphere resonance counts](PC-16146/README.md) | Three band peaks match aliases of short orbits in the published spectrum. Fitting those harmonics leaves a substantial count residual. | [Research log](PC-16146/log.md) · [Checks](PC-16146/check_output.txt) |
 | [PC-15986 · Settlement scaling](PC-15986/README.md) | A conditional geometric bound gives a GDP exponent of at least 7/6. Slopes in 91 held-out metros are near 1.10, with spatial uncertainty sensitive to block size. | [Derivation](PC-15986/submission/solution.md) · [Checks](PC-15986/check_output.txt) |
+| [PC-6824 · Inverse scaling in crystal prediction](PC-6824/README.md) | Editing two input columns preserved hydrogen-free predictions and reversed the error trend on 13,607 hydrogen-containing crystals. A correction using unlabelled predictions reduced the original model's error from 0.29943 to 0.27105 eV/atom on 11,879 crystals in separate chemical systems. | [Intervention and replay](PC-6824/verification/weight_edit/README.md) · [Historical bounds](PC-6824/verification/offset_levels/README.md) |
+| [PC-1909 · Failed crystal relaxations](PC-1909/README.md) | Under the stated sampling and independence assumptions, at least 11,117 of 25,738 initial failures have a potential UniMat recovery and a higher success probability for a batch of 100 starts, with 95% simultaneous coverage. | [Proof](PC-1909/verification/retry/effect.md) · [Core-hour comparison](PC-1909/verification/corehour_budget/derivation.md) |
+| [PC-1910 · Extrapolation in crystal energy prediction](PC-1910/README.md) | Five of six fresh training seeds predicted both members of a selected same-formula pair within 0.10 eV/atom at two training sizes. A formula-only prediction must miss one member by at least 0.26578 eV/atom. | [Pair selection](PC-1910/evidence/audit/quarter-pairs.md) · [New seeds and failures](PC-1910/evidence/audit/fresh-seeds.md) |
 
 Each directory contains a partial result for expert review, sources, code, results, a work log and a file manifest. In the selected directory, run `sha256sum -c SHA256SUMS` before regenerating outputs. The linked README gives the dependency versions, data retrieval steps and full reproduction commands. Some checks use only archived results, while others need upstream files with matching hashes.
 
-The ten entries starting at PC-91649 include a time-stamped selection of redacted research tool events in `trace/`. Each manifest describes the omissions. Use `log.md` for the experimental sequence and `submission/` for the reviewed argument. The local computation transcripts document our checks. Expert review determines acceptance.
+The entries from PC-91649 onward include a time-stamped selection of redacted research tool events in `trace/`. Each manifest describes the omissions. Use `log.md` for the experimental sequence and `submission/` for the argument. Expert review determines acceptance.
 
 ## PC-2185
 

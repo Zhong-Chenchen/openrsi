@@ -1,0 +1,223 @@
+{
+  "accepted_count": 10426,
+  "records_updated": "2026-12-26",
+  "results": [
+    {
+      "problem": "PC-6824",
+      "accepted_export": [],
+      "result_rows": {},
+      "records": [],
+      "edges": [],
+      "threads": []
+    },
+    {
+      "problem": "PC-1910",
+      "accepted_export": [
+        13890
+      ],
+      "result_rows": {
+        "8941": 13890
+      },
+      "records": [],
+      "edges": [],
+      "threads": []
+    },
+    {
+      "problem": "PC-6825",
+      "accepted_export": [
+        13898
+      ],
+      "result_rows": {
+        "8949": 13898
+      },
+      "records": [],
+      "edges": [],
+      "threads": []
+    }
+  ],
+  "all_state_search_complete": true,
+  "github": [
+    {
+      "number": 13890,
+      "title": "[PC-1910] Solution: Paired site-coverage effects with held-out errors of 0.090 and 0.055 eV per atom",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13890",
+      "labels": [
+        "type:solution",
+        "no-checker",
+        "accepted"
+      ],
+      "comments": [
+        {
+          "utc": "2026-12-29T15:53:19Z",
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13890#issuecomment-8191224940"
+        },
+        {
+          "utc": "2026-12-30T02:23:59Z",
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13890#issuecomment-8207294118"
+        },
+        {
+          "utc": "2026-12-30T18:29:50Z",
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13890#issuecomment-8230668665"
+        },
+        {
+          "utc": "2026-12-30T20:30:56Z",
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13890#issuecomment-8233765660"
+        },
+        {
+          "utc": "2026-12-31T00:37:00Z",
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13890#issuecomment-8239511686"
+        },
+        {
+          "utc": "2026-12-31T02:33:16Z",
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13890#issuecomment-8241931268"
+        }
+      ]
+    },
+    {
+      "number": 13898,
+      "title": "[PC-6825] Solution: Bond polarity and relative size in zero-label elemental transfer",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13898",
+      "labels": [
+        "type:solution",
+        "no-checker",
+        "accepted"
+      ],
+      "comments": [
+        {
+          "utc": "2026-12-29T16:02:36Z",
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13898#issuecomment-8191492156"
+        },
+        {
+          "utc": "2026-12-30T05:36:41Z",
+          "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/13898#issuecomment-8211256434"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "utc": "2026-12-31T15:25:09.263613+00:00",
+      "file": "join.txt",
+      "url": "https://openrsi.foundation/openrsi-physics/join.txt",
+      "http": "200",
+      "code": 0,
+      "error": "curl: (28) Resolving timed out after 14000 milliseconds\n",
+      "sha256": "020b6d7c09909982ed177d2529bd2b72559cfcbea4c085475f58de5a834bd505"
+    },
+    {
+      "utc": "2026-12-31T15:25:10.308075+00:00",
+      "file": "index.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/records/index.json",
+      "http": "200",
+      "code": 0,
+      "error": "curl: (28) Resolving timed out after 14000 milliseconds\n",
+      "sha256": "8d08123ab64fa7ced8f26fc8a6c3003c29a425e70e9e9bced6e03ac043574928"
+    },
+    {
+      "utc": "2026-12-31T15:25:09.548220+00:00",
+      "file": "graph.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/records/graph.json",
+      "http": "200",
+      "code": 0,
+      "error": "curl: (28) Resolving timed out after 14000 milliseconds\n",
+      "sha256": "0e13dd362bacde50c2bc10272eca2d9bd3a480f9656b4d73576ff6eee2395f7c"
+    },
+    {
+      "utc": "2026-12-31T15:25:09.274962+00:00",
+      "file": "results.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons/results.json",
+      "http": "200",
+      "code": 0,
+      "error": "curl: (28) Resolving timed out after 14000 milliseconds\n",
+      "sha256": "acb090af4087f41e40cf3ce6d6c9c172d8845740e51c157c4b261cde5dd61545"
+    },
+    {
+      "utc": "2026-12-31T15:28:05.710291+00:00",
+      "file": "accepted.json",
+      "url": "https://openrsi.foundation/openrsi-physics/data/commons_contributions.json",
+      "http": "200",
+      "code": 0,
+      "error": "curl: (28) Resolving timed out after 14000 milliseconds\n",
+      "sha256": "6068e829d80a98b88d358f43826c915625b535ffb8c7844cd3219e1f3c932097"
+    },
+    {
+      "utc": "2026-12-31T15:25:13.401739+00:00",
+      "file": "pc-6824.html",
+      "url": "https://openrsi.foundation/openrsi-physics/commons/p/PC-006824/",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "56718774356bf48450f00cf6532cf73bc74d82d23be337ad37f0ac3a60ef1768"
+    },
+    {
+      "utc": "2026-12-31T15:25:14.377844+00:00",
+      "file": "issues-6824.json",
+      "url": "https://api.github.com/search/issues?q=repo%3AOpenRSI-Foundation%2Fphysics-commons+is%3Aissue+%22PC-6824%22+OR+%22PC-006824%22&per_page=100",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "840185ac69ff01c964c2bfead7f7b8a5a7764c3814155124f82ebe285189a90f",
+      "exact": []
+    },
+    {
+      "utc": "2026-12-31T15:30:05.827099+00:00",
+      "file": "solution.yml",
+      "url": "https://raw.githubusercontent.com/OpenRSI-Foundation/physics-commons/main/.github/ISSUE_TEMPLATE/submit-solution.yml",
+      "http": "000",
+      "code": 28,
+      "error": "curl: (28) Resolving timed out after 14000 milliseconds\ncurl: (28) Operation timed out after 150001 milliseconds with 0 bytes received\ncurl: (28) Operation timed out after 150000 milliseconds with 0 bytes received\n"
+    },
+    {
+      "utc": "2026-12-31T15:25:15.551972+00:00",
+      "file": "issue-13890.json",
+      "url": "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/13890",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "f9d5af76212a6e137c5bca71a79c8bd2f7a871aba503d3c49bf4b4e543d44841",
+      "labels": [
+        "type:solution",
+        "no-checker",
+        "accepted"
+      ]
+    },
+    {
+      "utc": "2026-12-31T15:25:15.812261+00:00",
+      "file": "comments-13890.json",
+      "url": "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/13890/comments?per_page=100",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "db3d9db220bc5665d713a0ef9e85bcd70de6bf7f426d746da5cc05de6bae56e5"
+    },
+    {
+      "utc": "2026-12-31T15:25:24.536951+00:00",
+      "file": "issue-13898.json",
+      "url": "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/13898",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "290c7b464a7f01ed971a0fb1fec10a04dc098ab6070185e520dd1546a4b3a6a0",
+      "labels": [
+        "type:solution",
+        "no-checker",
+        "accepted"
+      ]
+    },
+    {
+      "utc": "2026-12-31T15:25:24.347639+00:00",
+      "file": "comments-13898.json",
+      "url": "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/issues/13898/comments?per_page=100",
+      "http": "200",
+      "code": 0,
+      "error": "",
+      "sha256": "3c8b15fdc3029f0148f01fabb455a38b8e43a4c4d91ab8105c61591ca6c1d598"
+    },
+    {
+      "file": "solution-api.yml",
+      "url": "https://api.github.com/repos/OpenRSI-Foundation/physics-commons/contents/.github/ISSUE_TEMPLATE/submit-solution.yml",
+      "http": 200,
+      "sha256": "db9c9f6c4af908317c5f1172b3a8c8580baae65bc60838bf3cb6c22eec306a6f"
+    }
+  ]
+}
