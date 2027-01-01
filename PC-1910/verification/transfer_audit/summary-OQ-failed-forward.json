@@ -1,0 +1,16 @@
+{
+  "composition_max_prediction_delta": 9.407830909857751e-07,
+  "dataset": "OQ",
+  "fixed_high_rows": 63,
+  "fixed_low_rows": 95,
+  "interaction_csv_mismatch_count": 476,
+  "panel_rows": 12374,
+  "replay_exposure_mismatch_total": 0,
+  "replay_max_interaction_delta": 14.363339148871667,
+  "replay_max_raw_prediction_delta": 5.955480735119195,
+  "replay_unseen_mismatch_total": 0,
+  "structure_csv_mismatch_count": 98992,
+  "structure_rows_in_stage": 12374,
+  "support_mismatch_total": 0,
+  "timestamp_utc": "2027-01-01T06:27:19.212739+00:00"
+}

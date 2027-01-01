@@ -1,0 +1,3 @@
+03 SiO2_03_100167 electronic_false frames 31 nonfinite_frames [30] nonfinite_components 1
+BATCH 03 {('clean', 'objects'): 12, ('ionic_limit', 'objects'): 12, ('electronic_false', 'objects'): 12, ('electronic_false', 'with_nonfinite'): 1}
+BATCH 04 {('electronic_false', 'objects'): 14, ('clean', 'objects'): 14, ('ionic_limit', 'objects'): 14}

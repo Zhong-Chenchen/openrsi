@@ -1,0 +1,25 @@
+2027-01-01T07:09:14.029376+00:00 stress.py
+lock8.json 2027-01-01T06:46:38.485842+00:00 10919e0bc6e354c18b810852c2dfda0053f21059c7bd88084e4b35b274d52fe4 ['cpu-803', 'cpu-8036', 'cuda-42-8036', 'cuda-123-8036', 'cuda-42-24110', 'cuda-123-24110', 'cuda-42-80366', 'cuda-123-80366']
+duration-lock.json 2027-01-01T06:47:01.113696+00:00 94a7285424ec980b62378fa365042526c14b0f174ae8595498f3572ebe9d0a70
+Traceback (most recent call last):
+  File "verification/radial/stress.py", line 87, in <module>
+    rows, examples, counts = study(seed,size,ids,systems,y,keep)
+  File "verification/radial/stress.py", line 65, in study
+    examples.append(dict(**row,deleted_calibration_ids=[int(ids[i]) for i in permutation[retained:]],
+  File "verification/radial/stress.py", line 65, in <listcomp>
+    examples.append(dict(**row,deleted_calibration_ids=[int(ids[i]) for i in permutation[retained:]],
+KeyError: 25
+2027-01-01T07:09:17.037471+00:00 exit 1
+2027-01-01T07:09:28.825500+00:00 stress.py
+lock8.json 2027-01-01T06:46:38.485842+00:00 10919e0bc6e354c18b810852c2dfda0053f21059c7bd88084e4b35b274d52fe4 ['cpu-803', 'cpu-8036', 'cuda-42-8036', 'cuda-123-8036', 'cuda-42-24110', 'cuda-123-24110', 'cuda-42-80366', 'cuda-123-80366']
+duration-lock.json 2027-01-01T06:47:01.113696+00:00 94a7285424ec980b62378fa365042526c14b0f174ae8595498f3572ebe9d0a70
+{'seed': 42, 'n_train': 24110, 'comparator': 'small', 'h0': 102, 'h16': 16, 'h32': 0, 'k0': 27}
+{'seed': 42, 'n_train': 24110, 'comparator': 'large', 'h0': 2409, 'h16': 2260, 'h32': 2153, 'k0': 160}
+{'seed': 42, 'n_train': 80366, 'comparator': 'small', 'h0': 178, 'h16': 62, 'h32': 11, 'k0': 44}
+{'seed': 42, 'n_train': 80366, 'comparator': 'large', 'h0': 1951, 'h16': 1694, 'h32': 1482, 'k0': 102}
+{'seed': 123, 'n_train': 24110, 'comparator': 'small', 'h0': 488, 'h16': 198, 'h32': 51, 'k0': 53}
+{'seed': 123, 'n_train': 24110, 'comparator': 'large', 'h0': 2352, 'h16': 2232, 'h32': 2135, 'k0': 33}
+{'seed': 123, 'n_train': 80366, 'comparator': 'small', 'h0': 165, 'h16': 40, 'h32': 6, 'k0': 40}
+{'seed': 123, 'n_train': 80366, 'comparator': 'large', 'h0': 2833, 'h16': 2626, 'h32': 2461, 'k0': 118}
+PASS 4096 endpoint checks 32 witnesses
+2027-01-01T07:10:12.628526+00:00 exit 0

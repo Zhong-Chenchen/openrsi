@@ -1,0 +1,7 @@
+seed PC1909-trajectory-20270101
+population ('ionic_limit', 'clean') 94
+population ('clean', 'clean') 671
+population ('ionic_limit', 'ionic_limit') 4
+population ('clean', 'ionic_limit') 1
+selected_pairs 23
+selection_sha256 b5ed0dc9f243fa268a5a677498fe4dbfd56a716a88d7846e708d8a2f1e167f50

@@ -1,0 +1,679 @@
+PASS: verify_downloads.py matches download_verification.txt
+Li15Si4_02_000063 default bytes 18578471 sha256 b2ed24d8b284c54cb5ef56fbf844c3d8874f0840705a5e1bbcda9c24aaedde45 MATCH
+Li15Si4_02_000063 p bytes 9928630 sha256 334e8769c4a3d0e90002c3f2bd5d18684897e166f100c28af4867e21bbd4af38 MATCH
+Li15Si4_02_500048 default bytes 18509480 sha256 a0a296d558bb5348fd74d0583208090581fed6a639100bdec826362bd2a6e3e7 MATCH
+Li15Si4_02_500048 p bytes 9115988 sha256 1056de431c790a384266b6e3691848ffd3d601c5253b7144d99bc68865a071d4 MATCH
+Li15Si4_02_200054 default bytes 18510131 sha256 f59968137fc5ca2b154276efb3f359dead777086e0e402f976b77bc20c59441c MATCH
+Li15Si4_02_200054 p bytes 11401814 sha256 da578466cc27090e0984c6bf5fa82278744bcf6ff2260936eaac198a1dcce485 MATCH
+Li15Si4_02_500074 default bytes 18522543 sha256 b10ed77032ebb17b1a5ea84fa538bdaca64c4b011f195a8c3a096999d653702c MATCH
+Li15Si4_02_500074 p bytes 6759263 sha256 15f500ffbea740941b30d83a311611b0170da9bcd257193f5a1166c73e2a2660 MATCH
+Li15Si4_02_200044 default bytes 18574755 sha256 474b41c69a179841df921c4d43b264631a229d702cb310a33748ed40424577a3 MATCH
+Li15Si4_02_200044 p bytes 11144285 sha256 ecdcb685d73b14e9ea67a652d3b18082ea1d7fca54f81f35a0fb4d21e4ed42a8 MATCH
+Li15Si4_02_000035 default bytes 18578601 sha256 5cda03d27fb5cf0439641f890652a1fc31f0f8455c06e4627ff6d69a7a11f714 MATCH
+Li15Si4_02_000035 p bytes 10894615 sha256 c47cc1801799c2698f207f3b0b85dffdb97a043a81f03e7a5371a739a54e7331 MATCH
+Li15Si4_02_000091 default bytes 18534978 sha256 4e42dee70f94bb3f878e4ffb629ebd400f8743df70818b6fcd8339a166ffd4c1 MATCH
+Li15Si4_02_000091 p bytes 7076805 sha256 84709fa029f1cebec390946b754066c03cc57132c5656db88423d8179630936c MATCH
+Li15Si4_02_200031 default bytes 18565129 sha256 e6f6f48ecea1474db39253a5911181c544afb804e6e0dae8a280f27004a75bc4 MATCH
+Li15Si4_02_200031 p bytes 14293012 sha256 ba05e0c056382facebec5fc8758caf6741bee428f926dfdbb0ccc72d5e66fff0 MATCH
+Li15Si4_02_300006 default bytes 18607291 sha256 8a98501e68bbe86c7778a5f4b39debe78d0ba71308d67cf57859b2e493664fd8 MATCH
+Li15Si4_02_300006 p bytes 13421806 sha256 7655d09b395530d5a9a0d3092a38f782a4e791bcab3969473346d068316c41dd MATCH
+Li15Si4_02_400039 default bytes 18601352 sha256 9b260df2014c3d2e47b5c0e6a7f0cefec9dcd60e18c5c30ab58af7ddc272779d MATCH
+Li15Si4_02_400039 p bytes 18282995 sha256 004a50752f74cd13f0f6df205123a4ddf0f2820ddfd8f67092e3ae5ec53a604f MATCH
+Li15Si4_02_700006 default bytes 18489115 sha256 3e3bdf3282c6cf86d7506a99f15d023066ba11fb6c0fa981462a0afb99766ba0 MATCH
+Li15Si4_02_700006 p bytes 6263834 sha256 8ed61ad4fe70efec2cdb75fbe0a0b0b5f0473012a1054736766473944cfac18f MATCH
+Li15Si4_02_300048 default bytes 18532406 sha256 6a433b8e37967f667a49b6418b9bca7e058811d3e016077548d4567b0461b30d MATCH
+Li15Si4_02_300048 p bytes 10127164 sha256 6910c950ef1776abf385ac97d1665708206b222e318926a0fe70d91429daf06d MATCH
+Li15Si4_02_000012 default bytes 7514145 sha256 049101e32510edb3492e8ab2ff62312e3f57eaa904b69aa563d08244650c111e MATCH
+Li15Si4_02_000012 p bytes 3747833 sha256 e236d9e0eefc86642a351a39ad86bad3ff0480a06180e50c0954d5cd2851fd13 MATCH
+Li15Si4_02_300072 default bytes 11438173 sha256 216e6ad169570040724be698d6ed604e53347c9931ba30404b04a44707492c08 MATCH
+Li15Si4_02_300072 p bytes 7049227 sha256 d5d66453a36e9774d201cd11c30e952a21479de36a8178607fd6a49cb8124373 MATCH
+Li15Si4_02_300065 default bytes 12576771 sha256 5d57a81a48d2f3ee723f7e2cedb6290428bd4e51f6f57f3d38b988d2cf116b8a MATCH
+Li15Si4_02_300065 p bytes 6334257 sha256 640c1c29f275cb2e57b1c7891ed179ffa4b98d50e2475fa1e453ffee8b083eb1 MATCH
+Li15Si4_02_200007 default bytes 2401130 sha256 4c794970c35a219c972a586c780cdbeda427a9516d3158a3816fc22617eaa540 MATCH
+Li15Si4_02_200007 p bytes 1158867 sha256 5bc685b6a854e866124c97afc19cc2dd738d2ff9fc82fe82bcb59be8fc8d3078 MATCH
+Li15Si4_02_100067 default bytes 8133914 sha256 27e7ee03c3bd54fa9bb9f4f641c208fe207da36a91462ed7513dee83acadce5f MATCH
+Li15Si4_02_100067 p bytes 4051542 sha256 bfa3cca1849caed375f5d3a6ba3650644297806d68a5ba51d5851ebd33d4e32b MATCH
+Li15Si4_02_700097 default bytes 10231636 sha256 e4ead45572e70123ef4bd62727fcfcfbac93702deb51a80e5df3c77ee0013efb MATCH
+Li15Si4_02_700097 p bytes 5184251 sha256 fa765a5d3c8d9d2036e6f1dcd431c22c9ff1f1f90bfa60ed8a9f9b45894519a5 MATCH
+Li15Si4_02_400012 default bytes 18569116 sha256 bfdb6b8f6897c6b9ef21da965a01c1c1fe5d1fe0a530d6e757fa66fd69f828e4 MATCH
+Li15Si4_02_400012 p bytes 18575730 sha256 e273d48fb269de846dbcfc39f05c13101ae84ac51ad401f1863c3183abd3cf90 MATCH
+Li15Si4_02_700090 default bytes 18505263 sha256 95dd6720198d388097bd18698fb7f38f58f14d1b03ef43a732e13b37f0384c8a MATCH
+Li15Si4_02_700090 p bytes 18502650 sha256 0768d3e5a994445f1646fabb63e07a00b089db8ce3dba19fa6598ad380d2e39f MATCH
+Li15Si4_02_400048 default bytes 18478375 sha256 38c61327da6dfb71f15627d4fec2bef299bc219d0c8e1759b923180d714fa3c4 MATCH
+Li15Si4_02_400048 p bytes 18484058 sha256 3d91c7da1f9af621e2fe156ee14b088fdd0c2949630fce9bc8995d362bb4db58 MATCH
+Li15Si4_02_700079 default bytes 18557002 sha256 bec9b622fca0e8834d229d1d42b842e23dc190d879e69ad793db91a86c2f5f83 MATCH
+Li15Si4_02_700079 p bytes 18552860 sha256 387bf036ec56989edc7f874d998262a405140672a576e846da03ea77c67e3da5 MATCH
+Li15Si4_02_600044 default bytes 839718 sha256 8d58cf7a4123eb7b0e2dcca23d1ca8cc9f44d4f7d64c7293dc3a62ff37531676 MATCH
+Li15Si4_02_600044 p bytes 9289576 sha256 da2571d253a4fb4897b434e5467f7272000677153aff20a2e9762cadc08229eb MATCH
+SELECTION selection.csv verified 46
+SiO2_03_101233 silica bytes 131089 sha256 5a4b35bfa9778a4323025a1a96438e82338c631a4329452527434fd207b2478a MATCH
+SiO2_03_100444 silica bytes 2208717 sha256 40ae17e3fef43033ef02688e727fb9e394956d3db457d8df802616bca7c880a0 MATCH
+SiO2_03_301009 silica bytes 69774 sha256 7704787a151394ee9fdc808694af37b490be87f283a5123cc2c9f1c15c6dea13 MATCH
+SiO2_03_200854 silica bytes 223724 sha256 1b6382825e0fc9ffe7fbafae98c0cc7e9da3cc1b3c862f647d542cf67b2ba585 MATCH
+SiO2_03_600745 silica bytes 177002 sha256 7b1effdbaadd8beb083400fe126736a4187d00adceb2c61b0bdcce9c89320a02 MATCH
+SiO2_03_000259 silica bytes 254305 sha256 de38da26f50696264fb23eb37b7379c71d7c5fd16f7c6ee27be756ad601d4532 MATCH
+SiO2_03_100314 silica bytes 25598 sha256 3ab13d26140db6b59f782d4148150afac5267cffdce0429d6ac48df46c644586 MATCH
+SiO2_03_700069 silica bytes 199540 sha256 60e385945d91af200d08b0a513ddb86f199f70e98df50aec25baba669f7a67ec MATCH
+SiO2_03_101083 silica bytes 417952 sha256 af6e15273d612390c23776bd61dffcebc8305645009c188993d21fc72e67908a MATCH
+SiO2_03_500805 silica bytes 132311 sha256 829e319408a3356bfb68112f892864abe358f2b1ef8594b89d9e7fb4352e1cc4 MATCH
+SiO2_03_600105 silica bytes 94255 sha256 4305c71b7db1fddcc1f6a774c1cc8ddc8e6532114192ddbbf441462051ce1098 MATCH
+SiO2_03_600563 silica bytes 64911 sha256 44dd03e871d899fcfcea1f044c9bd6c1fb451595734f468dab86286673dbd50d MATCH
+SiO2_03_200337 silica bytes 3003112 sha256 128a7427155340bc7d2eb082b0e70b1e65197174de2b6156c11d492ac2522559 MATCH
+SiO2_03_700657 silica bytes 3680176 sha256 2a0999852fe926909cce0b3579a67d3919d9bc4faa198593bbe652d315578146 MATCH
+SiO2_03_000373 silica bytes 3564815 sha256 b934c65c1edb1c869807cf97ae6c51bfca44391ed082297b9fd00073907fff72 MATCH
+SiO2_03_500870 silica bytes 3851609 sha256 33a416fdf3c036d8d22473f8404198e56e1bd4b724dc11c80c4f9d91465f757c MATCH
+SiO2_03_700089 silica bytes 3179921 sha256 dff9b6700981f24183c17bade5f52d96e6bbbc57b29107564c24ec7e37feb1be MATCH
+SiO2_03_000127 silica bytes 3168509 sha256 0836f54024af5c8b93bc14bbee343e7723b29d4dbf0fab596fcfa5c43fe3b8d3 MATCH
+SiO2_03_200362 silica bytes 3475505 sha256 abaff838a04514f7bb8c69d9b46182aa6b188e4b89984156f4e7d2c4394dcda5 MATCH
+SiO2_03_700975 silica bytes 3553143 sha256 139d3f40f39923f1d1614622c87dfd606f2e984f96b09b5e647f5342a2315753 MATCH
+SiO2_03_700141 silica bytes 3509190 sha256 896ea87186460ffde6054806174732ddddcd05b87016751e7ee1a54c8e66479b MATCH
+SiO2_03_300061 silica bytes 3847849 sha256 fdfecaa5bb5ae1966e2b83a9c1147242dc09556b6a87b61dddfef6d1e45fe18c MATCH
+SiO2_03_200971 silica bytes 3888452 sha256 80bfcefe0e6122027fd39dbda7b262f91d84a341b3db48155e1b0d1774e565ee MATCH
+SiO2_03_201038 silica bytes 3463330 sha256 c364a978e02896254f92aadf2039c5c7505d3ff14c2fb5a658013dcc641a5804 MATCH
+SiO2_03_400286 silica bytes 92620 sha256 9c38f26b15bd2628c5f7c49f4e676a5ae650d0d86c2e0c801d1ee9c3236d12dc MATCH
+SiO2_03_500760 silica bytes 46353 sha256 bbc8bec18976bb45b3a847498009200bd53505c76a2b87c3259ee969a31f2592 MATCH
+SiO2_03_400441 silica bytes 24920 sha256 28674a09139983ef4c082b5ce96f7df2967263daf3d8390070feba85efea802c MATCH
+SiO2_03_500050 silica bytes 175699 sha256 07e6061326412f3f30777c83445adb6f3fbe765a441b2e640531df21b8103109 MATCH
+SiO2_03_600958 silica bytes 197177 sha256 c2af163965bbb3f13df218c0b2c5be98e1aeea4898c8265d5db7e4db6a558b6a MATCH
+SiO2_03_200581 silica bytes 185670 sha256 178f53d9758390693735435e6be20fc9735e62ba3c0946db3d25508fd1555d0f MATCH
+SiO2_03_700430 silica bytes 38487 sha256 e12ae4be55dfb06e5fd4b8e4eabc89cccde99d8ed99005ab1103f4dcb38a94bb MATCH
+SiO2_03_700803 silica bytes 54441 sha256 a8432e22ee2fa33ad0736f7c13ee3847a8939dd2f942867f49f6c8474bb09e7f MATCH
+SiO2_03_100167 silica bytes 56893 sha256 099e1f42b5edb6d12729289a027e3fc00df1bf91e5d2b4bdfbae0b59b761cf64 MATCH
+SiO2_03_001185 silica bytes 1281799 sha256 b5fc9fd3e4cca4a45a3470ca0e502c086dcff8f8edba5ce223fd0acb14cf7c74 MATCH
+SiO2_03_100423 silica bytes 130513 sha256 193f0ee5acf99fdacbd128a2029ee5655004744ae6d9293771d653b9c1271d5d MATCH
+SiO2_03_700445 silica bytes 94311 sha256 a065c63781177ff53b1d9cd57afd1e67e14a8c3dc8600d3e80078eb24cddcbb7 MATCH
+SELECTION silica_selection.csv verified 36
+SiO2_04_600556 silica04 bytes 22377 sha256 827f8943cf98884d44ba4338fc7ad4a777deb7a62ef5fbe047b5fb845f567c0d MATCH
+SiO2_04_701121 silica04 bytes 116226 sha256 cda768ab5711b2f2101814b66f4fd95b1f5f33bf12a2bf66789d340475ba184e MATCH
+SiO2_04_600365 silica04 bytes 3503290 sha256 69f6fe5e1784ed8e506cdd23c72f519afe3ab108ac69a58970e562c4c398ff45 MATCH
+SiO2_04_400766 silica04 bytes 74772 sha256 b800cdec2b10537df7f18904281113cd3a229743ed1f5284e891b2e06a450ad5 MATCH
+SiO2_04_400311 silica04 bytes 124112 sha256 d28e9c564fc6bb951dfa56a48f0fa3bb2af2f270440d6df0a54521eeabce21a5 MATCH
+SiO2_04_401027 silica04 bytes 3844874 sha256 891218934dd4ce04569b63e3fd3874ba3356a54ef22b232eef4592073a95d657 MATCH
+SiO2_04_300461 silica04 bytes 75263 sha256 a75b20196e3d501e0bf2f800f67ad605e3254a15b894f147fa286c6b257aa57e MATCH
+SiO2_04_300667 silica04 bytes 88356 sha256 c238726ee04d241f1480a32f886ff0272817deadb51867149e92cfa9e72b474e MATCH
+SiO2_04_300191 silica04 bytes 3880996 sha256 fc7fbc549433675b1a94d052ba9d5b72da4a702ea3c4b0359da1c774173cba2c MATCH
+SiO2_04_500739 silica04 bytes 151107 sha256 1890491a9e1ce3028730c6d5bc837502d3a4cb237dd10405d9692e790f6755f7 MATCH
+SiO2_04_500816 silica04 bytes 135574 sha256 b9b9009e5b4a3bb67f052ef70e0d93ac6519fcbac8d97c75d17e440c508a834f MATCH
+SiO2_04_500656 silica04 bytes 3876535 sha256 6ebcbe239412eb180b2a2ea7595efab0c47d7ed051284f5c3dfc010b817c6551 MATCH
+SiO2_04_601115 silica04 bytes 197008 sha256 cce747db4782469147a55da7a19c34d3c21046eae8b0d2afa40c3c8d6c1f3445 MATCH
+SiO2_04_700310 silica04 bytes 1361200 sha256 6846ccd1f06ea9016e3cb5e42d117e4f2a6d3c7cb1895642a66338c843be12b8 MATCH
+SiO2_04_600289 silica04 bytes 3878449 sha256 305be84e8fbc19adc5803983a35d4834980babe9f1439b9d426bc96cdeeab466 MATCH
+SiO2_04_600293 silica04 bytes 28884 sha256 ff23241fb1a9c529106b08feaff3d63798e5540f49541501d345b9e0b82e7a5f MATCH
+SiO2_04_700544 silica04 bytes 165828 sha256 cb5a2a7426554619ca5aa46ae0b90a7d74e0c291ff12c5e89cfd571af267072a MATCH
+SiO2_04_700542 silica04 bytes 3844767 sha256 f956a65dc3c5e55afd71b499fb028f2c04ca8efb3d32d8488f54130495fb8205 MATCH
+SiO2_04_400290 silica04 bytes 77251 sha256 a5f343731147488527892101e93156665722bdf9183ff7e12ab01dfe30dc993f MATCH
+SiO2_04_500694 silica04 bytes 229310 sha256 77bce4954319e494b8bc4231e36b58d03967ab5b60b93541c4a26675faa682cd MATCH
+SiO2_04_500721 silica04 bytes 3866814 sha256 889dfee4e8f799597a5e5e43ff15fe8a4c309cd57ff55f462b0b80918e3599a9 MATCH
+SiO2_04_500289 silica04 bytes 345443 sha256 a53c48bde58bad48d5353e399a88a99f92e2751006779e88f32b0d1442610494 MATCH
+SiO2_04_500902 silica04 bytes 169948 sha256 b99de5146897b7ce390da515c38cb24d6bb77fd363941fcdbbaffc678e38d163 MATCH
+SiO2_04_501164 silica04 bytes 3863943 sha256 fac02a0ee39c2b51a5a0643d5cb1d377e7b7f5200e5bfd2fdf1e922662e477ec MATCH
+SiO2_04_301101 silica04 bytes 11568 sha256 a6592cb306e9368f1830c53f175fc546e63af7ab85fe1c56b6f0503c95cd2f9e MATCH
+SiO2_04_300021 silica04 bytes 198190 sha256 b9adfcf2a61f412f07fd88197b8733bbfd41d461d2dc8711d23d8ce0671e79bb MATCH
+SiO2_04_300682 silica04 bytes 3478263 sha256 500860595e4dbec3ce2d9d8353415e262bca9a27701995973f726c3c7ccc894f MATCH
+SiO2_04_600840 silica04 bytes 219012 sha256 3655bca35ce1673427c0de15858cd9df773a049c3a135207f2de26e5de195e7f MATCH
+SiO2_04_700398 silica04 bytes 214848 sha256 1f65e977745c29317409b0d968189bbd49c3092bde9b014414a5d1d6e25bb58c MATCH
+SiO2_04_601224 silica04 bytes 3675921 sha256 6a6b59d84b8413c99976ef09292a1c4841fc1fcc470de4dcf2561b8f445ed5ca MATCH
+SiO2_04_400165 silica04 bytes 45181 sha256 e4224b252805bd0b58d0844bb2896e31f9efb92000945965fde1d0070ce1df89 MATCH
+SiO2_04_500589 silica04 bytes 343455 sha256 1040689c861a86bb91e9fdd47a92d3769ff33bda4b8b4beed2bf059366836211 MATCH
+SiO2_04_400125 silica04 bytes 3341889 sha256 b4666d0941d2a8b457d630ebbe920626f873e6b5668dbb1515b5630dadd67b56 MATCH
+SiO2_04_000140 silica04 bytes 68680 sha256 28882471c5024c1993a5d53c5987b44a0de48a76d7a5335e4553416934a6032b MATCH
+SiO2_04_000232 silica04 bytes 2924830 sha256 ce3b491b1f2c69ecae6a079ae0aae7bd2a1fe40a77b4bca7cdc23d6891b4a457 MATCH
+SiO2_04_000996 silica04 bytes 3609205 sha256 4efe93bf475dbc88cbe83e3925379468f9de21b66bb3928addb2425fd548e589 MATCH
+SiO2_04_300790 silica04 bytes 75457 sha256 dbaa25c9d46c5fc291eafde99647e6505a2abb1395a4f73fb700d75796e6d3be MATCH
+SiO2_04_300880 silica04 bytes 350631 sha256 11b5332d275f5abc063ecdee769acc95f3783223f2b1cdede911ac2682ead241 MATCH
+SiO2_04_300649 silica04 bytes 3396013 sha256 9f743c597e04727ff9a0ba93a1be5785dcad4b84e80f363f1c9a2d1d06882beb MATCH
+SiO2_04_400767 silica04 bytes 13332 sha256 5f8f729a718789494687d5a9ae0d5572b8694611b470335610ed6912b1be0393 MATCH
+SiO2_04_400249 silica04 bytes 710479 sha256 40aed97c895c0fdd0bafb68b5d1b89b0a6575d192432b9d4a5549da85a48ed84 MATCH
+SiO2_04_300284 silica04 bytes 3404517 sha256 0010a2c0aa0f2d85adf42e365646b700fa2b24beddb4d9ebdc32a2443cd8042c MATCH
+SELECTION silica04_selection.csv verified 42
+Public input integrity PASS 124 objects
+PASS: select_pairs.py matches selection_output.txt
+seed PC1909-trajectory-20270101
+population ('ionic_limit', 'clean') 94
+population ('clean', 'clean') 671
+population ('ionic_limit', 'ionic_limit') 4
+population ('clean', 'ionic_limit') 1
+selected_pairs 23
+selection_sha256 b5ed0dc9f243fa268a5a677498fe4dbfd56a716a88d7846e708d8a2f1e167f50
+PASS: select_silica.py matches silica_selection_output.txt
+seed PC1909-silica-20270101
+eligible populations {'clean': 44, 'ionic_limit': 271, 'electronic_false': 12}
+selected 36
+selection_sha256 72a4e97f6f25f75b97317dd7f60d87923fbbc684b2abdaea8bb5fa3bad809906
+summary_sha256 6c4cc26cc42e3d81c334a26f8272adbddc19361716c70d375f7f78a7cde09b1d
+PASS: select_silica04.py matches silica04_selection_output.txt
+seed PC1909-silica04-validation-20270101
+eligible populations {'clean': 47, 'ionic_limit': 257, 'electronic_false': 14}
+selected 42
+space_group_matches {'electronic_false': 14, 'ionic_limit': 10, 'clean': 3}
+max_absolute_volume_difference_A3 6.03776158879058
+max_relative_volume_difference 0.03752447730770424803158783712
+selection_sha256 0a265beda78f510b4319c0a884a9bcd32d4d5f945353e114855348a71a0b8432
+summary_sha256 6856d4207befb7af00d9747eeb66b2c2cff6c8608e44fbdcf39a3d7b0c0ad986
+PASS: check_metric.py matches metric_check.txt
+Synthetic metric checks PASS: constant, period-2, linear, period-3, delayed period-2.
+Delayed first detected window: (26, 125)
+PASS: analyze.py matches analysis_output.txt
+selected_pairs 23
+valid_pairs 23
+first_frame_identity_matches 23
+errors {}
+group ('clean->clean', 'discovery') selected 3 matched_valid 3
+  default tail_cycles 0 earliest_window_detected 0 median_end_force 0.009839918302369181 median_frames 875
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  p tail_cycles 0 earliest_window_detected 0 median_end_force 0.009909497889040594 median_frames 436
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  Li15Si4_02_000012 frames 814 406 tail_cycle False False ratio 1.8195454951546148 1.5715189154935874 first_detect None None end_force 0.009839918302369181 0.00992541516333196 end_energy_diff_p_minus_default_per_atom 3.486842103939125e-07
+  Li15Si4_02_300065 frames 1360 685 tail_cycle False False ratio 1.9410564559612238 1.8427022585000892 first_detect None None end_force 0.009893347021321955 0.009512006536404398 end_energy_diff_p_minus_default_per_atom -2.1555263156614046e-06
+  Li15Si4_02_100067 frames 875 436 tail_cycle False False ratio 2.0052251238910115 2.017366528689661 first_detect None None end_force 0.009582843886477543 0.009909497889040594 end_energy_diff_p_minus_default_per_atom -3.4457894733108674e-06
+group ('clean->clean', 'holdout') selected 3 matched_valid 3
+  default tail_cycles 0 earliest_window_detected 0 median_end_force 0.009757983308891239 median_frames 1105
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  p tail_cycles 0 earliest_window_detected 0 median_end_force 0.00991591926187885 median_frames 560
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  Li15Si4_02_300072 frames 1233 760 tail_cycle False False ratio 1.912665755423418 1.9067899202663467 first_detect None None end_force 0.00992315210975323 0.009938659461084276 end_energy_diff_p_minus_default_per_atom -1.3846842105369461e-05
+  Li15Si4_02_200007 frames 489 236 tail_cycle False False ratio 2.008044766085581 2.0210700246798248 first_detect None None end_force 0.009273510412184806 0.00991591926187885 end_energy_diff_p_minus_default_per_atom 2.3802631578639932e-05
+  Li15Si4_02_700097 frames 1105 560 tail_cycle False False ratio 2.001255940580044 1.9685354650172178 first_detect None None end_force 0.009757983308891239 0.00986394487262069 end_energy_diff_p_minus_default_per_atom 3.86342105285209e-06
+group ('clean->ionic_limit', 'negative_control') selected 1 matched_valid 1
+  default tail_cycles 0 earliest_window_detected 0 median_end_force 0.009668750448760172 median_frames 181
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  p tail_cycles 1 earliest_window_detected 1 median_end_force 0.917693228154756 median_frames 2000
+   ratio_threshold 0.1 count 1
+   ratio_threshold 0.25 count 1
+   ratio_threshold 0.5 count 1
+   ratio_threshold 1.0 count 1
+  Li15Si4_02_600044 frames 181 2000 tail_cycle False True ratio 2.009734708805247 0.0003720082426341034 first_detect None 113 end_force 0.009668750448760172 0.917693228154756 end_energy_diff_p_minus_default_per_atom 0.005480175263158138
+group ('ionic_limit->clean', 'discovery') selected 6 matched_valid 6
+  default tail_cycles 0 earliest_window_detected 0 median_end_force 0.023897190611158213 median_frames 2000.0
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  p tail_cycles 0 earliest_window_detected 0 median_end_force 0.009916129858316943 median_frames 1134.5
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  Li15Si4_02_000063 frames 2000 1069 tail_cycle False False ratio 1.8326234317346797 1.6565468346543049 first_detect None None end_force 0.0152438158480185 0.009926797814532136 end_energy_diff_p_minus_default_per_atom -0.00013591289473691148
+  Li15Si4_02_200054 frames 2000 1232 tail_cycle False False ratio 2.004332958540927 1.8873050308634478 first_detect None None end_force 0.053683767506815326 0.00990252936090068 end_energy_diff_p_minus_default_per_atom -0.0036570244736844337
+  Li15Si4_02_200044 frames 2000 1200 tail_cycle False False ratio 1.922838114055574 1.8144288156590533 first_detect None None end_force 0.02001495060834775 0.009936651737698168 end_energy_diff_p_minus_default_per_atom -0.0002876210526312484
+  Li15Si4_02_000091 frames 2000 763 tail_cycle False False ratio 1.8442413831804563 1.9504134562136426 first_detect None None end_force 0.013286026643906748 0.00992362954465754 end_energy_diff_p_minus_default_per_atom 0.02721561210526291
+  Li15Si4_02_300006 frames 2000 1443 tail_cycle False False ratio 2.00146907917676 2.002953151102757 first_detect None None end_force 0.027779430613968675 0.009463466801093562 end_energy_diff_p_minus_default_per_atom -0.009771359999999785
+  Li15Si4_02_700006 frames 2000 677 tail_cycle False False ratio 1.972961665515383 2.0055927216795384 first_detect None None end_force 0.03621711808315786 0.009908630171976346 end_energy_diff_p_minus_default_per_atom -0.0008396005263158202
+group ('ionic_limit->clean', 'holdout') selected 6 matched_valid 6
+  default tail_cycles 0 earliest_window_detected 0 median_end_force 0.025273306148816982 median_frames 2000.0
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  p tail_cycles 0 earliest_window_detected 0 median_end_force 0.009813151066780611 median_frames 1133.0
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  Li15Si4_02_500048 frames 2000 985 tail_cycle False False ratio 1.9885417924741493 1.9364963849136947 first_detect None None end_force 0.022451040333657146 0.009994502238535943 end_energy_diff_p_minus_default_per_atom -0.00024230342105235891
+  Li15Si4_02_500074 frames 2000 730 tail_cycle False False ratio 1.9135339793893482 1.9589793436816532 first_detect None None end_force 0.028095571963976818 0.009967086297454237 end_energy_diff_p_minus_default_per_atom 0.004546240000000257
+  Li15Si4_02_000035 frames 2000 1173 tail_cycle False False ratio 1.999302579729015 2.0040389587624095 first_detect None None end_force 0.12151771523618275 0.009659215836106988 end_energy_diff_p_minus_default_per_atom -0.022076866578947474
+  Li15Si4_02_200031 frames 2000 1540 tail_cycle False False ratio 2.005248621526668 1.9877854363266834 first_detect None None end_force 0.021889942787851228 0.009278758657557593 end_energy_diff_p_minus_default_per_atom -0.021458322631578763
+  Li15Si4_02_400039 frames 2000 1967 tail_cycle False False ratio 1.996380762221877 1.987733041371035 first_detect None None end_force 0.09404782251753892 0.009986918949295624 end_energy_diff_p_minus_default_per_atom -0.019940351578947357
+  Li15Si4_02_300048 frames 2000 1093 tail_cycle False False ratio 1.9988077406724984 1.9994834289865704 first_detect None None end_force 0.014540545857652663 0.009263134141541944 end_energy_diff_p_minus_default_per_atom -0.0003234110526317835
+group ('ionic_limit->ionic_limit', 'negative_control') selected 4 matched_valid 4
+  default tail_cycles 0 earliest_window_detected 0 median_end_force 0.04172097646835449 median_frames 2000.0
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  p tail_cycles 0 earliest_window_detected 0 median_end_force 0.024318892640678113 median_frames 2000.0
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  Li15Si4_02_400012 frames 2000 2000 tail_cycle False False ratio 1.997028299569088 1.987062262275862 first_detect None None end_force 0.05271361727465305 0.07418218659188607 end_energy_diff_p_minus_default_per_atom -0.017746006315789487
+  Li15Si4_02_700090 frames 2000 2000 tail_cycle False False ratio 1.9819430192986471 1.9831438524189204 first_detect None None end_force 0.014351199000128873 0.03426537225347187 end_energy_diff_p_minus_default_per_atom -0.012912347894737053
+  Li15Si4_02_400048 frames 2000 2000 tail_cycle False False ratio 1.9987865753274079 1.7669952772364486 first_detect None None end_force 0.040758299707696344 0.012443310656208018 end_energy_diff_p_minus_default_per_atom -0.008506746578947677
+  Li15Si4_02_700079 frames 2000 2000 tail_cycle False False ratio 2.000842184474431 1.9964096585296973 first_detect None None end_force 0.04268365322901262 0.014372413027884355 end_energy_diff_p_minus_default_per_atom -0.045512089999999894
+PASS: check_identity.py matches identity_check.txt
+Li15Si4_02_000063 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_500048 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_200054 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_500074 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_200044 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_000035 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_000091 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_200031 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_300006 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_400039 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_700006 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_300048 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_000012 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_300072 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_300065 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_200007 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_100067 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_700097 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_400012 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_700090 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_400048 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_700079 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_600044 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Independent first-frame identity PASS checked 23 matches 23 missing 0
+PASS: check_temporal.py matches temporal_check.txt
+Independent temporal checks PASS 46 arms
+PASS: policy_replay.py matches policy_output.txt
+Ionic-step counterfactual replay, per-start cap 2000
+ID p_status p_frames detection default_status default_frames baseline_success restart_success baseline_cost restart_cost
+Li15Si4_02_000063 clean 1069 None ionic_limit 2000 1 1 1069 1069
+Li15Si4_02_500048 clean 985 None ionic_limit 2000 1 1 985 985
+Li15Si4_02_200054 clean 1232 None ionic_limit 2000 1 1 1232 1232
+Li15Si4_02_500074 clean 730 None ionic_limit 2000 1 1 730 730
+Li15Si4_02_200044 clean 1200 None ionic_limit 2000 1 1 1200 1200
+Li15Si4_02_000035 clean 1173 None ionic_limit 2000 1 1 1173 1173
+Li15Si4_02_000091 clean 763 None ionic_limit 2000 1 1 763 763
+Li15Si4_02_200031 clean 1540 None ionic_limit 2000 1 1 1540 1540
+Li15Si4_02_300006 clean 1443 None ionic_limit 2000 1 1 1443 1443
+Li15Si4_02_400039 clean 1967 None ionic_limit 2000 1 1 1967 1967
+Li15Si4_02_700006 clean 677 None ionic_limit 2000 1 1 677 677
+Li15Si4_02_300048 clean 1093 None ionic_limit 2000 1 1 1093 1093
+Li15Si4_02_000012 clean 406 None clean 814 1 1 406 406
+Li15Si4_02_300072 clean 760 None clean 1233 1 1 760 760
+Li15Si4_02_300065 clean 685 None clean 1360 1 1 685 685
+Li15Si4_02_200007 clean 236 None clean 489 1 1 236 236
+Li15Si4_02_100067 clean 436 None clean 875 1 1 436 436
+Li15Si4_02_700097 clean 560 None clean 1105 1 1 560 560
+Li15Si4_02_400012 ionic_limit 2000 None ionic_limit 2000 0 0 2000 2000
+Li15Si4_02_700090 ionic_limit 2000 None ionic_limit 2000 0 0 2000 2000
+Li15Si4_02_400048 ionic_limit 2000 None ionic_limit 2000 0 0 2000 2000
+Li15Si4_02_700079 ionic_limit 2000 None ionic_limit 2000 0 0 2000 2000
+Li15Si4_02_600044 ionic_limit 2000 113 clean 181 0 1 2000 294
+selected_pairs 23 switches 1
+baseline_clean 18 restart_clean 19
+baseline_archived_steps 26955 restart_archived_steps 25249
+step_reduction 1706 clean_gain 1
+All results assume reproducible archived paths and exclude restart/SCF/core-hour cost.
+PASS: counterexample.py matches counterexample_output.txt
+ARM default frames 181 atoms 19
+frame 1 volume_A3 421.263908494 max_force_eV_A 2.317759942 energy_eV_atom -2.079163476
+frame 2 volume_A3 452.243481673 max_force_eV_A 1.744893009 energy_eV_atom -2.165266705
+frame 10 volume_A3 468.150563434 max_force_eV_A 0.834470417 energy_eV_atom -2.287160385
+frame 13 volume_A3 459.269710464 max_force_eV_A 0.742194457 energy_eV_atom -2.309619346
+frame 14 volume_A3 456.289542136 max_force_eV_A 0.715621367 energy_eV_atom -2.316660313
+frame 15 volume_A3 453.419593030 max_force_eV_A 0.695502554 energy_eV_atom -2.323527596
+frame 20 volume_A3 440.095343775 max_force_eV_A 0.604971982 energy_eV_atom -2.355602840
+frame 50 volume_A3 410.219773595 max_force_eV_A 0.439712963 energy_eV_atom -2.432266722
+frame 100 volume_A3 417.178885374 max_force_eV_A 0.135146750 energy_eV_atom -2.451483497
+frame 112 volume_A3 419.536671203 max_force_eV_A 0.093894047 energy_eV_atom -2.453520552
+frame 113 volume_A3 419.763216628 max_force_eV_A 0.086768556 energy_eV_atom -2.453632665
+frame 114 volume_A3 419.989887944 max_force_eV_A 0.085070098 energy_eV_atom -2.453733625
+frame 180 volume_A3 424.665403213 max_force_eV_A 0.010089168 energy_eV_atom -2.454757844
+frame 181 volume_A3 424.675924541 max_force_eV_A 0.009668750 energy_eV_atom -2.454759125
+ARM p frames 2000 atoms 19
+frame 1 volume_A3 421.263908494 max_force_eV_A 2.317790913 energy_eV_atom -2.079163477
+frame 2 volume_A3 484.671577406 max_force_eV_A 1.242690022 energy_eV_atom -2.210688321
+frame 10 volume_A3 442.423976582 max_force_eV_A 0.613004268 energy_eV_atom -2.349006026
+frame 13 volume_A3 429.308772630 max_force_eV_A 0.522826069 energy_eV_atom -2.380040771
+frame 14 volume_A3 425.815631065 max_force_eV_A 0.502144041 energy_eV_atom -2.387817577
+frame 15 volume_A3 422.839535619 max_force_eV_A 0.482048569 energy_eV_atom -2.394323106
+frame 20 volume_A3 413.277457553 max_force_eV_A 0.474464888 energy_eV_atom -2.415677841
+frame 50 volume_A3 417.106740752 max_force_eV_A 0.139266133 energy_eV_atom -2.451165847
+frame 100 volume_A3 428.239306744 max_force_eV_A 0.904308996 energy_eV_atom -2.449411337
+frame 112 volume_A3 428.234371806 max_force_eV_A 0.902451619 energy_eV_atom -2.449452599
+frame 113 volume_A3 422.022620346 max_force_eV_A 0.888052900 energy_eV_atom -2.451435728
+frame 114 volume_A3 428.226468643 max_force_eV_A 0.903389300 energy_eV_atom -2.449445654
+frame 180 volume_A3 428.173522286 max_force_eV_A 0.918906059 energy_eV_atom -2.449263516
+frame 181 volume_A3 421.862934221 max_force_eV_A 0.903076334 energy_eV_atom -2.451335513
+frame 182 volume_A3 428.165351653 max_force_eV_A 0.918597810 energy_eV_atom -2.449267751
+frame 500 volume_A3 428.166045062 max_force_eV_A 0.917691219 energy_eV_atom -2.449279008
+frame 1000 volume_A3 428.165719447 max_force_eV_A 0.917827533 energy_eV_atom -2.449277236
+frame 1998 volume_A3 428.166291241 max_force_eV_A 0.917751422 energy_eV_atom -2.449278405
+frame 1999 volume_A3 421.874086485 max_force_eV_A 0.902154783 energy_eV_atom -2.451342605
+frame 2000 volume_A3 428.170564591 max_force_eV_A 0.917693228 energy_eV_atom -2.449278949
+tail200_volume_phase0_mean_min_max 421.8727456600834 421.86726150038936 421.87728036060963
+tail200_volume_phase1_mean_min_max 428.1660231567504 428.15819512160493 428.17056459050826
+tail200_volume_phase_difference 6.293277496666974
+tail100_index_matched_rms_A_lag1_mean_min_max 0.032416832304624804 0.03213767911949892 0.032696966944997206
+tail100_index_matched_rms_A_lag2_mean_min_max 1.550572953635876e-05 8.153649727112184e-06 2.737384013519921e-05
+tail100_force_cosine_lag1_mean_min_max -0.9999988550991749 -0.9999991378718285 -0.9999982023497772
+PASS: analyze_silica.py matches silica_output.txt
+selected 36 errors {}
+GROUP ('clean', 'discovery') selected 6 valid 6 tail_evaluable 4 tail_cycles 1 rolling_evaluable 2 rolling_detected 0
+ space_groups {'P4_2': 1, 'Imm2': 1, 'P-3m1': 1, 'P-6m2': 1, 'P321': 2}
+ initial_volume_range_A3 121.30270850671408 132.0702834422587
+ ratio_threshold 0.1 tail_cycles 1 denominator 4
+ ratio_threshold 0.25 tail_cycles 1 denominator 4
+ ratio_threshold 0.5 tail_cycles 1 denominator 4
+ ratio_threshold 1.0 tail_cycles 1 denominator 4
+  SiO2_03_101233 frames 78 tail_ratio 0.058821015103813164 tail_amplitude 0.004768628199586546 tail_cycle True first_detect_end None end_force 0.008985169587475798
+  SiO2_03_301009 frames 36 tail_ratio None tail_amplitude None tail_cycle None first_detect_end None end_force 0.009142300278534937
+  SiO2_03_600745 frames 118 tail_ratio 1.1394718377803763 tail_amplitude 7.792244100104717e-05 tail_cycle False first_detect_end None end_force 0.00973681
+  SiO2_03_100314 frames 15 tail_ratio None tail_amplitude None tail_cycle None first_detect_end None end_force 0.0027240046529695945
+  SiO2_03_101083 frames 268 tail_ratio 2.004619749849707 tail_amplitude 0.0007592236644876494 tail_cycle False first_detect_end None end_force 0.00489336
+  SiO2_03_600105 frames 60 tail_ratio 2.0253043795007235 tail_amplitude 0.00044153573492378644 tail_cycle False first_detect_end None end_force 0.009786896514855972
+GROUP ('clean', 'holdout') selected 6 valid 6 tail_evaluable 6 tail_cycles 1 rolling_evaluable 4 rolling_detected 1
+ space_groups {'R-3m': 1, 'P321': 4, 'P-6m2': 1}
+ initial_volume_range_A3 121.21936407973865 133.5667537579244
+ ratio_threshold 0.1 tail_cycles 1 denominator 6
+ ratio_threshold 0.25 tail_cycles 1 denominator 6
+ ratio_threshold 0.5 tail_cycles 1 denominator 6
+ ratio_threshold 1.0 tail_cycles 1 denominator 6
+  SiO2_03_100444 frames 1325 tail_ratio 0.010984374888659845 tail_amplitude 0.00129771912126238 tail_cycle True first_detect_end 641 end_force 0.009916866177744862
+  SiO2_03_200854 frames 140 tail_ratio 2.0107579217399048 tail_amplitude 0.0007042735096122199 tail_cycle False first_detect_end None end_force 0.00377832
+  SiO2_03_000259 frames 162 tail_ratio 2.0113465676316173 tail_amplitude 0.0006923036249389279 tail_cycle False first_detect_end None end_force 0.00493966
+  SiO2_03_700069 frames 127 tail_ratio 1.1503298989897495 tail_amplitude 5.1635227207173834e-05 tail_cycle False first_detect_end None end_force 0.00957443
+  SiO2_03_500805 frames 83 tail_ratio 2.025832470469557 tail_amplitude 0.0007397171403989641 tail_cycle False first_detect_end None end_force 0.00479959
+  SiO2_03_600563 frames 41 tail_ratio 2.0754250855039453 tail_amplitude 0.0045282207710298375 tail_cycle False first_detect_end None end_force 0.00907274
+GROUP ('electronic_false', 'discovery') selected 6 valid 6 tail_evaluable 3 tail_cycles 0 rolling_evaluable 1 rolling_detected 0
+ space_groups {'P1': 1, 'P3': 1, 'P-6': 1, 'P-6m2': 1, 'Pm': 1, 'Cmm2': 1}
+ initial_volume_range_A3 123.1512080259972 133.6798239710294
+ ratio_threshold 0.1 tail_cycles 0 denominator 3
+ ratio_threshold 0.25 tail_cycles 0 denominator 3
+ ratio_threshold 0.5 tail_cycles 0 denominator 3
+ ratio_threshold 1.0 tail_cycles 3 denominator 3
+  SiO2_03_400286 frames 48 tail_ratio 0.8765241981291195 tail_amplitude 0.20681721315402765 tail_cycle False first_detect_end None end_force 8.422016846249345
+  SiO2_03_400441 frames 15 tail_ratio None tail_amplitude None tail_cycle None first_detect_end None end_force 94.4902392
+  SiO2_03_600958 frames 114 tail_ratio 0.9009430041859605 tail_amplitude 0.13511352253665845 tail_cycle False first_detect_end None end_force 435974.0402428838
+  SiO2_03_700430 frames 22 tail_ratio None tail_amplitude None tail_cycle None first_detect_end None end_force 7.306528142858352
+  SiO2_03_100167 frames 31 tail_ratio None tail_amplitude None tail_cycle None first_detect_end None end_force 70.31328051150433
+  SiO2_03_100423 frames 74 tail_ratio 0.9611811146056495 tail_amplitude 0.658655203262559 tail_cycle False first_detect_end None end_force 80.61577825561524
+GROUP ('electronic_false', 'holdout') selected 6 valid 6 tail_evaluable 4 tail_cycles 0 rolling_evaluable 2 rolling_detected 1
+ space_groups {'P1': 2, 'P3': 2, 'P-6m2': 1, 'Pm': 1}
+ initial_volume_range_A3 125.39675171709904 131.5424138969585
+ ratio_threshold 0.1 tail_cycles 0 denominator 4
+ ratio_threshold 0.25 tail_cycles 0 denominator 4
+ ratio_threshold 0.5 tail_cycles 0 denominator 4
+ ratio_threshold 1.0 tail_cycles 2 denominator 4
+  SiO2_03_500760 frames 24 tail_ratio None tail_amplitude None tail_cycle None first_detect_end None end_force 40.44759962960645
+  SiO2_03_500050 frames 99 tail_ratio 1.2181929163483445 tail_amplitude 0.29848181196706336 tail_cycle False first_detect_end None end_force 197.06622936320738
+  SiO2_03_200581 frames 107 tail_ratio 0.7974099310043912 tail_amplitude 0.2829574084736193 tail_cycle False first_detect_end None end_force 3.4161153934055952
+  SiO2_03_700803 frames 28 tail_ratio None tail_amplitude None tail_cycle None first_detect_end None end_force 202.07672724332716
+  SiO2_03_001185 frames 694 tail_ratio 0.8692674122046524 tail_amplitude 0.5505380192382413 tail_cycle False first_detect_end 100 end_force 166.3007891712018
+  SiO2_03_700445 frames 54 tail_ratio 1.0979187246610662 tail_amplitude 0.6381649263103516 tail_cycle False first_detect_end None end_force 214.24623283
+GROUP ('ionic_limit', 'discovery') selected 6 valid 6 tail_evaluable 6 tail_cycles 5 rolling_evaluable 6 rolling_detected 6
+ space_groups {'P4mm': 1, 'P3': 2, 'P6mm': 1, 'C222': 1, 'C2': 1}
+ initial_volume_range_A3 121.63792555564397 129.604392503712
+ ratio_threshold 0.1 tail_cycles 3 denominator 6
+ ratio_threshold 0.25 tail_cycles 5 denominator 6
+ ratio_threshold 0.5 tail_cycles 5 denominator 6
+ ratio_threshold 1.0 tail_cycles 5 denominator 6
+  SiO2_03_200337 frames 2000 tail_ratio 4.219263961178231e-05 tail_amplitude 0.345997220967384 tail_cycle True first_detect_end 100 end_force 0.00166827
+  SiO2_03_000373 frames 2000 tail_ratio 0.23971630966245927 tail_amplitude 0.16093704051156038 tail_cycle True first_detect_end 105 end_force 2.5446528782790585
+  SiO2_03_700089 frames 2000 tail_ratio 0.00020420129993712873 tail_amplitude 0.06875644039385931 tail_cycle True first_detect_end 100 end_force 1.00872002
+  SiO2_03_200362 frames 2000 tail_ratio 5.793063362637519e-07 tail_amplitude 0.0003636548653382998 tail_cycle False first_detect_end 132 end_force 4.441281492219805
+  SiO2_03_700141 frames 2000 tail_ratio 0.2157285633669274 tail_amplitude 0.057007652221094135 tail_cycle True first_detect_end 100 end_force 3.711536979422062
+  SiO2_03_200971 frames 2000 tail_ratio 0.024040417207198586 tail_amplitude 0.18032746473055922 tail_cycle True first_detect_end 104 end_force 6.495309478376228
+GROUP ('ionic_limit', 'holdout') selected 6 valid 6 tail_evaluable 6 tail_cycles 2 rolling_evaluable 6 rolling_detected 4
+ space_groups {'Pc': 1, 'R3': 1, 'P321': 1, 'P3': 1, 'P1': 1, 'Pmm2': 1}
+ initial_volume_range_A3 122.34251930430473 130.56649760454872
+ ratio_threshold 0.1 tail_cycles 2 denominator 6
+ ratio_threshold 0.25 tail_cycles 2 denominator 6
+ ratio_threshold 0.5 tail_cycles 3 denominator 6
+ ratio_threshold 1.0 tail_cycles 4 denominator 6
+  SiO2_03_700657 frames 2000 tail_ratio 0.0011353361222304064 tail_amplitude 0.07604724336430875 tail_cycle True first_detect_end 100 end_force 2.8033243528805114
+  SiO2_03_500870 frames 2000 tail_ratio 1.0460220888639922 tail_amplitude 0.07726368215000569 tail_cycle False first_detect_end None end_force 6.692317978847714
+  SiO2_03_000127 frames 2000 tail_ratio 0.0 tail_amplitude 0.4061211634206122 tail_cycle True first_detect_end 100 end_force 5.47220301
+  SiO2_03_700975 frames 2000 tail_ratio 0.9585245824157267 tail_amplitude 0.06739180343530206 tail_cycle False first_detect_end None end_force 8.94876588
+  SiO2_03_300061 frames 2000 tail_ratio 0.009748957436656219 tail_amplitude 0.00010122743783015287 tail_cycle False first_detect_end 162 end_force 4.262491948577027
+  SiO2_03_201038 frames 2000 tail_ratio 0.27346057476863417 tail_amplitude 0.21656144325894086 tail_cycle False first_detect_end 118 end_force 6.17460586758479
+PASS: check_silica.py matches silica_check.txt
+CLEAN_FALSE_TRIGGER SiO2_03_100444 detection 641 clean_end 1325
+clean {'selected': 12, 'valid': 12, 'error': 0, 'tail_evaluable': 10, 'tail_positive': 2, 'rolling_evaluable': 6, 'rolling_positive': 1}
+ionic_limit {'selected': 12, 'valid': 12, 'error': 0, 'tail_evaluable': 12, 'tail_positive': 7, 'rolling_evaluable': 12, 'rolling_positive': 10}
+electronic_false {'selected': 12, 'valid': 12, 'error': 0, 'tail_evaluable': 7, 'tail_positive': 0, 'rolling_evaluable': 3, 'rolling_positive': 1}
+Independent SiO2 temporal classification PASS
+PASS: silica_explore.py matches silica_explore_output.txt
+{'id': 'SiO2_03_101233', 'status': 'clean', 'split': 'discovery', 'frames': 78, 'force_threshold': 10.0, 'first_force_event': 6, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_100444', 'status': 'clean', 'split': 'holdout', 'frames': 1325, 'force_threshold': 12.553965693010099, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_301009', 'status': 'clean', 'split': 'discovery', 'frames': 36, 'force_threshold': 10.68659567822876, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_200854', 'status': 'clean', 'split': 'holdout', 'frames': 140, 'force_threshold': 10.0, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_600745', 'status': 'clean', 'split': 'discovery', 'frames': 118, 'force_threshold': 10.0, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_000259', 'status': 'clean', 'split': 'holdout', 'frames': 162, 'force_threshold': 10.0, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_100314', 'status': 'clean', 'split': 'discovery', 'frames': 15, 'force_threshold': 10.0, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_700069', 'status': 'clean', 'split': 'holdout', 'frames': 127, 'force_threshold': 10.0, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_101083', 'status': 'clean', 'split': 'discovery', 'frames': 268, 'force_threshold': 10.0, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_500805', 'status': 'clean', 'split': 'holdout', 'frames': 83, 'force_threshold': 10.0, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_600105', 'status': 'clean', 'split': 'discovery', 'frames': 60, 'force_threshold': 10.0, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_600563', 'status': 'clean', 'split': 'holdout', 'frames': 41, 'force_threshold': 10.0, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_200337', 'status': 'ionic_limit', 'split': 'discovery', 'frames': 2000, 'force_threshold': 10.0, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_700657', 'status': 'ionic_limit', 'split': 'holdout', 'frames': 2000, 'force_threshold': 11.289808408167767, 'first_force_event': 2, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_000373', 'status': 'ionic_limit', 'split': 'discovery', 'frames': 2000, 'force_threshold': 10.0, 'first_force_event': 6, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_500870', 'status': 'ionic_limit', 'split': 'holdout', 'frames': 2000, 'force_threshold': 62.04891217391902, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_700089', 'status': 'ionic_limit', 'split': 'discovery', 'frames': 2000, 'force_threshold': 10.0, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_000127', 'status': 'ionic_limit', 'split': 'holdout', 'frames': 2000, 'force_threshold': 10.0, 'first_force_event': 14, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_200362', 'status': 'ionic_limit', 'split': 'discovery', 'frames': 2000, 'force_threshold': 10.0, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_700975', 'status': 'ionic_limit', 'split': 'holdout', 'frames': 2000, 'force_threshold': 24.08917458, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_700141', 'status': 'ionic_limit', 'split': 'discovery', 'frames': 2000, 'force_threshold': 10.0, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_300061', 'status': 'ionic_limit', 'split': 'holdout', 'frames': 2000, 'force_threshold': 11.014814594803397, 'first_force_event': 33, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_200971', 'status': 'ionic_limit', 'split': 'discovery', 'frames': 2000, 'force_threshold': 32.92437296619702, 'first_force_event': 3, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_201038', 'status': 'ionic_limit', 'split': 'holdout', 'frames': 2000, 'force_threshold': 50.09558247355781, 'first_force_event': None, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_400286', 'status': 'electronic_false', 'split': 'discovery', 'frames': 48, 'force_threshold': 49.06856720473061, 'first_force_event': 36, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_500760', 'status': 'electronic_false', 'split': 'holdout', 'frames': 24, 'force_threshold': 10.0, 'first_force_event': 3, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': 23, 'first_undetermined': None}
+{'id': 'SiO2_03_400441', 'status': 'electronic_false', 'split': 'discovery', 'frames': 15, 'force_threshold': 12.33241102, 'first_force_event': 2, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': 14, 'first_undetermined': None}
+{'id': 'SiO2_03_500050', 'status': 'electronic_false', 'split': 'holdout', 'frames': 99, 'force_threshold': 10.0, 'first_force_event': 65, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': 97, 'first_undetermined': None}
+{'id': 'SiO2_03_600958', 'status': 'electronic_false', 'split': 'discovery', 'frames': 114, 'force_threshold': 10.0, 'first_force_event': 10, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': 114, 'first_undetermined': None}
+{'id': 'SiO2_03_200581', 'status': 'electronic_false', 'split': 'holdout', 'frames': 107, 'force_threshold': 10.0, 'first_force_event': 42, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': 106, 'first_undetermined': None}
+{'id': 'SiO2_03_700430', 'status': 'electronic_false', 'split': 'discovery', 'frames': 22, 'force_threshold': 11.336369451495985, 'first_force_event': 19, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': 21, 'first_undetermined': None}
+{'id': 'SiO2_03_700803', 'status': 'electronic_false', 'split': 'holdout', 'frames': 28, 'force_threshold': 10.0, 'first_force_event': 4, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': None, 'first_undetermined': None}
+{'id': 'SiO2_03_100167', 'status': 'electronic_false', 'split': 'discovery', 'frames': 31, 'force_threshold': 50.29119140938754, 'first_force_event': 30, 'nonfinite_force_frames': [30], 'force_first_may_be_earlier': False, 'first_contact': 30, 'first_undetermined': None}
+{'id': 'SiO2_03_001185', 'status': 'electronic_false', 'split': 'holdout', 'frames': 694, 'force_threshold': 12.17710701283525, 'first_force_event': 676, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': 693, 'first_undetermined': None}
+{'id': 'SiO2_03_100423', 'status': 'electronic_false', 'split': 'discovery', 'frames': 74, 'force_threshold': 10.0, 'first_force_event': 63, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': 73, 'first_undetermined': None}
+{'id': 'SiO2_03_700445', 'status': 'electronic_false', 'split': 'holdout', 'frames': 54, 'force_threshold': 11.9620534, 'first_force_event': 2, 'nonfinite_force_frames': [], 'force_first_may_be_earlier': False, 'first_contact': 52, 'first_undetermined': None}
+GROUP clean selected 12 valid 12 force_events 1 short_contact_events 0 any_undetermined_before_stop 0
+GROUP electronic_false selected 12 valid 12 force_events 12 short_contact_events 10 any_undetermined_before_stop 0
+GROUP ionic_limit selected 12 valid 12 force_events 5 short_contact_events 0 any_undetermined_before_stop 0
+PASS: silica03_leads.py matches silica03_leads_output.txt
+GROUP electronic_false valid 12 frames_min_median_max 15 51.0 694
+first_force_event ever 12 before_last 12 lead_ge_5 10 lead_ge_10 10 leads [12, 21, 13, 34, 104, 65, 3, 24, 1, 18, 11, 52]
+first_contact ever 10 before_last 9 lead_ge_5 0 lead_ge_10 0 leads [1, 1, 2, 0, 1, 1, 1, 1, 1, 2]
+both 10 force_first 9 same_frame 1 contact_first 0
+GROUP ionic_limit valid 12 frames_min_median_max 2000 2000.0 2000
+first_force_event ever 5 before_last 5 lead_ge_5 5 lead_ge_10 5 leads [1998, 1994, 1986, 1967, 1997]
+first_contact ever 0 before_last 0 lead_ge_5 0 lead_ge_10 0 leads []
+both 0 force_first 0 same_frame 0 contact_first 0
+GROUP clean valid 12 frames_min_median_max 15 100.5 1325
+first_force_event ever 1 before_last 1 lead_ge_5 1 lead_ge_10 1 leads [72]
+first_contact ever 0 before_last 0 lead_ge_5 0 lead_ge_10 0 leads []
+both 0 force_first 0 same_frame 0 contact_first 0
+PASS: silica04_analyze.py matches silica04_output.txt
+selected 42 errors {}
+GROUP clean selected 14 valid 14 space_group_matches 3
+  force ever 4 before_last 4 lead_ge_5 4 lead_ge_10 4
+  contact ever 0 before_last 0 lead_ge_5 0 lead_ge_10 0
+ contact_indeterminate 0
+ both_events 0 force_first 0 same_frame 0 contact_first 0
+  SiO2_04_701121 frames 74 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_400311 frames 83 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_300667 frames 46 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_500816 frames 85 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_700310 frames 708 force 2 force_lead 706 contact None contact_lead None indeterminate None
+  SiO2_04_700544 frames 112 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_500694 frames 144 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_500902 frames 89 force 3 force_lead 86 contact None contact_lead None indeterminate None
+  SiO2_04_300021 frames 118 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_700398 frames 137 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_500589 frames 198 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_000232 frames 1641 force 10 force_lead 1631 contact None contact_lead None indeterminate None
+  SiO2_04_300880 frames 191 force 3 force_lead 188 contact None contact_lead None indeterminate None
+  SiO2_04_400249 frames 408 force None force_lead None contact None contact_lead None indeterminate None
+GROUP electronic_false selected 14 valid 14 space_group_matches 14
+  force ever 14 before_last 14 lead_ge_5 13 lead_ge_10 11
+  contact ever 10 before_last 7 lead_ge_5 1 lead_ge_10 1
+ contact_indeterminate 0
+ both_events 10 force_first 10 same_frame 0 contact_first 0
+  SiO2_04_600556 frames 13 force 8 force_lead 5 contact 12 contact_lead 1 indeterminate None
+  SiO2_04_400766 frames 39 force 6 force_lead 33 contact None contact_lead None indeterminate None
+  SiO2_04_300461 frames 39 force 2 force_lead 37 contact 39 contact_lead 0 indeterminate None
+  SiO2_04_500739 frames 78 force 8 force_lead 70 contact 78 contact_lead 0 indeterminate None
+  SiO2_04_601115 frames 102 force 2 force_lead 100 contact None contact_lead None indeterminate None
+  SiO2_04_600293 frames 15 force 2 force_lead 13 contact 15 contact_lead 0 indeterminate None
+  SiO2_04_400290 frames 40 force 2 force_lead 38 contact None contact_lead None indeterminate None
+  SiO2_04_500289 frames 178 force 2 force_lead 176 contact 153 contact_lead 25 indeterminate None
+  SiO2_04_301101 frames 7 force 2 force_lead 5 contact 6 contact_lead 1 indeterminate None
+  SiO2_04_600840 frames 119 force 5 force_lead 114 contact 116 contact_lead 3 indeterminate None
+  SiO2_04_400165 frames 26 force 2 force_lead 24 contact 25 contact_lead 1 indeterminate None
+  SiO2_04_000140 frames 36 force 26 force_lead 10 contact None contact_lead None indeterminate None
+  SiO2_04_300790 frames 41 force 8 force_lead 33 contact 40 contact_lead 1 indeterminate None
+  SiO2_04_400767 frames 7 force 5 force_lead 2 contact 6 contact_lead 1 indeterminate None
+GROUP ionic_limit selected 14 valid 14 space_group_matches 10
+  force ever 9 before_last 9 lead_ge_5 9 lead_ge_10 9
+  contact ever 0 before_last 0 lead_ge_5 0 lead_ge_10 0
+ contact_indeterminate 0
+ both_events 0 force_first 0 same_frame 0 contact_first 0
+  SiO2_04_600365 frames 2000 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_401027 frames 2000 force 6 force_lead 1994 contact None contact_lead None indeterminate None
+  SiO2_04_300191 frames 2000 force 2 force_lead 1998 contact None contact_lead None indeterminate None
+  SiO2_04_500656 frames 2000 force 70 force_lead 1930 contact None contact_lead None indeterminate None
+  SiO2_04_600289 frames 2000 force 6 force_lead 1994 contact None contact_lead None indeterminate None
+  SiO2_04_700542 frames 2000 force 30 force_lead 1970 contact None contact_lead None indeterminate None
+  SiO2_04_500721 frames 2000 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_501164 frames 2000 force 2 force_lead 1998 contact None contact_lead None indeterminate None
+  SiO2_04_300682 frames 2000 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_601224 frames 2000 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_400125 frames 2000 force 30 force_lead 1970 contact None contact_lead None indeterminate None
+  SiO2_04_000996 frames 2000 force 40 force_lead 1960 contact None contact_lead None indeterminate None
+  SiO2_04_300649 frames 2000 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_300284 frames 2000 force 29 force_lead 1971 contact None contact_lead None indeterminate None
+PASS: check_matching.py matches matching_check.txt
+all eligible explicit electronic-false six-atom cases 14
+triplets 14 unique trajectories 42 space_group_counts {('electronic_false', 'True'): 14, ('clean', 'False'): 11, ('ionic_limit', 'True'): 10, ('ionic_limit', 'False'): 4, ('clean', 'True'): 3}
+maximum_relative_initial_volume_difference 0.03752447730770424803158783712
+Independent matching checks PASS
+PASS: audit_labels.py matches label_audit_output.txt
+03 clean {'selected': 12, 'XML is malformed': 0, 'Float overflow': 0, 'Electronic convergence reached: False': 0, 'Electronic convergence reached: True': 0, 'Ionic convergence reached: True': 0, 'Ionic convergence reached: False': 0, 'empty_message': 12}
+03 electronic_false {'selected': 12, 'XML is malformed': 12, 'Float overflow': 7, 'Electronic convergence reached: False': 12, 'Electronic convergence reached: True': 0, 'Ionic convergence reached: True': 12, 'Ionic convergence reached: False': 0, 'empty_message': 0}
+03 ionic_limit {'selected': 12, 'XML is malformed': 0, 'Float overflow': 0, 'Electronic convergence reached: False': 0, 'Electronic convergence reached: True': 12, 'Ionic convergence reached: True': 0, 'Ionic convergence reached: False': 12, 'empty_message': 0}
+04 clean {'selected': 14, 'XML is malformed': 0, 'Float overflow': 0, 'Electronic convergence reached: False': 0, 'Electronic convergence reached: True': 0, 'Ionic convergence reached: True': 0, 'Ionic convergence reached: False': 0, 'empty_message': 14}
+04 electronic_false {'selected': 14, 'XML is malformed': 14, 'Float overflow': 10, 'Electronic convergence reached: False': 14, 'Electronic convergence reached: True': 0, 'Ionic convergence reached: True': 14, 'Ionic convergence reached: False': 0, 'empty_message': 0}
+04 ionic_limit {'selected': 14, 'XML is malformed': 0, 'Float overflow': 0, 'Electronic convergence reached: False': 0, 'Electronic convergence reached: True': 14, 'Ionic convergence reached: True': 0, 'Ionic convergence reached: False': 14, 'empty_message': 0}
+PASS: nonfinite_audit.py matches nonfinite_audit_output.txt
+03 SiO2_03_100167 electronic_false frames 31 nonfinite_frames [30] nonfinite_components 1
+BATCH 03 {('clean', 'objects'): 12, ('ionic_limit', 'objects'): 12, ('electronic_false', 'objects'): 12, ('electronic_false', 'with_nonfinite'): 1}
+BATCH 04 {('electronic_false', 'objects'): 14, ('clean', 'objects'): 14, ('ionic_limit', 'objects'): 14}
+PASS: check_contact_synthetic.py matches contact_synthetic_check.txt
+Synthetic periodic-contact checks PASS: near, wrapped, far, strict boundary, skew, singular.
+PASS: contact_details.py matches contact_details_output.txt
+contact_events 20 pair_species {'O-O': 6, 'O-Si': 9, 'Si-Si': 5}
+max_finite_force_site_in_contact_pair 18 of 20
+03 SiO2_03_500760 electronic_false 23 24 1 3 O-O 4 5 0.5335447786936247 (-2, 1, 2) 5 True 1081.017738753128
+03 SiO2_03_400441 electronic_false 14 15 1 2 O-Si 2 6 0.6218021914378247 (0, 0, 0) 6 True 623.22818148
+03 SiO2_03_500050 electronic_false 97 99 2 65 O-Si 2 6 0.6667683204672761 (0, 0, -2) 2 True 521.49186852
+03 SiO2_03_600958 electronic_false 114 114 0 10 Si-Si 1 2 0.02298790635911282 (0, 0, 0) 2 True 435974.0402428838
+03 SiO2_03_200581 electronic_false 106 107 1 42 Si-Si 1 2 0.5739437546535588 (0, 0, -1) 2 True 644.1114053931082
+03 SiO2_03_700430 electronic_false 21 22 1 19 O-Si 2 6 0.7441422508294667 (0, 0, -1) 2 True 398.7405233363927
+03 SiO2_03_100167 electronic_false 30 31 1 30 O-O 3 4 0.016507764081892612 (0, 0, 0) 3 True 1902261.7562718806
+03 SiO2_03_001185 electronic_false 693 694 1 676 O-O 5 6 0.035396943448712484 (0, 0, 0) 6 True 413668.5332430404
+03 SiO2_03_100423 electronic_false 73 74 1 63 O-O 5 6 0.5525100702423494 (0, 1, 0) 4 False 980.7992004454603
+03 SiO2_03_700445 electronic_false 52 54 2 2 O-Si 1 6 0.5761098488077026 (0, 0, 1) 1 True 720.07689609
+04 SiO2_04_600556 electronic_false 12 13 1 8 Si-Si 1 2 0.05772484044339553 (0, 0, -2) 2 True 69137.44745776839
+04 SiO2_04_300461 electronic_false 39 39 0 2 O-Si 2 3 0.4700975367144843 (3, 1, 1) 3 True 1188.8158954622756
+04 SiO2_04_500739 electronic_false 78 78 0 8 Si-Si 1 2 0.4379239299665838 (2, 1, -1) 1 True 1187.9721600493062
+04 SiO2_04_600293 electronic_false 15 15 0 2 O-Si 1 6 0.06302907243724287 (0, 0, 0) 6 True 87003.86839824535
+04 SiO2_04_500289 electronic_false 153 178 25 2 O-Si 1 5 0.6609144449277882 (2, 0, -1) 5 True 522.2518196354653
+04 SiO2_04_301101 electronic_false 6 7 1 2 O-Si 2 6 0.12473848044208743 (0, 0, 2) 2 True 22678.05179182
+04 SiO2_04_600840 electronic_false 116 119 3 5 O-Si 1 6 0.48706427612211634 (0, -1, 0) 2 False 1112.0623042862278
+04 SiO2_04_400165 electronic_false 25 26 1 2 O-O 3 6 0.6516427313810894 (0, 0, 0) 6 True 524.258313014094
+04 SiO2_04_300790 electronic_false 40 41 1 8 O-O 5 6 0.22331753108377828 (0, 0, -1) 6 True 10088.165317262245
+04 SiO2_04_400767 electronic_false 6 7 1 5 Si-Si 1 2 0.33475689846311985 (0, 0, 0) 2 True 2009.5839706440436
+PASS: check_contact_numpy.py matches contact_independent_check.txt
+03 SiO2_03_101233 frames 78 force 6 contact None max_reciprocal_bound 0.34019653
+03 SiO2_03_100444 frames 1325 force None contact None max_reciprocal_bound 0.28703782
+03 SiO2_03_301009 frames 36 force None contact None max_reciprocal_bound 0.21535517
+03 SiO2_03_200854 frames 140 force None contact None max_reciprocal_bound 0.20600239
+03 SiO2_03_600745 frames 118 force None contact None max_reciprocal_bound 0.30177696
+03 SiO2_03_000259 frames 162 force None contact None max_reciprocal_bound 0.20527263
+03 SiO2_03_100314 frames 15 force None contact None max_reciprocal_bound 0.22374147
+03 SiO2_03_700069 frames 127 force None contact None max_reciprocal_bound 0.28824418
+03 SiO2_03_101083 frames 268 force None contact None max_reciprocal_bound 0.18317725
+03 SiO2_03_500805 frames 83 force None contact None max_reciprocal_bound 0.21240366
+03 SiO2_03_600105 frames 60 force None contact None max_reciprocal_bound 0.18478662
+03 SiO2_03_600563 frames 41 force None contact None max_reciprocal_bound 0.17970637
+03 SiO2_03_200337 frames 2000 force None contact None max_reciprocal_bound 0.23945989
+03 SiO2_03_700657 frames 2000 force 2 contact None max_reciprocal_bound 0.2521349
+03 SiO2_03_000373 frames 2000 force 6 contact None max_reciprocal_bound 0.2236007
+03 SiO2_03_500870 frames 2000 force None contact None max_reciprocal_bound 0.183792
+03 SiO2_03_700089 frames 2000 force None contact None max_reciprocal_bound 0.20413636
+03 SiO2_03_000127 frames 2000 force 14 contact None max_reciprocal_bound 0.24771274
+03 SiO2_03_200362 frames 2000 force None contact None max_reciprocal_bound 0.21382064
+03 SiO2_03_700975 frames 2000 force None contact None max_reciprocal_bound 0.2251794
+03 SiO2_03_700141 frames 2000 force None contact None max_reciprocal_bound 0.2663609
+03 SiO2_03_300061 frames 2000 force 33 contact None max_reciprocal_bound 0.28091652
+03 SiO2_03_200971 frames 2000 force 3 contact None max_reciprocal_bound 0.32467385
+03 SiO2_03_201038 frames 2000 force None contact None max_reciprocal_bound 0.2959577
+03 SiO2_03_400286 frames 48 force 36 contact None max_reciprocal_bound 0.28707732
+03 SiO2_03_500760 frames 24 force 3 contact 23 max_reciprocal_bound 0.5849512
+03 SiO2_03_400441 frames 15 force 2 contact 14 max_reciprocal_bound 0.26854472
+03 SiO2_03_500050 frames 99 force 65 contact 97 max_reciprocal_bound 0.22888954
+03 SiO2_03_600958 frames 114 force 10 contact 114 max_reciprocal_bound 0.21956981
+03 SiO2_03_200581 frames 107 force 42 contact 106 max_reciprocal_bound 0.25075293
+03 SiO2_03_700430 frames 22 force 19 contact 21 max_reciprocal_bound 0.24066957
+03 SiO2_03_700803 frames 28 force 4 contact None max_reciprocal_bound 0.18520731
+03 SiO2_03_100167 frames 31 force 30 contact 30 max_reciprocal_bound 0.28680336
+03 SiO2_03_001185 frames 694 force 676 contact 693 max_reciprocal_bound 0.37076581
+03 SiO2_03_100423 frames 74 force 63 contact 73 max_reciprocal_bound 0.30957091
+03 SiO2_03_700445 frames 54 force 2 contact 52 max_reciprocal_bound 0.20357606
+batch 03 independently_checked 36 selected 36
+04 SiO2_04_600556 frames 13 force 8 contact 12 max_reciprocal_bound 0.17463919
+04 SiO2_04_701121 frames 74 force None contact None max_reciprocal_bound 0.29131355
+04 SiO2_04_600365 frames 2000 force None contact None max_reciprocal_bound 0.2491326
+04 SiO2_04_400766 frames 39 force 6 contact None max_reciprocal_bound 0.27356188
+04 SiO2_04_400311 frames 83 force None contact None max_reciprocal_bound 0.34365689
+04 SiO2_04_401027 frames 2000 force 6 contact None max_reciprocal_bound 0.29553586
+04 SiO2_04_300461 frames 39 force 2 contact 39 max_reciprocal_bound 0.30440934
+04 SiO2_04_300667 frames 46 force None contact None max_reciprocal_bound 0.21377911
+04 SiO2_04_300191 frames 2000 force 2 contact None max_reciprocal_bound 0.30238166
+04 SiO2_04_500739 frames 78 force 8 contact 78 max_reciprocal_bound 0.59452745
+04 SiO2_04_500816 frames 85 force None contact None max_reciprocal_bound 0.21157338
+04 SiO2_04_500656 frames 2000 force 70 contact None max_reciprocal_bound 0.30082142
+04 SiO2_04_601115 frames 102 force 2 contact None max_reciprocal_bound 0.42494507
+04 SiO2_04_700310 frames 708 force 2 contact None max_reciprocal_bound 0.26217376
+04 SiO2_04_600289 frames 2000 force 6 contact None max_reciprocal_bound 0.28656238
+04 SiO2_04_600293 frames 15 force 2 contact 15 max_reciprocal_bound 0.18503353
+04 SiO2_04_700544 frames 112 force None contact None max_reciprocal_bound 0.23566827
+04 SiO2_04_700542 frames 2000 force 30 contact None max_reciprocal_bound 0.18362494
+04 SiO2_04_400290 frames 40 force 2 contact None max_reciprocal_bound 0.28995721
+04 SiO2_04_500694 frames 144 force None contact None max_reciprocal_bound 0.29839991
+04 SiO2_04_500721 frames 2000 force None contact None max_reciprocal_bound 0.2612036
+04 SiO2_04_500289 frames 178 force 2 contact 153 max_reciprocal_bound 0.30874992
+04 SiO2_04_500902 frames 89 force 3 contact None max_reciprocal_bound 0.18520827
+04 SiO2_04_501164 frames 2000 force 2 contact None max_reciprocal_bound 0.24273875
+04 SiO2_04_301101 frames 7 force 2 contact 6 max_reciprocal_bound 0.21619794
+04 SiO2_04_300021 frames 118 force None contact None max_reciprocal_bound 0.32983848
+04 SiO2_04_300682 frames 2000 force None contact None max_reciprocal_bound 0.2332745
+04 SiO2_04_600840 frames 119 force 5 contact 116 max_reciprocal_bound 0.27194298
+04 SiO2_04_700398 frames 137 force None contact None max_reciprocal_bound 0.2224469
+04 SiO2_04_601224 frames 2000 force None contact None max_reciprocal_bound 0.27847721
+04 SiO2_04_400165 frames 26 force 2 contact 25 max_reciprocal_bound 0.29392277
+04 SiO2_04_500589 frames 198 force None contact None max_reciprocal_bound 0.30458613
+04 SiO2_04_400125 frames 2000 force 30 contact None max_reciprocal_bound 0.325901
+04 SiO2_04_000140 frames 36 force 26 contact None max_reciprocal_bound 0.21569428
+04 SiO2_04_000232 frames 1641 force 10 contact None max_reciprocal_bound 0.20407456
+04 SiO2_04_000996 frames 2000 force 40 contact None max_reciprocal_bound 0.21797134
+04 SiO2_04_300790 frames 41 force 8 contact 40 max_reciprocal_bound 0.33871482
+04 SiO2_04_300880 frames 191 force 3 contact None max_reciprocal_bound 0.30366805
+04 SiO2_04_300649 frames 2000 force None contact None max_reciprocal_bound 0.26922249
+04 SiO2_04_400767 frames 7 force 5 contact 6 max_reciprocal_bound 0.21784801
+04 SiO2_04_400249 frames 408 force None contact None max_reciprocal_bound 0.24054649
+04 SiO2_04_300284 frames 2000 force 29 contact None max_reciprocal_bound 0.19627586
+batch 04 independently_checked 42 selected 42
+Independent numpy force/contact check PASS 78 objects maximum_reciprocal_bound 0.59452745 < 1.5
+PASS: generated selection.csv matches recorded data
+PASS: generated silica_selection.csv matches recorded data
+PASS: generated silica04_selection.csv matches recorded data
+PASS: generated features.csv matches recorded data
+PASS: generated silica_features.csv matches recorded data
+PASS: generated silica04_features.csv matches recorded data
+PASS: generated contact_details.csv matches recorded data
+TRAJECTORY FOLLOW-UP CHECK PASS

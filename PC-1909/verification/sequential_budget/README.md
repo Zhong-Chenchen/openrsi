@@ -24,8 +24,8 @@ The code requires Python 3.10 or later and only its standard library. Run from t
 
 ```sh
 python3 -B verification/sequential_budget/fetch_inputs.py
-sh verification/sequential_budget/check.sh > /tmp/pc1909-check.txt
-diff -u check_output.txt /tmp/pc1909-check.txt
+sh verification/sequential_budget/check.sh > ./pc1909-check.txt
+diff -u check_output.txt ./pc1909-check.txt
 ```
 
 `fetch_inputs.py` uses seven public summary objects, saves them under ignored `sources/raw/`, and checks their SHA-256 values without overwriting an existing mismatched file. It does not require VASP. If the objects are already present with the expected hashes it uses the local copies. The full verification output is in [check_output.txt](../../check_output.txt). It includes all five budget levels, the result for seed 0, every source hash, subgroup counts, the independent 18,000-entry check against the previous 2,000-cap curves, and a direct replay of seed 0 by a second implementation. The recorded output was generated with Python 3.10.12.

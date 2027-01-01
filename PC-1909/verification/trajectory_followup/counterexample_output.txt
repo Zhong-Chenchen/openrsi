@@ -1,0 +1,42 @@
+ARM default frames 181 atoms 19
+frame 1 volume_A3 421.263908494 max_force_eV_A 2.317759942 energy_eV_atom -2.079163476
+frame 2 volume_A3 452.243481673 max_force_eV_A 1.744893009 energy_eV_atom -2.165266705
+frame 10 volume_A3 468.150563434 max_force_eV_A 0.834470417 energy_eV_atom -2.287160385
+frame 13 volume_A3 459.269710464 max_force_eV_A 0.742194457 energy_eV_atom -2.309619346
+frame 14 volume_A3 456.289542136 max_force_eV_A 0.715621367 energy_eV_atom -2.316660313
+frame 15 volume_A3 453.419593030 max_force_eV_A 0.695502554 energy_eV_atom -2.323527596
+frame 20 volume_A3 440.095343775 max_force_eV_A 0.604971982 energy_eV_atom -2.355602840
+frame 50 volume_A3 410.219773595 max_force_eV_A 0.439712963 energy_eV_atom -2.432266722
+frame 100 volume_A3 417.178885374 max_force_eV_A 0.135146750 energy_eV_atom -2.451483497
+frame 112 volume_A3 419.536671203 max_force_eV_A 0.093894047 energy_eV_atom -2.453520552
+frame 113 volume_A3 419.763216628 max_force_eV_A 0.086768556 energy_eV_atom -2.453632665
+frame 114 volume_A3 419.989887944 max_force_eV_A 0.085070098 energy_eV_atom -2.453733625
+frame 180 volume_A3 424.665403213 max_force_eV_A 0.010089168 energy_eV_atom -2.454757844
+frame 181 volume_A3 424.675924541 max_force_eV_A 0.009668750 energy_eV_atom -2.454759125
+ARM p frames 2000 atoms 19
+frame 1 volume_A3 421.263908494 max_force_eV_A 2.317790913 energy_eV_atom -2.079163477
+frame 2 volume_A3 484.671577406 max_force_eV_A 1.242690022 energy_eV_atom -2.210688321
+frame 10 volume_A3 442.423976582 max_force_eV_A 0.613004268 energy_eV_atom -2.349006026
+frame 13 volume_A3 429.308772630 max_force_eV_A 0.522826069 energy_eV_atom -2.380040771
+frame 14 volume_A3 425.815631065 max_force_eV_A 0.502144041 energy_eV_atom -2.387817577
+frame 15 volume_A3 422.839535619 max_force_eV_A 0.482048569 energy_eV_atom -2.394323106
+frame 20 volume_A3 413.277457553 max_force_eV_A 0.474464888 energy_eV_atom -2.415677841
+frame 50 volume_A3 417.106740752 max_force_eV_A 0.139266133 energy_eV_atom -2.451165847
+frame 100 volume_A3 428.239306744 max_force_eV_A 0.904308996 energy_eV_atom -2.449411337
+frame 112 volume_A3 428.234371806 max_force_eV_A 0.902451619 energy_eV_atom -2.449452599
+frame 113 volume_A3 422.022620346 max_force_eV_A 0.888052900 energy_eV_atom -2.451435728
+frame 114 volume_A3 428.226468643 max_force_eV_A 0.903389300 energy_eV_atom -2.449445654
+frame 180 volume_A3 428.173522286 max_force_eV_A 0.918906059 energy_eV_atom -2.449263516
+frame 181 volume_A3 421.862934221 max_force_eV_A 0.903076334 energy_eV_atom -2.451335513
+frame 182 volume_A3 428.165351653 max_force_eV_A 0.918597810 energy_eV_atom -2.449267751
+frame 500 volume_A3 428.166045062 max_force_eV_A 0.917691219 energy_eV_atom -2.449279008
+frame 1000 volume_A3 428.165719447 max_force_eV_A 0.917827533 energy_eV_atom -2.449277236
+frame 1998 volume_A3 428.166291241 max_force_eV_A 0.917751422 energy_eV_atom -2.449278405
+frame 1999 volume_A3 421.874086485 max_force_eV_A 0.902154783 energy_eV_atom -2.451342605
+frame 2000 volume_A3 428.170564591 max_force_eV_A 0.917693228 energy_eV_atom -2.449278949
+tail200_volume_phase0_mean_min_max 421.8727456600834 421.86726150038936 421.87728036060963
+tail200_volume_phase1_mean_min_max 428.1660231567504 428.15819512160493 428.17056459050826
+tail200_volume_phase_difference 6.293277496666974
+tail100_index_matched_rms_A_lag1_mean_min_max 0.032416832304624804 0.03213767911949892 0.032696966944997206
+tail100_index_matched_rms_A_lag2_mean_min_max 1.550572953635876e-05 8.153649727112184e-06 2.737384013519921e-05
+tail100_force_cosine_lag1_mean_min_max -0.9999988550991749 -0.9999991378718285 -0.9999982023497772

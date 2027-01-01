@@ -1,0 +1,116 @@
+{
+  "problem": 1909,
+  "revision": "169ec68eb4ca0d696048ff822bdad237f9ea335a",
+  "start": "2027-01-01T06:44:35.893019+00:00",
+  "runs": [
+    {
+      "args": [
+        "-B",
+        "verification/paired/recheck.py"
+      ],
+      "start": "2027-01-01T06:44:36.807591+00:00",
+      "end": "2027-01-01T06:44:37.068008+00:00",
+      "exit": 0,
+      "output": "recheck-0.log",
+      "sha256": "f65308294b76c2cbb8ad6e627187caa81ac25ab3adda73df5ba4c7bdb04ae744"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/paired/summarize.py"
+      ],
+      "start": "2027-01-01T06:44:37.068376+00:00",
+      "end": "2027-01-01T06:44:37.385837+00:00",
+      "exit": 0,
+      "output": "summarize-1.log",
+      "sha256": "691422b7c8a98b7cc9716b0553017e655e36251fae9ecd9d5cee5053f416e8ba"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/paired/transport.py"
+      ],
+      "start": "2027-01-01T06:44:37.386168+00:00",
+      "end": "2027-01-01T06:44:37.693921+00:00",
+      "exit": 0,
+      "output": "transport-2.log",
+      "sha256": "3edb2e4e695028c57e3b6cd212262bcf691696d32dd939d27d942714a5945ff7"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/paired/check_transport.py"
+      ],
+      "start": "2027-01-01T06:44:37.694353+00:00",
+      "end": "2027-01-01T06:44:37.926758+00:00",
+      "exit": 0,
+      "output": "check_transport-3.log",
+      "sha256": "6ba2ed7d3f8f6180c6da1d0e19a82b91c9617159f20a072f608375251809fdb8"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/paired/milestones.py",
+        "--design"
+      ],
+      "start": "2027-01-01T06:44:37.927104+00:00",
+      "end": "2027-01-01T06:44:38.442956+00:00",
+      "exit": 0,
+      "output": "milestones-4.log",
+      "sha256": "f23802d557dbdbf454697d7b307aea65a98c848ac48befc91602edb3384af80b"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/paired/milestones.py"
+      ],
+      "start": "2027-01-01T06:44:38.443447+00:00",
+      "end": "2027-01-01T06:44:38.878622+00:00",
+      "exit": 0,
+      "output": "milestones-5.log",
+      "sha256": "187ecfa5b9c310267bd5061e346c273c984d2d2a35cfb7baf239e41902f48f03"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/paired/audit.py"
+      ],
+      "start": "2027-01-01T06:44:38.879133+00:00",
+      "end": "2027-01-01T06:44:39.032209+00:00",
+      "exit": 0,
+      "output": "audit-6.log",
+      "sha256": "97665d5792a7ceb96956a255232f3cf529018632ca8c28bafede067e1999d201"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/paired/figure.py"
+      ],
+      "start": "2027-01-01T06:44:39.032704+00:00",
+      "end": "2027-01-01T06:44:43.771155+00:00",
+      "exit": 0,
+      "output": "figure-7.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "checked": {
+    "verification/paired/payouts.csv": "b4481591b2ce5bcf899528eda2eb7023d09be553c5e2c542738cade00ea7586a",
+    "verification/paired/matches.csv": "1e654dccf063879776e232ec1c6bbc559ea49f2cf08b9b22b73d18555316b9a7",
+    "verification/paired/partial.csv": "19ba420b23821a407655c64259343f8bbf2a69c9d1c82ab8230009e1b693c443",
+    "verification/paired/firsts.csv": "f9823a93d027fa37716b75217c2593d8592d1f1d5b2f1963de74adf0ace0dc28",
+    "verification/paired/transitions.csv": "7516b7f238770d748b9b51925d5880d68b2fae50c71606fa3343caff7cbe2bd6",
+    "verification/paired/independent.csv": "ae565126f970add652392e2ed66cc1112d732ddd90e4495e0d20da0893da63af",
+    "verification/paired/transport-groups.csv": "f63476af9f4b2e1bd7a3940bcf0993951e1101b6a3617a5025eab99e8766bf80",
+    "verification/paired/replay.csv": "098aa5a6898ea77950443b29f2be2308d0bc26c75005e7543bca550309259a37",
+    "verification/paired/milestone-summary.csv": "80ea01a3cd05613cb9a14cbde304d1942c663886bbfbe469a56e42e38d3af10b",
+    "verification/paired/recoveries.csv": "5e69e618a9b7ec20558f939cdaae2265ad514eefc69a2e16326ecb5938cd50cb",
+    "verification/paired/paired.png": "b2c6137da739104359135f768577901c9e71ed911474f807270011baa021a275",
+    "verification/paired/original.csv": "ea2b57b086e86713b419fa5b1d2e5f5add20b64a4c49cb376ba6fe1c58a226a7",
+    "verification/paired/inventory.csv": "ae1180cc3c7de59fe7f8a2bf83a27296cb2ea297e3cdf0d605db49fdac4eaac5",
+    "verification/paired/transport.csv": "b45f52b672be8e8df5caabb6bcaebcd8f514673122995328b975e27b2089d17d",
+    "verification/paired/milestones.csv": "be4d20a0321317b0c341d43fab7da899726daf636ce9765dfc2c4f7721b3241a",
+    "verification/paired/full.csv": "ad095d297abbbbeeafe3916881bcf35c1867db36a1f2f91bfe0c3723216e4a0b"
+  },
+  "differences": [],
+  "end": "2027-01-01T06:44:43.797677+00:00"
+}

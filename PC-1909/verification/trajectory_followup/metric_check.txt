@@ -1,0 +1,2 @@
+Synthetic metric checks PASS: constant, period-2, linear, period-3, delayed period-2.
+Delayed first detected window: (26, 125)

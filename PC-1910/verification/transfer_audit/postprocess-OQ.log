@@ -1,0 +1,11 @@
+{
+  "dataset": "OQ",
+  "fixed_high_rows": 63,
+  "fixed_low_rows": 95,
+  "gap_csv_mismatch_count": 0,
+  "independent_replay_rows": 0,
+  "interaction_csv_mismatch_count": 0,
+  "structure_csv_mismatch_count": 0,
+  "structure_rows_in_stage": 12374,
+  "support_mismatch_total": 0
+}

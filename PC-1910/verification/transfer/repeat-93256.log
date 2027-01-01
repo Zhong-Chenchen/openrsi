@@ -1,0 +1,46 @@
+2027-01-01T06:39:17.877236+00:00 replicate.py 93256
+draw 93256 overlap with old 3139 input order c7c64f730d82e596074ef90900f495d42aeb9b0fce5f842e2d2fae36d9bd9078
+processed 10000 directed edges 975736
+processed 20000 directed edges 1909766
+processed 30000 directed edges 2857714
+processed 40000 directed edges 3831582
+processed 50000 directed edges 4799562
+processed 60000 directed edges 5867066
+records 69874 sites 526112 species 84 directed edges 7248450 stored coefficients 4502148
+Traceback (most recent call last):
+  File "verification/transfer/replicate.py", line 92, in <module>
+    graph,te,y = prepare_draw(draw)
+  File "verification/transfer/replicate.py", line 47, in prepare_draw
+    np.testing.assert_array_equal(g.alphabet,np.setdiff1d(np.unique(array('z')),[1]))
+  File "site-packages/numpy/_utils/__init__.py", line 85, in wrapper
+    return fun(*args, **kwargs)
+  File "site-packages/numpy/testing/_private/utils.py", line 1021, in assert_array_equal
+    assert_array_compare(operator.__eq__, actual, desired, err_msg=err_msg,
+  File "contextlib.py", line 79, in inner
+    return func(*args, **kwds)
+  File "site-packages/numpy/testing/_private/utils.py", line 771, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+(shapes (84,), (85,) mismatch)
+ ACTUAL: array([ 3,  4,  5,  6,  7,  8,  9, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21,
+       22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 37, 38, 39,
+       40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56,...
+ DESIRED: array([ 3,  4,  5,  6,  7,  8,  9, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21,
+       22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38,
+       39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55,...
+2027-01-01T06:40:39.268961+00:00 exit 1
+2027-01-01T06:40:54.181174+00:00 replicate.py 93256
+draw 93256 overlap with old 3139 input order c7c64f730d82e596074ef90900f495d42aeb9b0fce5f842e2d2fae36d9bd9078
+inserting empty species columns [36]
+93256 20000 poor sites 33626 at least half 2679
+93256 55000 poor sites 16881 at least half 1554
+93256 20000 1912 f96017a165077b454412214d42bd6c3a1c1609e22ba8d3c18029aa02ae6ee4ae
+93256 20000 1911 b7f45bcb5d36f65840f32236b21e09c78e6532c0373eadf378757944c2172c15
+93256 20000 1910 8b19e1425aa4e24a5434f139ae34aabf057bb1afa58632adb76468dc1885d19d
+93256 55000 1912 504f91d46a9249cae58515ea23639d6ba7c0ad3ce1949c9fa636c9c5cca4851d
+93256 55000 1910 407a5436e04a5ecd637cb3120a3e597aab596e71bde67455593c3be049d90a2a
+93256 55000 1911 eac9b2a0e874daaa7e8f4992055dd3ae8e8f6d13a2ef0cdd0ea148db29041252
+PASS 93256
+2027-01-01T06:43:18.970470+00:00 exit 0

@@ -1,0 +1,63 @@
+{
+  "problem": 1909,
+  "revision": "f4b647731a0a031afa6da984d1bc0705fa298353",
+  "start": "2027-01-01T06:42:40.114910+00:00",
+  "runs": [
+    {
+      "args": [
+        "-B",
+        "verification/paired/recheck.py"
+      ],
+      "start": "2027-01-01T06:43:08.714914+00:00",
+      "end": "2027-01-01T06:43:09.588923+00:00",
+      "exit": 0,
+      "output": "recheck-0.log",
+      "sha256": "f65308294b76c2cbb8ad6e627187caa81ac25ab3adda73df5ba4c7bdb04ae744"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/paired/summarize.py"
+      ],
+      "start": "2027-01-01T06:43:09.589154+00:00",
+      "end": "2027-01-01T06:43:09.937713+00:00",
+      "exit": 0,
+      "output": "summarize-1.log",
+      "sha256": "691422b7c8a98b7cc9716b0553017e655e36251fae9ecd9d5cee5053f416e8ba"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/paired/transport.py"
+      ],
+      "start": "2027-01-01T06:43:09.938072+00:00",
+      "end": "2027-01-01T06:43:10.216992+00:00",
+      "exit": 0,
+      "output": "transport-2.log",
+      "sha256": "3edb2e4e695028c57e3b6cd212262bcf691696d32dd939d27d942714a5945ff7"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/paired/check_transport.py"
+      ],
+      "start": "2027-01-01T06:43:10.217295+00:00",
+      "end": "2027-01-01T06:43:10.498650+00:00",
+      "exit": 0,
+      "output": "check_transport-3.log",
+      "sha256": "6ba2ed7d3f8f6180c6da1d0e19a82b91c9617159f20a072f608375251809fdb8"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/paired/milestones.py",
+        "--design"
+      ],
+      "start": "2027-01-01T06:43:10.519560+00:00",
+      "end": "2027-01-01T06:43:10.970747+00:00",
+      "exit": 1,
+      "output": "milestones-4.log",
+      "sha256": "394a76c525d3298a0e0b58166d0ab9fb36bf9dbc5b9b976402c666eb798ecba2"
+    }
+  ]
+}

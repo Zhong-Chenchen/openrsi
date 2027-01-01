@@ -1,0 +1,5 @@
+seed PC1909-silica-20270101
+eligible populations {'clean': 44, 'ionic_limit': 271, 'electronic_false': 12}
+selected 36
+selection_sha256 72a4e97f6f25f75b97317dd7f60d87923fbbc684b2abdaea8bb5fa3bad809906
+summary_sha256 6c4cc26cc42e3d81c334a26f8272adbddc19361716c70d375f7f78a7cde09b1d

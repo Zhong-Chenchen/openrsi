@@ -1,0 +1,24 @@
+Li15Si4_02_000063 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_500048 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_200054 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_500074 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_200044 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_000035 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_000091 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_200031 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_300006 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_400039 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_700006 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_300048 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_000012 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_300072 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_300065 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_200007 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_100067 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_700097 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_400012 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_700090 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_400048 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_700079 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Li15Si4_02_600044 match True lattice_maxdiff 0.0 fractional_maxdiff 0.0
+Independent first-frame identity PASS checked 23 matches 23 missing 0

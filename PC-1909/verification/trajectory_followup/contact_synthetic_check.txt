@@ -1,0 +1,1 @@
+Synthetic periodic-contact checks PASS: near, wrapped, far, strict boundary, skew, singular.

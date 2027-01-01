@@ -1,0 +1,31 @@
+{
+  "accepted_export_exact_matches": [],
+  "record_index_mentions": 0,
+  "record_graph_mentions": 0,
+  "search_total_count": 11,
+  "search_incomplete": false,
+  "search_literal_matches": [
+    {
+      "number": 17784,
+      "title": "[PC-1909] Solution: Lower bounds on 100-start success gains among failed AIRSS compositions",
+      "state": "closed",
+      "url": "https://github.com/OpenRSI-Foundation/physics-commons/issues/17784"
+    }
+  ],
+  "issue17784": {
+    "state": "closed",
+    "labels": [
+      "type:solution",
+      "no-checker",
+      "accepted"
+    ],
+    "comments_reported": 2,
+    "comments_read": 2,
+    "decisions": [
+      {
+        "created_at": "2027-01-01T05:28:55Z",
+        "body": "Thank you for contributing this result. It has been accepted for PC-1909 with the status AI-checked and will be listed with contributor credit.\n\nWe are closing this issue because the result is now listed. You can still comment here at any time, and a maintainer will reply.\n<!-- pc-intake:decision-1 -->"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+GROUP electronic_false valid 12 frames_min_median_max 15 51.0 694
+first_force_event ever 12 before_last 12 lead_ge_5 10 lead_ge_10 10 leads [12, 21, 13, 34, 104, 65, 3, 24, 1, 18, 11, 52]
+first_contact ever 10 before_last 9 lead_ge_5 0 lead_ge_10 0 leads [1, 1, 2, 0, 1, 1, 1, 1, 1, 2]
+both 10 force_first 9 same_frame 1 contact_first 0
+GROUP ionic_limit valid 12 frames_min_median_max 2000 2000.0 2000
+first_force_event ever 5 before_last 5 lead_ge_5 5 lead_ge_10 5 leads [1998, 1994, 1986, 1967, 1997]
+first_contact ever 0 before_last 0 lead_ge_5 0 lead_ge_10 0 leads []
+both 0 force_first 0 same_frame 0 contact_first 0
+GROUP clean valid 12 frames_min_median_max 15 100.5 1325
+first_force_event ever 1 before_last 1 lead_ge_5 1 lead_ge_10 1 leads [72]
+first_contact ever 0 before_last 0 lead_ge_5 0 lead_ge_10 0 leads []
+both 0 force_first 0 same_frame 0 contact_first 0

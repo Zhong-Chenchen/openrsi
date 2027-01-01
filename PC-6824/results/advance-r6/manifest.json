@@ -1,0 +1,81 @@
+{
+  "code_sha256": {
+    "advance_r6_plan.py": "a5d63945e1538155b6ff512b4a8c6f5f07c69b24ca3af46b3bb3ab2bcb7ae186",
+    "archive_advance_r6.py": "78aa574684324fc5921857fbb58e864c941d66f4ec8a815ec7c493c632e2eb6c",
+    "mechanism_advance_r6.py": "3a9eef0bcb4cc565ae5436ec4b607c506f48ecd9db574892595a3e06f8956a20",
+    "score_advance_r6.py": "2a1856a3a5fe1711194ca8d403453714c6e92ec6f815305bee3b16dd0d1bac9c",
+    "train.py": "409067ba7550cfb739a77d4f775e1838f485f6a7ba05001d476895df91c981b6",
+    "verify_advance_r6.py": "47211a3ada683d08f1ef69de08b2f916e82dcfc4727ddd519b678065bc2824f2"
+  },
+  "created_utc": "2027-01-01T06:47:59+00:00",
+  "files": {
+    "design.json": {
+      "bytes": 3530,
+      "sha256": "594797809cd0e00774505977cac645b139ae383adb4451f6fabfe6296486b131"
+    },
+    "mechanism.csv": {
+      "bytes": 2484,
+      "sha256": "342b76e174c0491363b035616b629dc4cfb907b675aea3426caa36a1232605d1"
+    },
+    "mechanism.json": {
+      "bytes": 9250,
+      "sha256": "2b7fd7f44e945b24586c081f0e09242f07f8ff256fd97144e7ed2ad6c4f10b0e"
+    },
+    "ref-24110-cuda-probes.npz": {
+      "bytes": 7146,
+      "sha256": "637f73314c444430bef89da3613e99c9b8b5aa9b8b2a4aada6a301f2478b9f7f"
+    },
+    "ref-24110-cuda-progress.jsonl": {
+      "bytes": 4388,
+      "sha256": "d775c89b9301dcaec21488544942c68d8e5ed824ecaa6fa48e1f317c3936e4cb"
+    },
+    "ref-24110-cuda-report.json": {
+      "bytes": 6868,
+      "sha256": "c013146196051c2e2772e504872a6bbf2a809a5364da2c841db9a2b33a194175"
+    },
+    "ref-8036-cuda-probes.npz": {
+      "bytes": 7146,
+      "sha256": "d5d8a5f2354964bf9d251605b16fe09141df260c75dc2980c54c5638352f6973"
+    },
+    "ref-8036-cuda-progress.jsonl": {
+      "bytes": 4411,
+      "sha256": "9dd3b1e872fca2f9dc98d69027b85a6a2272b9d4f0f2b2f17713ec418c6b8c60"
+    },
+    "ref-8036-cuda-report.json": {
+      "bytes": 6890,
+      "sha256": "26917a1b0c9ea79c01183a310560e5a4fdd8b5ecc7eb426811086f0ce714a411"
+    },
+    "ref-80366-cuda-probes.npz": {
+      "bytes": 7146,
+      "sha256": "f57e99eecff788f6b375d3133156ae0ae07e46646782494029ef421b2df2f959"
+    },
+    "ref-80366-cuda-progress.jsonl": {
+      "bytes": 4421,
+      "sha256": "8688f6ce2c3ea54484588dc420673d58a5f30bc652242d4bfb39179120b64953"
+    },
+    "ref-80366-cuda-report.json": {
+      "bytes": 6901,
+      "sha256": "9c526c3c6496a5b74f22d848d8844d4feb06236737db9d133955a9c04e4dd324"
+    },
+    "scores.csv": {
+      "bytes": 967,
+      "sha256": "98d1d8b92bf1311460fdd0dac28da804f7b3d578a8dcfe7d08f7d40afaa02464"
+    },
+    "scores.json": {
+      "bytes": 4981,
+      "sha256": "267b09986760c42b9f3cede97fe149a2a93127b2c29a3eeff4f20bb041165cf3"
+    },
+    "verification.txt": {
+      "bytes": 767,
+      "sha256": "c47a2e401877a70a858b006931d985bf99133287e092bdcd2679cdff3d8d1803"
+    }
+  },
+  "h_labels_sha256": "3e78c62cda8ad0d225fc28e84ab0657b93703e67e4ebd70be7ae54070df073c3",
+  "label_blind_training": true,
+  "label_phase": "posthoc_final_only",
+  "runs": [
+    "ref-8036-cuda",
+    "ref-24110-cuda",
+    "ref-80366-cuda"
+  ]
+}

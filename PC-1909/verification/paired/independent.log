@@ -1,0 +1,23 @@
+2027-01-01T05:54:28.655068+00:00 recheck.py --raw --workers 3
+100
+200
+300
+400
+500
+600
+700
+800
+Traceback (most recent call last):
+  File "verification/paired/recheck.py", line 158, in <module>
+    compare()
+  File "verification/paired/recheck.py", line 120, in compare
+    actual, baseline = load('independent.csv'), load('full.csv')
+  File "verification/paired/recheck.py", line 118, in load
+    with (HERE/name).open(newline='') as f:
+  File "pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: 'verification/paired/full.csv'
+2027-01-01T06:00:08.003664+00:00 exit 1
+2027-01-01T06:00:56.118791+00:00 recheck.py
+PASS all 800 rows 38400 fields including blanks, max numerical difference 1.7763568394002505e-15
+2027-01-01T06:00:59.154002+00:00 exit 0

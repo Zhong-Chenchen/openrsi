@@ -1,0 +1,14 @@
+{
+  "utc": "2027-01-01T06:47:41.322188+00:00",
+  "files": {
+    "controls_lock.py": "4ed26de20b04203f30ee4f618600763197a98007ad499a54660d9496fca573fe",
+    "lock8.json": "10919e0bc6e354c18b810852c2dfda0053f21059c7bd88084e4b35b274d52fe4",
+    "path-plan.md": "2370d6830d4204dfe7bfaa6d06e3285a380bdb6ddeff9ea7314699747a8b742e",
+    "paths.py": "85b44c46f84b4c11ad063a61b0fd12edb9391086134ff9fa9f03725ed19de233",
+    "paths/swap-123-24110.npz": "0d843fef9fce27b56a86dbe092dd346c5a0975056e63bc559608f02233808202",
+    "paths/swap-123-80366.npz": "facfaa15afcb47d2efd4acedafdf520680684c7f6da67772f032d949f5f95230",
+    "paths/swap-42-24110.npz": "46ceb0f52a457411b2913958b416e3bfbe601184deb59f4dfb8f7961307b8ba6",
+    "paths/swap-42-80366.npz": "faa6315a63731921cec48cfff77c27f48708bb74ef19ef4ed3b3668d5729399e"
+  },
+  "coeff": {}
+}

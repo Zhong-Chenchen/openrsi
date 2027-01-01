@@ -1,0 +1,25 @@
+# Frozen protocol: paired Li15Si4 archived trajectories
+
+Frozen before opening any Li15Si4 trajectory JSON. The summary outcomes and the aggregate 94/98 result were already known. This is a post hoc, stratified archive audit, not preregistered evidence about all AIRSS runs or a prospective experiment.
+
+## Selection
+
+Use the 800 identifiers in Cheon Li15Si4_02_p and the published default summary. Classify each arm by the exact archived message and terminal energy using verification/li15_budget/baseline.py. Do not infer an unrecorded outcome. Within each transition stratum rank identifiers by SHA-256 of UTF-8 string PC1909-trajectory-20270101|<full-id> and use lexicographic digest order. Keep the first 12 default ionic-limit / p clean pairs, the first six default clean / p clean pairs, all four default ionic-limit / p ionic-limit pairs and the single default clean / p ionic-limit pair. Split the 12 rescued and six common-clean pairs into equal discovery and holdout groups by alternating ranks. The five rare negative controls are separately reported. Outcome labels are known to the selector. The holdout is an untouched split for checking a fixed rule, not a prospectively blinded or random treatment assignment.
+
+Read each corresponding public JSON exactly as provided, with no replacements for unavailable or corrupted objects. Record HTTP outcomes, lengths, hashes and usable sample denominators. Sample selection and the predicted URLs are written by select_pairs.py before fetching any JSON. If either arm cannot be fetched or validated, retain the ID as missing and do not count it as evidence for either arm.
+
+## First archived frame and temporal measurements
+
+Each JSON is expected to contain aligned arrays structure, forces, stress and e_fr_energy. First verify array lengths, atom count, species order and lattice and fractional coordinates of the first archived frames. Two first frames match if species order is identical, each lattice matrix component differs by at most 1e-6 Å, and each fractional coordinate differs by at most 1e-6 modulo integer translations. Report actual maxima. This checks the first archived ionic frame, not an unavailable input POSCAR or SCF history. A mismatch or missing first frame is a failed identity check, never a matched pair claim.
+
+For each arm, use the last W=min(200,floor(n_frames/2)) archived frames where W>=20. For a volume trace V_t, define A1 as the mean of |V_t-V_(t-1)| for successive points in that window and A2 as the mean of |V_t-V_(t-2)| on the same t indices. The frozen geometric 2-cycle indicator is A1/mean(V) >= 0.001 and A2/A1 <= 0.25. If A1 is zero the indicator is false. It is a geometrical descriptor, not a proof of an unstable optimizer. Compare its frequency on matched first-frame rescue trajectories in discovery and holdout separately, plus the persistent and common-clean controls. Report all cases including null results, the raw ratios, actual windows, and sensitivity at thresholds (0.1, 0.25, 0.5, 1.0) without selecting a preferred threshold afterward.
+
+Before opening any JSON, also fix a first-detection analysis using consecutive rolling windows of exactly 100 frames. Apply the same amplitude and ratio criterion to each window, and report the start and end indices of the earliest qualifying window. The end index is the earliest detection under this rule. It is not the onset of a physical instability or the first nonconverged SCF step. Record whether the criterion remains true in the final window. Apply the rule to every fetched arm including controls.
+
+For each frame compute the maximum Euclidean atomic force and the cell volume from the archived lattice. Report first and last frame, maxima, force at frame 100 when available, and fraction of the last W frames above 0.01 eV/Å. Do not call the first force threshold crossing the first actual electronic non-convergence. Archive labels describe final electronic/ionic status and a clean run's recorded stopping step. JSON has no per-SCF electronic convergence history and cannot establish the first failed SCF step or first unreturned frame.
+
+For recovery vs default, count clean completions within fixed ionic caps, present exact paired transitions and step totals. An equal ionic-step cap is not equal SCF, CPU or core-hour cost. This sample was selected by terminal transition and is not an unbiased estimate of the intervention's success. The full-population audit and its 94/98 conditional transition remain in verification/li15_budget/.
+
+## Reproduction and checks
+
+Use one CPU thread, Python standard library, gzip-free plain JSON. Selection uses no runtime randomness. Before interpreting, compare archive counts and IDs against the five-summary baseline, verify first-frame identity independently in a second implementation, and test metrics on synthetic constant, period-2, linear and period-3 traces. Preserve the protocol, downloaded public objects in the ignored sources/raw directory, local SHA-256 manifest, complete outputs and all missing/error attempts.

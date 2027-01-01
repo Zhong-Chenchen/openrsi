@@ -1,0 +1,3 @@
+dataset,size,fixed_rows,fixed_sites,training_motifs,allowed_subsets,cover_flag_mismatches
+MP,20000,154,6603,34534,47038,0
+MP,55000,154,6603,67323,84842,0

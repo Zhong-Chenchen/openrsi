@@ -1,0 +1,58 @@
+selected 42 errors {}
+GROUP clean selected 14 valid 14 space_group_matches 3
+  force ever 4 before_last 4 lead_ge_5 4 lead_ge_10 4
+  contact ever 0 before_last 0 lead_ge_5 0 lead_ge_10 0
+ contact_indeterminate 0
+ both_events 0 force_first 0 same_frame 0 contact_first 0
+  SiO2_04_701121 frames 74 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_400311 frames 83 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_300667 frames 46 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_500816 frames 85 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_700310 frames 708 force 2 force_lead 706 contact None contact_lead None indeterminate None
+  SiO2_04_700544 frames 112 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_500694 frames 144 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_500902 frames 89 force 3 force_lead 86 contact None contact_lead None indeterminate None
+  SiO2_04_300021 frames 118 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_700398 frames 137 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_500589 frames 198 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_000232 frames 1641 force 10 force_lead 1631 contact None contact_lead None indeterminate None
+  SiO2_04_300880 frames 191 force 3 force_lead 188 contact None contact_lead None indeterminate None
+  SiO2_04_400249 frames 408 force None force_lead None contact None contact_lead None indeterminate None
+GROUP electronic_false selected 14 valid 14 space_group_matches 14
+  force ever 14 before_last 14 lead_ge_5 13 lead_ge_10 11
+  contact ever 10 before_last 7 lead_ge_5 1 lead_ge_10 1
+ contact_indeterminate 0
+ both_events 10 force_first 10 same_frame 0 contact_first 0
+  SiO2_04_600556 frames 13 force 8 force_lead 5 contact 12 contact_lead 1 indeterminate None
+  SiO2_04_400766 frames 39 force 6 force_lead 33 contact None contact_lead None indeterminate None
+  SiO2_04_300461 frames 39 force 2 force_lead 37 contact 39 contact_lead 0 indeterminate None
+  SiO2_04_500739 frames 78 force 8 force_lead 70 contact 78 contact_lead 0 indeterminate None
+  SiO2_04_601115 frames 102 force 2 force_lead 100 contact None contact_lead None indeterminate None
+  SiO2_04_600293 frames 15 force 2 force_lead 13 contact 15 contact_lead 0 indeterminate None
+  SiO2_04_400290 frames 40 force 2 force_lead 38 contact None contact_lead None indeterminate None
+  SiO2_04_500289 frames 178 force 2 force_lead 176 contact 153 contact_lead 25 indeterminate None
+  SiO2_04_301101 frames 7 force 2 force_lead 5 contact 6 contact_lead 1 indeterminate None
+  SiO2_04_600840 frames 119 force 5 force_lead 114 contact 116 contact_lead 3 indeterminate None
+  SiO2_04_400165 frames 26 force 2 force_lead 24 contact 25 contact_lead 1 indeterminate None
+  SiO2_04_000140 frames 36 force 26 force_lead 10 contact None contact_lead None indeterminate None
+  SiO2_04_300790 frames 41 force 8 force_lead 33 contact 40 contact_lead 1 indeterminate None
+  SiO2_04_400767 frames 7 force 5 force_lead 2 contact 6 contact_lead 1 indeterminate None
+GROUP ionic_limit selected 14 valid 14 space_group_matches 10
+  force ever 9 before_last 9 lead_ge_5 9 lead_ge_10 9
+  contact ever 0 before_last 0 lead_ge_5 0 lead_ge_10 0
+ contact_indeterminate 0
+ both_events 0 force_first 0 same_frame 0 contact_first 0
+  SiO2_04_600365 frames 2000 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_401027 frames 2000 force 6 force_lead 1994 contact None contact_lead None indeterminate None
+  SiO2_04_300191 frames 2000 force 2 force_lead 1998 contact None contact_lead None indeterminate None
+  SiO2_04_500656 frames 2000 force 70 force_lead 1930 contact None contact_lead None indeterminate None
+  SiO2_04_600289 frames 2000 force 6 force_lead 1994 contact None contact_lead None indeterminate None
+  SiO2_04_700542 frames 2000 force 30 force_lead 1970 contact None contact_lead None indeterminate None
+  SiO2_04_500721 frames 2000 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_501164 frames 2000 force 2 force_lead 1998 contact None contact_lead None indeterminate None
+  SiO2_04_300682 frames 2000 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_601224 frames 2000 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_400125 frames 2000 force 30 force_lead 1970 contact None contact_lead None indeterminate None
+  SiO2_04_000996 frames 2000 force 40 force_lead 1960 contact None contact_lead None indeterminate None
+  SiO2_04_300649 frames 2000 force None force_lead None contact None contact_lead None indeterminate None
+  SiO2_04_300284 frames 2000 force 29 force_lead 1971 contact None contact_lead None indeterminate None

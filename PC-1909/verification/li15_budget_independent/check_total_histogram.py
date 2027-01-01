@@ -2,14 +2,11 @@
 """Independent frequency-table check of the shared-total-step calculation."""
 import csv
 from collections import Counter
-from pathlib import Path
-
-ROOT = Path(__file__).resolve().parents[2]
-RAW = ROOT / 'sources/raw'
+from audit_source import summary_path
 
 
 def read(name):
-    with (RAW / name).open(newline='', encoding='utf-8') as handle:
+    with summary_path(name).open(newline='', encoding='utf-8') as handle:
         return {row[0].strip(): [item.strip() for item in row] for row in csv.reader(handle)}
 
 

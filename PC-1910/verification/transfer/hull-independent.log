@@ -1,0 +1,30 @@
+2027-01-01T06:06:53.775735+00:00 check_hull.py
+U5 20000 exact fractions 20 of 20 gap residual 2.220446049250313e-16 quant max 6.226623016714061e-05 poor k5 ties 33
+U5 55000 exact fractions 20 of 20 gap residual 2.220446049250313e-16 quant max 0.00015523512696691277 poor k5 ties 16
+U5 raw hits excluded with all fifth-distance ties included 0
+OQ 20000 exact fractions 116 of 158 gap residual 4.996003610813204e-16 quant max 8.074758534479254e-05 poor k5 ties 179
+OQ 55000 exact fractions 158 of 158 gap residual 5.273559366969494e-16 quant max 0.00012126881753407592 poor k5 ties 158
+OQ raw hits excluded with all fifth-distance ties included 16
+Traceback (most recent call last):
+  File "verification/transfer/check_hull.py", line 176, in <module>
+    bounds = np.array([check(name,code,seeds,n) for n in (20000,55000)])
+  File "verification/transfer/check_hull.py", line 176, in <listcomp>
+    bounds = np.array([check(name,code,seeds,n) for n in (20000,55000)])
+  File "verification/transfer/check_hull.py", line 125, in check
+    positive = fractions(count,mix['indices'],mix['coeff'])
+  File "verification/transfer/check_hull.py", line 33, in fractions
+    assert sum(positive)==1 and min(positive)>0
+AssertionError
+2027-01-01T06:09:20.421364+00:00 exit 1
+2027-01-01T06:11:56.921550+00:00 check_hull.py
+U5 20000 exact fractions 20 of 20 gap residual 2.220446049250313e-16 quant max 6.226623016714061e-05 poor k5 ties 33
+U5 55000 exact fractions 20 of 20 gap residual 2.220446049250313e-16 quant max 0.00015523512696691277 poor k5 ties 16
+U5 raw hits excluded with all fifth-distance ties included 0
+OQ 20000 exact fractions 116 of 158 gap residual 4.996003610813204e-16 quant max 8.074758534479254e-05 poor k5 ties 179
+OQ 55000 exact fractions 158 of 158 gap residual 5.273559366969494e-16 quant max 0.00012126881753407592 poor k5 ties 158
+OQ raw hits excluded with all fifth-distance ties included 16
+MP 20000 exact fractions 154 of 154 gap residual 5.551115123125783e-16 quant max 7.145777741876524e-05 poor k5 ties 1817
+MP 55000 exact fractions 154 of 154 gap residual 5.551115123125783e-16 quant max 0.0001159527997981382 poor k5 ties 1543
+MP raw hits excluded with all fifth-distance ties included 10
+PASS 332 fixed structures, all neighborhoods, all hull supports and exact positive mixtures
+2027-01-01T06:25:43.580083+00:00 exit 0

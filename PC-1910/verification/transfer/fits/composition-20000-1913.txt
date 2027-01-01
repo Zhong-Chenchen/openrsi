@@ -1,0 +1,9 @@
+composition-20000-1913 eb44ee6139d4160ca7bbcc8090ec1f7866c1cd941f4b1a75f146b69e2a3c21f5 2.6.0+cu124 2.0.1
+seed 1913 epoch 1 online train Huber 0.04273355990052223
+seed 1913 epoch 8 online train Huber 0.026179268404841423
+seed 1913 epoch 16 online train Huber 0.019841553676128387
+seed 1913 epoch 24 online train Huber 0.018811521779000757
+seed 1913 epoch 32 online train Huber 0.01815145924091339
+seed 1913 epoch 40 online train Huber 0.017776059129834175
+seed 1913 epoch 48 online train Huber 0.017597478803992272
+PASS b80bb4631a028840db9b5ab606dc93a5f54071a16cbe6cccbf295c297802b6d6

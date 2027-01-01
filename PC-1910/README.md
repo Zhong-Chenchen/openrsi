@@ -1,5 +1,13 @@
 # PC-1910 · Matched crystal gaps at low site coverage
 
+From PC-1910, run `python -B verification/advance-replay/replay.py` in the [recorded environment](verification/transfer/DATA.md). A temporary copy passed all 14 offline commands and matched 179 archived checksums. [Full verification output](verification/advance-replay/standalone.log) · [Command manifest](verification/advance-replay/manifest.json)
+
+## Follow-up · Which interpolants can be excluded?
+
+In OQMD, 20 high-poor-fraction crystals across 18 formulas are accurate within 0.10 eV/atom at both training sizes, while every element-conserving mixture of training reference energies misses that tolerance at both sizes. Two fresh draws give 12 and 21 such examples on their own matched supports. MP and JARVIS give zero under this joint test. A separate test finds 24, 12 and 2 accurate high-p cases respectively with feasible elemental composition but certified separation in each fit's final representation. [Study](verification/transfer/README.md) · [Proofs and offline replay](verification/transfer/DATA.md) · [Case table](verification/transfer/mixture/joint.csv) · [Follow-up submission](issue-followup.md)
+
+## Earlier matched-gap study
+
 This is an exploratory partial result for [Physics Commons PC-1910](https://openrsi.foundation/openrsi-physics/#commons/p/PC-1910). It compares 5+-element crystals with poorly covered environments to crystals of the same reduced formula, using fixed individual structures at 20,000 and 55,000 training records. The comparison includes a composition-only network and a zero-gap benchmark. [Derivation and precise estimands](derivation.md) · [Complete standalone check output](check_output.txt) · [Research log](log.md)
 
 For two crystals with formula **H4Na2NiO10Se2**, any predictor using the formula alone must miss at least one by 0.26578 eV/atom or more. A graph predictor stayed below 0.10 for both crystals at both training sizes in **five of six fresh seeds**. One crystal had 17/19 poorly covered sites at both sizes. The six-seed mean had a worst error of 0.06959. A second example at 0.05 reproduced in just one fresh seed. The examples came from an exploratory quarter-bin scan. These reruns tested sensitivity to initialization and shuffling on the same split. [Selection, failures and independent replay](evidence/audit/fresh-seeds.md)
@@ -53,6 +61,25 @@ Both predictors use a one-step, species-resolved periodic radial representation.
 
 The geometry split, thresholds, models and fixed groups were locked before their respective scores. The specific gap comparisons, overlap restriction and interpretation in this README were selected after earlier score tables were visible. The certificate audit is post-fit and exploratory. The 10,000-draw bootstrap resamples whole formulas, not pairs or model seeds, and its uncertainty is conditional on the fitted models, split and selected support. It does not account for hyperparameter exploration, training-split variation, database dependence, or multiple comparisons. Small gaps can be sensitive to the published rounding and structures need not have identical DFT convergence settings.
 
+## OQMD21 independent coverage and ridge control
+
+The initial ridge stage used only the prepared OQMD21 ids, pointers, atomic numbers, fractional coordinates, cells, H mask, source_y array and manifest in the adjacent PC-6824 workspace. The [later graph audit](verification/transfer/witness.log) checked the selected training records and all 12,374 test entries against the source CSV. The cache contains 1,018,450 unique structures, 1,004,587 H-free finite-target rows and 13,863 H rows with NaN source_y. Its manifest records 1,216 coordinate/natoms discrepancies and one missing natoms value. The source is an OQMD formation-energy field from the public Xiao–Tadano adaptation. Complete per-calculation DFT convergence settings are unavailable.
+
+Applying the same seed-93254 split gives 983,656 at-most-four-element training candidates and 3,386 repeated 5+ formulas across 12,374 test structures. The two prefix coverage scores use the same two 4 Å radial channels and 75th development-site percentile as the main analysis. OQMD vectors are drawn in ascending atomic-number order from z.npy. MP and JARVIS vectors in this repository are drawn after lexicographic element-symbol sorting. OQMD's development threshold is 0.8225814050621226. Fixed low/high support has 374 formulas and 1,367 pairs at 20k, 105 formulas and 256 pairs at 55k, with 54 formulas in both supports. [Coverage lock and input audit](evidence/oqmd/README.md)
+
+The independent ridge uses element fractions as its composition input and appends the mean and population standard deviation of the 14 local radial descriptors for the structure input. Both centered ridge fits use alpha 1.0, an unpenalized intercept and the at-most-four-element training prefixes. Development MAE for composition/structure is 0.4078735167/0.3914053167 at 20k and 0.4131422227/0.3947063443 at 55k. Across all OQMD test structures, structure-ridge MAE is 0.5778481173 and 0.5823813030, compared with 0.6537252606 and 0.6608245362 for composition. Among 1,527 structures poor at both sizes, 23 structure predictions pass 0.10 eV/atom at both sizes. On fixed low/high support, pair-weighted zero-gap MAE is 0.0557928601 and 0.0806024117, while structure-ridge gap MAE is 0.0762503279 and 0.0924947390. Among 127 persistent-poor low/high pairs, zero have nonempty strict minimax intervals and 11 pass the 0.10 tolerance at both sizes. This is a negative ridge control and is not a result from the main session's true graph-network training.
+
+The corrected ridge script writes ridge-predictions-unlabeled.csv and ridge-prediction-lock.json before it indexes test source_y. The first run used an earlier ordering that indexed y_test before fitting and is retained under evidence/oqmd/preread/ with its source, hashes and timeline. [Independent ridge-table check](evidence/oqmd/ridge-check.txt) · [Independent periodic-image check](evidence/oqmd/geometry-check.json) · [Follow-up submission](issue-followup.md)
+
+From the PC-1910 root, the OQMD cache-dependent replay is
+
+    OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python3 -B scripts/oqmd_coverage.py --tag full
+    OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python3 -B scripts/oqmd_ridge.py
+    python3 -B scripts/check_oqmd_ridge.py
+    OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python3 -B scripts/check_oqmd_geometry.py
+
+The first two commands read the adjacent prepared structure cache. The two checkers read only local evidence files or the same structure arrays and do not require OQMD.csv.
+
 ## Relationship to accepted work
 
 [#4734](https://github.com/OpenRSI-Foundation/physics-commons/issues/4734) identified the ambiguity of site-level error. All errors here are for whole structures or differences of whole-structure energies. [#13890](https://github.com/OpenRSI-Foundation/physics-commons/issues/13890) was accepted on December 31, 2026. Its revised issue reports a trained site network, 2,500 held-out at-most-four-element control MAEs of 0.09009 and 0.05488, and formula-weighted coverage contrasts whose intervals include zero. This result adds a fixed-crystal, same-formula gap comparison, an explicit composition-only control, and an independently fitted second dataset. The [local prior-work audit](evidence/audit/prior-1910-20261231.json) preserves the refreshed index, issue and comment hashes.
@@ -88,4 +115,6 @@ The task package specifies expert review and has no official checker. The suppli
 
 ## Review record
 
-The [research log](log.md) includes a final table of clean reproduction runs. The [trajectory](trace/) contains a time-stamped selection of research tool calls and outputs. Its [manifest](trace/manifest.json) describes the omissions. Commit identifiers in the experimental logs refer to local development history.
+[Earlier submission](issue.md) · [Follow-up](issue-followup.md) · [Follow-up trajectory](trace/) · [Research timeline](log.md)
+
+The [research log](log.md) includes a final table of clean reproduction runs. The [trajectory](trace/) covers the earlier research and follow-up. Its [manifest](trace/manifest.json) describes the omissions. Commit identifiers in the experimental logs refer to local development history.

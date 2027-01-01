@@ -1,0 +1,8 @@
+seed PC1909-silica04-validation-20270101
+eligible populations {'clean': 47, 'ionic_limit': 257, 'electronic_false': 14}
+selected 42
+space_group_matches {'electronic_false': 14, 'ionic_limit': 10, 'clean': 3}
+max_absolute_volume_difference_A3 6.03776158879058
+max_relative_volume_difference 0.03752447730770424803158783712
+selection_sha256 0a265beda78f510b4319c0a884a9bcd32d4d5f945353e114855348a71a0b8432
+summary_sha256 6856d4207befb7af00d9747eeb66b2c2cff6c8608e44fbdcf39a3d7b0c0ad986

@@ -1,0 +1,30 @@
+2027-01-01T06:22:53.693651+00:00 numerical_audit.py --early
+Traceback (most recent call last):
+  File "verification/radial/numerical_audit.py", line 171, in <module>
+    natural(seed,size,6 if args.early else 8,'swaps3' if args.early else 'swaps10')
+  File "verification/radial/numerical_audit.py", line 109, in natural
+    nboot=compare([r for r in table(prefix/'contrasts.csv') if r['late']==tag],
+  File "verification/radial/numerical_audit.py", line 82, in compare
+    check(sample.mean(axis=1),[float(r['crystal']) for r in selected])
+  File "verification/radial/numerical_audit.py", line 21, in check
+    np.testing.assert_allclose(x,y,atol=1e-10,rtol=1e-10)
+  File "site-packages/numpy/testing/_private/utils.py", line 1684, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "contextlib.py", line 79, in inner
+    return func(*args, **kwds)
+  File "site-packages/numpy/testing/_private/utils.py", line 885, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-10, atol=1e-10
+
+Mismatched elements: 1 / 5 (20%)
+Max absolute difference among violations: 0.12206959
+Max relative difference among violations: 2.
+ ACTUAL: array([ 0.1494  , -0.061035,  0.013808,  0.010073,  0.073507])
+ DESIRED: array([0.1494  , 0.061035, 0.013808, 0.010073, 0.073507])
+2027-01-01T06:23:02.363936+00:00 exit 1
+2027-01-01T06:23:44.652932+00:00 numerical_audit.py --early
+natural and swaps 42 24110 estimates 54 contrasts 10
+natural and swaps 123 24110 estimates 54 contrasts 10
+PASS unrounded per-crystal estimates and independent 1999-replicate intervals
+2027-01-01T06:23:53.648821+00:00 exit 0

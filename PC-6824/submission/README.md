@@ -1,5 +1,11 @@
 # PC-6824 · Reading and reproduction guide
 
+## Two-seed follow-up through 80,366 training crystals
+
+The verification directory includes twelve fits, all intervention outputs, five-fold calibration, exact adverse deletion thresholds and independent checks. For a short offline audit run `python -B verification/radial/check_stress.py` and `python -B verification/radial/check_probes.py` from PC-6824. [Main result](../verification/radial/README.md) · [Standalone checks](../verification/radial/DATA.md) · [Calculation history](../verification/radial/log.md) · [Follow-up submission](../issue-followup.md)
+
+## Earlier submission through 8,036
+
 This is a partial result. [Overview](../README.md) · [Chronological log](../log.md) · [Problem statement](https://openrsi.foundation/openrsi-physics/commons/p/PC-006824/)
 
 ## Mechanism and mitigation

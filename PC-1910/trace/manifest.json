@@ -1,19 +1,29 @@
 {
   "format": "pc-trace/1",
   "problem": "PC-1910",
+  "harness": "Codex",
+  "kind": "session",
+  "unreadable_lines": 0,
   "models": [
     "GPT-6.3 Astra",
     "GPT-6.1 Terra"
   ],
-  "harness": "Codex",
-  "kind": "session",
   "complete": false,
-  "started": "2026-12-29T17:54:45Z",
-  "ended": "2027-01-01T03:26:02Z",
-  "events": 145,
-  "events_with_time": 145,
-  "unreadable_lines": 0,
+  "events": 236,
+  "events_with_time": 236,
+  "started": "2026-12-29T16:28:31Z",
+  "ended": "2027-01-01T07:27:40Z",
   "omitted": [
-    "Selected time-stamped development events from Codex. Research searches, original edits, experiments and tool outputs are included where available. Private dialogue and reasoning, unrelated or mixed-task calls, orchestration, account data, sensitive and third-party content, some long outputs and later packaging events are excluded. Paths and call identifiers have been redacted. Earlier drafts and failed attempts may differ from the reviewed solution. See log.md for the command history. The source sessions and broader tool-event exports are retained locally."
+    "Research-only excerpts from the original dated tool events for the earlier study and follow-up. Includes searches, development, experiments, failures and checks. Private dialogue, reasoning, machine and account details, mixed tasks, sensitive or unrelated calls, long outputs and later packaging are excluded. Commands use relative paths. Outputs are excerpts of native results restricted to lines also present in archived experimental files, with repeats and execution metadata omitted. Some calls and results appear separately. The full native sources are retained privately."
+  ],
+  "removed": {
+    "native identifiers": 236
+  },
+  "sources": [
+    {
+      "file": "research-tools.jsonl",
+      "sha256": "094b33c2bd85d17d82244d673e9010973fdf68f16166614248a70a7393e36cac",
+      "records": 2932
+    }
   ]
 }

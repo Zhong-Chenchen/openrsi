@@ -1,0 +1,7 @@
+OK independent ridge-table audit
+rows=12374 formulas=3386 pairs20k=1367 pairs55k=256
+persistent_pairs=127 nonempty_intervals=0 strict_tau_010=11
+composition20000_mae=0.653725260623 success=313/12374
+structure20000_mae=0.577848117336 success=447/12374
+composition55000_mae=0.660824536175 success=284/12374
+structure55000_mae=0.582381303022 success=415/12374

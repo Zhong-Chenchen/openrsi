@@ -1,6 +1,6 @@
 # PC-1909 independent audit log
 
-Working directory: <project>. UTC timestamps below were obtained from date -u. Reads were restricted to the task, cached instructions, the paper text, the five Li15Si4 summaries, the supplied protocol, and this audit's own files. No network or public submission was used. Python 3.10.12 used the standard library and one process.
+Working directory: the project directory. UTC timestamps below were obtained from date -u. Reads were restricted to the task, cached instructions, the paper text, the five Li15Si4 summaries, the supplied protocol, and this audit's own files. No network or public submission was used. Python 3.10.12 used the standard library and one process.
 
 ## Chronology and commands
 

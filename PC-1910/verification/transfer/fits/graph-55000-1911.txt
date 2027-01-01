@@ -1,0 +1,9 @@
+graph-55000-1911 451c1ce2eb1adeb972ad183d5c85e0706d7ab5e3fcb782b4eab57f80c45a5eca 2.6.0+cu124 2.0.1
+seed 1911 epoch 1 online train Huber 0.02963112888796763
+seed 1911 epoch 8 online train Huber 0.010296909727968952
+seed 1911 epoch 16 online train Huber 0.007639818733253262
+seed 1911 epoch 24 online train Huber 0.006224302274530584
+seed 1911 epoch 32 online train Huber 0.005419831893931736
+seed 1911 epoch 40 online train Huber 0.004935177405720408
+seed 1911 epoch 48 online train Huber 0.004738057256489992
+PASS cd41c8f8380ada2ec91c5af9fa4638189dfd47b8858d6bb2b4bbfebc788c7923

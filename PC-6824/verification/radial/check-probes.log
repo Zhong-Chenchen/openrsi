@@ -1,0 +1,6 @@
+2027-01-01T07:14:20.497519+00:00 check_probes.py
+ref-8036-cuda H and ID predictions, checkpoint and losses agree
+ref-24110-cuda H and ID predictions, checkpoint and losses agree
+ref-80366-cuda H and ID predictions, checkpoint and losses agree
+PASS archived probes, group order, six decompositions and 18 paired intervals
+2027-01-01T07:14:20.951083+00:00 exit 0

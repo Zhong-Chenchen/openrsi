@@ -1,0 +1,167 @@
+Running -B verification/transfer/freeze.py
+prediction lock 2027-01-01T05:12:19.770145+00:00 18c8b05619cd9a7719635b30e4376696379cde9802b7bb4055bc9054ed734c0f 42 checks passed
+Running -B verification/transfer/lookup_lock.py
+prediction lock 2027-01-01T05:12:19.770145+00:00 18c8b05619cd9a7719635b30e4376696379cde9802b7bb4055bc9054ed734c0f 42 checks passed
+lookup lock 2027-01-01T05:49:01.487995+00:00 27 6094e7b559cddc54a2d8d5c5b35eb21dc1156cfa37395e5f4ba14cad6e978ae3
+Running -B verification/transfer/score.py
+prediction lock 2027-01-01T05:12:19.770145+00:00 18c8b05619cd9a7719635b30e4376696379cde9802b7bb4055bc9054ed734c0f 42 checks passed
+shared test formulas 22
+{'dataset': 'OQ', 'model': 'graph', 'formulas': 54, 'pairs': 127, 'adv20000': np.float64(-0.001395337891935436), 'adv20000_lo': np.float64(-0.009487028296005246), 'adv20000_hi': np.float64(0.007422843072957964), 'adv55000': np.float64(0.010086033360965412), 'adv55000_lo': np.float64(0.0010004198404213794), 'adv55000_hi': np.float64(0.020760875727328685), 'gain': np.float64(0.011481371252900845), 'gain_lo': np.float64(0.0048915615612651715), 'gain_hi': np.float64(0.018620671735627328), 'eligible10': 19, 'hits10': 0, 'allseeds10': 0, 'eligible05': 28, 'hits05': 1, 'allseeds05': 0}
+{'dataset': 'OQ', 'model': 'composition', 'formulas': 54, 'pairs': 127, 'adv20000': np.float64(-1.839649543811106e-10), 'adv20000_lo': np.float64(-1.1037897201187579e-09), 'adv20000_hi': np.float64(5.518948569754261e-10), 'adv55000': np.float64(0.0), 'adv55000_lo': np.float64(0.0), 'adv55000_hi': np.float64(0.0), 'gain': np.float64(1.839649543811106e-10), 'gain_lo': np.float64(-5.518948569754261e-10), 'gain_hi': np.float64(1.1037897201187579e-09), 'eligible10': 19, 'hits10': 0, 'allseeds10': 0, 'eligible05': 28, 'hits05': 0, 'allseeds05': 0}
+OQ 20000 kept 249 hits sd,p 218 184 diff and CI 0.13654618473895586 0.0833168642951251 0.1954066199982715 AURC delta -0.13669251124271076
+OQ 55000 kept 61 hits sd,p 60 51 diff and CI 0.14754098360655732 0.03508771929824561 0.296875 AURC delta -0.13445717320748796
+OQ both kept 31 hits sd,p 27 20 diff and CI 0.22580645161290325 0.033333333333333326 0.43768382352941076 AURC delta -0.3099738379874726
+{'dataset': 'MP', 'model': 'graph', 'formulas': 50, 'pairs': 162, 'adv20000': np.float64(0.015565316813744855), 'adv20000_lo': np.float64(-0.0034218251023917868), 'adv20000_hi': np.float64(0.035010447152507514), 'adv55000': np.float64(0.03718154796725547), 'adv55000_lo': np.float64(0.012023943833837916), 'adv55000_hi': np.float64(0.06345710211269903), 'gain': np.float64(0.021616231153510617), 'gain_lo': np.float64(0.00793267997594907), 'gain_hi': np.float64(0.035240560438703404), 'eligible10': 19, 'hits10': 0, 'allseeds10': 0, 'eligible05': 24, 'hits05': 0, 'allseeds05': 0}
+MP 20000 kept 111 hits sd,p 80 50 diff and CI 0.27027027027027023 0.10784313725490197 0.4000819672131144 AURC delta -0.23842518232089194
+MP 55000 kept 127 hits sd,p 106 109 diff and CI -0.023622047244094557 -0.09836065573770492 0.08109206767743353 AURC delta -0.04207640898458409
+MP both kept 33 hits sd,p 18 18 diff and CI 0.0 -0.15559027777777779 0.24999999999999994 AURC delta -0.07973086748910274
+PASS {'bins': 714, 'contrasts': 48, 'pairs': 416, 'gap_summary': 3, 'diagnostic': 48, 'structures': 15639}
+Running -B verification/transfer/independent.py
+PASS OQ graph checks 32 pair count 127
+PASS OQ composition checks 8 pair count 127
+PASS MP graph checks 32 pair count 162
+PASS all central contrasts, primary ranks, tolerances and harmonic prefix risks
+Running -B verification/transfer/interaction_score.py
+prediction lock 2027-01-01T05:12:19.770145+00:00 18c8b05619cd9a7719635b30e4376696379cde9802b7bb4055bc9054ed734c0f 42 checks passed
+OQ-20000.npz 1d6b2ce4e9a6f837ce0559dbe2d5ca8c26b44050d369fff7758aa93a1dfb3eb1
+OQ-55000.npz c566dcc972308406edc29dee8b1ff68e669ab796e0ce70f796ee8035cc9502a1
+MP-20000.npz 7a00ef449b67221fcf29d0a7c56e09590dfbfcd5ce7ba0cec1a007ed33655bfd
+MP-55000.npz 551fc7d0d39f24c748aa2af4d2b66f84e16db782a7549f836ea0f9dd3877c02e
+OQ low order4 95 61 55 55 86 52 49 43 34 0.01771782102919747
+OQ low seen 95 61 16 15 86 52 1 1 1 0.22291740910414673
+OQ low order3 95 61 32 28 86 52 - - - 0.12798865094889847
+OQ high order4 63 49 46 45 54 40 40 36 27 0.019837345545066144
+OQ high seen 63 49 7 7 54 40 2 1 1 0.27854652384426076
+OQ high order3 63 49 26 25 54 40 - - - 0.13086796688627042
+MP low order4 87 56 51 51 82 52 48 45 41 0.01624824764209854
+MP low seen 87 56 43 42 82 52 34 11 8 0.05341115207597675
+MP low order3 87 56 14 12 82 52 - - - 0.22314777482447445
+MP high order4 67 35 24 24 65 35 14 13 13 0.03100443732348473
+MP high seen 67 35 19 19 65 35 9 2 2 0.08614764246252611
+MP high order3 67 35 5 3 65 35 - - - 0.27750307688252174
+PASS 15639 156 8
+Running -B verification/transfer/lookup_score.py
+prediction lock 2027-01-01T05:12:19.770145+00:00 18c8b05619cd9a7719635b30e4376696379cde9802b7bb4055bc9054ed734c0f 42 checks passed
+lookup lock 2027-01-01T05:49:01.487995+00:00 27 6094e7b559cddc54a2d8d5c5b35eb21dc1156cfa37395e5f4ba14cad6e978ae3
+OQ one poor 63 49 4 4 45 4 0.09210475320187332 0.38337837892759025
+OQ five poor 63 49 6 5 16 0 0.09210475320187332 0.38416623744227807
+OQ five covered 63 49 15 13 14 3 0.09210475320187332 0.27211124093778405
+OQ five all 63 49 0 0 24 0 0.09210475320187332 0.5282283291446638
+OQ twenty poor 63 49 3 3 4 0 0.09210475320187332 0.4127305986146593
+OQ refine5 poor 63 49 5 3 16 0 0.09210475320187332 0.37471193018460985
+MP one poor 67 35 22 14 21 14 0.15241156221483307 0.25926467630887884
+MP five poor 67 35 22 14 10 4 0.15241156221483307 0.23263904811533676
+MP five covered 67 35 27 21 4 16 0.15241156221483307 0.1735899504478331
+MP five all 67 35 21 14 7 1 0.15241156221483307 0.2548007370760133
+MP twenty poor 67 35 21 13 3 0 0.15241156221483307 0.20993073674423626
+MP refine5 poor 67 35 25 17 12 5 0.15241156221483307 0.19850252922925124
+U5 order4 9 2 3 0
+U5 seen 9 2 2 0
+U5 order3 9 2 0 None
+U5 one poor 9 2 2 2 0 2 0.1383664860338437 0.5062283060257984
+U5 five poor 9 2 2 2 0 0 0.1383664860338437 0.609638432902822
+U5 five covered 9 2 5 0 0 0 0.1383664860338437 0.12512525549462777
+U5 five all 9 2 2 2 0 0 0.1383664860338437 0.671611476179499
+U5 twenty poor 9 2 2 2 0 0 0.1383664860338437 0.5026334069616034
+U5 refine5 poor 9 2 2 2 0 2 0.1383664860338437 0.5125144021383051
+PASS 720 39 332
+Running -B verification/transfer/hull_score.py
+OQ 20000 composition 116 joint 158 minimum 0.0031417264018676404 all individual 133
+OQ 55000 composition 158 joint 158 minimum 0.0013173606114623199 all individual 127
+OQ low both 0.1 95 54 61 73 95 67 67 61 44 52 35 35 16 19 17 15 2 4 4 5
+OQ high both 0.1 63 54 49 43 63 47 47 49 34 33 24 24 7 13 11 11 3 4 3 4
+MP 20000 composition 154 joint 154 minimum 0.0010735138023359716 all individual 80
+MP 55000 composition 154 joint 154 minimum 0.0014289148216219795 all individual 68
+MP low both 0.1 87 50 56 87 87 30 30 56 20 30 20 20 15 16 16 2 1 2 2 2
+MP high both 0.1 67 50 35 67 67 25 25 35 12 25 12 12 8 7 7 4 3 2 2 2
+U5 20000 composition 20 joint 20 minimum 0.002086047472911827 all individual 18
+U5 55000 composition 20 joint 20 minimum 0.0016979049720464946 all individual 16
+U5 low both 0.1 11 5 9 11 11 9 9 9 8 9 8 8 7 6 6 0 0 0 0 0
+U5 high both 0.1 9 5 2 9 9 7 7 2 2 7 2 2 2 0 0 0 0 0 0 0
+PASS 332 36
+Running -B verification/transfer/direct.py
+U5 U5-20000-graph-1910.npz 20 2.4147350785597155e-15
+U5 U5-20000-graph-1911.npz 20 1.124100812432971e-15
+U5 U5-20000-graph-1912.npz 20 1.8596235662471372e-15
+U5 U5-55000-graph-1910.npz 20 1.5543122344752192e-15
+U5 U5-55000-graph-1911.npz 20 1.8596235662471372e-15
+U5 U5-55000-graph-1912.npz 20 1.7486012637846216e-15
+OQ graph-20000-1910.npz 158 2.3314683517128287e-15
+OQ graph-20000-1911.npz 158 2.6645352591003757e-15
+OQ graph-20000-1912.npz 158 2.7200464103316335e-15
+OQ graph-20000-1913.npz 158 4.551914400963142e-15
+OQ graph-20000-1914.npz 158 2.4424906541753444e-15
+OQ graph-20000-1915.npz 158 2.55351295663786e-15
+OQ graph-55000-1910.npz 158 3.9968028886505635e-15
+OQ graph-55000-1911.npz 158 2.886579864025407e-15
+OQ graph-55000-1912.npz 158 3.3861802251067274e-15
+OQ graph-55000-1913.npz 158 2.7755575615628914e-15
+OQ graph-55000-1914.npz 158 4.551914400963142e-15
+OQ graph-55000-1915.npz 158 3.552713678800501e-15
+MP M5-20000-1913.npz 154 2.220446049250313e-15
+MP M5-20000-1914.npz 154 2.3314683517128287e-15
+MP M5-20000-1915.npz 154 2.5396351688300456e-15
+MP M5-20000-1916.npz 154 1.4432899320127035e-15
+MP M5-20000-1917.npz 154 2.9629076969683865e-15
+MP M5-20000-1918.npz 154 1.6653345369377348e-15
+MP M5-55000-1913.npz 154 4.440892098500626e-15
+MP M5-55000-1914.npz 154 2.4980018054066022e-15
+MP M5-55000-1915.npz 154 2.220446049250313e-15
+MP M5-55000-1916.npz 154 3.3306690738754696e-15
+MP M5-55000-1917.npz 154 1.7763568394002505e-15
+MP M5-55000-1918.npz 154 2.6645352591003757e-15
+PASS all direct mask coordinates and outputs 3864
+Running -B verification/transfer/mixture.py
+OQ 20000 feasible queries 116 unique 35
+OQ 55000 feasible queries 158 unique 54
+MP 20000 feasible queries 154 unique 50
+MP 55000 feasible queries 154 unique 50
+U5 20000 feasible queries 20 unique 5
+U5 55000 feasible queries 20 unique 5
+{'dataset': 'OQ', 'side': 'high', 'size': 'both', 'tolerance': 0.1, 'total': 63, 'feasible': 43, 'hits': 33, 'reference_outside': 33, 'reference_either': 32, 'reference_every': 20, 'reference_allseed': 14, 'reference_hidden': 23, 'network_outside': 33, 'network_either': 32, 'network_every': 20, 'network_allseed': 14, 'network_hidden': 23}
+{'dataset': 'OQ', 'side': 'low', 'size': 'both', 'tolerance': 0.1, 'total': 95, 'feasible': 73, 'hits': 45, 'reference_outside': 44, 'reference_either': 41, 'reference_every': 19, 'reference_allseed': 21, 'reference_hidden': 31, 'network_outside': 45, 'network_either': 42, 'network_every': 19, 'network_allseed': 21, 'network_hidden': 32}
+{'dataset': 'MP', 'side': 'high', 'size': 'both', 'tolerance': 0.1, 'total': 67, 'feasible': 67, 'hits': 35, 'reference_outside': 12, 'reference_either': 1, 'reference_every': 0, 'reference_allseed': 0, 'reference_hidden': 1, 'network_outside': 15, 'network_either': 1, 'network_every': 0, 'network_allseed': 1, 'network_hidden': 0}
+{'dataset': 'MP', 'side': 'low', 'size': 'both', 'tolerance': 0.1, 'total': 87, 'feasible': 87, 'hits': 56, 'reference_outside': 34, 'reference_either': 1, 'reference_every': 0, 'reference_allseed': 1, 'reference_hidden': 1, 'network_outside': 34, 'network_either': 0, 'network_every': 0, 'network_allseed': 0, 'network_hidden': 0}
+{'dataset': 'U5', 'side': 'high', 'size': 'both', 'tolerance': 0.1, 'total': 9, 'feasible': 9, 'hits': 2, 'reference_outside': 0, 'reference_either': 0, 'reference_every': 0, 'reference_allseed': 0, 'reference_hidden': 0, 'network_outside': 0, 'network_either': 0, 'network_every': 0, 'network_allseed': 0, 'network_hidden': 0}
+{'dataset': 'U5', 'side': 'low', 'size': 'both', 'tolerance': 0.1, 'total': 11, 'feasible': 11, 'hits': 9, 'reference_outside': 0, 'reference_either': 0, 'reference_every': 0, 'reference_allseed': 0, 'reference_hidden': 0, 'network_outside': 0, 'network_either': 0, 'network_every': 0, 'network_allseed': 0, 'network_hidden': 0}
+Running -B verification/transfer/check_mixture.py
+OQ 20000 116 cases 35 unique LP sets, max bracket 1.8181809755938875e-10
+OQ 55000 158 cases 54 unique LP sets, max bracket 1.7575704966998116e-10
+MP 20000 154 cases 50 unique LP sets, max bracket 1.812854948322292e-10
+MP 55000 154 cases 50 unique LP sets, max bracket 1.8050372862272406e-10
+U5 20000 20 cases 5 unique LP sets, max bracket 1.8124997646966677e-10
+U5 55000 20 cases 5 unique LP sets, max bracket 2.68971061849756e-10
+PASS rational dual bounds, primal mixtures, eligibility and scalar distances
+Running -B verification/transfer/repeat_score.py
+lock eddad8dd2db583a70fce9aa4f555560357c0f8c68d0096715c5059dee50ac002 16
+93254 low 95 0 0 67 73 51 23 17 15 0
+93254 high 63 63 63 50 43 34 20 18 16 20
+93254 old_high 63 63 63 50 43 34 20 18 16 20
+93254 old_twenty 20 20 20 20 20 20 20 18 16 20
+93254 1505989 1 1 1 1 1 1 1 1 1 1
+93255 low 51 0 0 30 41 23 13 11 12 0
+93255 high 39 39 39 27 28 18 12 12 10 12
+93255 old_high 63 7 16 38 45 23 13 12 10 1
+93255 old_twenty 20 1 5 15 10 5 3 2 2 1
+93255 1505989 1 0 1 1 1 1 1 1 1 0
+93256 low 77 0 0 57 60 41 25 22 18 0
+93256 high 55 55 55 45 37 31 21 21 20 21
+93256 old_high 63 2 8 44 54 37 15 13 10 0
+93256 old_twenty 20 0 0 18 20 18 11 9 7 0
+93256 1505989 1 0 0 1 1 1 1 1 1 0
+PASS 24 495 15
+Running -B verification/transfer/check_repeat.py
+93255 matched low 51 high 39 hits outside both 12 proofs 158
+93256 matched low 77 high 55 hits outside both 21 proofs 206
+PASS source-draw evidence
+Running -B verification/transfer/witness.py
+OQ 43 {'hit': 33, 'reference': 20, 'network': 20, 'hidden': 13, 'site': 5, 'all_seed_ref': 12, 'complete': 1}
+distinct excluded formulas 18
+MP 67 {'hit': 35, 'reference': 0, 'network': 0, 'hidden': 0, 'site': 0, 'all_seed_ref': 0, 'complete': 0}
+distinct excluded formulas 0
+U5 9 {'hit': 2, 'reference': 0, 'network': 0, 'hidden': 0, 'site': 0, 'all_seed_ref': 0, 'complete': 0}
+distinct excluded formulas 0
+all conditions [('1505989', 'AsGaNdPdRh')]
+Running -B verification/transfer/figure.py
+saved transfer.png
+PASS 1910 14 commands, 179 archived artifact hashes matched

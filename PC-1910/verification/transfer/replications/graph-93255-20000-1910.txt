@@ -1,0 +1,7 @@
+seed 1910 epoch 1 online train Huber 0.04060183646082878
+seed 1910 epoch 8 online train Huber 0.013962694299221038
+seed 1910 epoch 16 online train Huber 0.011184670576453209
+seed 1910 epoch 24 online train Huber 0.009430456027388573
+seed 1910 epoch 32 online train Huber 0.008378413467109203
+seed 1910 epoch 40 online train Huber 0.007656362307071686
+seed 1910 epoch 48 online train Huber 0.007361740068346262

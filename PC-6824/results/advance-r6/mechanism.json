@@ -1,0 +1,285 @@
+{
+  "bootstrap_draws": 1999,
+  "bootstrap_seed": 682431,
+  "created_utc": "2027-01-01T06:47:58+00:00",
+  "definition": {
+    "anchor": "subtract the prediction-only mean shift; no H label is used to set it",
+    "centered_shape_component": "MAE(new - mean(new-old)) - MAE(old)",
+    "mean_shift_component": "MAE(new) - MAE(new - mean(new-old))",
+    "sum": "raw MAE(new) - MAE(old)"
+  },
+  "label_phase": "posthoc_final_only",
+  "pairs": [
+    {
+      "h": {
+        "bootstrap": {
+          "centered_shape_mae_component": {
+            "interval": [
+              -0.036071219442359095,
+              -0.005025192050835694
+            ],
+            "mean": -0.020202957329163416
+          },
+          "mean_shift_mae_component": {
+            "interval": [
+              0.014724841744108912,
+              0.02201763521178208
+            ],
+            "mean": 0.018505690290439997
+          },
+          "raw_mae_change": {
+            "interval": [
+              -0.01803420504146872,
+              0.013956429392763718
+            ],
+            "mean": -0.0016972670387234157
+          }
+        },
+        "centered_shape_mae_component": -0.02020295732916344,
+        "mean_shift": 0.03601499849173706,
+        "mean_shift_mae_component": 0.018505690290440024,
+        "new_bias": 0.13269335733235443,
+        "new_mae": 0.30497119846221055,
+        "new_mean_anchored_mae": 0.2864655081717705,
+        "new_prediction_mean": -0.5108091080765007,
+        "old_bias": 0.09667835884061735,
+        "old_mae": 0.30666846550093396,
+        "old_prediction_mean": -0.5468241065682378,
+        "prediction_shift_quantiles": [
+          -0.16486912965774536,
+          0.025876261293888092,
+          0.27950596436858177
+        ],
+        "prediction_shift_sd": 0.142211260787953,
+        "raw_mae_change": -0.0016972670387234157
+      },
+      "id_negative_control": {
+        "bootstrap": {
+          "centered_shape_mae_component": {
+            "interval": [
+              -0.04861498084143225,
+              -0.023730671043105642
+            ],
+            "mean": -0.035541911260486676
+          },
+          "mean_shift_mae_component": {
+            "interval": [
+              -0.004394543438936418,
+              -0.001007594381662699
+            ],
+            "mean": -0.0027135794733108677
+          },
+          "raw_mae_change": {
+            "interval": [
+              -0.05121638160701765,
+              -0.026064281231925994
+            ],
+            "mean": -0.03825549073379754
+          }
+        },
+        "centered_shape_mae_component": -0.03554191126048667,
+        "mean_shift": 0.015123606150154956,
+        "mean_shift_mae_component": -0.0027135794733108703,
+        "new_bias": -0.010030509651165778,
+        "new_mae": 0.06390935432951551,
+        "new_mean_anchored_mae": 0.06662293380282638,
+        "new_prediction_mean": -0.2664587266772287,
+        "old_bias": -0.025154115801320737,
+        "old_mae": 0.10216484506331305,
+        "old_prediction_mean": -0.28158233282738365,
+        "prediction_shift_quantiles": [
+          -0.11363160610198975,
+          0.002884909510612488,
+          0.17787641286849976
+        ],
+        "prediction_shift_sd": 0.11455612853917418,
+        "raw_mae_change": -0.03825549073379754
+      },
+      "new": "ref-24110-cuda",
+      "old": "ref-8036-cuda"
+    },
+    {
+      "h": {
+        "bootstrap": {
+          "centered_shape_mae_component": {
+            "interval": [
+              -0.029869205998959054,
+              0.020575135833057902
+            ],
+            "mean": -0.004033691090496007
+          },
+          "mean_shift_mae_component": {
+            "interval": [
+              0.073081854743265,
+              0.10660981390942008
+            ],
+            "mean": 0.09080625652838221
+          },
+          "raw_mae_change": {
+            "interval": [
+              0.057404029818193585,
+              0.11593603479922816
+            ],
+            "mean": 0.08677256543788621
+          }
+        },
+        "centered_shape_mae_component": -0.0040336910904960055,
+        "mean_shift": 0.16877317416492588,
+        "mean_shift_mae_component": 0.0908062565283822,
+        "new_bias": 0.26545153300554325,
+        "new_mae": 0.39344103093882016,
+        "new_mean_anchored_mae": 0.30263477441043796,
+        "new_prediction_mean": -0.3780509324033119,
+        "old_bias": 0.09667835884061735,
+        "old_mae": 0.30666846550093396,
+        "old_prediction_mean": -0.5468241065682378,
+        "prediction_shift_quantiles": [
+          -0.14359405636787415,
+          0.17933684214949608,
+          0.5219165813177824
+        ],
+        "prediction_shift_sd": 0.2307650842963124,
+        "raw_mae_change": 0.0867725654378862
+      },
+      "id_negative_control": {
+        "bootstrap": {
+          "centered_shape_mae_component": {
+            "interval": [
+              -0.06656703401028853,
+              -0.035603817660945156
+            ],
+            "mean": -0.05010973208590956
+          },
+          "mean_shift_mae_component": {
+            "interval": [
+              -0.009253635845983156,
+              -0.004553546576186317
+            ],
+            "mean": -0.006835272284554548
+          },
+          "raw_mae_change": {
+            "interval": [
+              -0.07301376235525704,
+              -0.04277837414079116
+            ],
+            "mean": -0.05694500437046411
+          }
+        },
+        "centered_shape_mae_component": -0.05010973208590956,
+        "mean_shift": 0.022565738247976697,
+        "mean_shift_mae_component": -0.00683527228455455,
+        "new_bias": -0.002588377553344036,
+        "new_mae": 0.04521984069284894,
+        "new_mean_anchored_mae": 0.05205511297740349,
+        "new_prediction_mean": -0.25901659457940696,
+        "old_bias": -0.025154115801320737,
+        "old_mae": 0.10216484506331305,
+        "old_prediction_mean": -0.28158233282738365,
+        "prediction_shift_quantiles": [
+          -0.15457137674093246,
+          0.0038678646087646484,
+          0.17560884356498718
+        ],
+        "prediction_shift_sd": 0.1549249536315044,
+        "raw_mae_change": -0.05694500437046411
+      },
+      "new": "ref-80366-cuda",
+      "old": "ref-8036-cuda"
+    },
+    {
+      "h": {
+        "bootstrap": {
+          "centered_shape_mae_component": {
+            "interval": [
+              -0.006681046829933659,
+              0.033408473634703624
+            ],
+            "mean": 0.013604460548148022
+          },
+          "mean_shift_mae_component": {
+            "interval": [
+              0.06119700368535506,
+              0.08701718399742062
+            ],
+            "mean": 0.0748653719284616
+          },
+          "raw_mae_change": {
+            "interval": [
+              0.06642638116271606,
+              0.11134260793203513
+            ],
+            "mean": 0.08846983247660961
+          }
+        },
+        "centered_shape_mae_component": 0.013604460548148012,
+        "mean_shift": 0.13275817567318882,
+        "mean_shift_mae_component": 0.0748653719284616,
+        "new_bias": 0.26545153300554325,
+        "new_mae": 0.39344103093882016,
+        "new_mean_anchored_mae": 0.31857565901035856,
+        "new_prediction_mean": -0.3780509324033119,
+        "old_bias": 0.13269335733235443,
+        "old_mae": 0.30497119846221055,
+        "old_prediction_mean": -0.5108091080765007,
+        "prediction_shift_quantiles": [
+          -0.10678628738969564,
+          0.12455359101295471,
+          0.43455230072140694
+        ],
+        "prediction_shift_sd": 0.17445800116207388,
+        "raw_mae_change": 0.08846983247660961
+      },
+      "id_negative_control": {
+        "bootstrap": {
+          "centered_shape_mae_component": {
+            "interval": [
+              -0.024921717500456717,
+              -0.011180462459636387
+            ],
+            "mean": -0.017724722086162333
+          },
+          "mean_shift_mae_component": {
+            "interval": [
+              -0.0018669895490230238,
+              -0.00011681479965892634
+            ],
+            "mean": -0.0009647915505042363
+          },
+          "raw_mae_change": {
+            "interval": [
+              -0.02590753017061255,
+              -0.012232336847882736
+            ],
+            "mean": -0.018689513636666568
+          }
+        },
+        "centered_shape_mae_component": -0.017724722086162333,
+        "mean_shift": 0.007442132097821741,
+        "mean_shift_mae_component": -0.000964791550504239,
+        "new_bias": -0.002588377553344036,
+        "new_mae": 0.04521984069284894,
+        "new_mean_anchored_mae": 0.04618463224335318,
+        "new_prediction_mean": -0.25901659457940696,
+        "old_bias": -0.010030509651165778,
+        "old_mae": 0.06390935432951551,
+        "old_prediction_mean": -0.2664587266772287,
+        "prediction_shift_quantiles": [
+          -0.09028450399637222,
+          0.0009515974670648575,
+          0.09707164019346237
+        ],
+        "prediction_shift_sd": 0.07739575837430597,
+        "raw_mae_change": -0.01868951363666657
+      },
+      "new": "ref-80366-cuda",
+      "old": "ref-24110-cuda"
+    }
+  ],
+  "runs": [
+    "ref-8036-cuda",
+    "ref-24110-cuda",
+    "ref-80366-cuda"
+  ],
+  "status": "complete",
+  "training_label_blind": true
+}

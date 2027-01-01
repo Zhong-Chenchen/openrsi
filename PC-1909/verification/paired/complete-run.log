@@ -1,0 +1,20 @@
+2027-01-01T05:55:29.974172+00:00 align.py --phase full --workers 2
+stage full records 800 algorithm 5670ec0173e1de780b0d7e199aa48eae4e4d99f846de5627cd50783dc3ee515a
+processed 50
+processed 100
+processed 150
+processed 200
+processed 250
+processed 300
+processed 350
+processed 400
+processed 450
+processed 500
+processed 550
+processed 600
+processed 650
+processed 700
+processed 750
+processed 800
+full.csv ad095d297abbbbeeafe3916881bcf35c1867db36a1f2f91bfe0c3723216e4a0b verified starts 770 p windows 10
+2027-01-01T06:00:49.338503+00:00 exit 0

@@ -1,0 +1,59 @@
+{
+  "config": {
+    "seed": 42,
+    "n": 80366,
+    "batch_size": 16,
+    "updates": 12550,
+    "max_pairs": 100000,
+    "draw": 0,
+    "drop_last": true,
+    "ids_sha256": "b04614f0810067dd24c5a50b4ff3e8eaaaba961c504923c0feae889df5b52c5a",
+    "torch": "2.6.0+cu124",
+    "numpy": "2.0.1",
+    "lr": 0.001,
+    "decay": 1e-05,
+    "device": "cuda",
+    "sha256": "3c72cd784f9744aefab0ac9e673927d36bada5395f96602ff17d2869e768b679"
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "updates": 5022,
+      "batches": 5022,
+      "utc": "2027-01-01T06:04:47+00:00",
+      "online_mae": 0.2096810411144091,
+      "lr_after": 0.0009502516328298157,
+      "records_seen": 80352
+    },
+    {
+      "epoch": 2,
+      "updates": 10044,
+      "batches": 5022,
+      "utc": "2027-01-01T06:07:23+00:00",
+      "online_mae": 0.10859348991391005,
+      "lr_after": 0.00018755987315625,
+      "records_seen": 80366
+    },
+    {
+      "epoch": 3,
+      "updates": 12550,
+      "batches": 2506,
+      "utc": "2027-01-01T06:08:42+00:00",
+      "online_mae": 0.06624929636645488,
+      "lr_after": 4.03197087190802e-09,
+      "records_seen": 80366
+    }
+  ],
+  "end_utc": "2027-01-01T06:08:43+00:00",
+  "seen_histogram": [
+    0,
+    12,
+    40274,
+    40080
+  ],
+  "id_mae": 0.07074682782962166,
+  "records_seen": 80366,
+  "updates": 12550,
+  "checkpoint_sha256": "aeeb541f233169887659d8720d9a265a780f3040b6124cd8cb9ef69cf73be3a7",
+  "fit_sha256": "dd224010031cc324f01a2562de23ae6924d4956411dc065e1edaa60b4c542f95"
+}

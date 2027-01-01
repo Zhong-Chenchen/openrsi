@@ -1,6 +1,20 @@
 # PC-1909 research record
 
-This directory contains a reproducible partial result for Physics Commons PC-1909. The public GNoME papers establish that composition-only AIRSS batches can have very few converged structures across a 0.4–1.2 volume sweep, and explicitly say prospective analysis did not identify why. The public GNoME release contains stable summaries and structures, but no failed-trial initial cells, VASP logs, failure labels or stepwise trajectories. A GNoME-specific first-failure diagnosis therefore cannot be proved from the released data.
+From PC-1909, run `python -B verification/advance-replay/replay.py` in the [recorded environment](verification/paired/DATA.md). A temporary copy passed all 10 offline commands and matched 17 archived checksums. [Full verification output](verification/advance-replay/standalone.log) · [Command manifest](verification/advance-replay/manifest.json)
+
+## 770 paired trajectories and a test of clock rescaling
+
+[New study and proof](verification/paired/README.md) · [Paired data and replay](verification/paired/DATA.md) · [Follow-up submission](issue-followup.md)
+
+In the public Li₁₅Si₄ archive all 94 default-cap recoveries initially track two default updates per variant update on five observables. Among the 27 recoveries completed by frame 1,000, **16 reach a terminal structure more than 0.10 Å from every recorded default frame** even with same-species permutations, periodic images and translation in the common initial lattice. In 27 shared successes matched on atom count, initial volume and variant duration, 5 meet this criterion. An independent program checked all 1,540 path minima. The 100-frame restart rule's apparent gain on 23 pairs disappears in the full archive. The stricter two-window rule gains one previously known case.
+
+This extends the [earlier AI-checked result](https://github.com/OpenRSI-Foundation/physics-commons/issues/17784) with a mechanism test on real archived trajectories. The original failed GNoME trial structures remain unavailable.
+
+This directory contains a reproducible partial result for Physics Commons PC-1909. The public GNoME papers establish that composition-only AIRSS batches can have very few converged structures across a 0.4–1.2 volume sweep, and explicitly say prospective analysis did not identify why. The inspected public GNoME release contains stable summaries and structures. The searches documented here did not locate failed-trial initial cells, VASP logs, failure labels or stepwise trajectories, so the available records do not establish a GNoME-specific first-failure diagnosis.
+
+## Trajectory follow-up to issue #17784
+
+The [trajectory follow-up](verification/trajectory_followup/README.md) freezes force and short-contact thresholds on a six-atom SiO2_03 discovery set and evaluates them on all 14 explicitly electronic-false six-atom SiO2_04 records and 28 same-size, initial-volume-matched controls. In the held-out batch, 14/14 electronic-false records cross the force threshold and 10/14 show a distinct-atom contact below 0.75 Å. The force rule also fires in 4/14 clean and 9/14 ionic-limit controls, while none of the 28 controls shows that short contact. Only 1/14 electronic-false paths shows a short contact at least five returned frames before its end. All 26 electronic-false records across both batches report malformed partial XML, so these observations do not locate the first failed SCF iteration. A separate oscillation rule also triggers on a clean SiO2 path, limiting its use as an early-stop certificate.
 
 ## Switching starting structures on the original AIRSS failure stratum
 
@@ -37,7 +51,7 @@ The final local replay on 2027-01-01 regenerated the core-hour proof, sequential
 
 ## Matched-start workflow audit
 
-The `verification/li15_budget/` package replays five Li15Si4 batches on 800 shared identifiers. It compares archived ionic-step counts under the documented conservative accounting. At a 2,000-step cap, POTIM 0.8 has 781 clean terminations. The four comparator upper envelopes are 702, 686, 688 and 700. The P lower curve first exceeds the maximum comparator upper envelope at 1,068 steps with 703 versus 702. The adversarial comparator oracle reaches 764 distinct successes within 448,379 archived steps, and needs 449,591 for the next. The calculation is an ionic-step budget and does not represent equal CPU, SCF or memory cost.
+The `verification/li15_budget/` package replays five Li15Si4 batches on 800 shared identifiers. It compares archived ionic-step counts under the documented conservative accounting. At a 2,000-step cap, POTIM 0.8 has 781 clean terminations. The four comparator upper envelopes are 702, 686, 688 and 700. At an equal cap, the P lower curve is strictly above all four comparator upper curves on steps 73–77 and 79–2,000. At step 1,068, its 703 successes first exceed even the largest comparator upper bound at the full 2,000-step cap, which is 702. The adversarial comparator oracle reaches 764 distinct successes within 448,379 archived steps, and needs 449,591 for the next. The calculation is an ionic-step budget and does not represent equal CPU, SCF or memory cost.
 
 Among the 98 default ionic-limit records, 94 finish cleanly in the POTIM 0.8 arm. The complete English derivation, exact formula-unit price threshold `0 < q < 9257/1829 ≈ 5.06124`, and blind comparison of all 22,000 group-cap rows are retained in `verification/li15_budget/coordination_README.md`, `coordination_log.md`, `compare_all_caps.py` and `replay_compare_all_caps.txt`.
 
@@ -54,8 +68,8 @@ cd PC-1909
 sh verification/retry/check.sh
 sh verification/corehour_budget/check.sh > verification/corehour_budget/check_output.txt
 python3 -B verification/sequential_budget/fetch_inputs.py
-sh verification/sequential_budget/check.sh > /tmp/pc1909-check.txt
-diff -u check_output.txt /tmp/pc1909-check.txt
+sh verification/sequential_budget/check.sh > ./pc1909-check.txt
+diff -u check_output.txt ./pc1909-check.txt
 python3 scripts/parse_cheon_summary.py > results/cheon_all_summary_stats.txt
 python3 scripts/aggregate_summary.py > results/cheon_all_aggregate.csv
 python3 scripts/cap_distribution.py > results/cheon_ionic_cap_distribution.txt
@@ -82,4 +96,6 @@ The Cheon results are a public analogue. They do not reveal the undisclosed GNoM
 
 ## Review record
 
-The [research log](log.md) includes a final table of clean reproduction runs. The [trajectory](trace/) contains a time-stamped selection of research tool calls and outputs. Its [manifest](trace/manifest.json) describes the omissions. Commit identifiers in the experimental logs refer to local development history.
+[Earlier submission](issue.md) · [Follow-up](issue-followup.md) · [Follow-up trajectory](trace/) · [Research timeline](log.md)
+
+The [research log](log.md) includes a final table of clean reproduction runs. The [trajectory](trace/) covers the earlier research and follow-up. Its [manifest](trace/manifest.json) describes the omissions. Commit identifiers in the experimental logs refer to local development history.

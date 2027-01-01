@@ -1,0 +1,18 @@
+2027-01-01T05:57:30.013630+00:00 separate.py MP
+MP 20000 composition witnesses 154 of 154
+MP-20000-1913 separated 142 inside 0 of 154
+MP-20000-1914 separated 109 inside 10 of 154
+MP-20000-1915 separated 119 inside 0 of 154
+MP-20000-1916 separated 131 inside 0 of 154
+MP-20000-1917 separated 116 inside 0 of 154
+MP-20000-1918 separated 118 inside 0 of 154
+MP 20000 joint 154 of 154
+MP 55000 composition witnesses 154 of 154
+MP-55000-1913 separated 132 inside 0 of 154
+MP-55000-1914 separated 134 inside 0 of 154
+MP-55000-1915 separated 103 inside 0 of 154
+MP-55000-1916 separated 105 inside 0 of 154
+MP-55000-1917 separated 129 inside 0 of 154
+MP-55000-1918 separated 118 inside 0 of 154
+MP 55000 joint 154 of 154
+2027-01-01T06:02:17.298279+00:00 exit 0

@@ -1,0 +1,16 @@
+{
+  "composition_max_prediction_delta": null,
+  "dataset": "MP",
+  "fixed_high_rows": 67,
+  "fixed_low_rows": 87,
+  "interaction_csv_mismatch_count": 0,
+  "panel_rows": 3265,
+  "replay_exposure_mismatch_total": 0,
+  "replay_max_interaction_delta": 4.6629367034256575e-15,
+  "replay_max_raw_prediction_delta": 1.9876569856691617e-06,
+  "replay_unseen_mismatch_total": 0,
+  "structure_csv_mismatch_count": 3265,
+  "structure_rows_in_stage": 3265,
+  "support_mismatch_total": 0,
+  "timestamp_utc": "2027-01-01T06:34:46.425640+00:00"
+}

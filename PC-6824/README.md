@@ -1,5 +1,15 @@
 # PC-6824 · Inverse scaling in leave-H-out OQMD ALIGNN
 
+From PC-6824, run `python -B verification/advance-replay/replay.py` in the [recorded environment](verification/radial/DATA.md). A temporary copy passed all 13 offline commands and matched 82 archived checksums. [Full verification output](verification/advance-replay/standalone.log) · [Command manifest](verification/advance-replay/manifest.json)
+
+## Reversing a natural increase in error
+
+Training on 8,036 versus 80,366 H-free structures raises H MAE from 0.28821 to 0.31806 and from 0.31933 to 0.37993 eV/atom in two seeded runs. Subtracting a prediction drift estimated on 256 unlabelled H crystals brings the larger models to **0.26652 and 0.29326**. Both beat the smaller predictor on 11,879 crystals from different chemical systems even after any joint deletion of up to 16 probes and 39 whole test systems. The crossed 8,036 and 24,110 controls show a pool-size penalty and a duration benefit for both seeds. The two endpoint runs reach the adverse outcome through different training paths.
+
+[Research report](verification/radial/README.md) · [Data, weights and commands](verification/radial/DATA.md) · [Exact deletion thresholds](verification/radial/stress-summary.csv) · [Experiment log](verification/radial/log.md) · [Follow-up submission](issue-followup.md)
+
+## Earlier study of unsupported input columns
+
 This research record follows the [official expert-review problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-006824/). Signed error is predicted minus reference formation energy in eV/atom, weighted equally over crystals unless specified. The first study locked forecasts and comparisons before extracting H formation energies. The subsequent interventions are retrospective. They use only the source alphabet, network weights and unlabelled inputs to choose the replacements and compute offsets. [Reading and reproduction guide](submission/README.md) · [Work log](log.md)
 
 ## Which change can reverse the learning curve?
@@ -128,6 +138,14 @@ cmp results/h-labels.csv local/replay/h-labels.csv
 cmp results/scores.json local/replay/scores-from-source.json
 ~~~
 
+## Fixed seed-123 probe archive
+
+All three original-session CUDA fits completed at 8,036, 24,110 and 80,366 source structures with draw 0, seed 123, 25 epochs, batch size 16 and `max_pairs=20000`. [Frozen design](results/advance-r6/design.json) · [Probe scores](results/advance-r6/scores.csv) · [Independent verification](results/advance-r6/verification.txt)
+
+Run `python -B verification/radial/check_probes.py` for the offline probe check. The [rebuild guide](verification/radial/DATA.md#train-independently) includes the training-side steps for preparation, scoring, decomposition, verification and archiving. [All H crystals and controls](verification/radial/README.md)
+
 ## Review record
 
-The [research log](log.md) includes a final table of clean reproduction runs. The [trajectory](trace/) contains a time-stamped selection of research tool calls and outputs. Its [manifest](trace/manifest.json) describes the omissions. Commit identifiers in the experimental logs refer to local development history.
+[Earlier submission](issue.md) · [Follow-up](issue-followup.md) · [Follow-up trajectory](trace/) · [Research timeline](log.md)
+
+The [research log](log.md) includes a final table of clean reproduction runs. The [trajectory](trace/) covers the earlier research and follow-up. Its [manifest](trace/manifest.json) describes the omissions. Commit identifiers in the experimental logs refer to local development history.

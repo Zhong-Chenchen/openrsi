@@ -1,0 +1,14 @@
+2027-01-01T06:36:14.621656+00:00 mixture.py --export
+OQ 20000 feasible queries 116 unique 35
+OQ 55000 feasible queries 158 unique 54
+MP 20000 feasible queries 154 unique 50
+MP 55000 feasible queries 154 unique 50
+U5 20000 feasible queries 20 unique 5
+U5 55000 feasible queries 20 unique 5
+{'dataset': 'OQ', 'side': 'high', 'size': 'both', 'tolerance': 0.1, 'total': 63, 'feasible': 43, 'hits': 33, 'reference_outside': 33, 'reference_either': 32, 'reference_every': 20, 'reference_allseed': 14, 'reference_hidden': 23, 'network_outside': 33, 'network_either': 32, 'network_every': 20, 'network_allseed': 14, 'network_hidden': 23}
+{'dataset': 'OQ', 'side': 'low', 'size': 'both', 'tolerance': 0.1, 'total': 95, 'feasible': 73, 'hits': 45, 'reference_outside': 44, 'reference_either': 41, 'reference_every': 19, 'reference_allseed': 21, 'reference_hidden': 31, 'network_outside': 45, 'network_either': 42, 'network_every': 19, 'network_allseed': 21, 'network_hidden': 32}
+{'dataset': 'MP', 'side': 'high', 'size': 'both', 'tolerance': 0.1, 'total': 67, 'feasible': 67, 'hits': 35, 'reference_outside': 12, 'reference_either': 1, 'reference_every': 0, 'reference_allseed': 0, 'reference_hidden': 1, 'network_outside': 15, 'network_either': 1, 'network_every': 0, 'network_allseed': 1, 'network_hidden': 0}
+{'dataset': 'MP', 'side': 'low', 'size': 'both', 'tolerance': 0.1, 'total': 87, 'feasible': 87, 'hits': 56, 'reference_outside': 34, 'reference_either': 1, 'reference_every': 0, 'reference_allseed': 1, 'reference_hidden': 1, 'network_outside': 34, 'network_either': 0, 'network_every': 0, 'network_allseed': 0, 'network_hidden': 0}
+{'dataset': 'U5', 'side': 'high', 'size': 'both', 'tolerance': 0.1, 'total': 9, 'feasible': 9, 'hits': 2, 'reference_outside': 0, 'reference_either': 0, 'reference_every': 0, 'reference_allseed': 0, 'reference_hidden': 0, 'network_outside': 0, 'network_either': 0, 'network_every': 0, 'network_allseed': 0, 'network_hidden': 0}
+{'dataset': 'U5', 'side': 'low', 'size': 'both', 'tolerance': 0.1, 'total': 11, 'feasible': 11, 'hits': 9, 'reference_outside': 0, 'reference_either': 0, 'reference_every': 0, 'reference_allseed': 0, 'reference_hidden': 0, 'network_outside': 0, 'network_either': 0, 'network_every': 0, 'network_allseed': 0, 'network_hidden': 0}
+2027-01-01T06:36:51.112884+00:00 exit 0

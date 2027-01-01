@@ -1,0 +1,119 @@
+{
+  "config": {
+    "seed": 123,
+    "n": 24110,
+    "batch_size": 16,
+    "updates": 12550,
+    "max_pairs": 20000,
+    "draw": 0,
+    "drop_last": true,
+    "ids_sha256": "7ce572503e5d8f5701185f44e9d8910da217ef764a9b83b1e21188364d767c31",
+    "torch": "2.6.0+cu124",
+    "numpy": "2.0.1",
+    "lr": 0.001,
+    "decay": 1e-05,
+    "device": "cuda",
+    "sha256": "3c72cd784f9744aefab0ac9e673927d36bada5395f96602ff17d2869e768b679"
+  },
+  "epochs": [
+    {
+      "epoch": 1,
+      "updates": 1506,
+      "batches": 1506,
+      "utc": "2027-01-01T06:05:42+00:00",
+      "online_mae": 0.289691697078872,
+      "lr_after": 0.0003718242589804549,
+      "records_seen": 24096
+    },
+    {
+      "epoch": 2,
+      "updates": 3012,
+      "batches": 1506,
+      "utc": "2027-01-01T06:06:52+00:00",
+      "online_mae": 0.1960732712055424,
+      "lr_after": 0.0009085164573887863,
+      "records_seen": 24110
+    },
+    {
+      "epoch": 3,
+      "updates": 4518,
+      "batches": 1506,
+      "utc": "2027-01-01T06:08:02+00:00",
+      "online_mae": 0.1593256997238909,
+      "lr_after": 0.0009819339032461195,
+      "records_seen": 24110
+    },
+    {
+      "epoch": 4,
+      "updates": 6024,
+      "batches": 1506,
+      "utc": "2027-01-01T06:09:16+00:00",
+      "online_mae": 0.134067814030337,
+      "lr_after": 0.0008454026819189403,
+      "records_seen": 24110
+    },
+    {
+      "epoch": 5,
+      "updates": 7530,
+      "batches": 1506,
+      "utc": "2027-01-01T06:10:26+00:00",
+      "online_mae": 0.11357098461622261,
+      "lr_after": 0.000611087694159033,
+      "records_seen": 24110
+    },
+    {
+      "epoch": 6,
+      "updates": 9036,
+      "batches": 1506,
+      "utc": "2027-01-01T06:11:31+00:00",
+      "online_mae": 0.09258777876774153,
+      "lr_after": 0.00034532407835555527,
+      "records_seen": 24110
+    },
+    {
+      "epoch": 7,
+      "updates": 10542,
+      "batches": 1506,
+      "utc": "2027-01-01T06:12:43+00:00",
+      "online_mae": 0.0713877430950028,
+      "lr_after": 0.00012335015537593167,
+      "records_seen": 24110
+    },
+    {
+      "epoch": 8,
+      "updates": 12048,
+      "batches": 1506,
+      "utc": "2027-01-01T06:13:51+00:00",
+      "online_mae": 0.05591871507297633,
+      "lr_after": 8.007278393546907e-06,
+      "records_seen": 24110
+    },
+    {
+      "epoch": 9,
+      "updates": 12550,
+      "batches": 502,
+      "utc": "2027-01-01T06:14:15+00:00",
+      "online_mae": 0.05046687183152157,
+      "lr_after": 4.03197087190802e-09,
+      "records_seen": 24110
+    }
+  ],
+  "end_utc": "2027-01-01T06:14:15+00:00",
+  "seen_histogram": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    77,
+    16036,
+    7997
+  ],
+  "id_mae": 0.07673798707367893,
+  "records_seen": 24110,
+  "updates": 12550,
+  "checkpoint_sha256": "2fc0e13d72108846c058f573131869c8b429af53d6930d87024273343b49284c",
+  "fit_sha256": "85d3b7e9f8450bb698c9e1d5b98958e9537c61f7fb38d96693958edb00c41fb0"
+}

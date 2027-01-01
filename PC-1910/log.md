@@ -52,18 +52,18 @@ CPU only, nice 12, 1 BLAS thread, 40 CPU affinity, pre-run load 34.85 and 25,721
 ~~~sh
 export PYTHONNOUSERSITE=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1
 export JARVIS_DATA_DIR=.cache/data TMPDIR="$PWD/.cache" XDG_CACHE_HOME="$PWD/.cache" CUDA_VISIBLE_DEVICES=''
-nice -n 12 /usr/bin/time -v -o .private/13890-resource.txt python3 -B -u .cache/13890/verify.py > evidence/baseline/13890-run.txt
+nice -n 12 /usr/bin/time -v -o private-cache/13890-resource.txt python3 -B -u .cache/13890/verify.py > evidence/baseline/13890-run.txt
 diff -u .cache/13890/check.txt evidence/baseline/13890-run.txt
 python3 scripts/baseline.py --fetch --compare evidence/baseline/13890-run.txt > evidence/baseline/13890-diff.txt
 ~~~
 
 Only the threshold differed, 0.48013882282362513 versus 0.4801388228236245 (absolute 6.10623e-16). All other 20 lines were byte-identical including 12 matched contrasts, all quantiles, counts, five-decimal MAEs, four-decimal success proportions and five-decimal paired bootstrap summaries. Among 463 structures and 157 formulas, high-bin successes were 2/19 at 20k and 2/18 at 55k. Five formulas crossed both times, with zero successes in both bins at both sizes. See evidence/baseline/13890-run.txt for every printed number. This replicates #13890 and establishes the starting point.
 
-Read the official trace guide and converter from ../research/cache. scripts/record_tools.py appends original timestamped calls/results for the active session to ignored, permission-restricted .private/trace. No prompt or private reasoning is exported. Later public excerpts require further redaction and review. The tool log includes discovery, failed requests and corrections. An independent static review was assigned to prior_audit.
+Read the official trace guide and converter from ../research/cache. scripts/record_tools.py appends original timestamped calls/results for the active session to ignored, permission-restricted private-cache/trace. No prompt or private reasoning is exported. Later public excerpts require further redaction and review. The tool log includes discovery, failed requests and corrections. An independent static review was assigned to prior_audit.
 
 ## 2026-12-29T16:41:00Z–16:49:19Z · Geometry-only survey and prospective choices
 
-Committed prior recovery as 7b126cb, including the independent static memo. The prior audit predicts disjoint success formula sets at the two sizes and nine persistently high rows on common binary support. Their own tool events were archived at .private/trace/prior_audit.jsonl. Recovered the full official contributions response (33,010,223 bytes, 7,761 solutions, zero on PC-1910). The separately refreshed export manifest counts 7,759 and is evidently from a different update. Rechecked the preprint/journal relationship via [OpenAlex](https://api.openalex.org/works/https://doi.org/10.1038/s43246-024-00731-w).
+Committed prior recovery as 7b126cb, including the independent static memo. The prior audit predicts disjoint success formula sets at the two sizes and nine persistently high rows on common binary support. Their own tool events were archived at private-cache/trace/prior_audit.jsonl. Recovered the full official contributions response (33,010,223 bytes, 7,761 solutions, zero on PC-1910). The separately refreshed export manifest counts 7,759 and is evidently from a different update. Rechecked the preprint/journal relationship via [OpenAlex](https://api.openalex.org/works/https://doi.org/10.1038/s43246-024-00731-w).
 
 Commands use the same isolated CPU environment as above. Two short schema probes failed due to shell quoting and were corrected. A stale metadata path, a task-specific Matbench page and an MP methodology page returned 404. The first raw matminer request timed out, the GitHub metadata API succeeded, and a later history lookup was rate limited. The public [matminer dataset metadata](https://api.github.com/repos/hackingmaterials/matminer/contents/src/matminer/datasets/dataset_metadata.json) (Git blob adf353223dbb9f9cc833ca67a08592b46033deb5) and the [benchmark dataset table](https://hackingmaterials.lbl.gov/automatminer/datasets.html) give the MP archive, count, filters and units. SHA-256 dedcb1d4ba2e3e50dbdd45ba5bc647a00e9c2bcf8f8bf556dc8e92caa39eb21f matched the 166,734,239-byte download. Checked structure/e_form schema only. [JARVIS form_enp](https://github.com/usnistgov/jarvis/blob/master/jarvis/analysis/thermodynamics/energetics.py) uses a cell total, elemental chemical potentials and rounding. The [unary table](https://github.com/usnistgov/jarvis/blob/48d2921e423626a63e544a4d51889bc5bf5b9a95/jarvis/analysis/thermodynamics/unary.json) history points to 2021-05-17. The [GNoME data guide](https://github.com/google-deepmind/materials_discovery/blob/main/DATASET.md) recovered through the API documents a near-hull subset and MP-based elemental references. Downloaded its public summary to check repeated formula support. The Figshare metadata hostname failed DNS, although the original data download succeeded.
 
@@ -97,7 +97,7 @@ J coverage ran in 44.76s, max RSS 320,964 KiB. J5 threshold 0.4801388228236252, 
 
 ## 2026-12-29T17:02:29Z–17:06:11Z · Blind review before any new scoring
 
-The independent protocol reviewer read the locked plan and implementation without access to the results. See evidence/baseline/protocol-review.md for the exact interval normalization counterexample, composition-only gap certificate, checks and commands. Removed the private absolute working path from the memo. The agent saved its own original tool events in .private/trace. The reviewer identified a possible misidentification of moved checkpoints in the optional resume branch. Initial fits run from scratch. Bind identity to model, task, training size and seed and verify by weight replay before any reuse. Logged clarifications as A1 in protocol.md. M5 geometry-only output is now available. Among 3,265 test rows the two binary supports contain 116 and 152 formulas. Common support has 50 formulas, with 87 LL, 27 HL and 67 HH rows. No new test error has been computed.
+The independent protocol reviewer read the locked plan and implementation without access to the results. See evidence/baseline/protocol-review.md for the exact interval normalization counterexample, composition-only gap certificate, checks and commands. Removed the private absolute working path from the memo. The agent saved its own original tool events in private-cache/trace. The reviewer identified a possible misidentification of moved checkpoints in the optional resume branch. Initial fits run from scratch. Bind identity to model, task, training size and seed and verify by weight replay before any reuse. Logged clarifications as A1 in protocol.md. M5 geometry-only output is now available. Among 3,265 test rows the two binary supports contain 116 and 152 formulas. Common support has 50 formulas, with 87 LL, 27 HL and 67 HH rows. No new test error has been computed.
 
 ## 2026-12-29T17:07:24Z–17:16:46Z · All four geometry panels and GNoME support screen
 
@@ -200,7 +200,7 @@ After the model switch, no process from the interrupted M4 fit was running. The 
 
 The M4 lock, full score, raw-target/float64 weight check and reassignment all passed. The independent checker reported maximum bin MAE discrepancy 3.89e-16, zero composition structural spread, and full-site replay within its existing tolerance. On the 5+ secondary panel the graph reached 2,128/2,433 and 2,201/2,491 high-bin rows below .10 eV/atom, with MAE .05404915 and .04999276. On the fixed 335-formula support it reached 1,495/1,672 and 1,566/1,672. The same rows succeeded at both sizes for 1,471/1,672 graph rows, 1,267 composition rows and 691 frozen rows. The graph fixed high-minus-low MAE was −.01576865 and −.00815709 eV/atom under pooled crystal means. The all-cutoff exposure diagnostic used 1,624 formulas and 228,237 positive pairs, with graph change +.00068013 [−.00267430,.00409835]. Reassignment of persistent graph high rows has expected 1,467.15 at 20k, 1,535.73 at 55k and 1,437.49 jointly, with 238, 276 and 238 individually inevitable counts in the respective summaries. The fixed residual-gap lower-scale diagnostic produced graph median per-formula K .08802 and .07503, with pair maxima 3.05870 and 3.00740.
 
-Commands and output files are evidence/fits/score-M4-lock.txt, evidence/fits/score-M4.txt, evidence/audit/check-M4.txt, evidence/audit/reassign-M4.txt, evidence/geometry/scales-M4.txt and the corresponding .private/*.time files. The corrected M4 results were committed at the next local checkpoint.
+Commands and output files are evidence/fits/score-M4-lock.txt, evidence/fits/score-M4.txt, evidence/audit/check-M4.txt, evidence/audit/reassign-M4.txt, evidence/geometry/scales-M4.txt and the corresponding private-cache/*.time files. The corrected M4 results were committed at the next local checkpoint.
 
 
 ## 2026-12-30T04:15:47Z–12:16:22Z · Review audit and interrupted U training
@@ -209,7 +209,7 @@ Read the refreshed local cache check-20261230T033126Z. The second #13890 comment
 
 The Terra within-bin audit independently replayed the coordinating script byte-for-byte. It verified native arithmetic, strict ordering tests, permutation weights and all 118 complete-permutation assertions. It found a five-decimal rounding envelope ambiguity for J4-HH C5CdH6O4, J4-LL B2H8KNa and J5-HH C6CuFeK2N6, plus a J5 C6 tied high endpoint. The relaxed per-atom field is valid for difference diagnostics. J4 aggregate flags are unchanged, while the sparse J5 HH frozen extreme result changes from 2/3 to 1/3 under relaxed gaps. Details are in evidence/audit/within-bin-review-terra.md.
 
-The Terra U audit verified the wheel, archive and unary hashes, per-atom unit convention, target hashes, row split and Decimal arithmetic. It found the four frozen U CSVs valid but still unlocked. U graph/composition training then started from scratch. A user steering message interrupted the process at U5-55000 graph seed1910 epoch 40. U5-20000 graph had already saved its CSV and all three model archives. No U5-55000 prediction or any U composition/M4 output was written by that interrupted process. The zero-byte .private/learn-u.time reflects the interruption. The next run will use --resume, which now verifies task, prefix, model, seed, software versions and saved-weight replay before accepting a checkpoint.
+The Terra U audit verified the wheel, archive and unary hashes, per-atom unit convention, target hashes, row split and Decimal arithmetic. It found the four frozen U CSVs valid but still unlocked. U graph/composition training then started from scratch. A user steering message interrupted the process at U5-55000 graph seed1910 epoch 40. U5-20000 graph had already saved its CSV and all three model archives. No U5-55000 prediction or any U composition/M4 output was written by that interrupted process. The zero-byte private-cache/learn-u.time reflects the interruption. The next run will use --resume, which now verifies task, prefix, model, seed, software versions and saved-weight replay before accepting a checkpoint.
 
 
 ## 2026-12-30T04:21:52Z–05:01:02Z · Unified-reference U completion, C extension and official refresh
@@ -286,8 +286,8 @@ cd ..
 python -B diagnostic-13890.py > diagnostic-replay-13890.txt
 cmp train-replay-13890.txt diagnostic-replay-13890.txt
 cd ../../../PC-1910
-env PYTHON=/path/to/swift/python sh scripts/check_pairwise.sh > /tmp/openrsi-round3-1910.txt
-cmp check_output.txt /tmp/openrsi-round3-1910.txt
+env PYTHON=/path/to/swift/python sh scripts/check_pairwise.sh > ./openrsi-round3-1910.txt
+cmp check_output.txt ./openrsi-round3-1910.txt
 python -B scripts/accepted_replay.py > evidence/accepted-13890/check_output.json
 python -B scripts/replay_persistence.py > evidence/accepted-13890/persistence.json
 ~~~
@@ -400,3 +400,58 @@ Inputs staged from the locally verified upstream cache or rebuilt features, as d
 - `features/M5_sites.npz 448c93ff53c89acd989a807269e0303892989714e781859b6c875c78caaf449c`
 
 The 2027-01-01T04:22:33.920769+00:00 all-state search and the official results and thread indices returned 2 same-problem issues, 1 accepted results and 0 indexed threads. The posted issue describes prior work. Full tool histories and third-party discussion caches are retained locally.
+
+
+## 2027-01-01 04:36 UTC · Publication
+
+The coordinator reran `python3 -B research/submission-refresh/round3_clean.py round6` at 04:22 UTC and matched all 9 outputs for PC-1910 byte for byte. The [pinned log](https://github.com/Zhong-Chenchen/openrsi/blob/daa1de6d52c3bd5f4813d5bacc6b1b585dc82655/PC-1910/log.md) contains the command and digest table. The official results, research graph and GitHub discussions were refreshed at 04:22 UTC and the all-state GitHub search was repeated immediately before issue creation. The three-problem archive checks, redaction history and release commands are in the coordinator's research log.
+
+Published [issue #17785](https://github.com/OpenRSI-Foundation/physics-commons/issues/17785) at 2027-01-01T04:36:03Z as a partial result. Public read-back at 2027-01-01T04:36:23.415707+00:00 matched the title and body. Body SHA-256 `94a4125fc4ea6e1ccd9d6678f3bd7d6e0c8dbbb5c143eb7c3be02b636044b0d6`. The exact submitted copy is in issue.md. Expert review is pending at this timestamp.
+
+## 2027-01-01T04:45:16Z - OQMD21 support-only suitability audit
+
+Using only the read-only prepared arrays in `../PC-6824/local/oqmd/` (`ids.npy`, `ptr.npy`, `z.npy`, `frac.npy`, `cell.npy`, `has_h.npy`, `source_y.npy`, and `manifest.json`), `scripts/audit_oqmd_support.py` derived reduced formulas from atomic numbers. It did not open `../PC-6824/local/web/OQMD.csv` or any H target value. The cached finite-target mask matched `~has_h` for all 1,018,450 rows. There are 1,004,587 H-free rows and 13,863 H rows, all IDs are unique, and the manifest records 1,216 coordinate/natoms discrepancies plus one missing natoms value from the upstream preparation.
+
+With seed 93254 and the PC-1910 rule, the H-free at-most-four-element pool has 983,656 rows, enough for nested 20,000 and 55,000 prefixes plus a 2,500-row development set. The repeated 5+ test support has 3,386 reduced formulas and 12,374 structures. Formula order counts are 3,016 five-element, 333 six-element, 35 seven-element, one nine-element and one ten-element formula. Neither fixed training prefix contains a test formula. The standalone artifacts are `evidence/oqmd/support-summary.json`, `evidence/oqmd/formula-support.csv` and the captured output `evidence/oqmd/support-audit.txt`; their SHA-256 values are `2a6710a1e1c483246f2060b605bb061efd8d487e790539f20b007c797cb0559c` and `da93ff1c319c445a37c57fd543160637e1133226328f495021cf0afd37c2506a` for the JSON and CSV. This is an input-support audit only and makes no energy or model claim.
+
+## 2027-01-01T04:45:16–05:17 UTC · OQMD21 coverage and ridge control
+
+This Terra ultra continuation used only the prepared read-only arrays in ../PC-6824/local/oqmd. It did not open ../PC-6824/local/web/OQMD.csv or any hydrogen target. scripts/audit_oqmd_support.py verified 1,018,450 unique IDs, 1,004,587 H-free finite source_y rows and 13,863 H rows. The finite mask agreed with ~has_h. The manifest records 1,216 coordinate/natoms discrepancies and one missing natoms value. With seed 93254, the at-most-four-element H-free training pool has 983,656 rows. The repeated 5+ test panel has 3,386 formulas and 12,374 structures. Formula order counts are 3,016 five-element, 333 six-element, 35 seven-element, one nine-element and one ten-element formula. The prefix formula overlap with test is zero at both 20k and 55k. Files and hashes are in evidence/oqmd/support-summary.json, formula-support.csv and support-audit.txt.
+
+The first geometry script smoke run failed with a hydrogen-alphabet assertion because row indices were mistakenly used to index the packed site array. No output was treated as scientific evidence. The script was corrected to derive the OQMD alphabet from z.npy and rerun. The 1000-row smoke output is retained. The full command was
+
+    OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python3 -B scripts/oqmd_coverage.py --tag full > evidence/oqmd/coverage-full.txt 2>&1
+
+It used the same 4 Å two-channel descriptor and 75th development-site threshold. The threshold is 0.8225814050621226. Full fixed support is 374 formulas and 1,367 pairs at 20k, 105 formulas and 256 pairs at 55k, with 54 formulas in the intersection. OQMD vectors use ascending atomic-number order. The existing MP/JARVIS code sorts element symbols lexicographically before drawing random vectors.
+
+The first full ridge command ran from approximately 04:59:28 UTC to 05:01:31.716250 UTC and used scripts/oqmd_ridge.py before the no-label lock correction. Its source indexed y_test immediately after test feature generation and before the two ridge fits. The labels were not used for fitting, feature construction, alpha choice or model selection, but this ordering violated the intended prediction-lock protocol. The source, five outputs, SHA256SUMS and an explicit timeline are retained under evidence/oqmd/preread/. The zero-byte evidence/oqmd/ridge-run.txt came from a failed background launch and is not treated as the run log.
+
+The corrected script was run twice to check its output, with the final run writing evidence/oqmd/ridge-predictions-unlabeled.csv before indexing test source_y. The final lock timestamp is 2027-01-01T05:11:43.311421+00:00 and the test-target read timestamp is 2027-01-01T05:11:43.317837+00:00. The final summary and the earlier corrected rerun have identical numerical tables. Development composition/structure MAE is 0.4078735167/0.3914053167 at 20k and 0.4131422227/0.3947063443 at 55k. Across all 12,374 rows, structure-ridge MAE is 0.5778481173 and 0.5823813030, versus 0.6537252606 and 0.6608245362 for composition. Persistent-poor support has 1,527 rows, of which 23 structure predictions pass 0.10 at both sizes. Fixed-support pair-weighted zero-gap MAE is 0.0557928601 and 0.0806024117, while structure-ridge gap MAE is 0.0762503279 and 0.0924947390. Among 127 persistent-poor low/high pairs, zero have nonempty strict minimax intervals and 11 pass the fixed 0.10 tolerance at both sizes. This ridge result is a negative exploratory cross-source control and is not the true graph-network OQMD training being done in the coordinating session.
+
+The independent standard-library command python3 -B scripts/check_oqmd_ridge.py verified the prediction lock hash and timestamp order, 12,374 row and 3,386 formula denominators, 374/105 fixed supports, composition same-formula numerical zero spread, all pair losses and 127 persistent certificates. The independent geometry command
+
+    OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 OMP_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 python3 -B scripts/check_oqmd_geometry.py
+
+explicitly enumerated periodic images for 64 fixed structures, rebuilt nearest trees and found maximum descriptor discrepancy 4.440892098500626e-16 with no sampled coverage count mismatch. Outputs are evidence/oqmd/ridge-check.txt and geometry-check.json. The OQMD source and limitation discussion is in evidence/oqmd/README.md, README.md and issue-followup.md. issue.md was left unchanged.
+
+## 2027-01-01T05:20 UTC · Local clean verification and handoff checkpoint
+
+Committed the OQMD coverage, ridge control, independent checks, source and limitation documentation and the 18-field unpublished follow-up draft at af90c8b. The existing issue.md was not changed. Immediately after the commit, git status was clean. Re-ran python3 -B scripts/check_oqmd_ridge.py from the clean checkout and py_compile on all four OQMD scripts. The ridge audit again reported 12,374 rows, 3,386 formulas, 1,367/256 fixed pairs, 127 persistent certificates, zero nonempty intervals and 11 strict 0.10 pairs. The earlier complete checks are saved as evidence/final-check-pairwise-terra.txt, evidence/audit/certificate-lock-check-terra.txt, evidence/audit/large-gap-frontier-check-terra.txt and evidence/audit/quarter-pairs-check-terra.txt. No public action or external write was made in this stage. The coordinating session is responsible for the separate true OQMD graph and composition multi-seed training.
+
+## 2027-01-01 · Follow-up to #17785
+
+The official 06:33 UTC record lists [#17785](https://github.com/OpenRSI-Foundation/physics-commons/issues/17785) as B, AI-checked. It flags the post hoc 75% pair, reused training prefixes and the distinction between the coverage descriptor and the fitted model. The [follow-up chronology](verification/transfer/log.md) records the OQMD graph baseline and all additional fits, locked inputs, failed attempts, exploratory interventions, projection checks, exact energy intervals, two new training permutations and the raw CSV comparison. [Independent CSR audit](verification/transfer_audit/log.md) · [All commands and data](verification/transfer/DATA.md) · [Follow-up submission](issue-followup.md)
+
+At 07:05 UTC the independently rebuilt OQ and MP support, structure, interaction and gap summaries all had zero mismatches. OQ uses the fixed 158-structure CSR check, MP additionally covers all 3,265 test structures. Opened the Kuo et al. paper and Cheng abstract to check the anchored decomposition and body-order context. Extended the left panel shading to the axis limit and ran `python -B verification/transfer/figure.py`, exit 0, output `saved transfer.png` with a temporary cache warning. The six-seed energy test gives 20 OQMD exclusions on 63 high structures and zero MP and U5 exclusions. The comparable three-seed counts are 20, 12 and 21 on three draws. The exploration of a stricter simultaneous intersection singles out one example.
+
+## 2027-01-01 · Verification from a clean export
+
+At 07:06:57 UTC, `python -B research/submission-refresh/clean_advance.py 1910` exported Git revision 3085bb62acd8e4c02b3a49abb9d49075c43eb0a9 into a temporary directory. All 14 commands passed. Rehashing the 179 selected artifacts gave zero differences. Repeated the sequence with `python -B verification/advance-replay/replay.py`, which copies the candidate files without the local caches. The second check passed as well. [Full verification output](verification/advance-replay/standalone.log) · [Command manifest](verification/advance-replay/manifest.json)
+
+## 2027-01-01 UTC · Research trajectory
+
+The [research-only export](trace/) contains 236 dated events selected from the earlier research and follow-up. The [manifest](trace/manifest.json) lists omissions. All native identifiers and execution metadata are omitted. Storage paths in the public logs are portable or redacted. Trace SHA-256 `4d2b274b6d27c2221351b7082a10ce7a557c50a7e6638d37a078eda4e8ca7a1b`. The [official format check](trace/trace_check.txt) passed. Native records and earlier exports are retained privately.
+
+## January 1, 2027 · Publication checks
+
+At 2027-01-01T07:41:19.308760+00:00 the all-state GitHub search, official page, accepted results, records graph and status records were checked again. Earlier accepted results for PC-1910 were #13890, #17785. The official find.py keyword search used `crystal training formation energy coverage graph interpolation convex mixtures`. The title, result, credit and other fields are archived in the [submission](issue-followup.md). The [follow-up trajectory](trace/) supersedes preliminary local exports. The earlier audit output is in check_output.txt and the follow-up output is in [standalone.log](verification/advance-replay/standalone.log).

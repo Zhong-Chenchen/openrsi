@@ -1,0 +1,8 @@
+{
+  "coverage_count_mismatches": [],
+  "descriptor_max_abs_delta": 4.440892098500626e-16,
+  "elapsed_seconds": 101.25872906297445,
+  "note": "Descriptors were independently recomputed by explicit periodic-image enumeration. Nearest trees are rebuilt in this checker and queried with those descriptors.",
+  "rows_checked": 64,
+  "timestamp_utc": "2027-01-01T05:17:38.683221+00:00"
+}

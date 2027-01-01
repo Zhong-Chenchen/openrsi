@@ -1,0 +1,7 @@
+OQ 20000 116 cases 35 unique LP sets, max bracket 1.8181809755938875e-10
+OQ 55000 158 cases 54 unique LP sets, max bracket 1.7575704966998116e-10
+MP 20000 154 cases 50 unique LP sets, max bracket 1.812854948322292e-10
+MP 55000 154 cases 50 unique LP sets, max bracket 1.8050372862272406e-10
+U5 20000 20 cases 5 unique LP sets, max bracket 1.8124997646966677e-10
+U5 55000 20 cases 5 unique LP sets, max bracket 2.68971061849756e-10
+PASS rational dual bounds, primal mixtures, eligibility and scalar distances

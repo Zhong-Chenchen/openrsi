@@ -1,0 +1,28 @@
+2027-01-01T05:55:47.854939+00:00 separate.py U5 OQ
+U5 20000 composition witnesses 20 of 20
+U5-20000-1910 separated 19 inside 0 of 20
+U5-20000-1911 separated 19 inside 0 of 20
+U5-20000-1912 separated 20 inside 0 of 20
+U5 20000 joint 20 of 20
+U5 55000 composition witnesses 20 of 20
+U5-55000-1910 separated 20 inside 0 of 20
+U5-55000-1911 separated 18 inside 0 of 20
+U5-55000-1912 separated 18 inside 0 of 20
+U5 55000 joint 20 of 20
+OQ 20000 composition witnesses 116 of 158
+OQ-20000-1910 separated 158 inside 0 of 158
+OQ-20000-1911 separated 158 inside 0 of 158
+OQ-20000-1912 separated 144 inside 0 of 158
+OQ-20000-1913 separated 151 inside 0 of 158
+OQ-20000-1914 separated 151 inside 0 of 158
+OQ-20000-1915 separated 158 inside 0 of 158
+OQ 20000 joint 158 of 158
+OQ 55000 composition witnesses 158 of 158
+OQ-55000-1910 separated 144 inside 0 of 158
+OQ-55000-1911 separated 146 inside 0 of 158
+OQ-55000-1912 separated 152 inside 0 of 158
+OQ-55000-1913 separated 156 inside 0 of 158
+OQ-55000-1914 separated 150 inside 0 of 158
+OQ-55000-1915 separated 152 inside 0 of 158
+OQ 55000 joint 158 of 158
+2027-01-01T06:01:03.604930+00:00 exit 0

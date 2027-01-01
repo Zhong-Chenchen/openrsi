@@ -1,0 +1,17 @@
+2027-01-01T06:43:35.484927+00:00 check_repeat.py --sites
+93255 20000 1910 max forecast discrepancy 6.371122296400245e-07
+93255 20000 1911 max forecast discrepancy 5.891309848848891e-07
+93255 20000 1912 max forecast discrepancy 5.431756742169114e-07
+93255 55000 1910 max forecast discrepancy 5.721938256542103e-07
+93255 55000 1911 max forecast discrepancy 6.447063012338106e-07
+93255 55000 1912 max forecast discrepancy 6.450997518392398e-07
+93255 matched low 51 high 39 hits outside both 12 proofs 158
+93256 20000 1910 max forecast discrepancy 6.511511347895294e-07
+93256 20000 1911 max forecast discrepancy 5.994623251126541e-07
+93256 20000 1912 max forecast discrepancy 6.694244234495272e-07
+93256 55000 1910 max forecast discrepancy 6.066977067398227e-07
+93256 55000 1911 max forecast discrepancy 5.6714599550034e-07
+93256 55000 1912 max forecast discrepancy 6.446414748673135e-07
+93256 matched low 77 high 55 hits outside both 21 proofs 206
+PASS source-draw evidence
+2027-01-01T06:44:25.469739+00:00 exit 0

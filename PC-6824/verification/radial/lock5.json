@@ -1,0 +1,30 @@
+{
+  "tags": [
+    "cpu-803",
+    "cpu-8036",
+    "cuda-42-8036",
+    "cuda-123-8036",
+    "cuda-42-24110"
+  ],
+  "files": {
+    "plan.md": "2c868a69d232dbef8314aaf71cc69f61eb6c3a91d6b1f1b97bb6d666df8331e0",
+    "predict.py": "570e48668cf60db82630c915a771044882895a29cd0fcc921108ed6ae8bc12ba",
+    "geometry.json": "22e6b9df3a2b545c7a431248f7555ab028bc4da3f8f01b0b3b681fa6684be8e8",
+    "geometry.py": "4499c441d6b2a09a2330b07b06c3fb58cf851286c54dbede483c01dc1bdf37bc",
+    "source_minima.npz": "6ac5276deb86ecf6a3db6032384c729876c90985e843cee0d617ee33d2dc9061",
+    "exposure.npz": "0fbb367ee1f0cbc71b8a99a754b0fcf0a166a7d1042cdeb52e5b5c0d026c73af",
+    "base": "c5320a9a556956e712f8f4cc19886cbc46d77806cdf3260e32dc1bb0c17a925a",
+    "forecasts/cpu-803.npz": "56d6b08f31ffb701972c258a9c4d1740c38f452a3c68804b7153b09a74371527",
+    "forecasts/cpu-8036.npz": "95311976e7e2a4285871d6764e0ea8fa65f29b99a0d0ad13608a684f9cf0b1b9",
+    "fits/cuda-42-8036.npz": "92fbd3170b4514839c443b0d1d596ef005067a3c117a06b3ee800c726bed512a",
+    "fits/cuda-42-8036.json": "c80adc78a0e1e2bb28729e3e38ba29cd186054e88ac33bf2154b8cd56052bde2",
+    "forecasts/cuda-42-8036.npz": "5ee8d84e6c6d02a5c6473f01938a3594a0cc8d8b7b26875063088b11936d3a21",
+    "fits/cuda-123-8036.npz": "8c81122ed091526630ab7f48e1d9a6e9c903fa698fc77a8f5a6f04d21e678b63",
+    "fits/cuda-123-8036.json": "b68398a302f26b8fe6c2e2d1ff41a690d1ad6384fb8a95b5dd82e4e96c8601a7",
+    "forecasts/cuda-123-8036.npz": "f0943cc2adbcdcbfad6e0d6d674b35bb593eb642973c34bb5c125d23531102d2",
+    "fits/cuda-42-24110.npz": "c9028b93867352556fae6f5c6225820024a6957a821f511ba6b1839a25e8e706",
+    "fits/cuda-42-24110.json": "4ab6dd14cf0022231e9e97fdc21e2c8162ab9a0fe188b7f90b182eaadf812eb1",
+    "forecasts/cuda-42-24110.npz": "70a9c94bcb88107eb285e659dfefe0fae148a05ab503bed8b21ecf66fb78aa8a"
+  },
+  "utc": "2027-01-01T05:20:32.972621+00:00"
+}

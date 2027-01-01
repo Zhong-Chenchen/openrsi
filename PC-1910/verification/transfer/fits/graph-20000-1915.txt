@@ -1,0 +1,9 @@
+graph-20000-1915 c57c2fe70599dde4bcab40e1527d3dec0e11b2c77027ffb0b767d5b13b61497f 2.6.0+cu124 2.0.1
+seed 1915 epoch 1 online train Huber 0.04040534439682961
+seed 1915 epoch 8 online train Huber 0.013746696227788926
+seed 1915 epoch 16 online train Huber 0.011041747643053532
+seed 1915 epoch 24 online train Huber 0.009397575664520263
+seed 1915 epoch 32 online train Huber 0.008243664765357971
+seed 1915 epoch 40 online train Huber 0.007598378376662731
+seed 1915 epoch 48 online train Huber 0.00731618566736579
+PASS ba1a94ddaf124e55c09140d23ee638bde0e413fd4bdaadcda49298663a4b02ca

@@ -1,0 +1,11 @@
+rule,sample,n,known,switches,baseline,lower,upper,gains,losses,before_known_frames,after_known_frames
+volume,all,800,789,10,781,781,792,1,1,426379,429896
+volume,valid,789,789,10,781,781,781,1,1,426379,429896
+volume,paired,770,770,10,765,765,765,1,1,402599,406116
+volume,original,23,23,1,18,19,19,1,0,26955,25249
+volume,extra_paired,747,747,9,747,746,746,0,1,375644,380867
+guarded,all,800,789,1,781,782,793,1,0,426379,424773
+guarded,valid,789,789,1,781,782,782,1,0,426379,424773
+guarded,paired,770,770,1,765,766,766,1,0,402599,400993
+guarded,original,23,23,1,18,19,19,1,0,26955,25349
+guarded,extra_paired,747,747,0,747,747,747,0,0,375644,375644

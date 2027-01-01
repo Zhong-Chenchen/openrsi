@@ -97,18 +97,37 @@ def first_cap(gaps):
     return next((i for i, gap in enumerate(gaps, start=1) if gap > 0), None)
 
 
+def summary_path(name):
+    original = RAW / name
+    if original.is_file():
+        return original
+    if name.endswith('_p_summary.txt'):
+        return OUT.parent / 'paired' / name
+    return OUT / 'summaries' / name
+
+
 def main():
-    allowed_inputs = [
+    provenance = [
         WORKSPACE / 'research/cache/join-night.txt',
         WORKSPACE / 'datasets/physics-commons-git/tasks/PC-001909/environment/task/task.md',
         ROOT / 'sources/text/2012.02920.txt',
         WORKSPACE / 'research/verification/PC-1909/protocol.md',
-    ] + [RAW / FILES[arm] for arm in ARMS]
+    ]
     print('INPUT SHA256')
-    for path in allowed_inputs:
-        print(hashlib.sha256(path.read_bytes()).hexdigest(), path.relative_to(WORKSPACE))
+    for path in provenance:
+        if path.is_file():
+            print(hashlib.sha256(path.read_bytes()).hexdigest(), path.relative_to(WORKSPACE))
+        else:
+            print('Optional provenance absent', path.relative_to(WORKSPACE))
+    baseline = OUT.parent / 'li15_budget' / 'source_baseline.txt'
+    expected = dict(line.split() for line in baseline.read_text().splitlines() if '_summary.txt ' in line)
+    for name in FILES.values():
+        path = summary_path(name)
+        digest = hashlib.sha256(path.read_bytes()).hexdigest()
+        assert digest == expected[name], name
+        print(digest, path.relative_to(WORKSPACE))
 
-    data = {arm: read_arm(RAW / filename) for arm, filename in FILES.items()}
+    data = {arm: read_arm(summary_path(filename)) for arm, filename in FILES.items()}
     print()
     print('TABLE 1 BASELINES')
     for arm in ARMS:
@@ -290,7 +309,7 @@ def main():
     print('All other records and missing IDs are credited at step 1 in competitor upper.')
     csv_path = OUT / 'budget_curves.csv'
     with csv_path.open('w', newline='', encoding='utf-8') as handle:
-        writer = csv.writer(handle)
+        writer = csv.writer(handle, lineterminator='\n')
         columns = ['group', 'n', 'cap', 'potim_observed']
         for arm in COMPARATORS:
             columns += [f'{arm}_observed', f'{arm}_upper', f'{arm}_margin']
@@ -378,7 +397,7 @@ def main():
                 for start, end, sign in sign_intervals(joint_gaps)))
     print()
     print('For the all-ID group, every sorted-count value was also checked by direct iteration.')
-    print('Full per-cap output: research/verification/PC-1909-independent/budget_curves.csv')
+    print('Full per-cap output: verification/li15_budget_independent/budget_curves.csv')
 
 
 if __name__ == '__main__':

@@ -1,0 +1,5 @@
+CLEAN_FALSE_TRIGGER SiO2_03_100444 detection 641 clean_end 1325
+clean {'selected': 12, 'valid': 12, 'error': 0, 'tail_evaluable': 10, 'tail_positive': 2, 'rolling_evaluable': 6, 'rolling_positive': 1}
+ionic_limit {'selected': 12, 'valid': 12, 'error': 0, 'tail_evaluable': 12, 'tail_positive': 7, 'rolling_evaluable': 12, 'rolling_positive': 10}
+electronic_false {'selected': 12, 'valid': 12, 'error': 0, 'tail_evaluable': 7, 'tail_positive': 0, 'rolling_evaluable': 3, 'rolling_positive': 1}
+Independent SiO2 temporal classification PASS

@@ -1,0 +1,79 @@
+selected 36 errors {}
+GROUP ('clean', 'discovery') selected 6 valid 6 tail_evaluable 4 tail_cycles 1 rolling_evaluable 2 rolling_detected 0
+ space_groups {'P4_2': 1, 'Imm2': 1, 'P-3m1': 1, 'P-6m2': 1, 'P321': 2}
+ initial_volume_range_A3 121.30270850671408 132.0702834422587
+ ratio_threshold 0.1 tail_cycles 1 denominator 4
+ ratio_threshold 0.25 tail_cycles 1 denominator 4
+ ratio_threshold 0.5 tail_cycles 1 denominator 4
+ ratio_threshold 1.0 tail_cycles 1 denominator 4
+  SiO2_03_101233 frames 78 tail_ratio 0.058821015103813164 tail_amplitude 0.004768628199586546 tail_cycle True first_detect_end None end_force 0.008985169587475798
+  SiO2_03_301009 frames 36 tail_ratio None tail_amplitude None tail_cycle None first_detect_end None end_force 0.009142300278534937
+  SiO2_03_600745 frames 118 tail_ratio 1.1394718377803763 tail_amplitude 7.792244100104717e-05 tail_cycle False first_detect_end None end_force 0.00973681
+  SiO2_03_100314 frames 15 tail_ratio None tail_amplitude None tail_cycle None first_detect_end None end_force 0.0027240046529695945
+  SiO2_03_101083 frames 268 tail_ratio 2.004619749849707 tail_amplitude 0.0007592236644876494 tail_cycle False first_detect_end None end_force 0.00489336
+  SiO2_03_600105 frames 60 tail_ratio 2.0253043795007235 tail_amplitude 0.00044153573492378644 tail_cycle False first_detect_end None end_force 0.009786896514855972
+GROUP ('clean', 'holdout') selected 6 valid 6 tail_evaluable 6 tail_cycles 1 rolling_evaluable 4 rolling_detected 1
+ space_groups {'R-3m': 1, 'P321': 4, 'P-6m2': 1}
+ initial_volume_range_A3 121.21936407973865 133.5667537579244
+ ratio_threshold 0.1 tail_cycles 1 denominator 6
+ ratio_threshold 0.25 tail_cycles 1 denominator 6
+ ratio_threshold 0.5 tail_cycles 1 denominator 6
+ ratio_threshold 1.0 tail_cycles 1 denominator 6
+  SiO2_03_100444 frames 1325 tail_ratio 0.010984374888659845 tail_amplitude 0.00129771912126238 tail_cycle True first_detect_end 641 end_force 0.009916866177744862
+  SiO2_03_200854 frames 140 tail_ratio 2.0107579217399048 tail_amplitude 0.0007042735096122199 tail_cycle False first_detect_end None end_force 0.00377832
+  SiO2_03_000259 frames 162 tail_ratio 2.0113465676316173 tail_amplitude 0.0006923036249389279 tail_cycle False first_detect_end None end_force 0.00493966
+  SiO2_03_700069 frames 127 tail_ratio 1.1503298989897495 tail_amplitude 5.1635227207173834e-05 tail_cycle False first_detect_end None end_force 0.00957443
+  SiO2_03_500805 frames 83 tail_ratio 2.025832470469557 tail_amplitude 0.0007397171403989641 tail_cycle False first_detect_end None end_force 0.00479959
+  SiO2_03_600563 frames 41 tail_ratio 2.0754250855039453 tail_amplitude 0.0045282207710298375 tail_cycle False first_detect_end None end_force 0.00907274
+GROUP ('electronic_false', 'discovery') selected 6 valid 6 tail_evaluable 3 tail_cycles 0 rolling_evaluable 1 rolling_detected 0
+ space_groups {'P1': 1, 'P3': 1, 'P-6': 1, 'P-6m2': 1, 'Pm': 1, 'Cmm2': 1}
+ initial_volume_range_A3 123.1512080259972 133.6798239710294
+ ratio_threshold 0.1 tail_cycles 0 denominator 3
+ ratio_threshold 0.25 tail_cycles 0 denominator 3
+ ratio_threshold 0.5 tail_cycles 0 denominator 3
+ ratio_threshold 1.0 tail_cycles 3 denominator 3
+  SiO2_03_400286 frames 48 tail_ratio 0.8765241981291195 tail_amplitude 0.20681721315402765 tail_cycle False first_detect_end None end_force 8.422016846249345
+  SiO2_03_400441 frames 15 tail_ratio None tail_amplitude None tail_cycle None first_detect_end None end_force 94.4902392
+  SiO2_03_600958 frames 114 tail_ratio 0.9009430041859605 tail_amplitude 0.13511352253665845 tail_cycle False first_detect_end None end_force 435974.0402428838
+  SiO2_03_700430 frames 22 tail_ratio None tail_amplitude None tail_cycle None first_detect_end None end_force 7.306528142858352
+  SiO2_03_100167 frames 31 tail_ratio None tail_amplitude None tail_cycle None first_detect_end None end_force 70.31328051150433
+  SiO2_03_100423 frames 74 tail_ratio 0.9611811146056495 tail_amplitude 0.658655203262559 tail_cycle False first_detect_end None end_force 80.61577825561524
+GROUP ('electronic_false', 'holdout') selected 6 valid 6 tail_evaluable 4 tail_cycles 0 rolling_evaluable 2 rolling_detected 1
+ space_groups {'P1': 2, 'P3': 2, 'P-6m2': 1, 'Pm': 1}
+ initial_volume_range_A3 125.39675171709904 131.5424138969585
+ ratio_threshold 0.1 tail_cycles 0 denominator 4
+ ratio_threshold 0.25 tail_cycles 0 denominator 4
+ ratio_threshold 0.5 tail_cycles 0 denominator 4
+ ratio_threshold 1.0 tail_cycles 2 denominator 4
+  SiO2_03_500760 frames 24 tail_ratio None tail_amplitude None tail_cycle None first_detect_end None end_force 40.44759962960645
+  SiO2_03_500050 frames 99 tail_ratio 1.2181929163483445 tail_amplitude 0.29848181196706336 tail_cycle False first_detect_end None end_force 197.06622936320738
+  SiO2_03_200581 frames 107 tail_ratio 0.7974099310043912 tail_amplitude 0.2829574084736193 tail_cycle False first_detect_end None end_force 3.4161153934055952
+  SiO2_03_700803 frames 28 tail_ratio None tail_amplitude None tail_cycle None first_detect_end None end_force 202.07672724332716
+  SiO2_03_001185 frames 694 tail_ratio 0.8692674122046524 tail_amplitude 0.5505380192382413 tail_cycle False first_detect_end 100 end_force 166.3007891712018
+  SiO2_03_700445 frames 54 tail_ratio 1.0979187246610662 tail_amplitude 0.6381649263103516 tail_cycle False first_detect_end None end_force 214.24623283
+GROUP ('ionic_limit', 'discovery') selected 6 valid 6 tail_evaluable 6 tail_cycles 5 rolling_evaluable 6 rolling_detected 6
+ space_groups {'P4mm': 1, 'P3': 2, 'P6mm': 1, 'C222': 1, 'C2': 1}
+ initial_volume_range_A3 121.63792555564397 129.604392503712
+ ratio_threshold 0.1 tail_cycles 3 denominator 6
+ ratio_threshold 0.25 tail_cycles 5 denominator 6
+ ratio_threshold 0.5 tail_cycles 5 denominator 6
+ ratio_threshold 1.0 tail_cycles 5 denominator 6
+  SiO2_03_200337 frames 2000 tail_ratio 4.219263961178231e-05 tail_amplitude 0.345997220967384 tail_cycle True first_detect_end 100 end_force 0.00166827
+  SiO2_03_000373 frames 2000 tail_ratio 0.23971630966245927 tail_amplitude 0.16093704051156038 tail_cycle True first_detect_end 105 end_force 2.5446528782790585
+  SiO2_03_700089 frames 2000 tail_ratio 0.00020420129993712873 tail_amplitude 0.06875644039385931 tail_cycle True first_detect_end 100 end_force 1.00872002
+  SiO2_03_200362 frames 2000 tail_ratio 5.793063362637519e-07 tail_amplitude 0.0003636548653382998 tail_cycle False first_detect_end 132 end_force 4.441281492219805
+  SiO2_03_700141 frames 2000 tail_ratio 0.2157285633669274 tail_amplitude 0.057007652221094135 tail_cycle True first_detect_end 100 end_force 3.711536979422062
+  SiO2_03_200971 frames 2000 tail_ratio 0.024040417207198586 tail_amplitude 0.18032746473055922 tail_cycle True first_detect_end 104 end_force 6.495309478376228
+GROUP ('ionic_limit', 'holdout') selected 6 valid 6 tail_evaluable 6 tail_cycles 2 rolling_evaluable 6 rolling_detected 4
+ space_groups {'Pc': 1, 'R3': 1, 'P321': 1, 'P3': 1, 'P1': 1, 'Pmm2': 1}
+ initial_volume_range_A3 122.34251930430473 130.56649760454872
+ ratio_threshold 0.1 tail_cycles 2 denominator 6
+ ratio_threshold 0.25 tail_cycles 2 denominator 6
+ ratio_threshold 0.5 tail_cycles 3 denominator 6
+ ratio_threshold 1.0 tail_cycles 4 denominator 6
+  SiO2_03_700657 frames 2000 tail_ratio 0.0011353361222304064 tail_amplitude 0.07604724336430875 tail_cycle True first_detect_end 100 end_force 2.8033243528805114
+  SiO2_03_500870 frames 2000 tail_ratio 1.0460220888639922 tail_amplitude 0.07726368215000569 tail_cycle False first_detect_end None end_force 6.692317978847714
+  SiO2_03_000127 frames 2000 tail_ratio 0.0 tail_amplitude 0.4061211634206122 tail_cycle True first_detect_end 100 end_force 5.47220301
+  SiO2_03_700975 frames 2000 tail_ratio 0.9585245824157267 tail_amplitude 0.06739180343530206 tail_cycle False first_detect_end None end_force 8.94876588
+  SiO2_03_300061 frames 2000 tail_ratio 0.009748957436656219 tail_amplitude 0.00010122743783015287 tail_cycle False first_detect_end 162 end_force 4.262491948577027
+  SiO2_03_201038 frames 2000 tail_ratio 0.27346057476863417 tail_amplitude 0.21656144325894086 tail_cycle False first_detect_end 118 end_force 6.17460586758479

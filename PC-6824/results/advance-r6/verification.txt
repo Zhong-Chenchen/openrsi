@@ -1,0 +1,11 @@
+PASS: independent r6 score, entry-ID mapping and mechanism checks
+ref-8036-cuda: score replay and entry-ID order
+ref-24110-cuda: score replay and entry-ID order
+ref-80366-cuda: score replay and entry-ID order
+ref-8036-cuda->ref-24110-cuda h: decomposition closes
+ref-8036-cuda->ref-24110-cuda id_negative_control: decomposition closes
+ref-8036-cuda->ref-80366-cuda h: decomposition closes
+ref-8036-cuda->ref-80366-cuda id_negative_control: decomposition closes
+ref-24110-cuda->ref-80366-cuda h: decomposition closes
+ref-24110-cuda->ref-80366-cuda id_negative_control: decomposition closes
+8036 CPU/CUDA rows: PASS, max H gap=2.312e-01, max ID gap=2.115e-01, H corr=0.998264, ID corr=0.999517, H MAE old/new=0.29536079/0.30666847, ID MAE old/new=0.10289271/0.10216485

@@ -1,0 +1,8 @@
+{
+  "contains_test_targets": false,
+  "csv": "evidence/oqmd/ridge-predictions-unlabeled.csv",
+  "csv_sha256": "ddc7158df303638bde3298adfcdd9f2fea733abcac6b942fea3f563dc5f34f21",
+  "rows": 12374,
+  "test_target_indexed_before_lock": false,
+  "timestamp_utc": "2027-01-01T05:11:43.311421+00:00"
+}

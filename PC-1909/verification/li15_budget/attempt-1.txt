@@ -1,6 +1,6 @@
 Traceback (most recent call last):
-  File "<project>/research/verification/PC-1909/budget.py", line 120, in <module>
+  File "research/verification/PC-1909/budget.py", line 120, in <module>
     audit_starts(arms, ids)
-  File "<project>/research/verification/PC-1909/budget.py", line 28, in audit_starts
+  File "research/verification/PC-1909/budget.py", line 28, in audit_starts
     assert ids == {f'Li15Si4_02_{block}{i:05}' for block in range(8) for i in range(100)}
 AssertionError

@@ -1,0 +1,3 @@
+Independent NumPy check attempt 1 exited 1.
+AssertionError: ('SiO2_03_100167', 31, 31, 30, 31, 30, 30)
+The NumPy array maximum propagated a NaN at force frame 30; Python's max had ignored the NaN for that ordering. The raw archive contains one non-finite force component in that frame. Corrected both analyses to use the maximum norm among fully finite atomic vectors, explicitly record non-finite frames, and treat that maximum as a lower bound on the unavailable true maximum. The finite components at frame 30 exceed the threshold, so this observed threshold event remains frame 30. No missing component occurs in an earlier frame of that trajectory.

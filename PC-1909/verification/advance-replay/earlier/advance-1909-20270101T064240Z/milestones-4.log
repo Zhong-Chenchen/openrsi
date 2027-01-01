@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "<temp>/tree/verification/paired/milestones.py", line 102, in <module>
+    design()
+  File "<temp>/tree/verification/paired/milestones.py", line 16, in design
+    with open('sources/raw/Li15Si4_02_p_summary.txt') as f:
+FileNotFoundError: [Errno 2] No such file or directory: 'sources/raw/Li15Si4_02_p_summary.txt'

@@ -1,0 +1,310 @@
+Running -B verification/radial/seal.py --through 8
+lock8.json 2027-01-01T06:46:38.485842+00:00 10919e0bc6e354c18b810852c2dfda0053f21059c7bd88084e4b35b274d52fe4 ['cpu-803', 'cpu-8036', 'cuda-42-8036', 'cuda-123-8036', 'cuda-42-24110', 'cuda-123-24110', 'cuda-42-80366', 'cuda-123-80366']
+Running -B verification/radial/controls_lock.py swaps10
+lock8.json 2027-01-01T06:46:38.485842+00:00 10919e0bc6e354c18b810852c2dfda0053f21059c7bd88084e4b35b274d52fe4 ['cpu-803', 'cpu-8036', 'cuda-42-8036', 'cuda-123-8036', 'cuda-42-24110', 'cuda-123-24110', 'cuda-42-80366', 'cuda-123-80366']
+swaps10-lock.json 2027-01-01T06:47:41.322188+00:00 a1cdfef96617deebedb11af36362c6c618981f3f322fcd145142668feabd4ee8
+Running -B verification/radial/controls_lock.py duration
+lock8.json 2027-01-01T06:46:38.485842+00:00 10919e0bc6e354c18b810852c2dfda0053f21059c7bd88084e4b35b274d52fe4 ['cpu-803', 'cpu-8036', 'cuda-42-8036', 'cuda-123-8036', 'cuda-42-24110', 'cuda-123-24110', 'cuda-42-80366', 'cuda-123-80366']
+duration-lock.json 2027-01-01T06:47:01.113696+00:00 94a7285424ec980b62378fa365042526c14b0f174ae8595498f3572ebe9d0a70
+Running -B verification/radial/evaluate.py --through 8
+lock8.json 2027-01-01T06:46:38.485842+00:00 10919e0bc6e354c18b810852c2dfda0053f21059c7bd88084e4b35b274d52fe4 ['cpu-803', 'cpu-8036', 'cuda-42-8036', 'cuda-123-8036', 'cuda-42-24110', 'cuda-123-24110', 'cuda-42-80366', 'cuda-123-80366']
+cpu-803 cpu-8036 all offsets {'raw': np.float64(0.0506112789735198), 'restore': np.float64(0.009515562298474833)}
+raw_bias_change 0.030823 0.016668 0.046432 -0.019077
+raw_mae_change -0.023235 -0.034575 -0.012874 -0.015035
+H05_bias_removed 0.037181 0.033347 0.041412 0.033844
+H05_mae_removed 0.020902 0.01794 0.024253 0.023498
+restore_gain 0.019276 0.016164 0.02265 0.022307
+raw_center_gain 0.01538 0.013453 0.017178 0.018892
+restore_center_gain 0.021685 0.018444 0.025224 0.025499
+cpu-803 cpu-8036 other_rows offsets {'raw': np.float64(0.0506112789735198), 'restore': np.float64(0.009515562298474833)}
+raw_bias_change 0.03045 0.015253 0.046675 -0.018719
+raw_mae_change -0.022925 -0.034343 -0.011905 -0.014694
+H05_bias_removed 0.037107 0.033069 0.041157 0.033752
+H05_mae_removed 0.021012 0.01797 0.024196 0.0236
+restore_gain 0.019389 0.016237 0.022632 0.022432
+raw_center_gain 0.015364 0.013489 0.017201 0.018973
+restore_center_gain 0.0218 0.018507 0.025108 0.025649
+cpu-803 cpu-8036 disjoint offsets {'raw': np.float64(0.0506112789735198), 'restore': np.float64(0.009515562298474833)}
+raw_bias_change 0.01409 -0.000524 0.02904 -0.021617
+raw_mae_change -0.020487 -0.03206 -0.009756 -0.014678
+H05_bias_removed 0.037355 0.033373 0.041374 0.033686
+H05_mae_removed 0.022504 0.019551 0.025627 0.023658
+restore_gain 0.020864 0.017838 0.024037 0.022505
+raw_center_gain 0.016652 0.014877 0.018309 0.019039
+restore_center_gain 0.023537 0.020456 0.026823 0.025734
+cuda-42-8036 cuda-42-24110 all offsets {'raw': np.float64(0.14587430938263424), 'restore': np.float64(0.1333734343352262)}
+raw_bias_change 0.151037 0.144864 0.157198 0.147145
+raw_mae_change 0.057148 0.050459 0.063932 0.063854
+H05_bias_removed 0.013174 0.010897 0.015521 0.015693
+H05_mae_removed 0.021953 0.018223 0.02616 0.016577
+restore_gain 0.009942 0.007962 0.012 0.010886
+raw_center_gain 0.069006 0.063595 0.07421 0.082817
+restore_center_gain 0.06967 0.06402 0.074871 0.082746
+cuda-42-8036 cuda-42-24110 other_rows offsets {'raw': np.float64(0.14587430938263424), 'restore': np.float64(0.1333734343352262)}
+raw_bias_change 0.151134 0.144704 0.157244 0.147222
+raw_mae_change 0.05698 0.050139 0.06357 0.06418
+H05_bias_removed 0.013187 0.010966 0.015439 0.015612
+H05_mae_removed 0.02192 0.01827 0.026025 0.016431
+restore_gain 0.009894 0.007881 0.011944 0.010779
+raw_center_gain 0.068859 0.063493 0.074221 0.082863
+restore_center_gain 0.069535 0.064228 0.074941 0.082796
+cuda-42-8036 cuda-42-24110 disjoint offsets {'raw': np.float64(0.14587430938263424), 'restore': np.float64(0.1333734343352262)}
+raw_bias_change 0.1494 0.14395 0.154661 0.14686
+raw_mae_change 0.061035 0.054422 0.067411 0.064093
+H05_bias_removed 0.013808 0.01176 0.015772 0.015662
+H05_mae_removed 0.022078 0.018098 0.02612 0.016334
+restore_gain 0.010073 0.008158 0.012018 0.010764
+raw_center_gain 0.073507 0.068363 0.078447 0.08311
+restore_center_gain 0.073785 0.068704 0.078811 0.082976
+cuda-42-8036 cuda-42-80366 all offsets {'raw': np.float64(0.12866358539031353), 'restore': np.float64(0.14095952155912528)}
+raw_bias_change 0.124445 0.116834 0.131688 0.110216
+raw_mae_change 0.029854 0.021753 0.038063 0.033308
+H05_bias_removed -0.014788 -0.018042 -0.011757 -0.011376
+H05_mae_removed 0.002371 -0.000973 0.00578 -0.002793
+restore_gain -0.016014 -0.018819 -0.013407 -0.013674
+raw_center_gain 0.051542 0.04677 0.055998 0.062329
+restore_center_gain 0.042987 0.037562 0.048322 0.055478
+cuda-42-8036 cuda-42-80366 other_rows offsets {'raw': np.float64(0.12866358539031353), 'restore': np.float64(0.14095952155912528)}
+raw_bias_change 0.124366 0.117028 0.131548 0.110097
+raw_mae_change 0.029694 0.021229 0.037802 0.033868
+H05_bias_removed -0.014835 -0.018079 -0.01157 -0.011416
+H05_mae_removed 0.002385 -0.000982 0.00584 -0.002837
+restore_gain -0.016065 -0.01889 -0.013557 -0.013701
+raw_center_gain 0.051556 0.046867 0.056131 0.062456
+restore_center_gain 0.042937 0.037531 0.048453 0.055692
+cuda-42-8036 cuda-42-80366 disjoint offsets {'raw': np.float64(0.12866358539031353), 'restore': np.float64(0.14095952155912528)}
+raw_bias_change 0.11969 0.11261 0.126778 0.109205
+raw_mae_change 0.031839 0.024015 0.039332 0.033208
+H05_bias_removed -0.015849 -0.018455 -0.01337 -0.011477
+H05_mae_removed 0.00209 -0.00124 0.00535 -0.002951
+restore_gain -0.016606 -0.018899 -0.014362 -0.013816
+raw_center_gain 0.05505 0.050673 0.059368 0.062613
+restore_center_gain 0.046072 0.041459 0.050768 0.055667
+cuda-123-8036 cuda-123-24110 all offsets {'raw': np.float64(0.03601499104115646), 'restore': np.float64(0.057065365195740014)}
+raw_bias_change 0.038632 0.032891 0.044335 0.034917
+raw_mae_change -0.012074 -0.016509 -0.007503 -0.008178
+H05_bias_removed -0.017114 -0.019672 -0.014719 -0.017187
+H05_mae_removed -0.008636 -0.011353 -0.006045 -0.011154
+restore_gain -0.016465 -0.018997 -0.01411 -0.016292
+raw_center_gain 0.017243 0.015874 0.018517 0.02052
+restore_center_gain 0.011058 0.008127 0.013851 0.016268
+cuda-123-8036 cuda-123-24110 other_rows offsets {'raw': np.float64(0.03601499104115646), 'restore': np.float64(0.057065365195740014)}
+raw_bias_change 0.038681 0.032966 0.044724 0.034923
+raw_mae_change -0.01227 -0.016779 -0.007874 -0.00823
+H05_bias_removed -0.01704 -0.019515 -0.014512 -0.017077
+H05_mae_removed -0.008745 -0.011359 -0.006249 -0.011257
+restore_gain -0.016454 -0.019038 -0.014117 -0.016198
+raw_center_gain 0.017219 0.015855 0.018547 0.020575
+restore_center_gain 0.011024 0.00811 0.013919 0.016433
+cuda-123-8036 cuda-123-24110 disjoint offsets {'raw': np.float64(0.03601499104115646), 'restore': np.float64(0.057065365195740014)}
+raw_bias_change 0.036144 0.031182 0.041022 0.034511
+raw_mae_change -0.009682 -0.014107 -0.005151 -0.008183
+H05_bias_removed -0.018352 -0.020752 -0.016073 -0.017237
+H05_mae_removed -0.009696 -0.012431 -0.007043 -0.011376
+restore_gain -0.016947 -0.019189 -0.014704 -0.016228
+raw_center_gain 0.018293 0.01694 0.019575 0.020614
+restore_center_gain 0.012204 0.009565 0.014723 0.016466
+cuda-123-8036 cuda-123-80366 all offsets {'raw': np.float64(0.1687731696974879), 'restore': np.float64(0.205532976115137)}
+raw_bias_change 0.1621 0.152778 0.171143 0.159946
+raw_mae_change 0.060606 0.050576 0.070488 0.078277
+H05_bias_removed -0.032962 -0.03644 -0.029429 -0.031567
+H05_mae_removed -0.017933 -0.021155 -0.014773 -0.020265
+restore_gain -0.030082 -0.033465 -0.026813 -0.028775
+raw_center_gain 0.086676 0.080606 0.092532 0.10368
+restore_center_gain 0.080585 0.073368 0.087426 0.10205
+cuda-123-8036 cuda-123-80366 other_rows offsets {'raw': np.float64(0.1687731696974879), 'restore': np.float64(0.205532976115137)}
+raw_bias_change 0.161975 0.152627 0.171519 0.159811
+raw_mae_change 0.060114 0.049625 0.070265 0.078552
+H05_bias_removed -0.032891 -0.03638 -0.029156 -0.031526
+H05_mae_removed -0.018099 -0.021253 -0.014992 -0.020364
+restore_gain -0.030175 -0.033604 -0.026922 -0.028701
+raw_center_gain 0.086599 0.080613 0.092454 0.103643
+restore_center_gain 0.080404 0.073132 0.087832 0.102151
+cuda-123-8036 cuda-123-80366 disjoint offsets {'raw': np.float64(0.1687731696974879), 'restore': np.float64(0.205532976115137)}
+raw_bias_change 0.157562 0.149511 0.165839 0.159017
+raw_mae_change 0.063446 0.053915 0.073166 0.078147
+H05_bias_removed -0.034357 -0.037607 -0.031075 -0.031628
+H05_mae_removed -0.019751 -0.022866 -0.016736 -0.020522
+restore_gain -0.031309 -0.034419 -0.028197 -0.028772
+raw_center_gain 0.09189 0.086246 0.097546 0.104025
+restore_center_gain 0.085645 0.079041 0.092212 0.102589
+PASS 650 390 8 5
+Running -B verification/radial/controls_score.py swaps10
+lock8.json 2027-01-01T06:46:38.485842+00:00 10919e0bc6e354c18b810852c2dfda0053f21059c7bd88084e4b35b274d52fe4 ['cpu-803', 'cpu-8036', 'cuda-42-8036', 'cuda-123-8036', 'cuda-42-24110', 'cuda-123-24110', 'cuda-42-80366', 'cuda-123-80366']
+swaps10-lock.json 2027-01-01T06:47:41.322188+00:00 a1cdfef96617deebedb11af36362c6c618981f3f322fcd145142668feabd4ee8
+{'seed': 42, 'n_train': 24110}
+bias_h_site 0.085293 0.080328 0.090562
+bias_host_site 0.064108 0.059479 0.068573
+bias_total 0.1494 0.14395 0.154661
+bias_embed 0.071483 0.069313 0.073708
+bias_rest 0.077917 0.072682 0.082938
+bias_interaction 0.066612 0.064788 0.068476
+mae_total 0.061035 0.054422 0.067411
+mae_embed 0.052385 0.05031 0.054514
+mae_rest 0.00865 0.003417 0.013864
+mae_interaction 0.057496 0.055011 0.060085
+gain_old_h_embed 0.081133 0.077981 0.084302
+gain_old_h_site 0.044074 0.03899 0.049209
+gain_old_host_site 0.021886 0.017609 0.026235
+{'seed': 42, 'n_train': 80366}
+bias_h_site 0.035532 0.028585 0.042065
+bias_host_site 0.084158 0.077592 0.090739
+bias_total 0.11969 0.11261 0.126778
+bias_embed 0.002196 -0.00105 0.005383
+bias_rest 0.117494 0.109551 0.125176
+bias_interaction 0.094223 0.08915 0.099689
+mae_total 0.031839 0.024015 0.039332
+mae_embed 0.019355 0.017508 0.021155
+mae_rest 0.012485 0.004746 0.020113
+mae_interaction 0.058257 0.05404 0.062432
+gain_old_h_embed 0.048483 0.046152 0.050736
+gain_old_h_site 0.00683 0.000552 0.013296
+gain_old_host_site 0.005543 -0.001022 0.011825
+{'seed': 123, 'n_train': 24110}
+bias_h_site 0.042023 0.037166 0.046479
+bias_host_site -0.00588 -0.0104 -0.001222
+bias_total 0.036144 0.031182 0.041022
+bias_embed 0.010901 0.008134 0.013642
+bias_rest 0.025243 0.019642 0.030695
+bias_interaction 0.000706 -0.000728 0.002172
+mae_total -0.009682 -0.014107 -0.005151
+mae_embed 0.015532 0.013653 0.017338
+mae_rest -0.025214 -0.029891 -0.020515
+mae_interaction -0.001353 -0.002866 0.000224
+gain_old_h_embed 0.014855 0.012588 0.017019
+gain_old_h_site 0.006447 0.002327 0.010377
+gain_old_host_site -0.02142 -0.025409 -0.017211
+{'seed': 123, 'n_train': 80366}
+bias_h_site 0.097392 0.09172 0.102898
+bias_host_site 0.06017 0.052916 0.067336
+bias_total 0.157562 0.149511 0.165839
+bias_embed -0.016088 -0.021058 -0.011226
+bias_rest 0.17365 0.163539 0.184017
+bias_interaction 0.032196 0.026819 0.037554
+mae_total 0.063446 0.053915 0.073166
+mae_embed 0.011454 0.008489 0.014387
+mae_rest 0.051993 0.042078 0.062121
+mae_interaction -0.030443 -0.035934 -0.024972
+gain_old_h_embed -0.003768 -0.007738 -8.6e-05
+gain_old_h_site 0.054441 0.048672 0.05999
+gain_old_host_site 0.01581 0.008627 0.022591
+PASS swaps10 168 252
+Running -B verification/radial/controls_score.py duration
+lock8.json 2027-01-01T06:46:38.485842+00:00 10919e0bc6e354c18b810852c2dfda0053f21059c7bd88084e4b35b274d52fe4 ['cpu-803', 'cpu-8036', 'cuda-42-8036', 'cuda-123-8036', 'cuda-42-24110', 'cuda-123-24110', 'cuda-42-80366', 'cuda-123-80366']
+duration-lock.json 2027-01-01T06:47:01.113696+00:00 94a7285424ec980b62378fa365042526c14b0f174ae8595498f3572ebe9d0a70
+{'seed': 42}
+D_center_gain 0.073507 0.068363 0.078447
+D_center_vs_A -0.012472 -0.017242 -0.007827
+D_affine_gain 0.07353 0.068294 0.078639
+D_affine_vs_A -0.012496 -0.017296 -0.007907
+F_center_gain 0.05505 0.050673 0.059368
+F_center_vs_A -0.023211 -0.02964 -0.01736
+F_affine_gain 0.052749 0.047963 0.057568
+F_affine_vs_A -0.020909 -0.026823 -0.015079
+bias_sample_short 0.19692 0.191886 0.202003
+bias_sample_long 0.179411 0.17436 0.184471
+bias_duration_small -0.03001 -0.032697 -0.027286
+bias_duration_mid -0.04752 -0.051058 -0.044046
+bias_diagonal 0.1494 0.14395 0.154661
+bias_sample 0.188165 0.18342 0.192821
+bias_duration -0.038765 -0.041217 -0.036174
+bias_interaction -0.017509 -0.021181 -0.013827
+bias_to10_short 0.133862 0.128216 0.13916
+bias_to10_duration -0.014173 -0.019 -0.009055
+bias_to10_diagonal 0.11969 0.11261 0.126778
+mae_sample_short 0.101009 0.093211 0.108761
+mae_sample_long 0.076344 0.069451 0.08299
+mae_duration_small -0.01531 -0.017645 -0.013111
+mae_duration_mid -0.039974 -0.04419 -0.035981
+mae_diagonal 0.061035 0.054422 0.067411
+mae_sample 0.088677 0.08152 0.09582
+mae_duration -0.027642 -0.03021 -0.025079
+mae_interaction -0.024665 -0.028639 -0.02078
+mae_to10_short 0.051902 0.044707 0.058804
+mae_to10_duration -0.020063 -0.024222 -0.015985
+mae_to10_diagonal 0.031839 0.024015 0.039332
+{'seed': 123}
+D_center_gain 0.018293 0.01694 0.019575
+D_center_vs_A -0.027976 -0.032166 -0.023831
+D_affine_gain 0.016174 0.014715 0.017652
+D_affine_vs_A -0.025856 -0.030022 -0.02167
+F_center_gain 0.09189 0.086246 0.097546
+F_center_vs_A -0.028444 -0.036168 -0.021483
+F_affine_gain 0.091958 0.085046 0.098827
+F_affine_vs_A -0.028511 -0.035064 -0.022396
+bias_sample_short 0.077664 0.072748 0.082646
+bias_sample_long 0.058379 0.052517 0.064066
+bias_duration_small -0.022235 -0.02663 -0.01766
+bias_duration_mid -0.04152 -0.044661 -0.038422
+bias_diagonal 0.036144 0.031182 0.041022
+bias_sample 0.068021 0.063457 0.072529
+bias_duration -0.031878 -0.034603 -0.029087
+bias_interaction -0.019284 -0.025137 -0.013687
+bias_to10_short 0.035091 0.029434 0.040883
+bias_to10_duration 0.122471 0.116835 0.128134
+bias_to10_diagonal 0.157562 0.149511 0.165839
+mae_sample_short 0.023765 0.018685 0.028399
+mae_sample_long 0.007724 0.002685 0.012643
+mae_duration_small -0.017406 -0.020836 -0.01384
+mae_duration_mid -0.033447 -0.036372 -0.030483
+mae_diagonal -0.009682 -0.014107 -0.005151
+mae_sample 0.015745 0.011134 0.019989
+mae_duration -0.025427 -0.027728 -0.023097
+mae_interaction -0.016041 -0.020056 -0.011652
+mae_to10_short -0.007233 -0.012464 -0.002185
+mae_to10_duration 0.07068 0.063357 0.078155
+mae_to10_diagonal 0.063446 0.053915 0.073166
+PASS duration 224 252
+Running -B verification/radial/numerical_audit.py
+natural and swaps 42 24110 estimates 54 contrasts 10
+natural and swaps 42 80366 estimates 54 contrasts 10
+duration 42 estimates 64 contrasts 14
+natural and swaps 123 24110 estimates 54 contrasts 10
+natural and swaps 123 80366 estimates 54 contrasts 10
+duration 123 estimates 64 contrasts 14
+PASS unrounded per-crystal estimates and independent 1999-replicate intervals
+Running -B verification/radial/calibration.py
+lock8.json 2027-01-01T06:46:38.485842+00:00 10919e0bc6e354c18b810852c2dfda0053f21059c7bd88084e4b35b274d52fe4 ['cpu-803', 'cpu-8036', 'cuda-42-8036', 'cuda-123-8036', 'cuda-42-24110', 'cuda-123-24110', 'cuda-42-80366', 'cuda-123-80366']
+duration-lock.json 2027-01-01T06:47:01.113696+00:00 94a7285424ec980b62378fa365042526c14b0f174ae8595498f3572ebe9d0a70
+{'seed': 42, 'n_train': 24110, 'probes': 256, 'replicates': 1999, 'raw': np.float64(0.34535520378826196), 'small': np.float64(0.2882073606843105), 'complement': np.float64(0.27474369807823845), 'mean': np.float64(0.274877734467291), 'q025': np.float64(0.2722479616927746), 'median': np.float64(0.27482118199050165), 'q975': np.float64(0.2779779039359713), 'beats_large': 1999, 'every_fold_large': 1999, 'failure_bound_large': np.float64(3.838052968535427e-54), 'beats_small': 1999, 'every_fold_small': 1991, 'failure_bound_small': np.float64(0.01832335522603693)}
+{'seed': 42, 'n_train': 80366, 'probes': 256, 'replicates': 1999, 'raw': np.float64(0.3180608851132408), 'small': np.float64(0.2882073606843105), 'complement': np.float64(0.2675192915323915), 'mean': np.float64(0.26778406547687983), 'q025': np.float64(0.26521009597286826), 'median': np.float64(0.2677501204591177), 'q975': np.float64(0.2705349578162436), 'beats_large': 1999, 'every_fold_large': 1999, 'failure_bound_large': np.float64(2.4223188652606518e-23), 'beats_small': 1999, 'every_fold_small': 1999, 'failure_bound_small': np.float64(3.1614993248469724e-05)}
+{'seed': 123, 'n_train': 24110, 'probes': 256, 'replicates': 1999, 'raw': np.float64(0.3072527747398674), 'small': np.float64(0.3193272411888846), 'complement': np.float64(0.28884693779884435), 'mean': np.float64(0.2889851749239723), 'q025': np.float64(0.2854068137824331), 'median': np.float64(0.2889620115415383), 'q975': np.float64(0.29262277680336723), 'beats_large': 1999, 'every_fold_large': 1999, 'failure_bound_large': np.float64(0.0005131288841704267), 'beats_small': 1999, 'every_fold_small': 1999, 'failure_bound_small': np.float64(1.1074391228857756e-09)}
+{'seed': 123, 'n_train': 80366, 'probes': 256, 'replicates': 1999, 'raw': np.float64(0.3799331601906968), 'small': np.float64(0.3193272411888846), 'complement': np.float64(0.2956775905884773), 'mean': np.float64(0.2959285557380404), 'q025': np.float64(0.2915210961488061), 'median': np.float64(0.2958782012494451), 'q975': np.float64(0.3006259537476626), 'beats_large': 1999, 'every_fold_large': 1999, 'failure_bound_large': np.float64(3.6097057735778936e-31), 'beats_small': 1999, 'every_fold_small': 1998, 'failure_bound_small': np.float64(0.005926879294991)}
+PASS 40 24
+Running -B verification/radial/check_calibration.py
+42 24110 all pooled MAEs 11994 max discrepancy 3.3306690738754696e-16
+42 80366 all pooled MAEs 11994 max discrepancy 1.6653345369377348e-16
+123 24110 all pooled MAEs 11994 max discrepancy 2.7755575615628914e-16
+123 80366 all pooled MAEs 11994 max discrepancy 3.3306690738754696e-16
+PASS disjoint folds, common draws, direct losses, crossing counts and exponential bounds
+Running -B verification/radial/stress.py
+lock8.json 2027-01-01T06:46:38.485842+00:00 10919e0bc6e354c18b810852c2dfda0053f21059c7bd88084e4b35b274d52fe4 ['cpu-803', 'cpu-8036', 'cuda-42-8036', 'cuda-123-8036', 'cuda-42-24110', 'cuda-123-24110', 'cuda-42-80366', 'cuda-123-80366']
+duration-lock.json 2027-01-01T06:47:01.113696+00:00 94a7285424ec980b62378fa365042526c14b0f174ae8595498f3572ebe9d0a70
+{'seed': 42, 'n_train': 24110, 'comparator': 'small', 'h0': 102, 'h16': 16, 'h32': 0, 'k0': 27}
+{'seed': 42, 'n_train': 24110, 'comparator': 'large', 'h0': 2409, 'h16': 2260, 'h32': 2153, 'k0': 160}
+{'seed': 42, 'n_train': 80366, 'comparator': 'small', 'h0': 178, 'h16': 62, 'h32': 11, 'k0': 44}
+{'seed': 42, 'n_train': 80366, 'comparator': 'large', 'h0': 1951, 'h16': 1694, 'h32': 1482, 'k0': 102}
+{'seed': 123, 'n_train': 24110, 'comparator': 'small', 'h0': 488, 'h16': 198, 'h32': 51, 'k0': 53}
+{'seed': 123, 'n_train': 24110, 'comparator': 'large', 'h0': 2352, 'h16': 2232, 'h32': 2135, 'k0': 33}
+{'seed': 123, 'n_train': 80366, 'comparator': 'small', 'h0': 165, 'h16': 40, 'h32': 6, 'k0': 40}
+{'seed': 123, 'n_train': 80366, 'comparator': 'large', 'h0': 2833, 'h16': 2626, 'h32': 2461, 'k0': 118}
+PASS 4096 endpoint checks 32 witnesses
+Running -B verification/radial/check_stress.py
+Exhaustive worst retained totals 240
+42 24110 small 102 16 27
+42 24110 large 2409 2260 160
+42 80366 small 178 62 44
+42 80366 large 1951 1694 102
+123 24110 small 488 198 53
+123 24110 large 2352 2232 33
+123 80366 small 165 40 40
+123 80366 large 2833 2626 118
+PASS 4096 exact-frontier entries, 32 exact adverse witnesses and 240 exhaustive cases
+Running -B verification/radial/check_probes.py
+ref-8036-cuda H and ID predictions, checkpoint and losses agree
+ref-24110-cuda H and ID predictions, checkpoint and losses agree
+ref-80366-cuda H and ID predictions, checkpoint and losses agree
+PASS archived probes, group order, six decompositions and 18 paired intervals
+Running -B verification/radial/figure.py
+saved scaling.png
+PASS 6824 13 commands, 82 archived artifact hashes matched

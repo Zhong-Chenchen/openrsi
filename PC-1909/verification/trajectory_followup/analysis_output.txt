@@ -1,0 +1,93 @@
+selected_pairs 23
+valid_pairs 23
+first_frame_identity_matches 23
+errors {}
+group ('clean->clean', 'discovery') selected 3 matched_valid 3
+  default tail_cycles 0 earliest_window_detected 0 median_end_force 0.009839918302369181 median_frames 875
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  p tail_cycles 0 earliest_window_detected 0 median_end_force 0.009909497889040594 median_frames 436
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  Li15Si4_02_000012 frames 814 406 tail_cycle False False ratio 1.8195454951546148 1.5715189154935874 first_detect None None end_force 0.009839918302369181 0.00992541516333196 end_energy_diff_p_minus_default_per_atom 3.486842103939125e-07
+  Li15Si4_02_300065 frames 1360 685 tail_cycle False False ratio 1.9410564559612238 1.8427022585000892 first_detect None None end_force 0.009893347021321955 0.009512006536404398 end_energy_diff_p_minus_default_per_atom -2.1555263156614046e-06
+  Li15Si4_02_100067 frames 875 436 tail_cycle False False ratio 2.0052251238910115 2.017366528689661 first_detect None None end_force 0.009582843886477543 0.009909497889040594 end_energy_diff_p_minus_default_per_atom -3.4457894733108674e-06
+group ('clean->clean', 'holdout') selected 3 matched_valid 3
+  default tail_cycles 0 earliest_window_detected 0 median_end_force 0.009757983308891239 median_frames 1105
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  p tail_cycles 0 earliest_window_detected 0 median_end_force 0.00991591926187885 median_frames 560
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  Li15Si4_02_300072 frames 1233 760 tail_cycle False False ratio 1.912665755423418 1.9067899202663467 first_detect None None end_force 0.00992315210975323 0.009938659461084276 end_energy_diff_p_minus_default_per_atom -1.3846842105369461e-05
+  Li15Si4_02_200007 frames 489 236 tail_cycle False False ratio 2.008044766085581 2.0210700246798248 first_detect None None end_force 0.009273510412184806 0.00991591926187885 end_energy_diff_p_minus_default_per_atom 2.3802631578639932e-05
+  Li15Si4_02_700097 frames 1105 560 tail_cycle False False ratio 2.001255940580044 1.9685354650172178 first_detect None None end_force 0.009757983308891239 0.00986394487262069 end_energy_diff_p_minus_default_per_atom 3.86342105285209e-06
+group ('clean->ionic_limit', 'negative_control') selected 1 matched_valid 1
+  default tail_cycles 0 earliest_window_detected 0 median_end_force 0.009668750448760172 median_frames 181
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  p tail_cycles 1 earliest_window_detected 1 median_end_force 0.917693228154756 median_frames 2000
+   ratio_threshold 0.1 count 1
+   ratio_threshold 0.25 count 1
+   ratio_threshold 0.5 count 1
+   ratio_threshold 1.0 count 1
+  Li15Si4_02_600044 frames 181 2000 tail_cycle False True ratio 2.009734708805247 0.0003720082426341034 first_detect None 113 end_force 0.009668750448760172 0.917693228154756 end_energy_diff_p_minus_default_per_atom 0.005480175263158138
+group ('ionic_limit->clean', 'discovery') selected 6 matched_valid 6
+  default tail_cycles 0 earliest_window_detected 0 median_end_force 0.023897190611158213 median_frames 2000.0
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  p tail_cycles 0 earliest_window_detected 0 median_end_force 0.009916129858316943 median_frames 1134.5
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  Li15Si4_02_000063 frames 2000 1069 tail_cycle False False ratio 1.8326234317346797 1.6565468346543049 first_detect None None end_force 0.0152438158480185 0.009926797814532136 end_energy_diff_p_minus_default_per_atom -0.00013591289473691148
+  Li15Si4_02_200054 frames 2000 1232 tail_cycle False False ratio 2.004332958540927 1.8873050308634478 first_detect None None end_force 0.053683767506815326 0.00990252936090068 end_energy_diff_p_minus_default_per_atom -0.0036570244736844337
+  Li15Si4_02_200044 frames 2000 1200 tail_cycle False False ratio 1.922838114055574 1.8144288156590533 first_detect None None end_force 0.02001495060834775 0.009936651737698168 end_energy_diff_p_minus_default_per_atom -0.0002876210526312484
+  Li15Si4_02_000091 frames 2000 763 tail_cycle False False ratio 1.8442413831804563 1.9504134562136426 first_detect None None end_force 0.013286026643906748 0.00992362954465754 end_energy_diff_p_minus_default_per_atom 0.02721561210526291
+  Li15Si4_02_300006 frames 2000 1443 tail_cycle False False ratio 2.00146907917676 2.002953151102757 first_detect None None end_force 0.027779430613968675 0.009463466801093562 end_energy_diff_p_minus_default_per_atom -0.009771359999999785
+  Li15Si4_02_700006 frames 2000 677 tail_cycle False False ratio 1.972961665515383 2.0055927216795384 first_detect None None end_force 0.03621711808315786 0.009908630171976346 end_energy_diff_p_minus_default_per_atom -0.0008396005263158202
+group ('ionic_limit->clean', 'holdout') selected 6 matched_valid 6
+  default tail_cycles 0 earliest_window_detected 0 median_end_force 0.025273306148816982 median_frames 2000.0
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  p tail_cycles 0 earliest_window_detected 0 median_end_force 0.009813151066780611 median_frames 1133.0
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  Li15Si4_02_500048 frames 2000 985 tail_cycle False False ratio 1.9885417924741493 1.9364963849136947 first_detect None None end_force 0.022451040333657146 0.009994502238535943 end_energy_diff_p_minus_default_per_atom -0.00024230342105235891
+  Li15Si4_02_500074 frames 2000 730 tail_cycle False False ratio 1.9135339793893482 1.9589793436816532 first_detect None None end_force 0.028095571963976818 0.009967086297454237 end_energy_diff_p_minus_default_per_atom 0.004546240000000257
+  Li15Si4_02_000035 frames 2000 1173 tail_cycle False False ratio 1.999302579729015 2.0040389587624095 first_detect None None end_force 0.12151771523618275 0.009659215836106988 end_energy_diff_p_minus_default_per_atom -0.022076866578947474
+  Li15Si4_02_200031 frames 2000 1540 tail_cycle False False ratio 2.005248621526668 1.9877854363266834 first_detect None None end_force 0.021889942787851228 0.009278758657557593 end_energy_diff_p_minus_default_per_atom -0.021458322631578763
+  Li15Si4_02_400039 frames 2000 1967 tail_cycle False False ratio 1.996380762221877 1.987733041371035 first_detect None None end_force 0.09404782251753892 0.009986918949295624 end_energy_diff_p_minus_default_per_atom -0.019940351578947357
+  Li15Si4_02_300048 frames 2000 1093 tail_cycle False False ratio 1.9988077406724984 1.9994834289865704 first_detect None None end_force 0.014540545857652663 0.009263134141541944 end_energy_diff_p_minus_default_per_atom -0.0003234110526317835
+group ('ionic_limit->ionic_limit', 'negative_control') selected 4 matched_valid 4
+  default tail_cycles 0 earliest_window_detected 0 median_end_force 0.04172097646835449 median_frames 2000.0
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  p tail_cycles 0 earliest_window_detected 0 median_end_force 0.024318892640678113 median_frames 2000.0
+   ratio_threshold 0.1 count 0
+   ratio_threshold 0.25 count 0
+   ratio_threshold 0.5 count 0
+   ratio_threshold 1.0 count 0
+  Li15Si4_02_400012 frames 2000 2000 tail_cycle False False ratio 1.997028299569088 1.987062262275862 first_detect None None end_force 0.05271361727465305 0.07418218659188607 end_energy_diff_p_minus_default_per_atom -0.017746006315789487
+  Li15Si4_02_700090 frames 2000 2000 tail_cycle False False ratio 1.9819430192986471 1.9831438524189204 first_detect None None end_force 0.014351199000128873 0.03426537225347187 end_energy_diff_p_minus_default_per_atom -0.012912347894737053
+  Li15Si4_02_400048 frames 2000 2000 tail_cycle False False ratio 1.9987865753274079 1.7669952772364486 first_detect None None end_force 0.040758299707696344 0.012443310656208018 end_energy_diff_p_minus_default_per_atom -0.008506746578947677
+  Li15Si4_02_700079 frames 2000 2000 tail_cycle False False ratio 2.000842184474431 1.9964096585296973 first_detect None None end_force 0.04268365322901262 0.014372413027884355 end_energy_diff_p_minus_default_per_atom -0.045512089999999894

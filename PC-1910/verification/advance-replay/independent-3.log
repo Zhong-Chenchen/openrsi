@@ -1,0 +1,4 @@
+PASS OQ graph checks 32 pair count 127
+PASS OQ composition checks 8 pair count 127
+PASS MP graph checks 32 pair count 162
+PASS all central contrasts, primary ranks, tolerances and harmonic prefix risks

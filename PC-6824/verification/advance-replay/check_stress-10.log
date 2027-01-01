@@ -1,0 +1,10 @@
+Exhaustive worst retained totals 240
+42 24110 small 102 16 27
+42 24110 large 2409 2260 160
+42 80366 small 178 62 44
+42 80366 large 1951 1694 102
+123 24110 small 488 198 53
+123 24110 large 2352 2232 33
+123 80366 small 165 40 40
+123 80366 large 2833 2626 118
+PASS 4096 exact-frontier entries, 32 exact adverse witnesses and 240 exhaustive cases

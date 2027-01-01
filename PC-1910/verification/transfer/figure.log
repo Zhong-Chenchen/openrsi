@@ -1,0 +1,4 @@
+2027-01-01T06:46:08.755609+00:00 figure.py
+Matplotlib created a temporary cache directory at [temporary cache] because the default path ([default cache]) is not a writable directory; it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+saved transfer.png
+2027-01-01T06:46:14.451467+00:00 exit 0

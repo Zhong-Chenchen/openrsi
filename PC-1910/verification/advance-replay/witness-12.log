@@ -1,0 +1,7 @@
+OQ 43 {'hit': 33, 'reference': 20, 'network': 20, 'hidden': 13, 'site': 5, 'all_seed_ref': 12, 'complete': 1}
+distinct excluded formulas 18
+MP 67 {'hit': 35, 'reference': 0, 'network': 0, 'hidden': 0, 'site': 0, 'all_seed_ref': 0, 'complete': 0}
+distinct excluded formulas 0
+U5 9 {'hit': 2, 'reference': 0, 'network': 0, 'hidden': 0, 'site': 0, 'all_seed_ref': 0, 'complete': 0}
+distinct excluded formulas 0
+all conditions [('1505989', 'AsGaNdPdRh')]

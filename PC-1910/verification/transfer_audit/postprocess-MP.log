@@ -1,0 +1,11 @@
+{
+  "dataset": "MP",
+  "fixed_high_rows": 67,
+  "fixed_low_rows": 87,
+  "gap_csv_mismatch_count": 0,
+  "independent_replay_rows": 12,
+  "interaction_csv_mismatch_count": 0,
+  "structure_csv_mismatch_count": 0,
+  "structure_rows_in_stage": 3265,
+  "support_mismatch_total": 0
+}

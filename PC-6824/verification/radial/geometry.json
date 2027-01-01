@@ -1,0 +1,37 @@
+{
+  "source_rows": 8036,
+  "ordered_train_ids": "637b1594b317c2596371e3b9dad4ddcf67f168286cb99af741f5c3ec2a7006c6",
+  "held_out_rows": 13863,
+  "ordered_h_ids": "e7f1b36aa7f798c1ea7b1ab79544d2ff6915e5414bd3d8945290e28d258fdbdc",
+  "units": "angstrom",
+  "minimum": 1.123687505722046,
+  "maximum": 5.471586227416992,
+  "source_minima_sha256": "6ac5276deb86ecf6a3db6032384c729876c90985e843cee0d617ee33d2dc9061",
+  "exposure_sha256": "0fbb367ee1f0cbc71b8a99a754b0fcf0a166a7d1042cdeb52e5b5c0d026c73af",
+  "cutoff": [
+    1.4954637348651887,
+    1.8370613753795624,
+    1.9783849716186523
+  ],
+  "float32_floor": [
+    1.4954637289047241,
+    1.8370614051818848,
+    1.9783849716186523
+  ],
+  "crystals": [
+    5487,
+    1395,
+    8898,
+    3255,
+    10128,
+    3726
+  ],
+  "directed_edges": [
+    119434,
+    35242,
+    262850,
+    108828,
+    316288,
+    137042
+  ]
+}

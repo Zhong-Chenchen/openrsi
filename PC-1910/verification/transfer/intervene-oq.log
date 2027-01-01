@@ -1,0 +1,12 @@
+prediction lock 2027-01-01T05:12:19.770145+00:00 18c8b05619cd9a7719635b30e4376696379cde9802b7bb4055bc9054ed734c0f 42 checks passed
+OQ 20000 distinct training motifs 55480 center count 83 max colors 4
+OQ 55000 distinct training motifs 129167 center count 85 max colors 4
+OQ counts by other species Counter({4: 73293, 3: 33694, 5: 14695, 2: 12777, 6: 1971, 1: 1067, 7: 30, 8: 22})
+Traceback (most recent call last):
+  File "verification/transfer/intervene.py", line 203, in <module>
+    run(args.dataset, args.pack)
+  File "verification/transfer/intervene.py", line 178, in run
+    pack(name, dest)
+  File "verification/transfer/intervene.py", line 87, in pack
+    ary[f'w{ch}_{m}'] = np.asarray(raw[group[:, None], ch*d+z]).reshape(len(group), m)
+ValueError: cannot reshape array of size 1 into shape (1067,1)

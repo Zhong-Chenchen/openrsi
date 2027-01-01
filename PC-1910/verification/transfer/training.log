@@ -1,0 +1,36 @@
+processed 10000 directed edges 948998
+processed 20000 directed edges 1895982
+processed 30000 directed edges 2845332
+processed 40000 directed edges 3799326
+processed 50000 directed edges 4768614
+processed 60000 directed edges 5825896
+records 69874 sites 523122 species 85 directed edges 7207280 stored coefficients 4478242
+sites 16699 137549 threshold 0.8225814050621225
+20000 verified coverage 12374 crystals 33007 poor sites
+55000 verified coverage 12374 crystals 17200 poor sites
+graph 7a83066d0e105da2aaf1ef6b7b5e09e352e1197a3c35201f86cc951233785375 torch.Size([420650, 255])
+complete graph-20000-1913
+complete graph-20000-1910
+complete graph-20000-1911
+complete graph-20000-1912
+complete graph-55000-1910
+complete graph-55000-1913
+complete graph-55000-1911
+complete graph-55000-1912
+complete graph-20000-1914
+complete graph-20000-1915
+complete graph-55000-1914
+complete graph-55000-1915
+composition 6dd101b2097ef27fac3563b668a30da02ae82ce9ec6eb77a4c56f019e5a858b3 torch.Size([239891, 255])
+complete composition-20000-1911
+complete composition-20000-1910
+complete composition-20000-1913
+complete composition-20000-1912
+complete composition-55000-1911
+complete composition-55000-1913
+complete composition-55000-1910
+complete composition-55000-1912
+complete composition-20000-1914
+complete composition-20000-1915
+complete composition-55000-1914
+complete composition-55000-1915

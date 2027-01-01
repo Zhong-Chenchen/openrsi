@@ -1,0 +1,7 @@
+seed 1912 epoch 1 online train Huber 0.04078453596830368
+seed 1912 epoch 8 online train Huber 0.01361441810131073
+seed 1912 epoch 16 online train Huber 0.010923695786297321
+seed 1912 epoch 24 online train Huber 0.00933377765417099
+seed 1912 epoch 32 online train Huber 0.008174838128685951
+seed 1912 epoch 40 online train Huber 0.007541738133132457
+seed 1912 epoch 48 online train Huber 0.0072399393193423745

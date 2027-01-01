@@ -1,0 +1,28 @@
+2027-01-01T06:54:59.931864+00:00 witness.py --source ../PC-6824/local/web/OQMD.csv
+OQ 43 {'hit': 33, 'reference': 20, 'network': 20, 'hidden': 13, 'site': 5, 'all_seed_ref': 12, 'complete': 1}
+distinct excluded formulas 18
+MP 67 {'hit': 35, 'reference': 0, 'network': 0, 'hidden': 0, 'site': 0, 'all_seed_ref': 0, 'complete': 0}
+distinct excluded formulas 0
+U5 9 {'hit': 2, 'reference': 0, 'network': 0, 'hidden': 0, 'site': 0, 'all_seed_ref': 0, 'complete': 0}
+distinct excluded formulas 0
+all conditions [('1505989', 'AsGaNdPdRh')]
+Traceback (most recent call last):
+  File "verification/transfer/witness.py", line 121, in <module>
+    source(args.source)
+  File "verification/transfer/witness.py", line 74, in source
+    check = {int(r['id']) for r in load(ROOT/'mixture/joint.csv') if r['reference']}
+  File "verification/transfer/witness.py", line 74, in <setcomp>
+    check = {int(r['id']) for r in load(ROOT/'mixture/joint.csv') if r['reference']}
+ValueError: invalid literal for int() with base 10: 'JVASP-85366'
+2027-01-01T06:55:09.812474+00:00 exit 1
+2027-01-01T06:55:29.653864+00:00 witness.py --source ../PC-6824/local/web/OQMD.csv
+OQ 43 {'hit': 33, 'reference': 20, 'network': 20, 'hidden': 13, 'site': 5, 'all_seed_ref': 12, 'complete': 1}
+distinct excluded formulas 18
+MP 67 {'hit': 35, 'reference': 0, 'network': 0, 'hidden': 0, 'site': 0, 'all_seed_ref': 0, 'complete': 0}
+distinct excluded formulas 0
+U5 9 {'hit': 2, 'reference': 0, 'network': 0, 'hidden': 0, 'site': 0, 'all_seed_ref': 0, 'complete': 0}
+distinct excluded formulas 0
+all conditions [('1505989', 'AsGaNdPdRh')]
+PASS raw training counts and energies, all 12374 held-out IDs, site counts and labels
+source natoms mismatch counts among inspected records {'train': 176, 'other test': 3}
+2027-01-01T06:55:55.441771+00:00 exit 0

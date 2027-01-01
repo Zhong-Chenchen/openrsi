@@ -1,0 +1,7 @@
+2027-01-01T06:50:27.156958+00:00 check_calibration.py
+42 24110 all pooled MAEs 11994 max discrepancy 3.3306690738754696e-16
+42 80366 all pooled MAEs 11994 max discrepancy 1.6653345369377348e-16
+123 24110 all pooled MAEs 11994 max discrepancy 2.7755575615628914e-16
+123 80366 all pooled MAEs 11994 max discrepancy 3.3306690738754696e-16
+PASS disjoint folds, common draws, direct losses, crossing counts and exponential bounds
+2027-01-01T06:50:59.571845+00:00 exit 0

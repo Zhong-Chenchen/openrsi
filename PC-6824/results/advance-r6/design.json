@@ -1,0 +1,78 @@
+{
+  "cache_sha256": {
+    "cell.npy": "9b26b071b3fd66814429abb445bdb92f36f9d162b26a2a5f989672bcdd82a881",
+    "frac.npy": "44f9aa914fff833e3b14fb0fb55848c70e077f7139271112e22c20e9ac364fac",
+    "has_h.npy": "60118e765fa8ba1a6d6f66cfe6b47c79853325152c48e02a3d44c88144ca6bda",
+    "ids.npy": "886f37bc4b33ece727e40fdda55b7a348125026db3cd9b97e28bf73a2f02d063",
+    "ptr.npy": "c432243e5e45af53eb9e76c9daddaf2ed4720822678e91406ef5ee00d2d319cb",
+    "source_y.npy": "5abf19df1f43bf76eb721e061b8ebd6abb8d710006182af284d8cc020a5603dd",
+    "z.npy": "3cbc7cca8381c49437fa48316e9b00b8286bb79ec810a9c94eb6c20fa0b220f5"
+  },
+  "code_sha256": {
+    "alignn_model.py": "81aeff38643b96d8ad7ba67d239cef66bf59d80ca3138a5face3771ff4bd82a1",
+    "crystal_graph.py": "292fb92e3f6b6234dc130724b09972d0220696e0ccb4436862a72b10e5149560",
+    "neighbors.cpp": "180f6e55bf5a3631bc8998a779cfbe91154c72b74d64be0a214e34db8d51f163",
+    "splits.py": "c9e828509b964dad3cd8604b6face978f5b4015f9d945841ada4a3b66c106014",
+    "train.py": "409067ba7550cfb739a77d4f775e1838f485f6a7ba05001d476895df91c981b6"
+  },
+  "created_utc": "2027-01-01T04:48:32+00:00",
+  "h_label_rule": "source_y[hydrogen] is checked NaN and never used in fitting or selection",
+  "heldout_id_n": 200918,
+  "heldout_rows_sha256": "4d7b2f083d883767013bdeb4281f1af94bb3f1e1be9aad3377604c80d509f300",
+  "hydrogen_n": 13863,
+  "hydrogen_rows_sha256": "ec67211087d99a0e75138340d41e6836e5cc2edce0ae5eae1aa660faa0d3ec8a",
+  "label_blind": true,
+  "pool_n": 803669,
+  "pool_rows_sha256": "ca1513a211009dc130ac57f6173420c1757c5aa9ece7791564edd01f852712ed",
+  "protocol": "S19 nested H-free OQMD ALIGNN reconstruction",
+  "runs": [
+    {
+      "batch_size": 16,
+      "device": "cuda",
+      "draw": 0,
+      "drop_last": true,
+      "epochs": 25,
+      "fraction": 0.01,
+      "h_entry_ids_sha256": "9593c9772f35de552e1a9d55620b08b31225f46bea5d557aa866b3119a95efb0",
+      "heldout_entry_ids_sha256": "fe00d7ce0330bd94884aff7a75f34b59b1f5ce8564f454a4037a4a3436797853",
+      "max_pairs": 20000,
+      "n": 8036,
+      "probe": 256,
+      "seed": 123,
+      "train_entry_ids_sha256": "637b1594b317c2596371e3b9dad4ddcf67f168286cb99af741f5c3ec2a7006c6",
+      "train_rows_sha256": "060562f709c5468d4044c6ff2dfb713df4b23873c525b6a2375899b64f990af3"
+    },
+    {
+      "batch_size": 16,
+      "device": "cuda",
+      "draw": 0,
+      "drop_last": true,
+      "epochs": 25,
+      "fraction": 0.03,
+      "h_entry_ids_sha256": "9593c9772f35de552e1a9d55620b08b31225f46bea5d557aa866b3119a95efb0",
+      "heldout_entry_ids_sha256": "fe00d7ce0330bd94884aff7a75f34b59b1f5ce8564f454a4037a4a3436797853",
+      "max_pairs": 20000,
+      "n": 24110,
+      "probe": 256,
+      "seed": 123,
+      "train_entry_ids_sha256": "7ce572503e5d8f5701185f44e9d8910da217ef764a9b83b1e21188364d767c31",
+      "train_rows_sha256": "2b2b89d12801ac9285100e484cfde7d3085e76fb238430304bb951064c66ed7e"
+    },
+    {
+      "batch_size": 16,
+      "device": "cuda",
+      "draw": 0,
+      "drop_last": true,
+      "epochs": 25,
+      "fraction": 0.1,
+      "h_entry_ids_sha256": "9593c9772f35de552e1a9d55620b08b31225f46bea5d557aa866b3119a95efb0",
+      "heldout_entry_ids_sha256": "fe00d7ce0330bd94884aff7a75f34b59b1f5ce8564f454a4037a4a3436797853",
+      "max_pairs": 20000,
+      "n": 80366,
+      "probe": 256,
+      "seed": 123,
+      "train_entry_ids_sha256": "b04614f0810067dd24c5a50b4ff3e8eaaaba961c504923c0feae889df5b52c5a",
+      "train_rows_sha256": "108b420f8cbd20e4c7ef1a816019f6e43ba1f522e306478cc56ce77ccc66cf8d"
+    }
+  ]
+}

@@ -253,3 +253,64 @@ Compile the inference helper after creating `local/graph_build` with `g++ -std=c
 | `python3 -B verification/weight_edit/compare_hook.py` | [verification/weight_edit/hook_check.txt](verification/weight_edit/hook_check.txt) | `5cf0fd7b1d1ed30739cbcc7ed383d86df8cd003fe3104ca815bf0658889e1c80` |
 
 The 2027-01-01T04:22:36.962529+00:00 all-state search and the official results and thread indices returned 0 same-problem issues, 0 accepted results and 0 indexed threads. The posted issue describes prior work. Full tool histories and third-party discussion caches are retained locally.
+
+
+## 2027-01-01 04:36 UTC · Publication
+
+The coordinator reran `python3 -B research/submission-refresh/round3_clean.py round6` at 04:22 UTC and matched all 16 outputs for PC-6824 byte for byte. The [pinned log](https://github.com/Zhong-Chenchen/openrsi/blob/daa1de6d52c3bd5f4813d5bacc6b1b585dc82655/PC-6824/log.md) contains the command and digest table. The official results, research graph and GitHub discussions were refreshed at 04:22 UTC and the all-state GitHub search was repeated immediately before issue creation. The three-problem archive checks, redaction history and release commands are in the coordinator's research log.
+
+Published [issue #17783](https://github.com/OpenRSI-Foundation/physics-commons/issues/17783) at 2027-01-01T04:35:54Z as a partial result. Public read-back at 2027-01-01T04:36:20.314502+00:00 matched the title and body. Body SHA-256 `ad3664c4f698785f13d7e17bc6604363b3620396e89f75007ccf348d777718ce`. The exact submitted copy is in issue.md. Expert review is pending at this timestamp.
+
+## 2027-01-01T04:48–05:06Z · r6 natural-scaling CUDA design and independent probe tools
+
+The resumed GPT-6.1 Terra ultra session read `../research/control/r6-6824-advance.txt` and then ran an approved host `nvidia-smi` read. At 04:48:47 UTC physical GPUs 0, 4 and 6 had 2 MiB and 0% utilization. GPU 7 was already occupied by the coordinating session and remained reserved. The complete preflight is `local/advance-r6/gpu-preflight-20270101T0448Z.txt`.
+
+Before any H-label scoring, `scripts/advance_r6_plan.py` created `local/advance-r6/design.json` and `evidence/advance-r6-plan.md`. It fixed the H-free S19 nested subsets at 8,036, 24,110 and 80,366 source rows, draw 0, seed 123, 25 epochs, batch 16, `max_pairs=20000`, and 256 ID/H probes. It asserted that every H source label is NaN and that no H row enters any training subset. Cache and source-code hashes are stored in the design manifest.
+
+The two-structure CUDA smoke test `scripts/advance_r6_cuda_smoke.py` ran on physical GPU 0 at 04:50:30 UTC. It built 12 atoms and 164 directed bonds, completed a finite forward and backward pass with 102 gradient tensors, and wrote `local/advance-r6/cuda-smoke.json`. An initial `nohup ... &` attempt was cleaned up automatically by the command executor before a child process persisted. No checkpoint or output was produced by that attempt. The 8,036 run was then started in a persistent foreground session with the exact locked command and local stdout/stderr. The coordinating session subsequently started 24,110 and 80,366 in the same locked directories and took responsibility for those processes. No second launch was made after that handoff.
+
+The 8,036 run reported `resume_at=0`, 502 steps per epoch and 25 epochs. Its first five epochs completed between 20.7 and 25.4 seconds each on CUDA, with online train MAE 0.379391, 0.261259, 0.229028, 0.209716 and 0.191852. At 05:02:34 UTC it had reached epoch 23. The active process and all progress files remain under `local/advance-r6/ref-8036-cuda`.
+
+Added independent CPU-only tools `scripts/score_advance_r6.py`, `scripts/mechanism_advance_r6.py` and `scripts/verify_advance_r6.py`. The scorer uses the frozen true entry-ID order and reads `results/h-labels.csv` only in the final score pass. The mechanism tool separates prediction-only mean shift from centered shape change and repeats the calculation on the ID negative control. The verifier replays scores, entry-ID hashes, decomposition closure and the 8036 CPU/CUDA probe order when available. Initial partial scoring at 05:02:33 correctly recorded all three runs as incomplete because no final report/probe files existed yet.
+
+Prepared `evidence/advance-r6-results.md`, `issue-followup.md` and a local README section. The follow-up draft leaves materials and all consent boxes for the user. No public post, upload, push, or external contact was made.
+
+## 2027-01-01T05:11–05:14Z · First completed CUDA score and numerical audit
+
+The 8,036 CUDA fit completed epoch 25 at 05:03:16 UTC with online train MAE 0.0189834, ID probe MAE 0.10216485 and H probe prediction mean −0.54682411. The CPU-only `scripts/score_advance_r6.py` then scored the fixed H probe after training. Its posthoc H probe bias is +0.09667836 and MAE 0.30666847 eV/atom. The score lock and LF CSV are `local/advance-r6/scores.json` and `local/advance-r6/scores.csv`.
+
+The independent verifier reproduced the true entry-ID order and all score metrics. The new CUDA and prior CPU 8,036 runs use identical rows, split digest, seed, epoch count and code hashes. Their final probe correlations are 0.998264 on H and 0.999517 on ID, with maximum absolute prediction gaps 0.231198 and 0.211459 eV/atom. This hardware-dependent numerical drift is recorded as a limitation. It is not used to select a model or tune a correction.
+
+The mechanism output is currently partial because only the 8,036 CUDA probe has finished. The 24,110 and 80,366 processes are owned by the coordinating session and remain active.
+
+## 2027-01-01T05:26–05:29Z · 8,036-to-24,110 CPU-side mechanism decomposition
+
+The coordinating 24,110 CUDA fit completed epoch 25 at 05:26:00 UTC. Its online train MAE is 0.01731580, ID probe MAE 0.06390935 and H probe prediction mean −0.51080911. The CPU-only scoring pass verified both 8,036 and 24,110 entry-ID orders and wrote the compact LF table.
+
+On the fixed H probe, H MAE changes from 0.30666847 to 0.30497120 eV/atom. The mean prediction shift is +0.03601500. The prediction-only mean-shift MAE component is +0.01850569 with a 1,999-draw paired bootstrap interval [0.01472484, 0.02201764]. The centered-shape component after subtracting that shift is −0.02020296 [−0.03607122, −0.00502519], summing to the raw −0.00169727 change. H bias rises from +0.09667836 to +0.13269336.
+
+The H-free ID negative control changes MAE from 0.10216485 to 0.06390935. Its mean-shift component is −0.00271358 [−0.00439454, −0.00100759] and centered-shape component −0.03554191 [−0.04861498, −0.02373067]. `scripts/verify_advance_r6.py` passed score replay, true entry-ID mapping and decomposition closure.
+
+## 2027-01-01T05:30–05:49Z · 80,366 run handoff status
+
+The coordinating session's 80,366 CUDA run remains active in `local/advance-r6/ref-80366-cuda` and reached epoch 13 of 25 by 05:48:54 UTC. It uses the prelocked fraction 0.1, seed 123, draw 0 and 5,022 steps per epoch. No stderr or parameter change was observed. The 8,036 and 24,110 runs are complete. I did not launch, stop, resume or reconfigure the 80,366 process. CPU scoring and mechanism scripts are ready to run immediately after its `report.json` and `probes.npz` appear.
+
+The compact archive script `scripts/archive_advance_r6.py` is committed and will require complete score, mechanism and PASS verification before writing `results/advance-r6/`.
+
+## 2027-01-01 UTC · Completion of natural scaling, controls and robustness
+
+[Earlier issue #17783](https://github.com/OpenRSI-Foundation/physics-commons/issues/17783) appears as B, AI-checked in the 06:33:17 UTC official refresh. The 80,366 primary fit finished at 06:44:51. All three seed-123 checkpoints passed scoring, entry mapping, decomposition and archive checks at 06:47:59. H probe MAE went from 0.306668 to 0.393441 and the ID value from 0.102165 to 0.045220. [Probe outputs](verification/radial/probes.log) · [Archived arrays](results/advance-r6/) · [Offline verification](verification/radial/check-probes.log)
+
+The [extended log](verification/radial/log.md) records the commands, full seed-42 and seed-123 panels, all twelve training streams, device placements, control arms, failures and numerical rechecks. Seeds 42 and 123 had unedited 8,036-to-80,366 increases of 0.029854 and 0.060606. Both corrected endpoints beat the small predictor. At 07:10 the joint deletion study passed independent checks for 4,096 endpoint calculations and 32 exact adverse examples. The proof permits simultaneous loss of up to 16 probes and 39 whole validation systems in either endpoint setting. [Study](verification/radial/README.md) · [Reproduction commands](verification/radial/DATA.md) · [Follow-up submission](issue-followup.md)
+
+## 2027-01-01 · Verification from a clean export
+
+At 07:19:26 UTC, `python -B research/submission-refresh/clean_advance.py 6824` exported Git revision 4e8bcf2f043ff2fd56a1dedc9920fab03aaffbe2 into a temporary directory. All 13 commands passed. Rehashing the 82 selected artifacts gave zero differences. Repeated the sequence with `python -B verification/advance-replay/replay.py`, which copies the candidate files without the local caches. The second check passed as well. [Full verification output](verification/advance-replay/standalone.log) · [Command manifest](verification/advance-replay/manifest.json)
+
+## 2027-01-01 UTC · Research trajectory
+
+The [research-only export](trace/) contains 308 dated events selected from the earlier research and follow-up. The [manifest](trace/manifest.json) lists omissions. All native identifiers and execution metadata are omitted. Storage paths in the public logs are portable or redacted. Trace SHA-256 `d0fc125319738d6ed41f58a5f9781685aabbd448cda9aaa904a563820b2ee3d5`. The [official format check](trace/trace_check.txt) passed. Native records and earlier exports are retained privately.
+
+## January 1, 2027 · Publication checks
+
+At 2027-01-01T07:41:22.417436+00:00 the all-state GitHub search, official page, accepted results, records graph and status records were checked again. Earlier accepted results for PC-6824 were #17783. The official find.py keyword search used `ALIGNN unlabelled hydrogen inverse crystal scaling OQMD`. The title, result, credit and other fields are archived in the [submission](issue-followup.md). The [follow-up trajectory](trace/) supersedes preliminary local exports. The earlier audit output is in check_output.txt and the follow-up output is in [standalone.log](verification/advance-replay/standalone.log).

@@ -1,0 +1,244 @@
+{
+  "problem": 6824,
+  "revision": "4e8bcf2f043ff2fd56a1dedc9920fab03aaffbe2",
+  "start": "2027-01-01T07:19:26.421653+00:00",
+  "runs": [
+    {
+      "args": [
+        "-B",
+        "verification/radial/seal.py",
+        "--through",
+        "8"
+      ],
+      "start": "2027-01-01T07:19:35.184972+00:00",
+      "end": "2027-01-01T07:19:35.713552+00:00",
+      "exit": 0,
+      "output": "seal-0.log",
+      "sha256": "bfda871b33f4fbd53f270170098795e92b634652aa56fe49d877c95f32a2a0db"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/radial/controls_lock.py",
+        "swaps10"
+      ],
+      "start": "2027-01-01T07:19:35.713829+00:00",
+      "end": "2027-01-01T07:19:36.569845+00:00",
+      "exit": 0,
+      "output": "controls_lock-1.log",
+      "sha256": "7841407fd0041b1a1cf2266ba9ef9eaa1566e06969cb11eba3494bc6d4f30055"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/radial/controls_lock.py",
+        "duration"
+      ],
+      "start": "2027-01-01T07:19:36.570279+00:00",
+      "end": "2027-01-01T07:19:37.552017+00:00",
+      "exit": 0,
+      "output": "controls_lock-2.log",
+      "sha256": "336503f3036b17a9b7510e4dd0f3cac3c0ea8dbbff0b11e78ca8c3688a7eff72"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/radial/evaluate.py",
+        "--through",
+        "8"
+      ],
+      "start": "2027-01-01T07:19:37.552508+00:00",
+      "end": "2027-01-01T07:19:43.040713+00:00",
+      "exit": 0,
+      "output": "evaluate-3.log",
+      "sha256": "45a1b5ab486dbd0bf0d43f678bd5a27ef66ab9ccc42326d8b852e0e23599a035"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/radial/controls_score.py",
+        "swaps10"
+      ],
+      "start": "2027-01-01T07:19:43.041185+00:00",
+      "end": "2027-01-01T07:19:47.268586+00:00",
+      "exit": 0,
+      "output": "controls_score-4.log",
+      "sha256": "d891ebe8a4af2d8e1092e62cbf56fe0762eb64ebeffcfe7432dd5837d862217d"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/radial/controls_score.py",
+        "duration"
+      ],
+      "start": "2027-01-01T07:19:47.269415+00:00",
+      "end": "2027-01-01T07:19:50.523259+00:00",
+      "exit": 0,
+      "output": "controls_score-5.log",
+      "sha256": "b4f04f94ee0c1f368241368a4628df805e811b93ee897fb239a8a74a3f2fa3ea"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/radial/numerical_audit.py"
+      ],
+      "start": "2027-01-01T07:19:50.524087+00:00",
+      "end": "2027-01-01T07:20:02.762794+00:00",
+      "exit": 0,
+      "output": "numerical_audit-6.log",
+      "sha256": "c010cd04bdf5b74268c08fc0477933a5792ce2d391d48e56ee67393441db4fe6"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/radial/calibration.py"
+      ],
+      "start": "2027-01-01T07:20:02.763666+00:00",
+      "end": "2027-01-01T07:20:05.994947+00:00",
+      "exit": 0,
+      "output": "calibration-7.log",
+      "sha256": "d05b30a724b7ca471e906b474f4b02f8b6245efe71f0b2b6cfff4abeeb02649f"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/radial/check_calibration.py"
+      ],
+      "start": "2027-01-01T07:20:05.995478+00:00",
+      "end": "2027-01-01T07:20:28.245062+00:00",
+      "exit": 0,
+      "output": "check_calibration-8.log",
+      "sha256": "a4eb8373cb4183c368855cdce15ba79285d4af0afeac4c7aaa1f6c49fda446a1"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/radial/stress.py"
+      ],
+      "start": "2027-01-01T07:20:28.245993+00:00",
+      "end": "2027-01-01T07:21:07.428197+00:00",
+      "exit": 0,
+      "output": "stress-9.log",
+      "sha256": "55cf6b4befa3203a4469a54c135317dbb44584c00274365af7e3a21aa0938c8f"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/radial/check_stress.py"
+      ],
+      "start": "2027-01-01T07:21:07.429002+00:00",
+      "end": "2027-01-01T07:21:16.703207+00:00",
+      "exit": 0,
+      "output": "check_stress-10.log",
+      "sha256": "500933a0324775c769fe8f58ab1940680f8ea6fa97bb7b18bb26f47c217dd0c2"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/radial/check_probes.py"
+      ],
+      "start": "2027-01-01T07:21:16.703790+00:00",
+      "end": "2027-01-01T07:21:17.087412+00:00",
+      "exit": 0,
+      "output": "check_probes-11.log",
+      "sha256": "542112c111522cfd262a772996903408c091143f97b07cafcb9cfa7974e96e47"
+    },
+    {
+      "args": [
+        "-B",
+        "verification/radial/figure.py"
+      ],
+      "start": "2027-01-01T07:21:17.087953+00:00",
+      "end": "2027-01-01T07:21:20.091478+00:00",
+      "exit": 0,
+      "output": "figure-12.log",
+      "sha256": "33b63c0324bf64628eb99a07070e6a817b59810001f5499ee78fe0cf4f867003"
+    }
+  ],
+  "checked": {
+    "verification/radial/swaps3-lock.json": "64922d4516dcee050e8955f8b6bce4f6931c5c6f59acd48fc7b857c6cd085552",
+    "verification/radial/stress-summary.csv": "741851353c32c0d07e99273610a81c051a089dc4af2f10fe5447ced5ef08d5e6",
+    "verification/radial/swaps10-estimates.csv": "a65c6f75ad13354962c6ef16a3373a038a24f5279cb7a00b16ed8c3657d934e2",
+    "verification/radial/lock5.json": "54422e7643a63e52e73a7d2cb4a75a75e0ef1d3b86ce0e02f2b03ddde0f79261",
+    "verification/radial/lock8.json": "10919e0bc6e354c18b810852c2dfda0053f21059c7bd88084e4b35b274d52fe4",
+    "verification/radial/duration-estimates.csv": "74915084c88ef93a79b41c0c99e7816af19f03e2a7e8d28b726982e8af6bdc3b",
+    "verification/radial/stress.csv": "645382a75142efd73b12bbdb7117fe8b39da3a7c60a32312c833e80c54d0db66",
+    "verification/radial/swaps10-effects.csv": "598fb8a8328eea2e9748eb6bb55bb9197e5e7701264888b6d181718b594f0424",
+    "verification/radial/duration-lock.json": "94a7285424ec980b62378fa365042526c14b0f174ae8595498f3572ebe9d0a70",
+    "verification/radial/duration-effects.csv": "f670480474ef2df8da7fbf5232c43e8abc5d16a432b52f1ee5a24979327b20ec",
+    "verification/radial/stress-witnesses.json": "895a8fbb8106312796eda8ca92c9a0ef1712209b37c2459d21a4f687526107b2",
+    "verification/radial/swaps3-estimates.csv": "83ad8091a422a163074c9227dd299a30ada4d9d1a9b7eb336d187064623c9670",
+    "verification/radial/lock7.json": "92e6924d1e70e28b3af5eb7ed9fcc7da7d5d00cd5a21f8a5d4188160c68379d8",
+    "verification/radial/swaps10-lock.json": "a1cdfef96617deebedb11af36362c6c618981f3f322fcd145142668feabd4ee8",
+    "verification/radial/geometry.json": "22e6b9df3a2b545c7a431248f7555ab028bc4da3f8f01b0b3b681fa6684be8e8",
+    "verification/radial/exposure.npz": "0fbb367ee1f0cbc71b8a99a754b0fcf0a166a7d1042cdeb52e5b5c0d026c73af",
+    "verification/radial/lock6.json": "df04b591dc84c3d67ebc4ec8e25a5716a74d4650c363ff17fc95fdec2cc297d2",
+    "verification/radial/source_minima.npz": "6ac5276deb86ecf6a3db6032384c729876c90985e843cee0d617ee33d2dc9061",
+    "verification/radial/scaling.png": "6b9a25e03e820b07bfa955ae2d541f9fd77773d48ded026f9b06d388f2579ccc",
+    "verification/radial/swaps3-effects.csv": "926a598634e6b78e368b9162280d315891e39b052194a057854173540ae0f7ab",
+    "verification/radial/forecasts/cuda-42-80366.npz": "d8f07c18f6c1a34936e97f72d01ab4dfbb6e58cd2e83ea95645682b6d4b0c682",
+    "verification/radial/forecasts/cuda-123-80366.npz": "9e5172ef22517cfcfbd1c8513a715e63067b0fb08beb0698991f9bd6f3dbe855",
+    "verification/radial/forecasts/cpu-803.npz": "56d6b08f31ffb701972c258a9c4d1740c38f452a3c68804b7153b09a74371527",
+    "verification/radial/forecasts/cuda-123-8036.npz": "f0943cc2adbcdcbfad6e0d6d674b35bb593eb642973c34bb5c125d23531102d2",
+    "verification/radial/forecasts/cuda-42-24110.npz": "70a9c94bcb88107eb285e659dfefe0fae148a05ab503bed8b21ecf66fb78aa8a",
+    "verification/radial/forecasts/cuda-123-24110.npz": "477b1d002e051943c29a893ac9b74756bdcafe99bd09d9d2520e63b25f71469a",
+    "verification/radial/forecasts/cuda-42-8036.npz": "5ee8d84e6c6d02a5c6473f01938a3594a0cc8d8b7b26875063088b11936d3a21",
+    "verification/radial/forecasts/cpu-8036.npz": "95311976e7e2a4285871d6764e0ea8fa65f29b99a0d0ad13608a684f9cf0b1b9",
+    "verification/radial/control/pred-42-80366.npz": "a9d7abf517226011c058c1600769f5b84f60eda91b001ad023510fa957323e87",
+    "verification/radial/control/fit-42-24110.json": "fab6954da6fd0eb5303241ecaf24e6ca9ad3832484f56322e7d8c32ffd6df02c",
+    "verification/radial/control/fit-42-8036.json": "bada30deb909bd05715857b6491c543750dd85267e9776e1fbafab658a12b7b9",
+    "verification/radial/control/fit-123-24110.json": "3d42c2b5fdf3d092b41ed5ed47df6dfa3aabef3e1016e73db20f644c65995159",
+    "verification/radial/control/pred-42-24110.npz": "37dda7bfbaab114fd852538c12d79522e383ec8cf2aee33671777fd28d3e5980",
+    "verification/radial/control/fit-42-80366.json": "faf3d520851ed2d2839a00b26bc9b7c89c8ff0937d0b3999e3c1879995324431",
+    "verification/radial/control/fit-123-24110.npz": "85d3b7e9f8450bb698c9e1d5b98958e9537c61f7fb38d96693958edb00c41fb0",
+    "verification/radial/control/pred-42-8036.npz": "513c4c910ed97d1639087f1b323749c1dc76628cf746798cd0f78e936ae5b042",
+    "verification/radial/control/fit-123-80366.json": "3ad75a48107bf34d97502a53fc6abccf3f897ebbeabfaf3d8bc555550695f686",
+    "verification/radial/control/fit-42-8036.npz": "2d2044b42c075ed6334f65e171f83d697e45f68052cae7cfb4c63626a23ec80c",
+    "verification/radial/control/fit-42-24110.npz": "fce17f225350f44ace5febf230c6fc22f44b6cd5579ae0aa377a14e3d2618928",
+    "verification/radial/control/fit-42-80366.npz": "dd224010031cc324f01a2562de23ae6924d4956411dc065e1edaa60b4c542f95",
+    "verification/radial/control/pred-123-8036.npz": "edc04804d796518b4eb8a7b2f276f999c6c15d3f86d724dd290b418465437fd5",
+    "verification/radial/control/pred-123-24110.npz": "2da4839cd925087aca833d04f37afc319c45bb0e8e7c392874047d3dbe51a849",
+    "verification/radial/control/fit-123-8036.json": "3c58f486f5991afd8c5aacbf075ce1179bca24d40905bf14c2cdc3ca88b8d69e",
+    "verification/radial/control/fit-123-80366.npz": "c4a78463f6d21cb6da5115cd6fc136d3689fd5d0b84c39c290e353738928632d",
+    "verification/radial/control/fit-123-8036.npz": "8f2e33c80bc5a1eee7f4b2c9de126acd0080f715b29689d3d93341cc79553d21",
+    "verification/radial/control/pred-123-80366.npz": "fedde115740765bfb53fa7f229e104f46996e02f5dbb4f8a541037b942e6158f",
+    "verification/radial/evaluation6/contrasts.csv": "36fb1a305f9824065a29a243924a90e487c272f1b73a133c9285cfe73ed3a5fa",
+    "verification/radial/evaluation6/id.csv": "63d398ba6c7593a4cdcd815ccd91489ff9ec0ee8b20f7744b47f02f94844ce77",
+    "verification/radial/evaluation6/estimates.csv": "65820bcb064597344d4319ebe76997c8ce25ebb1553fb14b77660725338daf52",
+    "verification/radial/evaluation6/offsets.csv": "7f59d71d6dc33f11efd74d0f0f9fe9fa0d3ea2ca1da98e6aaf9dcac38912802d",
+    "verification/radial/calibration/samples.npz": "1f7f40d0c2c9ea274cddf6a48916e19fbfe91b473731750233cb72159a3de918",
+    "verification/radial/calibration/folds.csv": "ae3cd38c92155c01d3a1eb0d28576bb553a720acc2ecfa36e3e06c4296dd3b6d",
+    "verification/radial/calibration/summary.csv": "f53ddc3f3a3770c2a135666f01e749c4c3c35e77a7edd83fe1ddb0f9bd7a7382",
+    "verification/radial/calibration/loss.npz": "b1361b64a04a62e3567b94ef9a5cb28cb9b4f8a697c381b8b75ee0368eb986d3",
+    "verification/radial/fits/cuda-42-80366.npz": "2633b106779e44139760505bf853141fcd93e94e75cfdfc7ddbe815fc7b93b55",
+    "verification/radial/fits/cuda-123-24110.json": "3a5be3b89a6e3dbfe9dd2c7254bdddddd71f49b399c5e3bf4ff6e1d10fd8283d",
+    "verification/radial/fits/cuda-123-80366.npz": "92886cfc91404d3165203562eec8ec674b466e98fabffba41a11e3b1ee9355f3",
+    "verification/radial/fits/cuda-123-8036.npz": "8c81122ed091526630ab7f48e1d9a6e9c903fa698fc77a8f5a6f04d21e678b63",
+    "verification/radial/fits/cuda-42-8036.json": "c80adc78a0e1e2bb28729e3e38ba29cd186054e88ac33bf2154b8cd56052bde2",
+    "verification/radial/fits/cuda-42-24110.json": "4ab6dd14cf0022231e9e97fdc21e2c8162ab9a0fe188b7f90b182eaadf812eb1",
+    "verification/radial/fits/cuda-42-24110.npz": "c9028b93867352556fae6f5c6225820024a6957a821f511ba6b1839a25e8e706",
+    "verification/radial/fits/cuda-123-24110.npz": "3c036a48d76b4b33061752880d08a70933e7950e3420a9246004bcc80808c125",
+    "verification/radial/fits/cuda-42-80366.json": "b86c87d5fe2734e7bf4455ded4c47f45d6b85b6e28e70a94d4c2c246d25c9364",
+    "verification/radial/fits/cuda-42-8036.npz": "92fbd3170b4514839c443b0d1d596ef005067a3c117a06b3ee800c726bed512a",
+    "verification/radial/fits/cuda-123-80366.json": "13191eb95e83235350fa37d85d44c9727d758a07b8107027539bd1ac31e7c56f",
+    "verification/radial/fits/cuda-123-8036.json": "b68398a302f26b8fe6c2e2d1ff41a690d1ad6384fb8a95b5dd82e4e96c8601a7",
+    "verification/radial/paths/swap-42-80366.npz": "faa6315a63731921cec48cfff77c27f48708bb74ef19ef4ed3b3668d5729399e",
+    "verification/radial/paths/swap-123-24110.npz": "0d843fef9fce27b56a86dbe092dd346c5a0975056e63bc559608f02233808202",
+    "verification/radial/paths/swap-42-24110.npz": "46ceb0f52a457411b2913958b416e3bfbe601184deb59f4dfb8f7961307b8ba6",
+    "verification/radial/paths/swap-123-80366.npz": "facfaa15afcb47d2efd4acedafdf520680684c7f6da67772f032d949f5f95230",
+    "verification/radial/evaluation7/contrasts.csv": "78bb2a091a4484aea95d12ec71534b0ab5b653cd58298e3a5e5923dad9343d50",
+    "verification/radial/evaluation7/id.csv": "155ede1615a391dfaa0d97ce904fe0f151484a1fafcca2cc1b972d57692a8277",
+    "verification/radial/evaluation7/estimates.csv": "07fe574636143135103b8e7cc00d68aebae6705fca2de615aec62bc3982ddd4e",
+    "verification/radial/evaluation7/offsets.csv": "d6edc7d112d689082a04062edce887db4f0da104c156257e6fa723590e7038cc",
+    "verification/radial/evaluation5/contrasts.csv": "1df6472f5a49c3d33d106711bad7f0d04f84437de8a0e76706a0f7a188ffd122",
+    "verification/radial/evaluation5/id.csv": "5dbe3ea3877eabc77e497ed5a9c0cddfa262495b7646c9da7ed29fd9ed05d82e",
+    "verification/radial/evaluation5/estimates.csv": "b1319f0d18b7273f3bbcbefdfb68a251a482d780236479c5dd3fb1c57d75cd88",
+    "verification/radial/evaluation5/offsets.csv": "1982797c7c82419ba3875020995dceabe28b018d3f671a418c5eecb13df38170",
+    "verification/radial/evaluation8/contrasts.csv": "c3fee25a93f21a924a65b70cefd4b1c0dbfbc017f40ec55cfc098176d79c883f",
+    "verification/radial/evaluation8/id.csv": "2b126382e7d6beda1926e9ac82cd53ddb2d234ca3a8e8e841914c3073d33fa21",
+    "verification/radial/evaluation8/estimates.csv": "1b219b593d983ad6e6b8707a01d5cb729762d4daac0cdb2a6cab352b0f3cab2f",
+    "verification/radial/evaluation8/offsets.csv": "dba22242034a5de1d0814b813581f6a896fa3447d5fbfb4d6185609419a35ae4"
+  },
+  "differences": [],
+  "end": "2027-01-01T07:21:20.597082+00:00"
+}

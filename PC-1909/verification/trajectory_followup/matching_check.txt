@@ -1,0 +1,4 @@
+all eligible explicit electronic-false six-atom cases 14
+triplets 14 unique trajectories 42 space_group_counts {('electronic_false', 'True'): 14, ('clean', 'False'): 11, ('ionic_limit', 'True'): 10, ('ionic_limit', 'False'): 4, ('clean', 'True'): 3}
+maximum_relative_initial_volume_difference 0.03752447730770424803158783712
+Independent matching checks PASS
