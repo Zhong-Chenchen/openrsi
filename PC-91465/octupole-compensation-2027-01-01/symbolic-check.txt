@@ -1,0 +1,6 @@
+Executed independent SymPy coefficient solve on 2027-01-01 06:19 UTC:
+p0 (D - E)*(D**2 - 5*D*E - 11*D + 5*E**2 + 25*E + 24)/(D*(D - 8)*(D - 3))
+p1 3*E*(D - E)*(2*D - 3*E - 7)/(D*(D - 8)*(D - 3))
+p2 5*E*(D - E)*(E - 3)/(D*(D - 8)*(D - 3))
+p3 E*(E - 8)*(E - 3)/(D*(D - 8)*(D - 3))
+sharp threshold boundary checks passed
