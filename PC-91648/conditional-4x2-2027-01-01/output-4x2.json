@@ -1,0 +1,115 @@
+{
+  "w": 4,
+  "h": 2,
+  "states": 55,
+  "rates": [
+    5,
+    13,
+    25,
+    18,
+    11,
+    7,
+    3
+  ],
+  "results": [
+    {
+      "p": "EEENEN",
+      "A": 38,
+      "B": 851,
+      "count": 749731,
+      "positive": true
+    },
+    {
+      "p": "EEENNE",
+      "A": 35,
+      "B": 694,
+      "count": 567692,
+      "positive": true
+    },
+    {
+      "p": "EENEEN",
+      "A": 30,
+      "B": 823,
+      "count": 580215,
+      "positive": true
+    },
+    {
+      "p": "EENENE",
+      "A": 28,
+      "B": 641,
+      "count": 425624,
+      "positive": true
+    },
+    {
+      "p": "EENNEE",
+      "A": 26,
+      "B": 644,
+      "count": 399924,
+      "positive": true
+    },
+    {
+      "p": "ENEEEN",
+      "A": 20,
+      "B": 786,
+      "count": 375708,
+      "positive": true
+    },
+    {
+      "p": "ENEENE",
+      "A": 19,
+      "B": 614,
+      "count": 281212,
+      "positive": true
+    },
+    {
+      "p": "ENENEE",
+      "A": 18,
+      "B": 631,
+      "count": 275747,
+      "positive": true
+    },
+    {
+      "p": "ENNEEE",
+      "A": 17,
+      "B": 578,
+      "count": 239870,
+      "positive": true
+    },
+    {
+      "p": "NEEEEN",
+      "A": 13,
+      "B": 744,
+      "count": 230640,
+      "positive": true
+    },
+    {
+      "p": "NEEENE",
+      "A": 12,
+      "B": 587,
+      "count": 170230,
+      "positive": true
+    },
+    {
+      "p": "NEENEE",
+      "A": 11,
+      "B": 600,
+      "count": 161400,
+      "positive": true
+    },
+    {
+      "p": "NENEEE",
+      "A": 10,
+      "B": 552,
+      "count": 136344,
+      "positive": true
+    },
+    {
+      "p": "NNEEEE",
+      "A": 9,
+      "B": 514,
+      "count": 115136,
+      "positive": true
+    }
+  ],
+  "total": 4709473
+}
