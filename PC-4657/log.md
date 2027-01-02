@@ -1,5 +1,11 @@
 # PC-4657 research log
 
+This log records the state of the research at each entry's timestamp. Paths
+beginning with `research/` or `verification/` refer to the local research
+archive. The public package includes selected research records, while the
+third-party PDFs, extracted texts and some historical replay files remain in
+that archive.
+
 ## 2027-01-01T05:33:48+00:00 · Selection
 
 At 2027-01-01T05:12:51.143962+00:00 the coordinator checked the official statement, accepted index, record graph, status and all-state GitHub issue search with `python3 -B research/submission-refresh/refresh_five.py round8`. There were no direct issue matches, listed results or linked threads for this problem. The local source snapshot is `research/submission-refresh/round8/refresh-20270101T051242Z`. [Problem](https://openrsi.foundation/openrsi-physics/commons/p/PC-004657/) · [Participation instructions](https://openrsi.foundation/openrsi-physics/join.txt)
@@ -8,7 +14,7 @@ At 2027-01-01T05:12:51.143962+00:00 the coordinator checked the official stateme
 
 Read the frozen round8 snapshot (`research/submission-refresh/round8/refresh-20270101T051242Z/{join.txt,pc-4657.html,founding.json,review.json,issues-4657.json,accepted.json,graph.json,solution.yml}`) and `research/submission-refresh/round8/related/PC-4657.json`. Opened the local source texts/PDFs for arXiv:2410.05784 and arXiv:2409.12113; the exact Eq. (4), Fig. 4 caption, and Appendix H/C/D passages are recorded in the source-audit notes to be committed. No accepted PC-4657 solution is listed; the lexical GitHub snapshot has two unrelated false-positive issue matches.
 
-Environment command: `python3 - <<'PY' ...` reported Python 3.10.15, NumPy 2.0.1, SciPy 1.14.1, Shapely 2.0.6. Work is restricted to `PC-4657/`; all generated data and failures will remain there.
+Environment command: `python3 - <<'PY' ...` reported Python 3.10.15, NumPy 2.0.1, SciPy 1.14.1, Shapely 2.0.6. At the time, work and generated data were restricted to `PC-4657/` in the local research archive.
 
 ## 2027-01-01T06:47:25Z · Exact 2-D baseline implementation
 
@@ -38,7 +44,7 @@ and clipped terminal audit in results/terminal_lp_audit.md.
 
 Code added: src/lp_calippso.py and src/run_multibody.py. The joint LP maximizes a common radius increment over all mobile-obstacle tangents and (in coupled mode) mobile-mobile tangents on the same periodic torus. no_pair removes only mobile-mobile constraints and uses the identical obstacles, starts, trust region and tolerances. Each terminal record retains active contact rank/nullity, Gram singular values, exact minimum gap, iterations and LP backtracks.
 
-The first M=25,K=500 invocation yielded no output within the 30 s shell window; its progress was retained. The same process later completed all three samples (537.1 s total, with n=4 almost entirely singleton and four no-pair LP backtracks), so data/multibody_M25_K500/ is preserved as a resolution-failure record and is not used for a claim. A separate complete diagnostic run was:
+The first M=25,K=500 invocation yielded no output within the 30 s shell window; its progress was retained in the research archive. The same process later completed all three samples (537.1 s total, with n=4 almost entirely singleton and four no-pair LP backtracks), so data/multibody_M25_K500/ is preserved as a resolution-failure record and is not used for a claim. A separate complete diagnostic run was:
 
 PYTHONPATH=src python3 src/run_multibody.py --M 16 --samples 2 --starts 150 --n 1,2,4 --out PC-4657/data/multibody_M16_K150
 
@@ -96,7 +102,7 @@ check_harness.sh now selects PYTHON, then PYTHON3, then python3/python from PATH
 **Historical validation only:** subsequent review found the geometry and LP
 errors marked above; its result must not be treated as the current audit.
 
-Portable check_harness.sh completed with PYTHON set to the available scientific interpreter; check_output.txt ends with reproducibility_harness=pass. bash -n, py_compile for all src scripts, document/source whitespace checks, the explicit geometry certificate assertions and the strict_v2 LP assertions passed. The manifest below is regenerated after these outputs and excludes temporary __pycache__ and pyc files; retained raw/failed runs remain under data/.
+Portable check_harness.sh completed with PYTHON set to the available scientific interpreter and reported reproducibility_harness=pass. bash -n, py_compile for all src scripts, document/source whitespace checks, the explicit geometry certificate assertions and the strict_v2 LP assertions passed. The manifest at that checkpoint was regenerated after these outputs and excluded temporary __pycache__ and pyc files; selected raw and failed runs remain under data/.
 
 ## 2027-01-01T08:42:51Z and 08:50:41Z · Independent terminal audit and retries
 
@@ -141,9 +147,10 @@ data/lune_singleton/theory_stdout.txt; the latter records its full output.
 
 The original Folena paper already reports one-simplex frequencies. The opened
 2013 Aldous notes at 09:13:23 UTC and Draganov et al. paper at 09:14:22 UTC
-state the prior Gabriel/critical-edge empty-diameter-disk condition; originals,
-extracted texts, hashes and the sandboxed DNS failure are retained under
-data/lune_singleton/. The issue #12744 record also has a distinct escape-lune
+state the prior Gabriel/critical-edge empty-diameter-disk condition. The
+originals and extracted texts were held in the research archive, and source
+hashes and the sandboxed DNS failure are documented under data/lune_singleton/.
+The issue #12744 record also has a distinct escape-lune
 argument. The contribution is scoped accordingly, without an exhaustive
 priority claim.
 
@@ -228,20 +235,23 @@ was made.
 Read the main-session clean export report for 630fff68: all 17 commands
 passed, 15 listed outputs were byte-identical, nine were equivalent apart
 from recorded timing fields, and all 22 terminal arrays reconciled. Its
-unaltered report is retained in data/dimensions/parent_replay_report_630fff6.json.
+unaltered report was retained in the research archive as
+data/dimensions/parent_replay_report_630fff6.json.
 No additional LP work was requested or performed in this audit.
 
 Read Folena et al. Fig. 4 and Appendices C/H and the already opened issue
 records #12744 and #13999. The specified Edelsbrunner–Nikitenko–Reitzner
 arXiv:1607.05915 original was opened at 13:34:31 UTC; Theorem 1 and Eqs.
-(33), (34), (53), (62)–(67), (81) were checked. Its SHA-256, original PDF,
-extracted text and prior-work boundaries are in data/dimensions/. A first
+(33), (34), (53), (62)–(67), (81) were checked. Its SHA-256 and prior-work
+boundaries are documented in data/dimensions/README.md and notes_literature.md.
+The original PDF and extracted text were held in the research archive. A first
 sandboxed fetch could not resolve arxiv.org; the approved read-only retry
 succeeded.
 
 ## 2027-01-01T13:39:37Z · Independent dimensions and geometry checks
 
-Copied the main session's dimension script and original output unmodified.
+Copied the main session's dimension script and original output unmodified in
+the research archive. The script is included under data/dimensions/.
 Its 524,288-sample-per-dimension, seeds 4657002–4657005 replay finished at
 13:36:51 UTC and was byte-identical. The separately implemented 72-digit
 interval theory was generated at 13:37:33 UTC; d=2,3,4 critical-simplex
@@ -251,10 +261,9 @@ UTC. Its largest mixed-moment or shape deviation was 2.124 jackknife
 standard errors; all sampled step and segment margins were positive.
 
 The first new sampler attempt failed at 13:39:18 UTC: NumPy batched solve
-required a trailing RHS dimension. The bug was corrected before replay; the
-redacted traceback is in data/dimensions/independent_attempt1_redacted.err and
-the unredacted original remains in ignored verification/dimension_failure_raw/.
-See data/dimensions/README.md for commands, inputs, versions and full outputs.
+required a trailing RHS dimension. The bug was corrected before replay. The
+redacted and unredacted tracebacks were retained in the research archive.
+See data/dimensions/README.md for the available commands, inputs and outputs.
 
 ## 2027-01-01T13:45:36Z · Allocation and marked-law certificate
 
@@ -276,8 +285,9 @@ passing by 13:57:56 UTC. It reran the fixed-dimensional interval formulas,
 the independent spherical and geometric checks, the midpoint TV certificate
 and independent checks of 36 derivative points, together with the earlier
 non-LP planar tests. It explicitly reused the previously recorded LP results
-and did not run an LP. README, solution and full fixed-dimensional proof
-hashes in check_output.txt match the files.
+and did not run an LP. The historical transcript in
+data/revision_history/check_output_before_logarea.txt records hashes for the
+README, solution and fixed-dimensional proof at that checkpoint.
 
 The official issue-field check at 13:56:12 UTC confirmed all 18 fields in the
 required order, the exact contributor line, both model names, and four
@@ -302,10 +312,10 @@ or signature was made.
 ## 2027-01-01T15:28:59Z · Log-area extension and retained audit
 
 The starting local revision was 004feeb07df902efc64c7dc03c7ce1b1a5f3fb2f;
-the coordinator's five independent checks of that revision passed, with the
-original report copied to data/log_area/parent_replay_report_004feeb.json.
-The prior confirmed parent angular audit and its replay are retained in the
-same directory. The earlier parent log_area_split.json unconditional
+the coordinator's five independent checks of that revision passed. The
+original report and replay were retained in the research archive. The prior
+confirmed parent angular audit is included under data/log_area/. The earlier
+parent log_area_split.json unconditional
 singleton-variance field is invalid because it used a fixed-Z=1 probability;
 only the corrected parent_log_area_verified.json is used here. Its numerical
 singleton probability is 0.5261607543505886 and its numerical variance lower
@@ -342,10 +352,10 @@ The actual configured interpreter was used in place of python3. The saved
 previous harness transcript is data/revision_history/check_output_before_logarea.txt.
 The new mode ran no simulations and no LP. The 18 official issue headings,
 the exact contributor line and the four unchecked confirmations passed the
-local schema check; output is data/log_area/issue_schema_stdout.txt. The
-original PDF, failed/superseded results, LP records and earlier certificates
-remain preserved. No multi-particle basin-volume or asymptotic suppression
-conclusion is established.
+local schema check, with its output recorded in the research archive. The
+original PDF was held in that archive. Selected failed or superseded results,
+LP records and earlier certificates are included under data/. No multi-particle
+basin-volume or asymptotic suppression conclusion is established.
 
 ## 2027-01-01T15:42:37Z · Clean staged-tree replay
 
@@ -365,9 +375,17 @@ communication or publication was involved.
 The follow-up proof review checked the shell and termination arguments, variance and TV certificates, and the planar first-contact implication. Expanded the latter to specify the empty circle and uniqueness of the adjacent triangle. Counts of adjacent predecessors do not enumerate the entire basin.
 2027-01-01T17:16:40Z  replayed current HEAD 9f488b8 with python3 and CHECK_MODE=logarea; deterministic log-area and scalar-TV checks passed.  Certified TV lower bound 0.2951699659154018, fixed-Z=1 variance lower bound 0.05376954803247463, and planar shape log variance 0.07032240013172104.
 2027-01-01T17:19:00Z  finite-n extension: derived and added submission/finite_n_extension.md.  The note proves exact Cartesian-product basins and n-fold log-volume variance for a deliberately decoupled no-pair map, and an induction criterion for pair-coupled/no-pair trajectory identity on a separated sector.  It explicitly records why the current common-radius joint LP does not automatically satisfy the product hypotheses.
-2027-01-01T17:24:00Z  reran the deterministic certificate scripts into results/head_replay/ and stored SHA-256 hashes in results/head_replay_summary.json.  The archived outputs reproduce the current proof metrics without relying on an external environment path.
-2027-01-01T17:27:16Z  independently replayed the current package archive at revision 21a5084 with research/submission-refresh/replay4657.py.  The clean extracted tree passed dimensions, independent dimensions, marked-TV Taylor, derivative audit and the parent dimension sample.  Report: research/submission-refresh/round8/replay-4657-20270101T172659Z/report.json.
+2027-01-01T17:24:00Z  reran the deterministic certificate scripts into results/head_replay/ and stored SHA-256 hashes in results/head_replay_summary.json.  The archived outputs reproduce the proof metrics at that checkpoint without relying on an external environment path.
+2027-01-01T17:27:16Z  independently replayed the package archive at revision 21a5084 with research/submission-refresh/replay4657.py in the local research archive.  The clean extracted tree passed dimensions, independent dimensions, marked-TV Taylor, derivative audit and the parent dimension sample.  The report was recorded in that archive at research/submission-refresh/round8/replay-4657-20270101T172659Z/report.json.
 
 ## 2027-01-01 17:50 UTC · Review of the finite-n hypotheses
 
 The midpoint rule on a truncated optimal segment gives a counterexample to the earlier deterministic-selector argument. Added the explicit restriction property and a fixed lexicographic sufficient rule. The separation inequality guarantees feasibility even at equality, where a pair constraint can bind. The volume statement additionally requires coordinatewise termination on the product basin, and the logarithmic identity assumes positive state volumes. These are hypotheses for the exact analytic model. The documented HiGHS runs remain diagnostics. Inventory commands were `python3 -B src/create_manifest.py` and `python3 -B src/create_manifest.py --verify`. The separate coordinator replay is indexed in the project research log.
+
+## 2027-01-02 · Submission literature refresh
+
+The 04:14 UTC official snapshot showed accepted PC-4657 results #18681 and #19342. Opened both issue records and their pinned manuscripts. Qian's #18681 gives an interacting ascent with factorized basins and a conditional count–geometry variance identity. Kuang's #19342 independently states the same planar singleton criterion, lune area and conditional probability, then derives a two-term small-basin expansion. Updated the issue draft, README and proofs to cite these results and identify their overlap. The explicit bulk variance and TV bounds and the all-fixed-dimension allocation argument are the focus of the present submission.
+
+## 2027-01-02 04:37–04:38 UTC · Independent release check
+
+The [independent replay](verification/release-20270102/README.md) reproduced six numerical files after accounting for timestamps and the input path. The interval certificate gives the planar shape log variance in [0.07032240013171419, 0.07032240013171422]. The 17:16 UTC log entry above records a numerical approximation. The [selected tool events](trace/README.md) include development and correction records from January 1.

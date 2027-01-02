@@ -1,0 +1,20 @@
+Comparisons ignore generated_utc and the expected gap_input path difference.
+check_marked_tv_taylor.json == marked_tv_taylor.json: PASS
+check_log_area_certificate.json == log_area_certificate.json: PASS
+check_log_area_independent.json == log_area_independent.json: PASS
+replay_dimensions.json == dimensions.json: PASS
+replay_dimensions_independent.json == dimensions_independent.json: PASS
+replay_marked_tv_derivatives.json == marked_tv_derivatives.json: PASS
+Source, copy and post-run source hashes: PASS
+Stored numerical reference hashes between source and copy: PASS
+TV lower-sum enclosure: [0.2951699659154018, 0.2951699659154019]
+Fixed Z=1 variance lower-bound enclosure: [0.05376954803247463, 0.05376954803247464]
+Shape log-variance enclosure: [0.07032240013171419, 0.07032240013171422]
+Numerical TV bounds, lower and upper: 0.2975693980072983 0.43238628100795673
+d=2: log-variance coefficient [0.02647073382535961, 0.026470733825359617]; TV coefficient [0.03340703591362673, 0.033407035913626745]; max sampled deviation 1.194960050013876 SE
+d=3: log-variance coefficient [0.03410679960689908, 0.034106799606899094]; TV coefficient [0.057104207485899165, 0.05710420748589918]; max sampled deviation 1.5957318656660993 SE
+d=4: log-variance coefficient [0.02852558160601775, 0.028525581606017758]; TV coefficient [0.06576978482632287, 0.0657697848263229]; max sampled deviation 1.8143975427246728 SE
+d=5: log-variance coefficient [0.019507473863152883, 0.01950747386315289]; TV coefficient [0.06363070873792702, 0.06363070873792705]; max sampled deviation 2.1236777378620575 SE
+Check mode: deterministic log-area; historical simulation and LP outputs were not rerun.
+Dimension cross-check: seeded finite Monte Carlo, 32 blocks of 4096 draws per dimension.
+Infinite graph termination and physical many-body jamming are not decided by these numerical checks.

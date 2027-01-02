@@ -166,8 +166,9 @@ sigma_d^2/(M_d mu_d) factors are 0.0334070359, 0.0571042075, 0.0657697848,
 0.0636307087. All printed factors are numerical summaries of outward-rounded
 72-digit intervals in results/dimensions.json.
 
-The original independently supplied 524,288-sample-per-dimension calculation
-and its output are retained under data/dimensions/ and replayed byte for byte.
+The independently supplied 524,288-sample-per-dimension calculation is in
+data/dimensions/parent_verify4657_dimension.py. Its original output and a
+byte-identical replay were recorded in the research archive.
 A separate seed and direct determinant/barycentric sampling in
 src/verify_dimensions.py checks s1,s2,s3, all mixed moments, shape weighting,
 the two geometric inequalities and the angular/Gamma integrals. Its largest
@@ -289,6 +290,8 @@ checks complement, and do not replace, the interval proof.
 
 ## Prior work and scope
 
+Kuang's [#19342](https://github.com/OpenRSI-Foundation/physics-commons/issues/19342) establishes the planar singleton criterion and conditional law used in the companion note, and derives a small-basin expansion. Qian's [#18681](https://github.com/OpenRSI-Foundation/physics-commons/issues/18681) gives a product-basin collective-ascent counterexample and a count–geometry variance decomposition.
+
 Folena et al., arXiv:2410.05784, Eq. (4), Fig. 4 and Appendices C/H, supply
 the Delaunay/CALiPPSO map and the numerical basin geometry; #13999 studies a
 different VA-edge cost-versus-density upper bound. Edelsbrunner, Nikitenko and
@@ -296,5 +299,7 @@ Reitzner, arXiv:1607.05915, Theorem 1, Eqs. (33), (34), (53), (62)–(67) and
 (81), give standard Palm intensities and cone moments. #12744 discusses the
 stable uniform-state shape law and sign flips. The present claims are limited
 to the isolation consequences, explicit fixed-d variance/TV implications and
-the all-path allocation proof, together with the planar exact lune result.
+the all-path allocation argument. The companion note also derives the
+adjacent-predecessor distribution using the planar singleton criterion and
+conditional law that Kuang established in #19342.
 The source audit is not an exhaustive priority search.

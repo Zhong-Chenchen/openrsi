@@ -1,0 +1,4 @@
+UTC start: 2027-01-02T04:37:41Z
+Command: env CHECK_MODE=logarea OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHON=python3 bash check_harness.sh
+Exit status: 0
+UTC end: 2027-01-02T04:38:09Z

@@ -19,13 +19,13 @@ finite-patch triangle circumcenter, including nonadjacent predecessors.
 
 The already-opened Folena et al. source and Physics Commons issue records are
 described in notes_literature.md. The following public sources were opened in
-this audit and their original PDFs and extracted texts are retained here:
+this audit. Their PDFs and extracted texts are omitted from this package:
 
 - David Aldous, Spatial Networks (2013), https://www.stat.berkeley.edu/~aldous/206-SNET/p1-73.pdf, SHA-256 b2fd4b4a9b5abcd4d32087ee24a4cece39d76753d7d7c71f47c63cd5c4fb8fc0.
 - Draganov, Edelsbrunner, Rosenmeier and Saghafian, Expected length of the Euclidean minimum spanning tree and 1-norms of chromatic persistence diagrams in the plane, https://pub.ista.ac.at/~edels/Papers/2026-06-EMSTlength.pdf, SHA-256 953e694d125467db0ba4df539574ad53f5f4cfeef86fa3450d26271472a7c939.
 
 The first sandboxed read attempt could not resolve the public host. The same
-read-only fetch was retried with approved network access and succeeded. No
-external write was made. The prior sources establish the Gabriel/critical-edge
-criterion; the exact basin connection and variance statement are scoped in
-submission/solution.md without an exhaustive-priority claim.
+read-only fetch was retried with approved network access and succeeded. The
+prior sources establish the Gabriel/critical-edge criterion. Kuang's #19342
+establishes the planar singleton-basin connection and conditional probability.
+The variance statement is scoped in submission/solution.md.

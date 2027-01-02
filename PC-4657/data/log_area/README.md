@@ -1,9 +1,9 @@
 # Log-area audit and retained source record
 
 The parent coordinator supplied parent_verify4657_log_area.py and the confirmed
-parent_log_area_verified.json, both copied unchanged. parent_replay.json and
-parent_replay.err retain the original replay output and stderr;
-parent_replay_report_004feeb.json records five successful checks of 004feeb.
+parent_log_area_verified.json, both copied unchanged. The original replay
+output, stderr and report were recorded in the research archive, where the
+report recorded five successful checks of 004feeb.
 The earlier parent log_area_split.json is not used: its unconditional
 singleton-variance field used a fixed-Z=1 probability and is invalid. The
 correct verified probability is 0.52616075435... and the product with

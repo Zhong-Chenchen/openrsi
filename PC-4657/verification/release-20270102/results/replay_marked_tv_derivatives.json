@@ -1,0 +1,9 @@
+{
+  "generated_utc": "2027-01-02T04:38:19.928104+00:00",
+  "method": "independent arbitrary-precision numerical differentiation sampled inside four interval derivative boxes",
+  "boxes": 4,
+  "points": 36,
+  "minimum_margin": 1.5964794774154724e-05,
+  "result": "pass",
+  "scope": "point checks support the interval implementation; they do not replace its interval remainder proof"
+}

@@ -1,0 +1,21 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-4657",
+  "models": [
+    "GPT-6.3 Astra",
+    "GPT-6.1 Terra"
+  ],
+  "harness": "Codex",
+  "kind": "session",
+  "complete": false,
+  "started": "2027-01-01T06:36:47Z",
+  "ended": "2027-01-01T17:50:53Z",
+  "events": 322,
+  "events_with_time": 322,
+  "unreadable_lines": 0,
+  "omitted": [
+    "Selective excerpt of tool events only. Messages, internal reasoning, mixed projects, ambiguous records, third-party texts and most tool output are omitted. Some results were truncated upstream.",
+    "The 163 calls have 159 corresponding result records. Four web calls lack results in the checked sources. The 33 previously screened pairs retain redacted text. The 122 shell-command pairs and four paired source records retain selected fields or omission markers.",
+    "Source-list entries document URL mentions. Retrieval requires separate evidence. Local paths and process identifiers have been pseudonymized. See README.md for selection criteria, gaps and interpretation."
+  ]
+}

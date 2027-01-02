@@ -1,20 +1,18 @@
 # Fixed-dimensional source and verification record
 
 The original Edelsbrunner–Nikitenko–Reitzner paper was opened from
-https://arxiv.org/pdf/1607.05915. Its retained PDF has SHA-256
-fe37c076566052b4bbbbfc6c62dad8ad89e05affd9ff77ca941f158ead76e4fd; the
-extracted text and exact equation/source boundary are in this directory and
-notes_literature.md. The initial sandboxed read failed to resolve arxiv.org;
-the approved read-only retry succeeded. No source, issue or message was
-published.
+https://arxiv.org/pdf/1607.05915. The PDF used in the audit has SHA-256
+fe37c076566052b4bbbbfc6c62dad8ad89e05affd9ff77ca941f158ead76e4fd. The
+equation and source boundary is recorded in notes_literature.md. The PDF and
+extracted text are omitted from this package. The initial sandboxed read
+failed to resolve arxiv.org; the approved read-only retry succeeded.
 
-parent_replay_report_630fff6.json is the main session's original clean export
-report: all 17 commands passed and the stated original data comparisons were
-reconciled. parent_verify4657_dimension.py and parent_dimensions-0940.jsonl
-are unmodified copies of its dimension computation and original output. The
-one-thread replay parent_replay.jsonl is byte-identical to that output; each
-dimension used 64 blocks of 8,192 direct sphere samples, seeds 4657002 through
-4657005. It checks direct barycentric acceptance and X-volume weighting.
+The main session's original clean export report recorded 17 passing commands
+and reconciled the stated data comparisons. The computation is retained in
+parent_verify4657_dimension.py. Its original output and a byte-identical
+one-thread replay were recorded in the research archive. Each dimension used
+64 blocks of 8,192 direct sphere samples, seeds 4657002 through 4657005. It
+checks direct barycentric acceptance and X-volume weighting.
 
 The separately seeded program src/verify_dimensions.py uses 32 blocks of
 4,096 per dimension, compares raw determinant mixed moments, direct
@@ -25,9 +23,7 @@ formulas are in src/dimensions.py and results/dimensions.json.
 
 The first attempt at the new independent sampler failed because NumPy's batched
 solve required an explicit trailing right-hand-side dimension. The corrected
-replay passed. independent_attempt1_redacted.err preserves the traceback with
-machine-specific paths removed; its unredacted original is retained only in
-the ignored local verification/dimension_failure_raw/ directory.
+replay passed. The failure and correction are described in log.md.
 
 The marked singleton-event probability gap is independently enclosed twice:
 marked_tv_stdout.txt contains direct outward interval rectangles, and

@@ -1,10 +1,21 @@
 # PC-4657 literature and overlap audit
 
+## Update on previously accepted PC-4657 work, 2027-01-02 UTC
+
+The earlier snapshot below predates two accepted submissions. The live local
+refresh at 2027-01-02 04:14 UTC listed Qian's [#18681](https://github.com/OpenRSI-Foundation/physics-commons/issues/18681) and Kuang's [#19342](https://github.com/OpenRSI-Foundation/physics-commons/issues/19342). Both issue bodies and their pinned manuscripts were opened. Qian gives a coupled-ascent example whose basin boundaries and volumes factorize and a conditional count–geometry variance decomposition. Kuang gives the same planar empty-diameter-disk singleton criterion, lune area and conditional singleton probability derived independently in this package, then proves a two-term planar small-basin tail. This package's fixed-dimensional allocation argument and explicit bulk variance and TV bounds are distinct in scope from Kuang's stated tail result. The finite-n product-map calculation is retained as a baseline and should be read alongside Qian's earlier example. The source audit is not a proof of priority or an exhaustive search.
+
+Pinned source texts read during this update were Qian's https://github.com/QingyunQian/OpenProblemHunter/blob/88facea5b32843bee024ca09e3a01f6b53135fc5/problems/soft-matter/PC-004657-conditional-basin-tilt/submission/solution.md and Kuang's https://github.com/fykuang02/open-problem/blob/f59497561a2b3b2f77d1f7750f4426ed0daafd35/problems/PC-4657/README.md. The snapshots are not redistributed in this package.
+
+The third-party PDFs and extracted source texts discussed below were opened in
+the research archive and are omitted from this package. Historical source
+paths in this audit refer to that archive.
+
 ## Fixed-dimensional audit of arXiv:1607.05915
 
-The original PDF https://arxiv.org/pdf/1607.05915 was opened locally and is
-retained at data/dimensions/1607.05915.pdf. Edelsbrunner, Nikitenko and
-Reitzner, Theorem 1, give the Gamma radial law and critical-simplex
+The original PDF https://arxiv.org/pdf/1607.05915 was opened during the source
+audit. Edelsbrunner, Nikitenko and Reitzner, Theorem 1, give the Gamma radial
+law and critical-simplex
 intensities; Eqs. (33) and (34) give single and pair cone moments, Eq. (53)
 gives 3pi^2/16 for the d=3 critical-simplex intensity, Eqs. (62)–(67) include
 the two-dimensional triple sine factor with cone-area normalization, and
@@ -17,14 +28,17 @@ study the Delaunay basins. The opened issue #12744 treats uniform stable-state
 shape and sign flips; #13999 concerns an upper bound under VA-edge step-cost
 constraints, a different question from all-chain termination. The proposed
 increment is the isolated-basin submeasure and explicit variance/TV
-consequences, the all-chain/finite-basin proof, and the planar exact lune law;
-the source review is not an exhaustive priority search.
+consequences and the all-chain/finite-basin argument. Kuang's #19342 also
+establishes the planar singleton criterion and conditional probability that
+were independently recovered here. The source review is not an exhaustive
+priority search.
 
-**Final scope correction:** the single-tracer exact lune law and explicit
-positive variance bound in submission/solution.md are an analytic increment,
-not just a replot or replication. The many-body mechanism remains unresolved.
-The preliminary recommendation later in this historical audit is superseded
-where it would describe every single-particle theorem as mere replication.
+The fixed-dimensional isolation and allocation argument and the explicit
+variance and TV bounds in submission/solution.md are proposed partial
+single-tracer contributions. The planar singleton law is also established in
+Kuang's #19342. The many-body mechanism remains unresolved. The preliminary
+recommendation later in this historical audit is superseded where it would
+describe every single-particle result as replication.
 
 ## Gabriel graph and singleton overlap check, 2027-01-01
 
@@ -33,19 +47,19 @@ numerical fraction of basins composed of one Delaunay simplex. The edge
 criterion itself is standard: David Aldous, Spatial Networks, 2013,
 https://www.stat.berkeley.edu/~aldous/206-SNET/p1-73.pdf, states that an edge
 is Gabriel exactly when its diameter disk is empty, and raises Poisson
-Gabriel-triangle counting. The locally opened original is
-data/lune_singleton/aldous_spatial_networks.pdf, with extracted text alongside.
+Gabriel-triangle counting. The original was opened during the source audit.
 
 Draganov, Edelsbrunner, Rosenmeier and Saghafian, Expected length of the
 Euclidean minimum spanning tree and 1-norms of chromatic persistence diagrams
 in the plane, Section 1, https://pub.ista.ac.at/~edels/Papers/2026-06-EMSTlength.pdf,
 states that a critical Delaunay edge has an empty diameter disk, equivalently
 both adjacent opposite angles acute, and identifies critical edges with the
-Gabriel graph. Its opened original and text are in data/lune_singleton/.
-These sources supply prior geometric overlap. The present calculation connects
-that edge condition to CALiPPSO singleton basins, gives the conditional lune
-probability and adjacent-predecessor distribution, and derives a bound for
-log basin-area variance. No claim of exhaustive priority is made.
+Gabriel graph. The original and extracted text were opened during the source
+audit. These sources supply prior geometric overlap. Kuang's #19342 gives the
+connection between the edge condition and CALiPPSO singleton basins, as well
+as the conditional lune probability. The present calculation also gives the
+adjacent-predecessor distribution and derives a log basin-area variance bound.
+No claim of exhaustive priority is made.
 
 The opened issue #12744 also mentions an escape-lune argument for marginal
 stability, a different context; its accepted scope and review limitations are
@@ -109,9 +123,9 @@ Public record: https://github.com/OpenRSI-Foundation/physics-commons/issues/4166
 ### PCR-4241
 Opened `sources/PCR-4241.json` (SHA256 `ab2c1616e2e08fdeaadb4468b98762113a3f91afda4ceaaa4904378875b66203`, public record https://openrsi.foundation/openrsi-physics/data/records/r/PCR-4241.json).  This research thread is PC-90467 on exact standing-wave transparency and refractive-index bounds (`n^2>13.000001`, upper construction 5.188543).  It is unrelated to jamming, Lorentz gases, basin volumes or Edwards weighting; no conceptual or numerical overlap was found.
 
-## Safe novelty boundary for PC-4657
+## Earlier proposed scope for PC-4657, 2027-01-01
 
-The literature already contains (i) the exact flat stable-vertex Gamma density and Eq. (4) Delaunay-basin construction, (ii) the broad conditional single-particle log-volume distributions and algorithmic reweighting, (iii) the exact/near-exact uniform-RLG force/gap laws and their single-tracer limitation, (iv) finite-N many-body VA-max endpoint densities, and (v) numerical warnings about inaccurate basin mapping.  A defensible new result must therefore be an independently reproduced, same-preparation comparison with genuine multi-particle collective coordinates that isolates a mechanism such as simplex-shape/branching contributions to conditional `Var(log V_B)` and demonstrates how those contributions change with N, particle coupling, disorder realization and startup sampling.  If only the single-particle theorem or a replot of Fig. 4 is completed, the contribution should be labeled as replication/validation and the claim restricted accordingly.
+The literature already contains (i) the exact flat stable-vertex Gamma density and Eq. (4) Delaunay-basin construction, (ii) the broad conditional single-particle log-volume distributions and algorithmic reweighting, (iii) the exact/near-exact uniform-RLG force/gap laws and their single-tracer limitation, (iv) finite-N many-body VA-max endpoint densities, and (v) numerical warnings about inaccurate basin mapping. The initial audit proposed an independently reproduced, same-preparation comparison with genuine multi-particle collective coordinates as a route to the collective question. Such a comparison would examine how simplex-shape or branching contributions to conditional `Var(log V_B)` change with N, particle coupling, disorder realization and startup sampling. The later isolation and allocation argument and variance and TV bounds are partial single-tracer results. The January 2 update above records the overlap of the singleton criterion and conditional probability with Kuang's #19342.
 
 
 ## 2027-01-01: logarithmic simplex-volume literature

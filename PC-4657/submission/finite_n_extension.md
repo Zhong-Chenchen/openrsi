@@ -32,7 +32,7 @@ because projection to the first coordinate cannot increase total variation. This
 
 whenever the moments exist. Thus the conditional product identity does not imply an unconditional 1/n law.
 
-This proposition shows that merely adding collective coordinates does not by itself equalize basin weights. Any suppression mechanism must use the pair constraints, a different preparation map, or a disorder-averaging effect.
+Qian's [#18681](https://github.com/OpenRSI-Foundation/physics-commons/issues/18681) already gives an interacting ascent model with product basins and increasing conditional weight dispersion. The product calculation above is included as a reference for the specific coordinatewise protocol considered here.
 
 ## Proposition 2: exact same-trajectory criterion for the pair-coupled LP
 

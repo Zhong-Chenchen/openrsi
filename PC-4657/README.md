@@ -1,6 +1,6 @@
 # PC-4657: Delaunay basin heterogeneity and collective constraints
 
-This repository contains a reproducible partial solution to Physics Commons problem PC-4657. For a single tracer in every fixed finite dimension d>=2 it proves complete Poisson–Delaunay basin allocation and explicit positive fixed-radius variance and state-versus-volume bounds. In d=2 it also gives an exact singleton-basin and adjacent-predecessor law. A periodic Delaunay CALiPPSO implementation reproduces the planar basin accounting; a two-particle joint linear-program protocol supplies a limited collective diagnostic.
+This repository contains a reproducible partial solution to Physics Commons problem PC-4657. For a single tracer in every fixed finite dimension d>=2 it proves complete Poisson–Delaunay basin allocation and explicit positive fixed-radius variance and state-versus-volume bounds. In d=2 it independently recovers the singleton-basin law also established in Kuang's [#19342](https://github.com/OpenRSI-Foundation/physics-commons/issues/19342) and gives an adjacent-predecessor law. A periodic Delaunay CALiPPSO implementation reproduces the planar basin accounting; a two-particle joint linear-program protocol supplies a limited collective diagnostic.
 
 ## What is established
 
@@ -29,7 +29,7 @@ The exact shape log variance C_log yields a bound of 0.05376954803247... at Z=1;
 
 The proof keeps the singleton-induced shape bias and bounds its common submeasure using G<=G_max. For rho=1 and radius bands of half-width 0.04, 0.08 and 0.12 around 1/sqrt(pi), the lower bounds exceed 0.01542, 0.01534 and 0.01521. A separate empty-annulus argument gives a weaker all-radius bound and is retained with its independent shape-moment check. See [submission/solution.md](submission/solution.md), [results/lune_singleton.json](results/lune_singleton.json) and [results/lune_geometry_independent.json](results/lune_geometry_independent.json).
 
-The Palm law chooses a typical stable state by spatial intensity. It differs from choosing disorder samples equally and then choosing a state within each sample, and from the volume-weighted distribution induced by uniform starts. Folena et al. already established the Delaunay basin construction, the radius law and empirical single-simplex frequencies; empty diameter disks are the known Gabriel-edge criterion. The contribution connects these ingredients to the conditional CALiPPSO basin law and explicit variance bound.
+The Palm law chooses a typical stable state by spatial intensity. It differs from choosing disorder samples equally and then choosing a state within each sample, and from the volume-weighted distribution induced by uniform starts. Folena et al. established the Delaunay basin construction, the radius law and empirical single-simplex frequencies. Kuang's [#19342](https://github.com/OpenRSI-Foundation/physics-commons/issues/19342) gives the same exact singleton criterion and conditional probability, and derives a planar small-basin tail. The present bounds concern bulk variance and state-versus-volume distance, and the allocation argument covers each fixed finite dimension.
 
 For two fixed acute shapes, 3,000 independently simulated Poisson neighborhoods gave zero discrepancies between lune occupancy and Delaunay predecessor enumeration. The existing 12 finite, fixed-obstacle-count periodic samples contain 425 singleton basins among 777 states (0.54698 pooled); this is a descriptive comparison with the infinite-Poisson prediction, not an independent-state significance test.
 
@@ -46,9 +46,11 @@ Separately, a six-point family holds the central geometry near an equilateral tr
 
 The two-particle coupled LP includes mobile-mobile contacts and uses the same obstacles and starts as its no-pair control. An independent assembly of all 12,000 full-precision terminal LPs found 11 raw infeasible LPs; the other 11,989 solved. With negative gaps up to 5e-8 clipped to zero, all 12,000 LPs solved with maximum increment 6.873e-14; 8,357 records used clipping, and preparation incurred 28+2 retries. These are bounded, linearized numerical checks, not jamming certificates. Near-contact nullity and rounding split continuous terminal families into many keys, so their empirical log-key frequencies cannot establish many-particle basin-volume broadening or suppression.
 
-The new [finite-n extension](submission/finite_n_extension.md) gives two exact analytic facts that sharpen the collective comparison. A deliberately decoupled no-pair protocol has exact Cartesian-product basins, so the variance of the ordered n-particle log-volume is n times the single-particle state variance and the complete state-label TV discrepancy cannot decrease. For the actual pair-coupled LP, a deterministic induction gives a sufficient separated-sector condition under which adding pair constraints leaves a trajectory unchanged. The current common-radius LP does not satisfy the decoupled hypotheses automatically, so these propositions are analytic baselines and audit criteria rather than claims about the 12,000 numerical frequencies.
+The [finite-n extension](submission/finite_n_extension.md) records an exact decoupled product baseline and a conditional pair-LP comparison. Qian's [#18681](https://github.com/OpenRSI-Foundation/physics-commons/issues/18681) already gives an interacting ascent example with product basins and increasing conditional weight dispersion. The present product calculation uses a coordinatewise no-pair map. For an exact pair-coupled LP, a consistent optimizer selector and the stated separated-sector condition give identical trajectories after adding pair constraints. The numerical common-radius implementation has not been shown to meet these conditions, and its 12,000 frequencies do not identify basin volumes.
 
 ## Reproduce
+
+The [2027-01-02 independent replay](verification/release-20270102/README.md) records the log-area certificate and fixed-dimensional checks performed on the release code and numerical data.
 
 Run from this PC-4657 directory using Python 3 with NumPy, SciPy, Shapely, mpmath and SymPy. The harness accepts `PYTHON` or `PYTHON3`; otherwise it uses `python3` from `PATH`. Set `CHECK_MODE=logarea` to reproduce the deterministic new results without simulations or LPs; the full harness reruns historical simulation checks. The commands below use `python3` as the portable default and write to new replay directories, retaining the recorded files:
 
@@ -75,7 +77,7 @@ Run from this PC-4657 directory using Python 3 with NumPy, SciPy, Shapely, mpmat
 
 For the original Swift environment, set `PYTHON=...` before running `check_harness.sh`; the package itself does not require that environment, `issue.md`, an absolute path or a temporary directory.
 
-Set SKIP_LP=1 when running the harness to reuse the recorded LP audit without solving new LPs; this was the mode used in the final dimensional audit. The independent verifier previously compared 3x3 and 5x5 periodic image layers, checked simplex assignment and audited LP minimum gaps. Every single-tracer basin row also records simplex count, depth, full-triangle shape factor, simplex circumradius and path bottleneck; pooled shape/count correlations are descriptive and are split by disorder sample in results/results_tables.md. The complete development record, commands, seeds, failures and limitations is in log.md.
+Set SKIP_LP=1 when running the harness to reuse the recorded LP audit without solving new LPs; this was the mode used in the final dimensional audit. The independent verifier previously compared 3x3 and 5x5 periodic image layers, checked simplex assignment and audited LP minimum gaps. Every single-tracer basin row also records simplex count, depth, full-triangle shape factor, simplex circumradius and path bottleneck; pooled shape/count correlations are descriptive and are split by disorder sample in results/results_tables.md. The work log records experiments, commands, seeds, failures and limitations. A [selected research-tool trajectory](trace/README.md) contains timestamped calls and results from part of the research.
 
 ## Layout
 
@@ -94,19 +96,21 @@ Set SKIP_LP=1 when running the harness to reuse the recorded LP audit without so
 - src/independent_verify.py and src/angle_density.py: independent layer/assignment/LP and Jacobian checks.
 - data/: raw CSV/JSON outputs, seeds, metadata and retained failed attempts.
 - results/: independent verifier, Jacobian audit and result tables.
-- results/head_replay_summary.json: current-HEAD deterministic replay command, revision, hashes and certified metrics.
+- results/head_replay_summary.json: deterministic replay command, tested historical revision, hashes and certified metrics.
 - notes_official.md and notes_literature.md: official snapshot, source and overlap audit.
-- check_output.txt: full local reproducibility transcript; PC-4657 has no official checker.
+- check_output.txt: transcript of the recorded deterministic log-area checks; PC-4657 has no official checker.
+- [trace/](trace/README.md) contains 163 timestamped tool calls and 159 corresponding result records. The selection includes redacted text, selected output fields and omission markers. Four web calls lack results.
+- [Independent replay](verification/release-20270102/README.md) records the January 2 checks of the planar and fixed-dimensional calculations.
 
 ## Sources actually opened
 
 Folena et al., The geometry of jamming algorithms in the random Lorentz gas, arXiv:2410.05784, https://arxiv.org/abs/2410.05784, published full text https://pmc.ncbi.nlm.nih.gov/articles/PMC12625824/. Suryadevara, Casiulis & Martiniani, The Basins of Attraction of Soft Sphere Packings Are Not Fractal, arXiv:2409.12113, https://arxiv.org/abs/2409.12113. Official problem page: https://openrsi.foundation/openrsi-physics/commons/p/PC-004657/. The six related Physics Commons issues used for overlap boundaries are listed in submission/solution.md and notes_literature.md.
 
-For the prior Gabriel-edge criterion and its relationship to Delaunay critical edges, see David Aldous, *Spatial Networks* (2013), https://www.stat.berkeley.edu/~aldous/206-SNET/p1-73.pdf, and Draganov, Edelsbrunner, Rosenmeier and Saghafian, *Expected length of the Euclidean minimum spanning tree and 1-norms of chromatic persistence diagrams in the plane*, https://pub.ista.ac.at/~edels/Papers/2026-06-EMSTlength.pdf. Both original PDFs were opened locally; the overlap audit is in notes_literature.md.
+For the prior Gabriel-edge criterion and its relationship to Delaunay critical edges, see David Aldous, *Spatial Networks* (2013), https://www.stat.berkeley.edu/~aldous/206-SNET/p1-73.pdf, and Draganov, Edelsbrunner, Rosenmeier and Saghafian, *Expected length of the Euclidean minimum spanning tree and 1-norms of chromatic persistence diagrams in the plane*, https://pub.ista.ac.at/~edels/Papers/2026-06-EMSTlength.pdf. Both PDFs were opened during the source audit. Their texts are available at the linked sources and the overlap audit is in notes_literature.md.
 
-Edelsbrunner, Nikitenko and Reitzner, *Expected Sizes of Poisson–Delaunay Mosaics and Their Discrete Morse Functions*, https://arxiv.org/pdf/1607.05915, supplies the prior radius, critical-simplex intensity and spherical cone-moment results; the original PDF was opened and is retained under data/dimensions/.
+Edelsbrunner, Nikitenko and Reitzner, *Expected Sizes of Poisson–Delaunay Mosaics and Their Discrete Morse Functions*, https://arxiv.org/pdf/1607.05915, supplies the prior radius, critical-simplex intensity and spherical cone-moment results. The original PDF was opened during the source audit.
 
-Gusakova and Thäle, *The Volume of Simplices in High-Dimensional Poisson-Delaunay Tessellations*, https://arxiv.org/pdf/1909.05589, study logarithmic simplex volumes for general typical and volume-weighted simplices. Their sampling and observables differ from the acute-root basin volume here; general simplex log-moment results are prior work. The opened paper is retained locally and excluded from the Git package.
+Gusakova and Thäle, *The Volume of Simplices in High-Dimensional Poisson-Delaunay Tessellations*, https://arxiv.org/pdf/1909.05589, study logarithmic simplex volumes for general typical and volume-weighted simplices. Their sampling and observables differ from the acute-root basin volume here; general simplex log-moment results are prior work. The paper was opened during the source audit. The third-party PDFs and their extracted texts are omitted from this public package.
 
 The all-dimension proof is limited to a single tracer, while the two-particle calculation is a finite diagnostic. No universal suppression by collective coordinates is claimed.
 
