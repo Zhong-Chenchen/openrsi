@@ -1,0 +1,5 @@
+q=100 delta=4, thresholds 192 through 196
+Stationary cut tests: 2005, close transitions: 6035
+Inward changes with macroscopic sending and receiving sites: 20
+Continuation paths: 2047, qualified returns: 4563
+PASS: finite cut and central return checks

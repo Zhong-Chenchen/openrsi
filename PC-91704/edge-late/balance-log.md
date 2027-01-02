@@ -1,0 +1,9 @@
+# Work log, 2027-01-01 UTC
+
+20:13 Read the parent agent's proposed edge-balance argument and reviewed the established two-sided edge clock identities and local synchronized-clock estimate in submission/leakage.md. On a putative edge, comparison of site -2 with 0 and of 3 with 1 has a macroscopic denominator, so both remote sites satisfy o(n/(log n)^p) for every fixed p. The direct comparison denominator for 0 is w(L_-1)+w(L_1), with L_1 linear.
+
+20:13–20:14 Verified the proposed log-potential/convolution equivalence without adding a martingale. Replace Y_-1,0 by the weighted sum over all departures from -1. The discrepancy is the weighted count of -1->-2 departures, controlled by the remote-site population. The opposing 3->2 clock is o(ell(n)) using b>=n/(log n)^epsilon and the arbitrary power estimate at site 3. Summation by parts of the remaining weighted local-time increments produces alpha plus the convolution with kernel e^(h(u)-h(v))(1-h'(u)). Since alpha->0 and the logarithmic potential gap diverges, the desired equivalence and divergence follow. The reflected derivation gives the second convolution.
+
+20:14–20:15 Checked the ratio argument with absolute continuity and threshold-crossing. Above a fixed ratio 1+delta, exponential separation yields alpha/beta >= 2 Ga/Gb, so the ratio cannot cross down. Integrating the resulting log derivative inequality contradicts Gb->infinity and Ga=o(log v). The scalar barriers (1±delta)log log v then yield Ga~Gb~log log v. Integrating the exact ODE on [v,v+log v] yields both window integrals, with the boundary increment o(log log v).
+
+The result is conditional on an edge event and uses the local common-clock estimate reproduced in submission/leakage.md. It does not itself exclude the edge event. No numerical check was needed for the analytic proof. Only balance.md and this log were written in this task.

@@ -1,0 +1,3 @@
+386 events, 386 with a time, removed: nothing
+OK {'tool_call': 220, 'tool_result': 166}
+OK {'tool_call': 220, 'tool_result': 166}

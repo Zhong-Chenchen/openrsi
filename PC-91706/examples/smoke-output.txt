@@ -1,0 +1,36 @@
+Python 3.10.15 NumPy 2.0.1 SciPy 1.14.1
+Sobol power 16 replicates 4 inverse-CDF grid 65537 seed 91706
+Randomized QMC uncertainty is replicate standard error, not a rigorous bound.
+c=0.079441541680 H0=2.804410257583 threshold=max(H_j)+log(4)=2.111263077023
+j=1 integral_bump=0.148495506776 H=0.579870877243 b0=0.108117208079 bracket=[0.054058604039, 0.216234416157]
+  epsilon=0.2 target_2piE=4.493289711697
+    factor=0.5 b=0.054058604039 E2pi=5.186444433 SE=0.00011 asymptotic=5.186436892 error=+7.54121e-06 residual_to_target=+0.693155
+    factor=1 b=0.108117208079 E2pi=4.493313202 SE=0.00011 asymptotic=4.493289712 error=+2.34908e-05 residual_to_target=+2.34908e-05
+    factor=2 b=0.216234416157 E2pi=3.800229822 SE=0.00011 asymptotic=3.800142531 error=+8.72909e-05 residual_to_target=-0.69306
+    estimated_root_b=0.108119747976 relative_to_b0=1.000023492
+  epsilon=0.05 target_2piE=5.879584072817
+    factor=0.5 b=0.054058604039 E2pi=6.572733830 SE=0.00011 asymptotic=6.572731253 error=+2.57681e-06 residual_to_target=+0.69315
+    factor=1 b=0.108117208079 E2pi=5.879587638 SE=0.00011 asymptotic=5.879584073 error=+3.56469e-06 residual_to_target=+3.56469e-06
+    factor=2 b=0.216234416157 E2pi=5.186444433 SE=0.00011 asymptotic=5.186436892 error=+7.54121e-06 residual_to_target=-0.69314
+    estimated_root_b=0.108117593484 relative_to_b0=1.000003565
+  epsilon=0.01 target_2piE=7.489021985251
+    factor=0.5 b=0.054058604039 E2pi=8.182171433 SE=0.00011 asymptotic=8.182169166 error=+2.26682e-06 residual_to_target=+0.693149
+    factor=1 b=0.108117208079 E2pi=7.489024290 SE=0.00011 asymptotic=7.489021985 error=+2.30429e-06 residual_to_target=+2.30429e-06
+    factor=2 b=0.216234416157 E2pi=6.795877264 SE=0.00011 asymptotic=6.795874805 error=+2.45929e-06 residual_to_target=-0.693145
+    estimated_root_b=0.108117457212 relative_to_b0=1.000002304
+j=2 integral_bump=0.037534261820 H=0.724968715903 b0=0.125000000000 bracket=[0.062500000000, 0.250000000000]
+  epsilon=0.2 target_2piE=4.493289711697
+    factor=0.5 b=0.062500000000 E2pi=5.186443940 SE=0.000104 asymptotic=5.186436892 error=+7.04741e-06 residual_to_target=+0.693154
+    factor=1 b=0.125000000000 E2pi=4.493313037 SE=0.000104 asymptotic=4.493289712 error=+2.3325e-05 residual_to_target=+2.3325e-05
+    factor=2 b=0.250000000000 E2pi=3.800231079 SE=0.000104 asymptotic=3.800142531 error=+8.85476e-05 residual_to_target=-0.693059
+    estimated_root_b=0.125002915780 relative_to_b0=1.000023326
+  epsilon=0.05 target_2piE=5.879584072817
+    factor=0.5 b=0.062500000000 E2pi=6.572733259 SE=0.000104 asymptotic=6.572731253 error=+2.00573e-06 residual_to_target=+0.693149
+    factor=1 b=0.125000000000 E2pi=5.879587076 SE=0.000104 asymptotic=5.879584073 error=+3.00328e-06 residual_to_target=+3.00328e-06
+    factor=2 b=0.250000000000 E2pi=5.186443940 SE=0.000104 asymptotic=5.186436892 error=+7.04741e-06 residual_to_target=-0.69314
+    estimated_root_b=0.125000375411 relative_to_b0=1.000003003
+  epsilon=0.01 target_2piE=7.489021985251
+    factor=0.5 b=0.062500000000 E2pi=8.182170865 SE=0.000104 asymptotic=8.182169166 error=+1.69958e-06 residual_to_target=+0.693149
+    factor=1 b=0.125000000000 E2pi=7.489023720 SE=0.000104 asymptotic=7.489021985 error=+1.73512e-06 residual_to_target=+1.73512e-06
+    factor=2 b=0.250000000000 E2pi=6.795876693 SE=0.000104 asymptotic=6.795874805 error=+1.8882e-06 residual_to_target=-0.693145
+    estimated_root_b=0.125000216891 relative_to_b0=1.000001735

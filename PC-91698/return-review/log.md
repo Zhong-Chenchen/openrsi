@@ -1,0 +1,3 @@
+# Review log
+
+2027-01-01 UTC. Read cached problem and #18623, the proof chain and scripts. Checked equality in the odd-length wedge estimate, both endpoint directions, witness parity, two-layer circuit convention, phase-dependent full-space Dirichlet form, and on-site conjugation transfer. Reran the finite graph, two-layer and witness diagnostics. All documented commands passed. An additional isolated-mode witness invocation failed because Python omitted the sibling module directory; the documented invocation passed. No theorem counterexample found. Details and exact commands are in review.md.

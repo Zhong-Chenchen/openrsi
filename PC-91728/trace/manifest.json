@@ -1,0 +1,61 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91728",
+  "models": [
+    "gpt-6.1-terra, gpt-6.3-astra"
+  ],
+  "harness": "Codex",
+  "started": "2027-01-01T17:16:20Z",
+  "ended": "2027-01-02T04:21:07Z",
+  "events": 478,
+  "events_with_time": 478,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "Partial, timestamped research tool calls and returns from the original project, its available descendants, audits, selected screening and coordinator work through 2027-01-02T04:24:00Z. Excludes private messages, reasoning, configuration, account data, unrelated and flagged events. Some mixed-project inputs retain only matching lines. Mixed-project events, source material and long outputs may be represented by byte length and SHA-256 of filtered text. The harness truncated some results. Native sessions remain private."
+  ],
+  "removed": {},
+  "sources": [
+    {
+      "file": "research-0.jsonl",
+      "sha256": "02be8eadceecd39be2a9830c5ee6d3e35974197e0819b73e7e2886d108d9983c",
+      "records": 133
+    },
+    {
+      "file": "research-1.jsonl",
+      "sha256": "ef68d5affc439e7285adc1e30c5b8284bc00d3f7b63c55daab799aa33422e432",
+      "records": 90
+    },
+    {
+      "file": "research-2.jsonl",
+      "sha256": "b4932017253925b351a9749e92120a602d03b6af05fb30c7866e74a017006200",
+      "records": 36
+    },
+    {
+      "file": "research-3.jsonl",
+      "sha256": "0de1649d159d5c2ad52940d97561c027bc3fd22e808381f9c77c3ca22e61ff53",
+      "records": 30
+    },
+    {
+      "file": "research-4.jsonl",
+      "sha256": "10a648d852b51987cea72280790585e859421198d57dedf28e4208ced05e8d32",
+      "records": 23
+    },
+    {
+      "file": "research-5.jsonl",
+      "sha256": "51b6d3405325456a332936502cc039d7994a99c9f121e12c57364a55020696aa",
+      "records": 9
+    },
+    {
+      "file": "research-6.jsonl",
+      "sha256": "1730efc86b4e183bbe09b7e731aa2d8983a58a5ff86ea7442c12d6a2d77faa48",
+      "records": 2
+    },
+    {
+      "file": "coordinator.jsonl",
+      "sha256": "ce50e30e1248925dd2e995ece6b5140cc35d29d1ec315bcb37d1c7d20bc8d219",
+      "records": 155
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+weight: w(k)=k+1, exact rational arithmetic, depth=13
+starting positions relative to centre: -2, -1, 0, 1, 2
+states: 81915
+terminal_paths: 40960
+positive_steps: 3958
+right_positive: 1979
+left_positive: 1979
+negative_steps: 882
+zero_steps: 77070
+largest winner clock gap: 37/60
+largest positive increment of max: 1/3
+All winner, clock-gap, and increment-bound assertions passed.

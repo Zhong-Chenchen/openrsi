@@ -1,0 +1,5 @@
+s=0.001 direct=6.98719844326 elliptic=6.98719844326 difference=+8.88e-16 quad_error=1.73e-13
+s=0.01 direct=4.68473081331 elliptic=4.68473081331 difference=-8.88e-16 quad_error=6.5e-14
+s=0.1 direct=2.38961303614 elliptic=2.38961303614 difference=-4.44e-16 quad_error=3.84e-14
+s=1 direct=0.393175148372 elliptic=0.393175148372 difference=-5e-16 quad_error=6.16e-13
+s=3 direct=0.0437377451491 elliptic=0.0437377451491 difference=+9.71e-17 quad_error=6.72e-15

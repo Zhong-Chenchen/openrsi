@@ -1,0 +1,13 @@
+$ python3 -B submission/exact.py
+n=1 m=1 count=2/4 endpoint_sum=2 a=0.500000000000 V_increases=2 V_decreases=0
+n=2 m=3 count=32/64 endpoint_sum=48 a=0.433012701892 V_increases=40 V_decreases=0
+n=3 m=5 count=512/1024 endpoint_sum=960 a=0.419262745781 V_increases=736 V_decreases=0
+n=4 m=7 count=8192/16384 endpoint_sum=17936 a=0.413767748285 V_increases=13072 V_decreases=16
+n=5 m=9 count=131072/262144 endpoint_sum=323248 a=0.411031087240 V_increases=227536 V_decreases=688
+$ python3 -B submission/verify.py
+n=1 counts=2/4 numerator=2 a=0.500000000000 upper=0.500000000000 decreasing=0 disagreements=0
+n=2 counts=32/64 numerator=48 a=0.433012701892 upper=0.505181485541 decreasing=0 disagreements=0
+n=3 counts=512/1024 numerator=960 a=0.419262745781 upper=0.546788497623 decreasing=0 disagreements=0
+n=4 counts=8192/16384 numerator=17936 a=0.413767748285 upper=0.553935725458 decreasing=16 disagreements=0
+n=5 counts=131072/262144 numerator=323248 a=0.411031087240 upper=0.556391398112 decreasing=688 disagreements=0
+Explicit witness checked for n=4..100; proof covers every n>=4.

@@ -1,0 +1,71 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91704",
+  "models": [
+    "gpt-6.1-terra, gpt-6.3-astra"
+  ],
+  "harness": "Codex",
+  "started": "2027-01-01T17:16:36Z",
+  "ended": "2027-01-01T20:31:09Z",
+  "events": 487,
+  "events_with_time": 487,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "Partial, timestamped research tool calls and returns from the original project, its available descendants, audits, selected screening and coordinator work through 2027-01-01T20:32:44Z. Excludes private messages, reasoning, configuration, account data, unrelated and flagged events. Some mixed-project inputs retain only matching lines. Mixed-project events, source material and long outputs may be represented by byte length and SHA-256 of filtered text. The harness truncated some results. Native sessions remain private."
+  ],
+  "removed": {},
+  "sources": [
+    {
+      "file": "research-1.jsonl",
+      "sha256": "ce3dabf3ba700d9d0bf092d91151ac3c58b31f51b4a470240e704f670b4ed65d",
+      "records": 20
+    },
+    {
+      "file": "research-2.jsonl",
+      "sha256": "ec3505f1004003c3c7f8972a58158939a42f9000e892102608a06a8a10f09f11",
+      "records": 78
+    },
+    {
+      "file": "research-3.jsonl",
+      "sha256": "1d669820edc716b639f9f916139bb2c76966f30eae7ef246fff3a7c6be48d772",
+      "records": 36
+    },
+    {
+      "file": "research-4.jsonl",
+      "sha256": "e9afa02560e0848d349e0030c236985915e27e2146e1e7add757535d63a2c4a4",
+      "records": 25
+    },
+    {
+      "file": "research-5.jsonl",
+      "sha256": "8a96edbec996c0469f31ff46219d696a2e07e79cdf854b8a3fb73fbb0b86ac95",
+      "records": 19
+    },
+    {
+      "file": "research-6.jsonl",
+      "sha256": "a319a3868c47a0419d4b10b69e0ad3d06d17e5749524add9c963838553476124",
+      "records": 10
+    },
+    {
+      "file": "research-7.jsonl",
+      "sha256": "0b8a91b405be353401551047e32283db8cb31ba8037cda0d906cb1180712391b",
+      "records": 51
+    },
+    {
+      "file": "research-8.jsonl",
+      "sha256": "50727d8fd8b17c945c060732fdd5d3495e1e9b773a2a63998b19c0a3217bd024",
+      "records": 26
+    },
+    {
+      "file": "research-9.jsonl",
+      "sha256": "c591af7d582b54c8d04772cbacb0579c86ac5ef37646958a604efeaa6355bc91",
+      "records": 28
+    },
+    {
+      "file": "coordinator.jsonl",
+      "sha256": "d30e3da0bdba91e1d40d54a28cfddf403b28086e0b82160731faf5a6839e0be4",
+      "records": 194
+    }
+  ]
+}

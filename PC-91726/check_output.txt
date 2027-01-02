@@ -1,0 +1,72 @@
+PC-91726 | local reproducibility checks | expert review
+Python 3.10.12 | standard library | lead checks use no random samples
+d=1 h=0.5 lambda=1 x_i=0 n=1 mean_i=0 var_i=1 var_inf=1.33333333333 S=0.0625 -logBC=0.00515482180068 PRS_window=14
+centered scalar TV=0.0694908861239
+d=4096 h=0.125 lambda=2 x_i=0 n=7 mean_i=0 var_i=0.561246886849 var_inf=0.571428571429 S=1.30039509571 -logBC=0.0827457695886 PRS_window=28
+d=4096 h=0.125 lambda=2 x_i=0.25 n=7 mean_i=0.0333709716797 var_i=0.561246886849 var_inf=0.571428571429 S=1.30039509571 -logBC=1.08952018545 PRS_window=28
+d=4096 h=1e-12 lambda=2 x_i=0 n=1000000000000 mean_i=0 var_i=0.490842180556 var_inf=0.500000000001 S=1.37405492388 -logBC=0.0874769610682 PRS_window=3453877639492
+{
+  "ideal_rotation": {
+    "b_max": 0.14449792245,
+    "b_min": 0.00015707963,
+    "gradient_jump_at_junction": 0.00019634954,
+    "max_gradient_jump_in_plane": 3.926991e-05,
+    "terminal_limit": -1438.41036226,
+    "terminal_path": [
+      {
+        "log_terminal_radius_over_m_squared": -1484.90024252,
+        "m": 64
+      },
+      {
+        "log_terminal_radius_over_m_squared": -1450.23270196,
+        "m": 256
+      },
+      {
+        "log_terminal_radius_over_m_squared": -1441.37843904,
+        "m": 1024
+      },
+      {
+        "log_terminal_radius_over_m_squared": -1439.15316219,
+        "m": 4096
+      }
+    ]
+  },
+  "limiting_profile": {
+    "mixing_time_over_m_limit": {
+      "0.001": 224049.95095286,
+      "0.1": 44080.23948505,
+      "0.5": 4383.63011681,
+      "0.9": 386.44193457,
+      "0.999": 386.44193457
+    },
+    "ratio_limit_at_epsilon_0.001": 579.77649656,
+    "right_limit_at_tau": 0.8031302411,
+    "tau": 386.441934574,
+    "tv_at_T_over_2": 0.1105022633,
+    "tv_at_T_over_4": 0.2217018255
+  },
+  "parameters": {
+    "J": 10000,
+    "N_over_m": 200,
+    "T_over_m": 81608,
+    "a": 0.75
+  }
+}
+PASS regenerated results.json byte for byte
+PASS rational bounds for slopes, rotations, clipping and TV, jet margin=207/10000
+PASS exact Gaussian moments, norms and OU action on He_0 through He_18
+PASS exact four-coordinate fixture, 384 ordered relative permutation checks
+PASS piecewise density quantiles, max error / delta^2 at 1e-2,1e-3,1e-4 [1.2377, 1.2517, 1.2532]
+PASS inverse diagonal rotation on all 10000 steps
+PASS Gaussian TV by interval maximization and all five inverse levels
+Supplementary blind AI audit | seed 91726 | main construction and baseline scope
+max |b| on the 10000-point angle grid = 0.144497922450069
+max adjacent |delta b| = 5.2359871100188975e-05
+max c1 = 0.5625000069395657
+minimum normalized pair slack = 0.028255197104282793 at (6143, 12287, 5e-324)
+minimum sorted dot-product advantage over permutations = 0.0
+slow coordinate t/T = 0.25 variance = 0.3934693402873666 exact TV = 0.2217018255056895
+slow coordinate t/T = 0.5 variance = 0.6321205588285577 exact TV = 0.11050226332869195
+all numerical checks passed
+PASS independent blind-audit output reproduced byte for byte
+All local checks passed. The mathematical argument is in solution.md and profile.md.

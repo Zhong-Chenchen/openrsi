@@ -1,0 +1,5 @@
+Independent 4D inverse heat expansion: 626 monomials, 17902 shell-rate rows. All dimensions agree.
+Independent centered proof: 1481 rank-interval pairs, 2962 half-intervals, degree 72. PASS
+real 31.60
+user 31.48
+sys 0.10

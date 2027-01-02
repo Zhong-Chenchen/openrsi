@@ -1,0 +1,33 @@
+2027-01-01T17:28:43.355818+00:00 adjoint_uniform_certificate.py
+Uniform adjoint bound verified.
+exit 0
+2027-01-01T17:28:43.392055+00:00 four_mode_two_free.py
+same 243 terms
+opposite 224 terms
+relative error coefficients: {2: 164, 4: 3040, 6: 31056, 8: 192384, 10: 748320, 12: 2708736, 14: 18130176, 16: 109808640, 18: 437640192, 20: 1217064960, 22: 1669939200}
+first integer threshold: 6 exact error: 2289653766481/297538935552 margin: 90657717935/297538935552
+exit 0
+2027-01-01T17:29:06.353745+00:00 four_mode_weak_constants.py
+PASS: all exact weak-noise constants, Gaussian-polynomial norms, and orthogonal four-coordinate formula.
+Analytic theorem checked by inequalities in weak_noise_proof.txt: all k>=0, 0<=sigma^2<=1/512.
+exit 0
+2027-01-01T17:29:37.484888+00:00 four_mode_strong_extension.py
+PASS: exact coefficient caps, complete q=2..9 orbit table, all nine derivative certificates, finite sum <5551/100, q>=10 tail <1/500, total ratio <39/40.
+Theorem: epsilon_k(4,sigma)>0 for every integer k>=0 and sigma^2>=7/2.
+Quantitative: N_k/B_k >= A_x + Q(x)e^-x/[20(k+2)] for k>=1.
+PASS: one exact Bernstein certificate on [3,7/2], minimum coefficient >1, complete shell-s=2 positivity and generic tail<1/12.
+THEOREM: epsilon_k(4,sigma)>0 for every k>=0 and sigma^2>=3.
+For k>=1, (Hk+Hk-1)*epsilon_k > A_x + Q(x)*exp(-x)/(25*(k+2)).
+exit 0
+2027-01-01T17:29:39.346114+00:00 higher_rank_certificate.py 4 10
+4 2 9 verified intervals
+4 3 15 verified intervals
+4 4 16 verified intervals
+4 5 20 verified intervals
+4 6 23 verified intervals
+4 7 28 verified intervals
+4 8 34 verified intervals
+4 9 37 verified intervals
+4 10 41 verified intervals
+exit 0
+2027-01-01T17:30:32.082567+00:00

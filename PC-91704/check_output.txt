@@ -1,0 +1,5 @@
+Exact path identities and centered increments: PASS
+Paths through 12 steps: 8191
+Path-center checks: 40955
+Maximum path-count excess: 1
+These finite diagnostics do not prove the asymptotic theorem.

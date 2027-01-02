@@ -1,0 +1,3 @@
+478 events, 478 with a time, removed: nothing
+OK {'tool_call': 269, 'tool_result': 209}
+OK {'tool_call': 269, 'tool_result': 209}

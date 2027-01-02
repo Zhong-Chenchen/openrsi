@@ -1,0 +1,4 @@
+Python 3.10.15 NumPy 2.0.1 Gauss order 72
+Cases by branch {'paired': 168, 'vertical': 252}
+Minimum trial gap minus bound -3.44471118296e-11
+PASS explicit deficit checked against direct trial integration

@@ -1,0 +1,4 @@
+Finite-path clock identities, returns, flow and centering: PASS
+Nearest-neighbour paths through 12 steps: 8191
+Weight used for exact algebraic diagnostics: w(k)=k+1
+Finite diagnostics do not prove the stochastic asymptotic theorem.

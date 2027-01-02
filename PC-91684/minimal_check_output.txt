@@ -1,0 +1,44 @@
+Exact q-6j squared row sums and q -> -q invariance for even L
+L= 4 m= 0 channels=1 PASS
+L= 4 m= 1 channels=2 PASS
+L= 4 m= 2 channels=1 PASS
+L= 5 m= 0 channels=1 PASS
+L= 5 m= 1 channels=2 PASS
+L= 5 m= 2 channels=2 PASS
+L= 5 m= 3 channels=1 PASS
+L= 6 m= 0 channels=1 PASS
+L= 6 m= 1 channels=2 PASS
+L= 6 m= 2 channels=3 PASS
+L= 6 m= 3 channels=2 PASS
+L= 6 m= 4 channels=1 PASS
+L= 7 m= 0 channels=1 PASS
+L= 7 m= 1 channels=2 PASS
+L= 7 m= 2 channels=3 PASS
+L= 7 m= 3 channels=3 PASS
+L= 7 m= 4 channels=2 PASS
+L= 7 m= 5 channels=1 PASS
+L= 8 m= 0 channels=1 PASS
+L= 8 m= 1 channels=2 PASS
+L= 8 m= 2 channels=3 PASS
+L= 8 m= 3 channels=4 PASS
+L= 8 m= 4 channels=3 PASS
+L= 8 m= 5 channels=2 PASS
+L= 8 m= 6 channels=1 PASS
+L= 9 m= 0 channels=1 PASS
+L= 9 m= 1 channels=2 PASS
+L= 9 m= 2 channels=3 PASS
+L= 9 m= 3 channels=4 PASS
+L= 9 m= 4 channels=4 PASS
+L= 9 m= 5 channels=3 PASS
+L= 9 m= 6 channels=2 PASS
+L= 9 m= 7 channels=1 PASS
+L=10 m= 0 channels=1 PASS
+L=10 m= 1 channels=2 PASS
+L=10 m= 2 channels=3 PASS
+L=10 m= 3 channels=4 PASS
+L=10 m= 4 channels=5 PASS
+L=10 m= 5 channels=4 PASS
+L=10 m= 6 channels=3 PASS
+L=10 m= 7 channels=2 PASS
+L=10 m= 8 channels=1 PASS
+8118 minimal-model Kac labels, k=4..30, exponent divisibility PASS

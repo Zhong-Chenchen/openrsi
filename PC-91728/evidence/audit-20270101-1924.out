@@ -1,0 +1,31 @@
+---- baseline.py ----
+M=2, k=1..12: weak coefficients and strong limits OK
+M=3, k=1..7: weak coefficients and strong limits OK
+M=4, k=1..4: weak coefficients and strong limits OK
+M=5, k=1..2: weak coefficients and strong limits OK
+M=2 finite theta sum OK
+M=4 root polynomial OK
+---- constants.py ----
+J1(10/3) > 0, V(10/3) > 209/200 and first gap comparison OK
+Two-free error coefficients: [164, 3040, 31056, 192384, 748320, 2708736, 18130176, 109808640, 437640192, 1217064960, 1669939200]
+Two-free margin at p=6: 90657717935/297538935552
+Wrapped densities, Fejer tails, partial transforms, crossover and contour bounds OK
+---- review/wick.py ----
+Original-coordinate Wick expansion matches five shell polynomials, including normalization 288
+Brute-force shell orbit counts match for s=1..8 at every q
+All 88 cells adjacent and analytic/finite regions cover ranks 1..70; monotonicity covers all ranks >=70
+Fraction-based Bernstein conversion matches integer implementation on representative cells
+Independent Wick corner expansions reproduce all two-free moment errors and margin 90657717935/297538935552
+---- intervals.py ----
+Ranks 1..69, 1964 rank-interval pairs, degree 78, all Bernstein bounds positive
+All tested epsilon bounds >= 2^-88. Smallest bound at k=69, [1/6,3/16]
+Coverage checked from 1/48 to the large-x or Fejer threshold, allowing the analytic weak range.
+---- independent.py ----
+Independent 4D inverse heat expansion: 626 monomials, 17902 shell-rate rows. All dimensions agree.
+Independent centered proof: 1481 rank-interval pairs, 2962 half-intervals, degree 72. PASS
+---- review/roots.py ----
+First 12 J1 roots, minimum J1(2z): 0.06337166430916172401400966234392956422176371154011787291098629366446365703956596145871600684330274774
+First 12 J1 roots, minimum V(z): 1.190818894252842599067582329588181470400027885965047570016132032221653219730233704495669868139348889
+Criterion example M=3, k=100000, x=10/k, L= 66666 D= 663.8415728752537
+log(positive term/error term)= 121636.03898059511
+PASS: all six local programs completed with assertions enabled.

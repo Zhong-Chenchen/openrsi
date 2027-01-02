@@ -1,0 +1,93 @@
+BASELINE: saved Herold SQO statistics; counts / 100000, PTE percent
+fullsky 70GHz=110/100000 (0.110%) 94GHz=71/100000 (0.071%) 100GHz=59/100000 (0.059%) 143GHz=46/100000 (0.046%) commander=462/100000 (0.462%) nilc=42/100000 (0.042%) sevem=1354/100000 (1.354%) smica=96/100000 (0.096%)
+stdmask 70GHz=134/100000 (0.134%) 94GHz=95/100000 (0.095%) 100GHz=81/100000 (0.081%) 143GHz=64/100000 (0.064%) commander=627/100000 (0.627%) nilc=56/100000 (0.056%) sevem=128/100000 (0.128%) smica=115/100000 (0.115%)
+commask 70GHz=10183/100000 (10.183%) 94GHz=12255/100000 (12.255%) 100GHz=8835/100000 (8.835%) 143GHz=7984/100000 (7.984%) commander=7314/100000 (7.314%) nilc=9000/100000 (9.000%) sevem=14191/100000 (14.191%) smica=6810/100000 (6.810%)
+
+MAP ESTIMATES: mask, map, axis separation deg, ideal-full-sky axis tail %, SQO, delta published SQO
+fullsky 70GHz       10.7781   1.76413 0.80262235 +0.00000000
+fullsky 94GHz       10.4178   1.64846 0.81195430 +0.00000000
+fullsky 100GHz       8.6475   1.13679 0.81472033 -0.00000000
+fullsky 143GHz       6.6764   0.67815 0.81896655 +0.00000000
+fullsky commander   18.0783   4.93669 0.76298574 -0.00000000
+fullsky nilc         5.3497   0.43558 0.82034548 +0.00000000
+fullsky sevem       16.1617   3.95200 0.71744123 -0.00000000
+fullsky smica        9.0230   1.23745 0.80478356 +0.00000000
+stdmask 70GHz       10.6723   1.72976 0.79811342 +0.00000000
+stdmask 94GHz       10.0157   1.52399 0.80573037 -0.00000000
+stdmask 100GHz       8.2058   1.02382 0.81026778 +0.00000000
+stdmask 143GHz       5.9842   0.54492 0.81431239 +0.00000000
+stdmask commander   18.0755   4.93514 0.75073566 +0.00000000
+stdmask nilc         5.3659   0.43823 0.81698773 +0.00000000
+stdmask sevem        6.7454   0.69221 0.79959136 +0.00000000
+stdmask smica        9.1009   1.25886 0.80156030 +0.00000000
+commask 70GHz       29.8957  13.30654 0.60232742 +0.00000000
+commask 94GHz       31.0835  14.35841 0.58687819 +0.00000000
+commask 100GHz      28.5293  12.14274 0.61357910 +0.00000000
+commask 143GHz      26.2882  10.34221 0.62081167 -0.00000000
+commask commander   28.2678  11.92567 0.62808169 +0.00000000
+commask nilc        24.5234   9.02083 0.61219068 +0.00000000
+commask sevem       31.4211  14.66407 0.57307358 +0.00000000
+commask smica       25.0734   9.42341 0.63347188 +0.00000000
+
+94 GHz sensitivity to an additive fraction of the kinematic template
+The delivered map is already corrected; alpha is a counterfactual residual, not a new correction.
+fullsky alpha=-1.0 separation_deg=17.3036 SQO=0.778008
+fullsky alpha=-0.5 separation_deg=13.4806 SQO=0.802143
+fullsky alpha=+0.0 separation_deg=10.4178 SQO=0.811954
+fullsky alpha=+0.5 separation_deg=7.9084 SQO=0.805127
+fullsky alpha=+1.0 separation_deg=5.6330 SQO=0.779324
+stdmask alpha=-1.0 separation_deg=14.8004 SQO=0.785002
+stdmask alpha=-0.5 separation_deg=11.9927 SQO=0.803021
+stdmask alpha=+0.0 separation_deg=10.0157 SQO=0.805730
+stdmask alpha=+0.5 separation_deg=8.6000 SQO=0.791138
+stdmask alpha=+1.0 separation_deg=7.4159 SQO=0.756776
+commask alpha=-1.0 separation_deg=43.1379 SQO=0.458990
+commask alpha=-0.5 separation_deg=36.2272 SQO=0.525718
+commask alpha=+0.0 separation_deg=31.0835 SQO=0.586878
+commask alpha=+0.5 separation_deg=28.0859 SQO=0.634488
+commask alpha=+1.0 separation_deg=26.9927 SQO=0.663278
+
+Full-sky joint simulation of two alignment statistics
+seed=13444 N=100000; fraction c>=0.99 = 0.010310; isotropic exact 0.01
+70GHz     axis_p=1.7641% SQO_p_reference=0.1100% chosen_min=0.1100% two_test_P=0.2210% 95%CI=[0.1928,0.2521]% count=221
+94GHz     axis_p=1.6485% SQO_p_reference=0.0710% chosen_min=0.0710% two_test_P=0.1600% 95%CI=[0.1362,0.1868]% count=160
+100GHz    axis_p=1.1368% SQO_p_reference=0.0590% chosen_min=0.0590% two_test_P=0.1340% 95%CI=[0.1123,0.1587]% count=134
+143GHz    axis_p=0.6781% SQO_p_reference=0.0460% chosen_min=0.0460% two_test_P=0.1100% 95%CI=[0.0904,0.1326]% count=110
+commander axis_p=4.9367% SQO_p_reference=0.4620% chosen_min=0.4620% two_test_P=0.8990% 95%CI=[0.8414,0.9594]% count=899
+nilc      axis_p=0.4356% SQO_p_reference=0.0420% chosen_min=0.0420% two_test_P=0.1000% 95%CI=[0.0814,0.1216]% count=100
+sevem     axis_p=3.9520% SQO_p_reference=1.3540% chosen_min=1.3540% two_test_P=2.4330% 95%CI=[2.3384,2.5304]% count=2433
+smica     axis_p=1.2375% SQO_p_reference=0.0960% chosen_min=0.0960% two_test_P=0.2040% 95%CI=[0.1770,0.2340]% count=204
+
+Exchangeable two-statistic rank calibration (one observed sky plus simulations)
+70GHz     ranks=(1784,114) joint=225/100001 p=0.22500%
+94GHz     ranks=(1687,86) joint=171/100001 p=0.17100%
+100GHz    ranks=(1153,73) joint=145/100001 p=0.14500%
+143GHz    ranks=(718,61) joint=122/100001 p=0.12200%
+commander ranks=(5030,444) joint=851/100001 p=0.85099%
+nilc      ranks=(465,52) joint=104/100001 p=0.10400%
+sevem     ranks=(4059,1327) joint=2413/100001 p=2.41298%
+smica     ranks=(1237,105) joint=207/100001 p=0.20700%
+Fixed-shape orientation test and exact two-statistic union (full sky)
+map SQO longest second axis_p% SQO_shape_p% separation_of_cap_centres_deg union_p%
+70GHz     0.802622346 0.819363345 0.395982432 1.764131 2.043172 1.343597 1.903633
+94GHz     0.811954298 0.828738862 0.399595445 1.648464 2.025314 1.531350 1.802165
+100GHz    0.814720326 0.825943810 0.397486636 1.136795 1.358868 1.357775 1.250096
+143GHz    0.818966547 0.826573816 0.405336482 0.678145 0.920338 1.590340 0.780625
+commander 0.762985743 0.800131870 0.380692000 4.936690 4.642501 0.756377 4.769040
+nilc      0.820345481 0.823437312 0.378173761 0.435581 0.375479 0.408332 0.395113
+sevem     0.717441233 0.765473734 0.458164200 3.952000 6.274873 4.259608 4.608887
+smica     0.804783560 0.814212503 0.375076953 1.237451 1.158045 0.300778 1.183400
+All 8 single-cap conditions, axis identifications and independent integrals passed.
+Independent uniform-sphere check: 1000000 directions, seed 54321
+map SQO_measured/exact% axis_measured/exact% union_measured/exact%
+70GHz     2.03540/2.04317 1.75250/1.76413 1.89160/1.90363
+94GHz     2.01960/2.02531 1.64470/1.64846 1.79510/1.80216
+100GHz    1.35460/1.35887 1.13320/1.13679 1.24650/1.25010
+143GHz    0.91990/0.92034 0.68260/0.67815 0.78450/0.78062
+commander 4.65780/4.64250 4.95910/4.93669 4.78810/4.76904
+nilc      0.38020/0.37548 0.44220/0.43558 0.39910/0.39511
+sevem     6.27520/6.27487 3.95590/3.95200 4.61540/4.60889
+smica     1.15470/1.15804 1.23540/1.23745 1.18190/1.18340
+rotation invariance differences axis, SQO: 2.498001805406602e-16 2.7755575615628914e-16
+ell=2 grid/max relative gap=0.0000012549
+ell=3 grid/max relative gap=0.0000029561

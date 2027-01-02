@@ -1,0 +1,110 @@
+# An information-admissible recursive theorem for PC-91711
+
+## Definitions and theorem
+
+Let alpha=alpha_W=ln 2/[-ln h_2((2-sqrt2)/4)]. For a pure state on A=A_1...A_m and B=B_1...B_n define
+
+    e_ij = E_F(rho_{A_i B_j}),
+    R_i = (sum_j e_ij^alpha)^(1/alpha),
+    E = S(rho_A).
+
+At a node of a recursive procedure, write A=qR with q one A-qubit and R the remaining A-qubits. Choose rank-one projective measurements on q and on R. For the q measurement let p_x and rho_R^x be the outcome probabilities and conditional states on R, and for the R measurement let p_y and rho_q^y be the analogous quantities. Define the two Holevo informations
+
+    J(q->R) = S(rho_R) - sum_x p_x S(rho_R^x),
+    J(R->q) = S(rho_q) - sum_y p_y S(rho_q^y).
+
+Call the node information-admissible if
+
+    I(q:R) <= J(q->R) + J(R->q).                                  (A)
+
+Call a pure state recursively information-admissible if at every non-leaf node there is an information-admissible choice of q and measurements, and every pure child state obtained by measuring q is recursively information-admissible. The next q, bases and measurements may depend on previous outcomes.
+
+**Theorem.** Every recursively information-admissible pure state satisfies
+
+    sum_i R_i <= S(rho_A),
+    sum_{i,j} e_ij^alpha <= floor(E)+(E-floor(E))^alpha.             (T)
+
+The theorem covers arbitrary B size and arbitrary Schmidt rank. The earlier recursively classical-flag theorem is the special case in which q and R measurements make rho_{qR} classical at each node. For m=2 the child has one A-qubit, so no recursive assumption remains beyond (A) at the root.
+
+## Proof
+
+The imported input is the focal-qubit inequality at alpha_W proved by Dong, Aziz, Song, Ye and Wang, Theorem 1 and Supplemental Eq. (S4) of arXiv:2612.28570. For every pure multiqubit state and focal qubit q,
+
+    sum_{r != q} E_F(rho_{qr})^alpha <= S(rho_q)^alpha.             (1)
+
+Therefore each row cost is at most the focal entropy, and in particular R_i<=1.
+
+First bound the selected row q. Measure R in the chosen rank-one basis. Projection onto outcome y leaves a pure qB state. Its focal row cost is at most S(rho_q^y) by (1). The original qB_j marginal is the mixture of these conditional qB_j marginals. Convexity of two-qubit EOF and Minkowski's inequality give
+
+    R_q <= sum_y p_y S(rho_q^y)
+        = S(rho_q) - J(R->q).                                      (2)
+
+Now measure q. Projection onto x leaves a pure RB state. For each remaining row i, the original A_iB_j marginal is the mixture of the corresponding conditional marginals, so the same convexity and Minkowski argument gives
+
+    R_i <= sum_x p_x R_i^x.                                          (3)
+
+The child states are recursively information-admissible, hence induction on the number of A-qubits gives
+
+    sum_{i in R} R_i <= sum_x p_x S(rho_R^x)
+                      = S(rho_R)-J(q->R).                           (4)
+
+Adding (2) and (4),
+
+    sum_i R_i <= S(rho_q)+S(rho_R)-J(q->R)-J(R->q)
+               = S(rho_{qR})+I(q:R)-J(q->R)-J(R->q)
+               <= S(rho_A),                                        (5)
+
+where the last step is condition (A). The induction starts at one A-qubit, where (1) directly gives R_1<=S(rho_A1). This proves the first part of (T).
+
+Finally, for z_i in [0,1] with sum_i z_i=s, convex allocation gives
+
+    sum_i z_i^alpha <= floor(s)+(s-floor(s))^alpha.                  (6)
+
+Apply (6) to z_i=R_i and use sum_i R_i<=E. Since sum_{i,j}e_ij^alpha=sum_iR_i^alpha, the second part of (T) follows. QED.
+
+## An open nonclassical set for every 2-by-n cut
+
+For m=2, condition (A) is the only condition. Fix computational Z bases on the two A qubits. If rho_A is diagonal with a strictly correlated full-support distribution p_xy, then J(q->R)=J(R->q)=I(q:R)=I_classical(X:Y)>0. Consequently I(q:R)<2 I_classical(X:Y), and by continuity the stronger sufficient condition
+
+    I(q:R) <= 2 I_classical(X:Y)                                  (B)
+
+holds on an open neighborhood of rho_A. The preimage of this neighborhood under the continuous map |psi> -> rho_A is an open set of pure 2-by-n states, for every n large enough to purify the chosen full-rank rho_A. These states need not be classical on either qubit. The proof above uses the Holevo quantities, so a fixed strict gap in (A) persists under small non-diagonal perturbations.
+
+The implication from (B) to (A) is data processing. Measuring R after the q measurement gives I_classical(X:Y)<=J(q->R), and measuring q after the R measurement gives I_classical(X:Y)<=J(R->q). Thus J(q->R)+J(R->q)>=2I_classical(X:Y).
+
+## Explicit Bell-diagonal 2-by-3 example
+
+The script example_open_bell_diagonal.py purifies a Bell-diagonal rho_A with
+
+    c_x=0.10, c_y=0.05, c_z=0.70,
+    p_Bell=(0.4375,0.4125,0.1125,0.0375),
+
+and appends a product spectator B_3. It then applies a fixed global unitary on B_1B_2 generated by NumPy QR with seed 184. The A state has nonzero computational-basis coherences, with off-diagonal Frobenius norm 0.0559016994. The fixed Z measurements have
+
+    I_classical=0.3901596953,
+    I(q:R)=0.3901596953,
+    J(q->R)=J(R->q)=0.9711612396,
+    J(q->R)+J(R->q)-I(q:R)=1.5521627839.
+
+Thus (A) holds with a large strict margin, and the same is true in an open neighborhood. The state has four nonzero Schmidt coefficients. Its spectrum is not a product of two binary spectra because 0.4375*0.0375 != 0.4125*0.1125, so it is outside the rank-four paired-product family even after local unitaries. The cross-pair EOF matrix has four nonzero entries in an overlapping 2-by-2 block, so it is not a simple matching. The script reports E=1.5810015443, alpha_W left side 0.8441160945 and envelope 1.4776303932.
+
+## Classical-flag corollary
+
+If rho_{qR} is block diagonal on q in the selected basis, then J(q->R)=I(q:R), and if the conditional q states are measured in any basis, J(R->q)>=0. The earlier stronger row-by-row entropy-chain argument gives the exact bound without checking (A). In particular, rho_A diagonal in a product basis is recursively classical and is covered for arbitrary m,n and Schmidt rank.
+
+## Scope and remaining gap
+
+Dong et al. prove alpha_W for one focal qubit, balanced four-qubit pure cuts and Schmidt rank at most two, and prove arbitrary cuts for alpha>=2. The theorem here adds an open nonclassical set for every 2-by-n cut and a recursively information-admissible adaptive family at arbitrary size. It does not prove (A) for every state or establish a recursive tree for the whole state space. The full PC-91711 conjecture remains open.
+
+I also tested, and discarded, a stronger scalar recursion that would combine child envelope roots directly. A fixed-seed random scalar search found a positive gap about 0.09296, so the proof correctly sums row costs before convex allocation.
+
+## Independent numerical audit
+
+numeric_scan.py and numeric_log.md contain a separate fixed-seed scan over 36,249 states in 2-by-2, 2-by-3, 3-by-2 and 3-by-3 cuts. It includes Haar, Schmidt-rank-two, extreme-rank-two, Dicke/W, GHZ, graph, Bell-paired and partially entangled paired-product families. No margin above 2e-10 was found at either alpha_W or 2. This is a falsification search only.
+
+## Sources opened
+
+- Dong, Aziz, Song, Ye and Wang, Revealing Entanglement Across Multiqubit Bipartitions with Two-Qubit Measurements, arXiv:2612.28570, especially Theorem 1, Theorem 3, Supplemental S1, S2 and S4. https://arxiv.org/abs/2612.28570
+- Wootters, Entanglement of Formation of an Arbitrary State of Two Qubits, arXiv:quant-ph/9709029. https://arxiv.org/abs/quant-ph/9709029
+- Dong, Song, Ye, Adesso and Wang, Entanglement Cost of an Arbitrary State of Two Qubits, arXiv:2611.40180. https://arxiv.org/abs/2611.40180
+

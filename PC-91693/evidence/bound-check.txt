@@ -1,0 +1,9 @@
+m=1 strict_min_loss=0 positive_loss=0 ballot_sum=0 pairs=4
+m=3 strict_min_loss=2 positive_loss=2 ballot_sum=2 pairs=64
+m=5 strict_min_loss=34 positive_loss=34 ballot_sum=34 pairs=1024
+m=7 strict_min_loss=552 positive_loss=552 ballot_sum=552 pairs=16384
+m=9 strict_min_loss=8882 positive_loss=8882 ballot_sum=8882 pairs=262144
+predicted_limit=0.068309886184
+m=101 scaled_correction=0.068305947071 difference=-0.000003939113
+m=501 scaled_correction=0.068309727347 difference=-0.000000158837
+m=1001 scaled_correction=0.068309846435 difference=-0.000000039749

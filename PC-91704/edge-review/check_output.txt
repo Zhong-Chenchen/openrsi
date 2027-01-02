@@ -1,0 +1,4 @@
+path-centre-weight cases: 15360
+edge-interval alternation checks: 2027520
+exact clock identities checked: 30720
+PASS

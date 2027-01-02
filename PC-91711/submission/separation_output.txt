@@ -1,0 +1,9 @@
+exact rational checks: 0.026 < H(P)-2*h2(2/5) < 0.027
+exact rational all-product-basis bound: B >= 841/800 > 1
+exact product-spectrum cross products: 1421/25600 329/5120
+certified entropy gap: 0.026321825713852717 0.026321825713852717
+numerical rho eigenvalues: [0.18124999999999997, 0.21874999999999986, 0.29374999999999973, 0.3062499999999997]
+numerical E and sum u: 1.9682230146231898 1.9419011889093372
+256 product bases, B minimum: 1.9269209780808605
+cross-pair concurrences: [[0.0, np.float64(0.7029779065792231), np.float64(0.49156766087798415)], [np.float64(0.9307132462665696), 0.0, 0.0]]
+separation_check=PASS

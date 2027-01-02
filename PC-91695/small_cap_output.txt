@@ -1,0 +1,8 @@
+stabilizer overlap bound: c^16 < (7/8)^16 < 1/8
+nonzero harmful coefficient: b > 2^-45
+sharper coefficient floor: b > 2^-48 * (500/427)^16
+RM odd counts: [0, 0, 0, 35, 0, 168, 0, 435, 0, 280, 0, 105, 0, 0, 0, 1]
+RM error < 36 z^3 for z <= 1/99
+minimum permutation factor ratio for j <= 7: 3/4
+uniform probability cap 2^-50: exact comparison passed
+PASS

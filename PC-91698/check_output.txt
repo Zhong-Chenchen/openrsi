@@ -1,0 +1,9 @@
+Binary Clifford checks use exact F_2 arithmetic; Pauli signs do not affect support.
+L=1 labels=6 admissible_returns=0 longest_consecutive_run=1 residual_bound=1.000000000000
+L=2 labels=24 admissible_returns=6 longest_consecutive_run=2 residual_bound=0.765366864730
+L=3 labels=96 admissible_returns=8 longest_consecutive_run=2 residual_bound=0.765366864730
+L=4 labels=384 admissible_returns=104 longest_consecutive_run=3 residual_bound=0.618033988750
+L=5 labels=1536 admissible_returns=182 longest_consecutive_run=3 residual_bound=0.618033988750
+L=6 labels=6144 admissible_returns=1718 longest_consecutive_run=4 residual_bound=0.517638090205
+PASS: 8190 labels checked across L=1..6
+No finite computation here establishes the theorem for arbitrary L or arbitrary gates.

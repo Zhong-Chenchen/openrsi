@@ -1,0 +1,4 @@
+delta=1/40 alpha=707107/1000000 window_turns=12
+length=14 polygons=2058 singleton_marks=2086 polygons_without_marks=574 shapes={'1': 3906, '3': 3710, 'adjacent': 5628, 'opposite': 1260} PASS
+length=16 polygons=11752 singleton_marks=13024 polygons_without_marks=2744 shapes={'1': 30976, '3': 22112, 'adjacent': 37408, 'opposite': 7952} PASS
+length=18 polygons=68706 singleton_marks=80532 polygons_without_marks=14994 shapes={'1': 233424, '3': 135360, 'adjacent': 248328, 'opposite': 50274} PASS

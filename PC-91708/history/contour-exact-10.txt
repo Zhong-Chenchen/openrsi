@@ -1,0 +1,3 @@
+contours size=10 states=11025 edges=30073 z=15/4
+delta=23/1000 eps=977/1000 iteration=15 nondecreasing_positive=0 PASS
+delta=47/2000 eps=1953/2000 iteration=60 INCONCLUSIVE

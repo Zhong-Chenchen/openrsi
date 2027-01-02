@@ -1,0 +1,5 @@
+side=8 turns=12 z=9/4 delta=1/20 eps=19/20 f=1/25 iterations=240
+D=57600 entries=[29520, 13120, 3240, 1440, 9477, 4212] h=(1000,1165) min_gap=2970620
+g=0 adjustment=1 sup=1010014975 min_slack=2748436
+g=1 adjustment=1 sup=1034740295 min_slack=2439403
+prefix=0 terminal=0 frontier=2 bound=1777659571/45562500000 approx=0.0390158479 PASS

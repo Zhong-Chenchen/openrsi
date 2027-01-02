@@ -1,0 +1,37 @@
+rows=1000 rank=1000
+rows=2000 rank=1748
+rows=3000 rank=2223
+rows=4000 rank=3171
+rows=5000 rank=3533
+rows=6000 rank=4415
+rows=7000 rank=4841
+rows=8000 rank=5530
+rows=9000 rank=5848
+rows=10000 rank=6423
+rows=11000 rank=6808
+rows=12000 rank=7108
+rows=13000 rank=7355
+field=89 root=2 rows=13500 columns=7425 rank=7425
+	Command being timed: "PC-91696/holes-review/independent"
+	User time (seconds): 2.80
+	System time (seconds): 0.02
+	Percent of CPU this job got: 99%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:02.83
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 30960
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 0
+	Minor (reclaiming a frame) page faults: 7023
+	Voluntary context switches: 1
+	Involuntary context switches: 42
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 8
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

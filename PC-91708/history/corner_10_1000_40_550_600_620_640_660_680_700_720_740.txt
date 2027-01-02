@@ -1,0 +1,9 @@
+corner W=10 eps=550/1000 states=8134 transitions=22050 iteration=12 max=3822685663962 nondecreasing_positive=0 PASS
+corner W=10 eps=600/1000 states=8134 transitions=22050 iteration=40 max=5556231630988 nondecreasing_positive=8082 INCONCLUSIVE
+corner W=10 eps=620/1000 states=8134 transitions=22050 iteration=40 max=8481598181406 nondecreasing_positive=8082 INCONCLUSIVE
+corner W=10 eps=640/1000 states=8134 transitions=22050 iteration=40 max=12876023728764 nondecreasing_positive=8082 INCONCLUSIVE
+corner W=10 eps=660/1000 states=8134 transitions=22050 iteration=40 max=19442105643119 nondecreasing_positive=8082 INCONCLUSIVE
+corner W=10 eps=680/1000 states=8134 transitions=22050 iteration=40 max=29201913132119 nondecreasing_positive=8082 INCONCLUSIVE
+corner W=10 eps=700/1000 states=8134 transitions=22050 iteration=40 max=43634817869531 nondecreasing_positive=8082 INCONCLUSIVE
+corner W=10 eps=720/1000 states=8134 transitions=22050 iteration=40 max=64871613236938 nondecreasing_positive=8082 INCONCLUSIVE
+corner W=10 eps=740/1000 states=8134 transitions=22050 iteration=40 max=95966620870884 nondecreasing_positive=8082 INCONCLUSIVE

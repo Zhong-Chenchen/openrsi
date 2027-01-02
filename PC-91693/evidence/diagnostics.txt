@@ -1,0 +1,38 @@
+2027-01-01, working directory PC-91693
+
+$ python3 -c 'import sympy as s; x=s.symbols("x",positive=True); print(s.integrate(s.sqrt(2/s.pi)*x*s.exp(-x*x/2)*(s.exp(-x*x/2)/s.sqrt(2*s.pi)-x*s.erfc(x/s.sqrt(2))/2),(x,0,s.oo)))'
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'sympy'
+exit status 1
+
+The integral was subsequently evaluated analytically. The initial numerical
+comparison used an incorrect factor of two in its predicted limit. Raw output
+from `python3 -B submission/bound_check.py` before the one-line correction:
+
+m=1 strict_min_loss=0 positive_loss=0 ballot_sum=0 pairs=4
+m=3 strict_min_loss=2 positive_loss=2 ballot_sum=2 pairs=64
+m=5 strict_min_loss=34 positive_loss=34 ballot_sum=34 pairs=1024
+m=7 strict_min_loss=552 positive_loss=552 ballot_sum=552 pairs=16384
+m=9 strict_min_loss=8882 positive_loss=8882 ballot_sum=8882 pairs=262144
+predicted_limit=0.136619772368
+m=101 scaled_correction=0.068305947071 difference=-0.068313825297
+m=501 scaled_correction=0.068309727347 difference=-0.068310045020
+m=1001 scaled_correction=0.068309846435 difference=-0.068309925933
+exit status 0
+
+The mismatch exposed a double-counted lattice-density factor. The corrected
+limit and full fresh output are in bound-check.txt.
+
+An initial clean-archive replay ran all three programs successfully but its
+comparison failed because it omitted the two command-prompt lines already in
+check_output.txt. Raw replay output:
+
+submission/exact.py: exit=0 stdout_bytes=441 stderr_bytes=0
+submission/verify.py: exit=0 stdout_bytes=573 stderr_bytes=0
+submission/bound_check.py: exit=0 stdout_bytes=556 stderr_bytes=0
+Traceback (most recent call last):
+  File "<stdin>", line 11, in <module>
+AssertionError
+
+The replay comparison was corrected to include those prompt lines.

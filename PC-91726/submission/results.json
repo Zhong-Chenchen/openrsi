@@ -1,0 +1,47 @@
+{
+  "ideal_rotation": {
+    "b_max": 0.14449792245,
+    "b_min": 0.00015707963,
+    "gradient_jump_at_junction": 0.00019634954,
+    "max_gradient_jump_in_plane": 3.926991e-05,
+    "terminal_limit": -1438.41036226,
+    "terminal_path": [
+      {
+        "log_terminal_radius_over_m_squared": -1484.90024252,
+        "m": 64
+      },
+      {
+        "log_terminal_radius_over_m_squared": -1450.23270196,
+        "m": 256
+      },
+      {
+        "log_terminal_radius_over_m_squared": -1441.37843904,
+        "m": 1024
+      },
+      {
+        "log_terminal_radius_over_m_squared": -1439.15316219,
+        "m": 4096
+      }
+    ]
+  },
+  "limiting_profile": {
+    "mixing_time_over_m_limit": {
+      "0.001": 224049.95095286,
+      "0.1": 44080.23948505,
+      "0.5": 4383.63011681,
+      "0.9": 386.44193457,
+      "0.999": 386.44193457
+    },
+    "ratio_limit_at_epsilon_0.001": 579.77649656,
+    "right_limit_at_tau": 0.8031302411,
+    "tau": 386.441934574,
+    "tv_at_T_over_2": 0.1105022633,
+    "tv_at_T_over_4": 0.2217018255
+  },
+  "parameters": {
+    "J": 10000,
+    "N_over_m": 200,
+    "T_over_m": 81608,
+    "a": 0.75
+  }
+}

@@ -1,0 +1,6 @@
+side=12 turns=12 z=11/5 delta=11/200 f=17/500 rho~0.954187656 bound~0.035883894
+side=12 turns=12 z=11/5 delta=11/200 f=9/250 rho~0.958186719 bound~0.037296723
+side=12 turns=12 z=11/5 delta=11/200 f=19/500 rho~0.962192573 bound~0.038763282
+side=12 turns=12 z=11/5 delta=11/200 f=1/25 rho~0.966205102 bound~0.040300282
+side=12 turns=12 z=11/5 delta=11/200 f=21/500 rho~0.970224194 bound~0.041933247
+side=12 turns=12 z=11/5 delta=11/200 f=11/250 rho~0.974249736 bound~0.043703388

@@ -1,0 +1,5 @@
+corner W=14 eps=620/1000 states=440750 transitions=1187222 iteration=40 max=8660245224202 nondecreasing_positive=436258 INCONCLUSIVE
+corner W=14 eps=650/1000 states=440750 transitions=1187222 iteration=40 max=16387131543078 nondecreasing_positive=436258 INCONCLUSIVE
+corner W=14 eps=680/1000 states=440750 transitions=1187222 iteration=40 max=30634764639584 nondecreasing_positive=436258 INCONCLUSIVE
+corner W=14 eps=710/1000 states=440750 transitions=1187222 iteration=40 max=56601671259968 nondecreasing_positive=436258 INCONCLUSIVE
+corner W=14 eps=740/1000 states=440750 transitions=1187222 iteration=40 max=103395892042514 nondecreasing_positive=436258 INCONCLUSIVE

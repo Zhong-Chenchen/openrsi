@@ -1,0 +1,5 @@
+Both local arrow laws and Chen Table 1: PASS
+Coupier et al. simulated marginal p = 0.42, 0.48 maps to epsilon = 17/25 23/25
+Self-avoiding path counts through length 12: [1, 4, 12, 36, 100, 284, 780, 2172, 5916, 16268, 44100, 120292, 324932]
+Quoted connective-constant bound gives epsilon_c >= 264161501/535838499
+Chen at epsilon=99/100: weighted trace sum < 820, theta > 11/20

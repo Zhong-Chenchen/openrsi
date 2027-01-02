@@ -1,0 +1,21 @@
+Both local arrow laws and Chen Table 1: PASS
+Coupier et al. simulated marginal p = 0.42, 0.48 maps to epsilon = 17/25 23/25
+Self-avoiding path counts through length 12: [1, 4, 12, 36, 100, 284, 780, 2172, 5916, 16268, 44100, 120292, 324932]
+Quoted connective-constant bound gives epsilon_c >= 264161501/535838499
+Chen at epsilon=99/100: weighted trace sum < 820, theta > 11/20
+corner W=18 eps=625/1000 states=23233338 transitions=62329366 iteration=29 max=11835128946484 nondecreasing_positive=0 PASS
+stick W=18 eps=500/1000 states=11616669 transitions=31164683 iteration=28 max=3383819504842 nondecreasing_positive=0 PASS
+contours size=12 states=81233 edges=220375 z=15/4
+delta=1/40 eps=39/40 iteration=16 nondecreasing_positive=0 PASS
+side=8 turns=12 z=9/4 delta=1/20 eps=19/20 f=1/25 iterations=240
+D=57600 entries=[29520, 13120, 3240, 1440, 9477, 4212] h=(1000,1165) min_gap=2970620
+g=0 adjustment=1 sup=1010014975 min_slack=2748436
+g=1 adjustment=1 sup=1034740295 min_slack=2439403
+prefix=0 terminal=0 frontier=2 bound=1777659571/45562500000 approx=0.0390158479 PASS
+side=32 turns=24 z=11/5 delta=3/50 eps=47/50 f=11/250 iterations=700
+D=275000 entries=[141625, 64375, 18150, 8250, 49247, 22385] h=(1000,1179) min_gap=3186210
+g=0 adjustment=1 sup=1005009123 min_slack=735320
+g=1 adjustment=2 sup=1013763656 min_slack=362747
+prefix=0 terminal=0 frontier=2 bound=2370470821/53240000000 approx=0.0445242453 INCONCLUSIVE
+prefix=3 terminal=8 frontier=253 bound=1424941736078032690707/32210200000000000000000 approx=0.0442388354 INCONCLUSIVE
+prefix=7 terminal=669 frontier=129309 bound=846615802667979955241734662447074297/19487171000000000000000000000000000000 approx=0.0434447772 PASS

@@ -1,0 +1,6 @@
+corner W=14 eps=575/1000 states=440750 transitions=1187222 iteration=19 max=5140653258314 nondecreasing_positive=0 PASS
+corner W=14 eps=580/1000 states=440750 transitions=1187222 iteration=19 max=5438003550297 nondecreasing_positive=0 PASS
+corner W=14 eps=585/1000 states=440750 transitions=1187222 iteration=19 max=5751523816393 nondecreasing_positive=0 PASS
+corner W=14 eps=590/1000 states=440750 transitions=1187222 iteration=19 max=6082037256192 nondecreasing_positive=0 PASS
+corner W=14 eps=595/1000 states=440750 transitions=1187222 iteration=20 max=6355038074617 nondecreasing_positive=0 PASS
+corner W=14 eps=600/1000 states=440750 transitions=1187222 iteration=20 max=6734953951104 nondecreasing_positive=0 PASS

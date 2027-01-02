@@ -1,0 +1,9 @@
+Baseline exact cyclotomic counts: 121 coefficient pairs PASS
+Dephased Fourier Jacobian rank over F_23: 100/100
+Chirp autocorrelation Jacobian ranks over F_23: [10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+Deterministic numerical sanity checks: 200 seed=91696 PASS
+Fourier min linear/norm=3.754280 (bound 0.169891); max remainder/norm^2=0.447835 (bound 11)
+Chirp min linear/norm=2.396544 (bound 1.868802); max remainder/norm^2=2.088876 (bound 11)
+Claimed radii: 1/122 and 1/11 PASS
+Negative controls: trivial root and singular Jacobian rejected PASS
+PASS: local checks only; this is not an official checker or global classification

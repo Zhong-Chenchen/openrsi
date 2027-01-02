@@ -1,0 +1,4 @@
+stick W=16 eps=502/1000 states=1604149 transitions=4311333 iteration=65 max=3944530308369 nondecreasing_positive=1585519 INCONCLUSIVE
+stick W=16 eps=507/1000 states=1604149 transitions=4311333 iteration=65 max=4881295742505 nondecreasing_positive=1585519 INCONCLUSIVE
+stick W=16 eps=512/1000 states=1604149 transitions=4311333 iteration=65 max=6036331487853 nondecreasing_positive=1585519 INCONCLUSIVE
+stick W=16 eps=517/1000 states=1604149 transitions=4311333 iteration=65 max=7459524388347 nondecreasing_positive=1585519 INCONCLUSIVE

@@ -1,0 +1,3 @@
+232 events, 232 with a time, removed: nothing
+OK {'tool_call': 123, 'tool_result': 109}
+OK {'tool_call': 123, 'tool_result': 109}

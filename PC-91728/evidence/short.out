@@ -1,0 +1,6 @@
+Ranks 1..69, 1964 rank-interval pairs, degree 78, all Bernstein bounds positive
+All tested epsilon bounds >= 2^-88. Smallest bound at k=69, [1/6,3/16]
+Coverage checked from 1/48 to the large-x or Fejer threshold, allowing the analytic weak range.
+real 24.63
+user 24.58
+sys 0.04

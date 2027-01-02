@@ -1,0 +1,3 @@
+prime=89 root=2 bidegree=4,3 zero_indices=0..1 weight=0 columns=7425
+rows=13500 rank=7425 codim=0
+PASS every weight-zero monomial vanishes

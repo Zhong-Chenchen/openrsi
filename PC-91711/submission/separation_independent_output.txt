@@ -1,0 +1,4 @@
+independent Taylor certificate: 0.026 < gap < 0.027
+independent Taylor gap interval: 0.026321825713852717 0.026321825713852717
+spectral lower bound: 841/800
+separation_independent=PASS

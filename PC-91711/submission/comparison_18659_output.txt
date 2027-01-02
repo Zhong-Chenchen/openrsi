@@ -1,0 +1,8 @@
+exact rational bounds: 1.19 < E < 1.192
+exact rational bounds: 0.609 < min u_i < 0.611
+all rank-one POVMs: sum u_i > E
+fixed Z measurements: sum u_i^alpha_W < 1.1 < G(E)
+all product bases: B >= 51/50 > 1
+E and min u_i: 1.1917601481809734 0.6098403047164004
+256 basis checks: min B = 1.0212091307741924 , max formula error = 4.218847493575595e-15
+comparison_18659_check=PASS

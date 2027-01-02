@@ -1,0 +1,38 @@
+RGB count 13 coordinate sum [-15.25926022 -21.60130435]
+AGB count 18 coordinate sum [-20.65871702 -33.33774936]
+Independent marker scan agrees with original printed coordinates to 0.000006 dex.
+
+Group-constant O corrections; each group reselected on corrected O > -1.4
+dO_A dO_R n_A n_R coefficient slope dNa_to_zero; dNa=0.10 coefficient
+-0.05 +0.00 17 11 -0.181524 -0.895892 +0.181524 -0.081524
++0.00 +0.00 18 11 -0.138686 -0.874963 +0.138686 -0.038686
++0.05 +0.00 18 11 -0.094938 -0.874963 +0.094938 +0.005062
++0.10 +0.00 18 11 -0.051190 -0.874963 +0.051190 +0.048810
++0.00 -0.05 18 11 -0.094938 -0.874963 +0.094938 +0.005062
++0.00 +0.05 18 11 -0.182434 -0.874963 +0.182434 -0.082434
++0.05 -0.05 18 11 -0.051190 -0.874963 +0.051190 +0.048810
+-0.05 +0.05 17 11 -0.226318 -0.895892 +0.226318 -0.126318
+
+Exact piecewise boundaries for AGB oxygen shift d in (-0.12, 0.12), RGB shift 0
+open interval, n_A, cancelling dNa = intercept + slope*d
+(-0.1200000, -0.1102173) 13 +0.1160344 -1.0494268
+(-0.1102173, -0.0900414) 14 +0.1238277 -0.9966567
+(-0.0900414, -0.0801086) 15 +0.1299185 -0.9517394
+(-0.0801086, -0.0698655) 16 +0.1292158 -0.9571689
+(-0.0698655, -0.0202018) 17 +0.1367289 -0.8958917
+(-0.0202018, +0.1200000) 18 +0.1386860 -0.8749632
+At a breakpoint strict > excludes the star exactly on the cut.
+
+For observed -106 K spectroscopic-minus-photometric differential:
+hypothetical oxygen response per +100 K; dO_A; dNa/100K needed to cancel
+-0.100 +0.10600 -0.043340 (n=18,11)
+-0.050 +0.05300 -0.087088 (n=18,11)
++0.000 -0.00000 -0.130836 (n=18,11)
++0.050 -0.05300 -0.173784 (n=17,11)
++0.100 -0.10600 -0.216484 (n=14,11)
+
+Reselection under independent per-star Gaussian O perturbations
+sigma is a sensitivity scenario, not a measured error distribution for this figure
+sigma=0.02, changed membership=1566/10000, coefficient quantiles 2.5,50,97.5%: -0.150944 -0.137644 -0.124528
+sigma=0.04, changed membership=3940/10000, coefficient quantiles 2.5,50,97.5%: -0.161492 -0.134980 -0.109596
+sigma=0.07, changed membership=7622/10000, coefficient quantiles 2.5,50,97.5%: -0.181535 -0.131216 -0.088072

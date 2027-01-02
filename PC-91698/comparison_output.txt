@@ -1,0 +1,10 @@
+PASS exact Gaussian-integer identity: (V tensor V) G (V tensor V)^dagger = -i G_*
+V = H S S H S H, S = diag(1,i)
+L=1 classes=6 last_return=0 longest_run=1 exact_residual=1.414213562373
+L=2 classes=24 last_return=1 longest_run=2 exact_residual=1.000000000000
+L=3 classes=96 last_return=1 longest_run=2 exact_residual=1.000000000000
+L=4 classes=384 last_return=2 longest_run=3 exact_residual=0.765366864730
+L=5 classes=1536 last_return=2 longest_run=3 exact_residual=0.765366864730
+L=6 classes=6144 last_return=3 longest_run=4 exact_residual=0.618033988750
+L=7 classes=24576 last_return=3 longest_run=4 exact_residual=0.618033988750
+Finite enumeration only. The all-L statements use the accompanying proof.

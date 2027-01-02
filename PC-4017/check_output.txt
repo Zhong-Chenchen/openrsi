@@ -1,0 +1,64 @@
+Figure 5 vector calibration: x= -1.95 + (X-328)*1.2/1933; y= -2.25 + (Y-306)*1.2/1955
+
+RGB filled detections (O/H, Na/H)
+ 1 -1.51979 -1.17399
+ 2 -1.02998 -1.92468
+ 3 -1.04984 -1.91486
+ 4 -1.24974 -1.61777
+ 5 -1.02005 -1.85992
+ 6 -1.49992 -1.24274
+ 7 -1.19014 -1.66013
+ 8 -1.04984 -1.94003
+ 9 -0.93996 -1.87987
+10 -1.09020 -1.66688
+11 -1.30003 -1.47476
+12 -1.32982 -1.47783
+13 -0.98994 -1.76785
+
+AGB filled detections (O/H, Na/H)
+ 1 -1.13986 -1.69481
+ 2 -0.97007 -1.99496
+ 3 -0.94990 -1.98483
+ 4 -1.00980 -1.99987
+ 5 -1.08989 -1.85010
+ 6 -1.28978 -1.76969
+ 7 -1.30996 -1.75987
+ 8 -0.93003 -1.97962
+ 9 -1.07002 -1.78013
+10 -1.31989 -1.66473
+11 -1.03991 -2.08488
+12 -1.26992 -1.70494
+13 -1.37980 -1.68990
+14 -1.10975 -1.93972
+15 -1.11999 -1.83967
+16 -1.33013 -1.81512
+17 -1.26992 -1.78013
+18 -1.06009 -2.00478
+
+One additional open RGB square at X=554, Y=1829 is an oxygen upper limit, excluded throughout.
+
+O threshold  n_AGB n_RGB raw_mean_difference adjusted_difference O_slope adjusted_SE
+ -1.50    18    12 -0.14982 -0.15246 -0.96049 0.03283
+ -1.40    18    11 -0.10804 -0.13869 -0.87496 0.03299
+ -1.30    14     9 -0.08274 -0.10575 -0.86941 0.03689
+ -1.20    11     8 -0.09626 -0.09575 -0.99904 0.04319
+ -1.10     8     7 -0.10931 -0.10321 -0.65705 0.04936
+
+Primary conditional OLS: coefficient=-0.13869, residual SE=0.03299, 95% t interval=(-0.20649, -0.07088), df=26
+Leave-one-out adjusted difference range: [-0.15226, -0.12581]
+Stratified star bootstrap 20000 draws, percentile interval: -0.19853 -0.13731 -0.07019
+Constant differential correction to cancel fitted AGB-RGB coefficient: +0.13869 dex
+All uncertainty intervals describe sampling under the stated model; they omit systematic abundance errors and coordinate digitization.
+Interaction model at O/H=-1.2: difference=-0.17182, RGB slope=-1.16885, AGB slope=-0.73196, slope difference=+0.43689 +/- 0.23816 SE
+Observed O ranges above -1.4: AGB [-1.37980, -0.93003] RGB [-1.32982, -0.93996]
+Cut sensitivities: nearest distance to cut in dex among all detected markers
+-1.50: 0.000078
+-1.40: 0.020202
+-1.30: 0.000026
+-1.20: 0.009855
+-1.10: 0.009752
+For common group-constant corrected oxygen shift dO and sodium shift dNa, fixed membership gives coefficient beta_new = beta_old + dNa - slope*dO.
+For differential oxygen correction -0.05 dex, required sodium correction +0.18243 dex
+For differential oxygen correction +0.00 dex, required sodium correction +0.13869 dex
+For differential oxygen correction +0.05 dex, required sodium correction +0.09494 dex
+Transformed-data refit at dO=+0.05 and cancelling dNa: -2.813e-16 dex

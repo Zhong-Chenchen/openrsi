@@ -1,0 +1,41 @@
+{
+  "format": "pc-trace/1",
+  "problem": "PC-91698",
+  "models": [
+    "gpt-6.1-terra, gpt-6.3-astra"
+  ],
+  "harness": "Codex",
+  "started": "2027-01-01T17:16:20Z",
+  "ended": "2027-01-01T20:08:49Z",
+  "events": 232,
+  "events_with_time": 232,
+  "unreadable_lines": 0,
+  "kind": "session",
+  "complete": false,
+  "omitted": [
+    "Partial, timestamped research tool calls and returns from the original project, its available descendants, audits, selected screening and coordinator work through 2027-01-01T20:32:44Z. Excludes private messages, reasoning, configuration, account data, unrelated and flagged events. Some mixed-project inputs retain only matching lines. Mixed-project events, source material and long outputs may be represented by byte length and SHA-256 of filtered text. The harness truncated some results. Native sessions remain private."
+  ],
+  "removed": {},
+  "sources": [
+    {
+      "file": "research-1.jsonl",
+      "sha256": "ffdd60f6e2f6c61779de128dc74db89d95156881e104cec3f4e1a033fa4c4fb2",
+      "records": 39
+    },
+    {
+      "file": "research-2.jsonl",
+      "sha256": "8940a9837a628e585fa84524344b349d83af8c98c0c7ba3d522c0145b4240174",
+      "records": 50
+    },
+    {
+      "file": "research-3.jsonl",
+      "sha256": "1078594b3e406c95b0276e7988db44919241b4e0ac265120e7b50e85b96233f0",
+      "records": 15
+    },
+    {
+      "file": "coordinator.jsonl",
+      "sha256": "0eb4f13431d78440bc4c94a5a5169956a9a9010ff8d7e5418582ab78020c456a",
+      "records": 128
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+Angular integral asymptotics, F~log(1/s)+log(8)-2
+s=0.1  2F2-F=0.986710518  s²F1=0.986710518
+s=0.03  2F2-F=0.998396179  s²F1=0.998396179
+s=0.01  2F2-F=0.999780580  s²F1=0.999780580
+
+Pointwise virial residual, deliberately asymmetric pair
+delta     residual       residual/(delta*(1+abs(log(delta))))
+0.1       -6.660288735e-03 -2.016689517e-02
+0.03      -2.066557477e-03 -1.528555736e-02
+0.01      -7.928767296e-04 -1.414545327e-02
+0.003     -2.856490709e-04 -1.398360368e-02
+
+Uniform unit disk: mean pair log distance = -1/4
+E=(2*pi)^-1*(log(8/eps)-7/4)+o(1)
+virial speed=(4*pi)^-1*(log(8/eps)-1/4)+o(1)

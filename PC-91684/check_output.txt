@@ -1,0 +1,42 @@
+A5 order 60 five-cycle class size 12
+dimensions [1, 3, 3, 4, 5] sum 16
+F_ab = C_ab / sqrt(dim(a)*dim(b)), C_ab in Q(sqrt(5))
+0 0 C = 1/4 + (0) sqrt(5) F^2 = 1/16 + (0) sqrt(5)
+0 1 C = 3/4 + (0) sqrt(5) F^2 = 3/16 + (0) sqrt(5)
+0 2 C = 3/4 + (0) sqrt(5) F^2 = 3/16 + (0) sqrt(5)
+0 3 C = 1 + (0) sqrt(5) F^2 = 1/4 + (0) sqrt(5)
+0 4 C = 5/4 + (0) sqrt(5) F^2 = 5/16 + (0) sqrt(5)
+1 0 C = -3/4 + (0) sqrt(5) F^2 = 3/16 + (0) sqrt(5)
+1 1 C = 3/4 + (0) sqrt(5) F^2 = 1/16 + (0) sqrt(5)
+1 2 C = -9/4 + (0) sqrt(5) F^2 = 9/16 + (0) sqrt(5)
+1 3 C = 1 + (0) sqrt(5) F^2 = 1/12 + (0) sqrt(5)
+1 4 C = 5/4 + (0) sqrt(5) F^2 = 5/48 + (0) sqrt(5)
+2 0 C = -3/4 + (0) sqrt(5) F^2 = 3/16 + (0) sqrt(5)
+2 1 C = -9/4 + (0) sqrt(5) F^2 = 9/16 + (0) sqrt(5)
+2 2 C = 3/4 + (0) sqrt(5) F^2 = 1/16 + (0) sqrt(5)
+2 3 C = 1 + (0) sqrt(5) F^2 = 1/12 + (0) sqrt(5)
+2 4 C = 5/4 + (0) sqrt(5) F^2 = 5/48 + (0) sqrt(5)
+3 0 C = 1 + (0) sqrt(5) F^2 = 1/4 + (0) sqrt(5)
+3 1 C = -1 + (0) sqrt(5) F^2 = 1/12 + (0) sqrt(5)
+3 2 C = -1 + (0) sqrt(5) F^2 = 1/12 + (0) sqrt(5)
+3 3 C = 8/3 + (0) sqrt(5) F^2 = 4/9 + (0) sqrt(5)
+3 4 C = -5/3 + (0) sqrt(5) F^2 = 5/36 + (0) sqrt(5)
+4 0 C = 5/4 + (0) sqrt(5) F^2 = 5/16 + (0) sqrt(5)
+4 1 C = -5/4 + (0) sqrt(5) F^2 = 5/48 + (0) sqrt(5)
+4 2 C = -5/4 + (0) sqrt(5) F^2 = 5/48 + (0) sqrt(5)
+4 3 C = -5/3 + (0) sqrt(5) F^2 = 5/36 + (0) sqrt(5)
+4 4 C = 35/12 + (0) sqrt(5) F^2 = 49/144 + (0) sqrt(5)
+PASS exact orthogonality C D^-1 C^T = D
+Exact cyclotomic quotient checks, t = exp(2 pi i/k)
+k= 6 N= 36 six distinct exponents; k divides 2N; exact squared row sums=1
+k= 7 N= 28 six distinct exponents; k divides 2N; exact squared row sums=1
+k= 8 N= 12 six distinct exponents; k divides 2N; exact squared row sums=1
+k= 9 N=108 six distinct exponents; k divides 2N; exact squared row sums=1
+k=10 N= 20 six distinct exponents; k divides 2N; exact squared row sums=1
+k=11 N=132 six distinct exponents; k divides 2N; exact squared row sums=1
+k=12 N= 36 six distinct exponents; k divides 2N; exact squared row sums=1
+k=13 N= 52 six distinct exponents; k divides 2N; exact squared row sums=1
+k=14 N= 84 six distinct exponents; k divides 2N; exact squared row sums=1
+k=15 N=180 six distinct exponents; k divides 2N; exact squared row sums=1
+k=16 N=  8 six distinct exponents; k divides 2N; exact squared row sums=1
+PASS

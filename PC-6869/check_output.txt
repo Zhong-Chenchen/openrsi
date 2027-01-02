@@ -1,0 +1,117 @@
+SHA256 OK Annalen_Fig14a.txt 829e6f36b033200c17409095bf88edd72d8c3b18fd35458fcf55c769b94fbe73
+SHA256 OK Annalen_Fig14b.txt d97e6b4c414718dc15b66bc21ebfdedab3e4e85d1ab6b8da09db6e24269040cf
+SHA256 OK Annalen_Fig16a.txt c29c1d662df1d378019010c4862e5232efa8fc4c3ccfd3fc40cb3ca32c89657f
+SHA256 OK Annalen_Fig16b.txt dbed0c2e5991a62f078416ec1060a1651f208782f1013a024dd44a58f42e242d
+SHA256 OK Annalen_Fig16c.txt ae00e3f0ef3afda79c660b78ba092fcab229e084906c73505ed4a9e9bbd9305c
+SHA256 OK Annalen_Fig2a.txt 91a1ebc35a5d3093a1ec191b1462df24fb6e9df1cacfc0df7469ec678bdf61ad
+SHA256 OK Annalen_Fig2b.txt ccb72f029a3e5a69600275ba8eb7edd7f52b976889aa3e7e786736b35e6fc2b2
+SHA256 OK Annalen_Fig4.txt d28783c3ebe34ac095e3f99909ce22e1e09b9609b14982e17cf2e1bc63ae95db
+SHA256 OK Annalen_Fig5a.txt 38ef6e6fe017da741f50c0de5665aea077c08b940f5ef7a24be40a4fc2deca5e
+SHA256 OK Annalen_Fig5c.txt ad293b6c87531d59d3bb5ed012c0e4367226e24133bb091fbf0e651aa8d8b31a
+SHA256 OK Annalen_Fig7.txt 6d3b3f0e1dfe3348a6208de766681f2800054698a1c7b9a2dc930197fbc225dd
+
+FIG16 rs=20 theta=1 PIMC rows=100 in range (0,5]=55
+STLS normalized decay RMSE 0.070773678 MAE 0.048141142 mean 0.018929907
+HNC normalized decay RMSE 0.061498276 MAE 0.037977559 mean 0.025986687
+PIMC discrete normalized minimum q 2.506620 D 0.605172
+
+FIG16 rs=30 theta=1 PIMC rows=100 in range (0,5]=55
+STLS normalized decay RMSE 0.086660065 MAE 0.056491543 mean 0.024590578
+HNC normalized decay RMSE 0.072045210 MAE 0.042928013 mean 0.031794261
+PIMC discrete normalized minimum q 2.506640 D 0.549748
+
+FIG16 rs=50 theta=1 PIMC rows=100 in range (0,5]=55
+STLS normalized decay RMSE 0.110890948 MAE 0.070498620 mean 0.032865788
+HNC normalized decay RMSE 0.082075508 MAE 0.047284607 mean 0.039001639
+PIMC discrete normalized minimum q 2.614880 D 0.458242
+
+FIG7+FIG16 rs=30 theta=1 N=34 max q rounding mismatch 0.00000000
+  q= 2.14941 S=0.824782 normalized=0.680977 S-F=0.561658
+  q= 2.19198 S=0.881222 normalized=0.661839 S-F=0.583227
+  q= 2.31500 S=1.064320 normalized=0.607091 S-F=0.646139
+  q= 2.43180 S=1.243690 normalized=0.565171 S-F=0.702898
+  q= 2.50664 S=1.339310 normalized=0.549748 S-F=0.736283
+  q= 2.57929 S=1.393910 normalized=0.550066 S-F=0.766742
+  q= 2.61489 S=1.413210 normalized=0.551917 S-F=0.779975
+  q= 2.71881 S=1.397400 normalized=0.582013 S-F=0.813305
+  q= 2.75260 S=1.373530 normalized=0.598076 S-F=0.821475
+  q= 2.88374 S=1.273610 normalized=0.667997 S-F=0.850768
+  q= 3.00918 S=1.172870 normalized=0.740746 S-F=0.868799
+  q= 3.03972 S=1.151540 normalized=0.757468 S-F=0.872255
+  q= 3.09993 S=1.117480 normalized=0.786449 S-F=0.878841
+  q= 3.12961 S=1.099780 normalized=0.801205 S-F=0.881149
+
+FIG5 rs=50 theta=1 N=14 rows=100 max grid mismatch 0.00000000
+unnormalized window minimum q 2.009770 S-F 0.454233 S 0.629548 F 0.175315
+normalized window minimum q 2.415450 (S-F)/S 0.510694
+
+FIG5 rs=50 theta=1 N=34 rows=100 max grid mismatch 0.00000000
+unnormalized window minimum q 2.149420 S-F 0.530063 S 0.755487 F 0.225424
+normalized window minimum q 2.614880 (S-F)/S 0.458245
+Fig16c compared to Fig5a/5c max grid mismatch 0.00000000 max ratio difference 0.00000311
+  q= 2.14942 S=0.755487 Fmid=0.225424 S-F=0.530063 normalized=0.701618
+  q= 2.19198 S=0.814508 Fmid=0.259356 S-F=0.555152 normalized=0.681580
+  q= 2.31499 S=1.050050 Fmid=0.420154 S-F=0.629896 normalized=0.599872
+  q= 2.43179 S=1.339620 Fmid=0.642166 S-F=0.697454 normalized=0.520636
+  q= 2.50663 S=1.526030 Fmid=0.787790 S-F=0.738240 normalized=0.483765
+  q= 2.57930 S=1.635780 Fmid=0.859078 S-F=0.776702 normalized=0.474821
+  q= 2.61488 S=1.725690 Fmid=0.934901 S-F=0.790789 normalized=0.458245
+  q= 2.71882 S=1.665560 Fmid=0.842605 S-F=0.822955 normalized=0.494101
+  q= 2.75260 S=1.589030 Fmid=0.761199 S-F=0.827831 normalized=0.520966
+  q= 2.88374 S=1.368270 Fmid=0.518490 S-F=0.849780 normalized=0.621062
+  q= 3.00918 S=1.185140 Fmid=0.330327 S-F=0.854813 normalized=0.721276
+  q= 3.03973 S=1.141970 Fmid=0.286827 S-F=0.855143 normalized=0.748831
+  q= 3.09993 S=1.109150 Fmid=0.250170 S-F=0.858980 normalized=0.774449
+  q= 3.12960 S=1.071800 Fmid=0.215024 S-F=0.856776 normalized=0.799380
+
+FIG5 rs=50 theta=1 N=70 rows=100 max grid mismatch 0.00000000
+unnormalized window minimum q 2.009770 S-F 0.450519 S 0.572880 F 0.122361
+normalized window minimum q 2.577250 (S-F)/S 0.458604
+independent rs=20 STLS n=55 RMSE=0.070773678
+independent rs=20 HNC n=55 RMSE=0.061498276
+independent rs=30 STLS n=55 RMSE=0.086660065
+independent rs=30 HNC n=55 RMSE=0.072045210
+independent rs=50 STLS n=55 RMSE=0.110890948
+independent rs=50 HNC n=55 RMSE=0.082075508
+q=2.57930 raw=0.776702 envelope=[0.775234,0.77817] normalized=0.4748205748939343921554243236 deposited=0.474821
+q=2.61488 raw=0.790789 envelope=[0.788938,0.79264] normalized=0.4582451077539998493356280676 deposited=0.458242
+q=2.71882 raw=0.822955 envelope=[0.821359,0.824551] normalized=0.4941010831191911429188981484 deposited=0.494101
+PASS conservative marginal endpoint envelopes and normalization identities
+rs=.5 theta=4 N=14 n=100 mismatch=0.00000000 D-window-min=(2.00977,0.243177) U=(0.199714,0.221644,0.242855)
+  three-point U endpoint envelopes [0.198538,0.200889] [0.220482,0.222805] [0.241727,0.243983]
+  three-point D endpoint envelopes [0.219433,0.221743] [0.242056,0.244296] [0.263676,0.265810]
+rs=.5 theta=4 N=34 n=100 mismatch=0.00000000 D-window-min=(2.14942,0.270114) U=(0.204426,0.248230,0.257300)
+  three-point U endpoint envelopes [0.197213,0.211640] [0.241414,0.255046] [0.250391,0.264210]
+  three-point D endpoint envelopes [0.220103,0.234319] [0.263675,0.276505] [0.274008,0.286962]
+rs=30 theta=.5 N=14  P=1000 n=100 mismatch=0.00000000 D-window-min=(2.41544,0.729950) U=(0.674624,0.922627,1.044157)
+  three-point U endpoint envelopes [0.673356,0.675893] [0.918898,0.926366] [1.041295,1.047009]
+  three-point D endpoint envelopes [0.871277,0.873071] [0.728094,0.731802] [0.776819,0.779436]
+rs=30 theta=.5 N=14 P=500 n=100 mismatch=0.00000000 D-window-min=(2.41544,0.728596) U=(0.674511,0.921805,1.043655)
+  three-point U endpoint envelopes [0.673855,0.675166] [0.919867,0.923743] [1.042204,1.045116]
+  three-point D endpoint envelopes [0.871198,0.872111] [0.727628,0.729563] [0.778799,0.780153]
+rs=30 theta=.5 N=14 P=200 n=100 mismatch=0.00000000 D-window-min=(2.41544,0.728532) U=(0.674559,0.921760,1.044656)
+  three-point U endpoint envelopes [0.674227,0.674892] [0.920745,0.922765] [1.043911,1.045401]
+  three-point D endpoint envelopes [0.871356,0.871824] [0.728029,0.729032] [0.779993,0.780686]
+rs=30 theta=.5 N=14 P=100 n=100 mismatch=0.00000000 D-window-min=(2.41544,0.728531) U=(0.674314,0.921927,1.044500)
+  three-point U endpoint envelopes [0.674091,0.674538] [0.921245,0.922599] [1.044004,1.044996]
+  three-point D endpoint envelopes [0.871222,0.871536] [0.728194,0.728866] [0.779852,0.780314]
+rs=50 theta=1 N=14 n=100 mismatch=0.00000000 D-window-min=(2.41545,0.510694) U=(0.515380,0.696423,0.816116)
+  three-point U endpoint envelopes [0.515106,0.515653] [0.695314,0.697542] [0.815325,0.816897]
+  three-point D endpoint envelopes [0.708285,0.708761] [0.510090,0.511301] [0.565860,0.566640]
+rs=50 theta=1 N=34 n=100 mismatch=0.00000000 D-window-min=(2.61488,0.458245) U=(0.776702,0.790789,0.822955)
+  three-point U endpoint envelopes [0.775234,0.778170] [0.788938,0.792640] [0.821359,0.824551]
+  three-point D endpoint envelopes [0.474138,0.475503] [0.457419,0.459070] [0.493380,0.494822]
+rs=50 theta=1 N=70 n=100 mismatch=0.00000000 D-window-min=(2.57725,0.458604) U=(0.761683,0.768598,0.807159)
+  three-point U endpoint envelopes [0.753983,0.769383] [0.761374,0.775832] [0.799936,0.814372]
+  three-point D endpoint envelopes [0.457806,0.464994] [0.455280,0.461917] [0.473831,0.480314]
+rs=30 theta=16 N=34 n=100 mismatch=0.00000000 D-window-min=(2.14941,0.081377) U=(0.055837,0.069273,0.071961)
+rs=30 theta=8 N=34 n=100 mismatch=0.00000000 D-window-min=(2.14941,0.155156) U=(0.107340,0.132449,0.137361)
+rs=30 theta=4 N=34 n=100 mismatch=0.00000000 D-window-min=(2.19198,0.277268) U=(0.240328,0.248912,0.274024)
+rs=30 theta=2 N=34 n=100 mismatch=0.00000000 D-window-min=(2.43180,0.416710) U=(0.448484,0.485976,0.509489)
+rs=30 theta=1 N=34 n=100 mismatch=0.00000000 D-window-min=(2.50664,0.549748) U=(0.702898,0.736283,0.766742)
+rs=30 theta=0.5 N=34 n=100 mismatch=0.00000000 D-window-min=(2.61489,0.676153) U=(1.017755,1.033162,1.055737)
+rs30 theta4 fig14 panels grid mismatch 0.00000000 max value mismatch 0.00000000
+rs50 N34 PchipInterpolator D-min q 2.614880020 D 0.458245108 U-prime 0.000000210 optimizer-success=True
+  U(x-0.01),U(x),U(x+0.01) 0.789175144 0.790789000 0.791291713
+rs50 N34 CubicSpline D-min q 2.633865047 D 0.455347588 U-prime 0.367699968 optimizer-success=True
+  U(x-0.01),U(x),U(x+0.01) 0.794139902 0.797842721 0.801481463

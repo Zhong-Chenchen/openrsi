@@ -1,0 +1,17 @@
+a=0.10
+  L=   50 deficit=1.236929593 limit=1.260000000 L*error=-1.153520368
+  L=  200 deficit=1.254236577 limit=1.260000000 L*error=-1.152684632
+  L= 1000 deficit=1.258847538 limit=1.260000000 L*error=-1.152461769
+  L=10000 deficit=1.259884759 limit=1.260000000 L*error=-1.152411624
+a=0.30
+  L=   50 deficit=0.960849593 limit=0.980000000 L*error=-0.957520368
+  L=  200 deficit=0.975216577 limit=0.980000000 L*error=-0.956684632
+  L= 1000 deficit=0.979043538 limit=0.980000000 L*error=-0.956461769
+  L=10000 deficit=0.979904359 limit=0.980000000 L*error=-0.956411624
+a=0.49
+  L=   50 deficit=0.698573593 limit=0.714000000 L*error=-0.771320368
+  L=  200 deficit=0.710147577 limit=0.714000000 L*error=-0.770484632
+  L= 1000 deficit=0.713229738 limit=0.714000000 L*error=-0.770261769
+  L=10000 deficit=0.713922979 limit=0.714000000 L*error=-0.770211624
+PASS: exact planar disk formula converges to 2 gamma (1-a)
+The example is an energy calculation, not an Euler trajectory.

@@ -1,0 +1,8 @@
+contours size=8 states=1479 edges=4067 z=4
+delta=3/200 eps=197/200 estimated_radius=0.9669934011 (exploratory only)
+delta=2/125 eps=123/125 estimated_radius=0.9723049140 (exploratory only)
+delta=17/1000 eps=983/1000 estimated_radius=0.9774929939 (exploratory only)
+delta=9/500 eps=491/500 estimated_radius=0.9825652745 (exploratory only)
+delta=1/50 eps=49/50 estimated_radius=0.9923894021 (exploratory only)
+delta=1/40 eps=39/40 estimated_radius=1.0153370078 (exploratory only)
+delta=3/100 eps=97/100 estimated_radius=1.0364005399 (exploratory only)

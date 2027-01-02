@@ -1,0 +1,3 @@
+origin=0 signed exponents=-256..256 cutoffs=1..513 PASS
+origin=1 signed exponents=-256..256 cutoffs=1..513 PASS
+Witnesses attain separation floor(L/2) and run length floor(L/2)+1.

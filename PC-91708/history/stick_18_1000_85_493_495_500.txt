@@ -1,0 +1,3 @@
+stick W=18 eps=493/1000 states=11616669 transitions=31164683 iteration=27 max=2988034096524 nondecreasing_positive=0 PASS
+stick W=18 eps=495/1000 states=11616669 transitions=31164683 iteration=28 max=3083914031372 nondecreasing_positive=0 PASS
+stick W=18 eps=500/1000 states=11616669 transitions=31164683 iteration=28 max=3383819504842 nondecreasing_positive=0 PASS

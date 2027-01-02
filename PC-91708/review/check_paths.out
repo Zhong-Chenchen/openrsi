@@ -1,0 +1,11 @@
+n=3 paths=9 collision_turns=2 max_charge=1 max_shared_midpoint=1 windows=5..3 exact_probability=True
+n=4 paths=25 collision_turns=8 max_charge=1 max_shared_midpoint=1 windows=5..4 exact_probability=True
+n=5 paths=71 collision_turns=36 max_charge=2 max_shared_midpoint=1 windows=5..5 exact_probability=True
+n=6 paths=195 collision_turns=116 max_charge=2 max_shared_midpoint=2 windows=5..6 exact_probability=True
+n=7 paths=543 collision_turns=406 max_charge=2 max_shared_midpoint=2 windows=5..7 exact_probability=True
+n=8 paths=1479 collision_turns=1256 max_charge=2 max_shared_midpoint=2 windows=5..8 exact_probability=True
+n=9 paths=4067 collision_turns=4004 max_charge=2 max_shared_midpoint=2 windows=5..9 exact_probability=True
+n=10 paths=11025 collision_turns=12052 max_charge=2 max_shared_midpoint=2 windows=5..9 exact_probability=False
+n=11 paths=30073 collision_turns=36692 max_charge=2 max_shared_midpoint=2 windows=5..9 exact_probability=False
+n=12 paths=81233 collision_turns=108210 max_charge=2 max_shared_midpoint=2 windows=5..9 exact_probability=False
+PASS all assertions

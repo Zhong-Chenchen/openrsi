@@ -1,0 +1,27 @@
+prime=23 root=2 bases=4 generators=40 blocks=25
+k=0 l=0 rank=668 codim=8
+k=0 l=1 rank=676 codim=0
+k=0 l=2 rank=676 codim=0
+k=0 l=3 rank=676 codim=0
+k=0 l=4 rank=676 codim=0
+k=0 l=5 rank=676 codim=0
+k=0 l=6 rank=676 codim=0
+k=0 l=7 rank=676 codim=0
+k=0 l=8 rank=676 codim=0
+k=0 l=9 rank=676 codim=0
+k=0 l=10 rank=676 codim=0
+k=1 l=0 rank=676 codim=0
+k=1 l=1 rank=675 codim=1
+k=1 l=2 rank=676 codim=0
+k=1 l=3 rank=675 codim=1
+k=1 l=4 rank=676 codim=0
+k=1 l=5 rank=675 codim=1
+k=1 l=6 rank=675 codim=1
+k=1 l=7 rank=675 codim=1
+k=1 l=8 rank=675 codim=1
+k=1 l=9 rank=675 codim=1
+k=1 l=10 rank=675 codim=1
+k=2 l=0 rank=676 codim=0
+k=2 l=1 rank=675 codim=1
+k=2 l=2 rank=675 codim=1
+total_quotient_bound=18

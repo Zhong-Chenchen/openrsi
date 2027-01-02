@@ -1,0 +1,20 @@
+$ python -B -I verification/rectangle_baseline.py
+Python 3.10.15 standard library
+beta=0.01 square=-0.04006675564024 smallest sampled gap=0.000181818587
+beta=0.1 square=-0.4067564048507 smallest sampled gap=0.0018186014
+beta=1 square=-4.764195755782 smallest sampled gap=0.0187428239
+beta=2.5 square=-15.87883417807 smallest sampled gap=0.0558278152
+beta=5 square=-51.28065873879 smallest sampled gap=0.103953446
+beta=12 square=-288.0070771761 smallest sampled gap=0.00452063182
+$ python -B -I verification/check_trapezoid_trial.py
+Python 3.10.15 NumPy 2.0.1 Gauss orders 48 and 72
+Cases by rate choice {'short': 105, 'intermediate': 70, 'vertical': 120, 'tall paired': 55}
+Minimum sampled strict gap 0.0006666424903067139
+Maximum quadrature change divided by max(1, |quotient|) 4.53942208186778e-13
+PASS direct integral cross-check of the trial functions
+$ python -B -I verification/general_conditions.py
+Python 3.10.15 NumPy 2.0.1
+Perturbed trapezoid: epsilon=0.000202870909005, sufficient left side=-0.531358025414, opposite-edge determinants=[np.float64(9.799167070803069e-05), np.float64(0.7998600118989889)]
+Concave quadrilateral: gap=2.08994244104, max boundary residual=3.55e-15, bound=-396.93482038, square=-200.036290301
+PASS analytic sufficient-condition examples
+All checks passed.

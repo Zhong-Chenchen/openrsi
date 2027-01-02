@@ -1,0 +1,7 @@
+Direct and symmetrized weak flux: 24 exact comparisons
+Localized virial cancellation: 101 rational angular means
+Polynomial weak tests at unit endpoint: 405 exact equalities
+Terminal ramp samples: 12393, including endpoint perturbations
+Negative control for decreasing rates: 3 rejected tent tests
+PASS: sign, lag threshold, uniform ramp error and convexity on finite models
+These checks do not evolve Euler flow or prove the asymptotic theorem.

@@ -1,0 +1,4 @@
+corner W=16 eps=590/1000 states=3208298 transitions=8622666 iteration=23 max=6500691708868 nondecreasing_positive=0 PASS
+corner W=16 eps=595/1000 states=3208298 transitions=8622666 iteration=23 max=6951654204455 nondecreasing_positive=0 PASS
+corner W=16 eps=600/1000 states=3208298 transitions=8622666 iteration=23 max=7432320076420 nondecreasing_positive=0 PASS
+corner W=16 eps=605/1000 states=3208298 transitions=8622666 iteration=23 max=7944541488366 nondecreasing_positive=0 PASS

@@ -1,0 +1,92 @@
+[
+  {
+    "file": "CMBanom/data/masks/1percent_mask.fits",
+    "url": "https://raw.githubusercontent.com/LauraHerold/CMBanom/aaf8137427d54ce4c77e59734391aca491a4a8db/data/masks/1percent_mask.fits",
+    "sha256": "05b1feaa4a10be88485304b3d1fad1f0037b7bd6372b3ab3ab3203104345188a",
+    "bytes": 794880
+  },
+  {
+    "file": "CMBanom/data/masks/com_mask_cutoff_0.9_nside_128.fits",
+    "url": "https://raw.githubusercontent.com/LauraHerold/CMBanom/aaf8137427d54ce4c77e59734391aca491a4a8db/data/masks/com_mask_cutoff_0.9_nside_128.fits",
+    "sha256": "027ea598135c77784000f37885c36800d1255aa7e2b5a5780514907ff05ca5ee",
+    "bytes": 1581120
+  },
+  {
+    "file": "CMBanom/data/real/map_cleaned_100GHz_v9_nside_128.fits",
+    "url": "https://raw.githubusercontent.com/LauraHerold/CMBanom/aaf8137427d54ce4c77e59734391aca491a4a8db/data/real/map_cleaned_100GHz_v9_nside_128.fits",
+    "sha256": "b30cb4cacb104ca1e705c320f9f4b867c0a03e4130248cca54f007a57e87b867",
+    "bytes": 1581120
+  },
+  {
+    "file": "CMBanom/data/real/map_cleaned_143GHz_v9_nside_128.fits",
+    "url": "https://raw.githubusercontent.com/LauraHerold/CMBanom/aaf8137427d54ce4c77e59734391aca491a4a8db/data/real/map_cleaned_143GHz_v9_nside_128.fits",
+    "sha256": "ad95a5135470d3f297267d75c5323ad30aaf454d1bf0f8a1aae076142ba0c6eb",
+    "bytes": 1581120
+  },
+  {
+    "file": "CMBanom/data/real/map_cleaned_70GHz_v9_nside_128.fits",
+    "url": "https://raw.githubusercontent.com/LauraHerold/CMBanom/aaf8137427d54ce4c77e59734391aca491a4a8db/data/real/map_cleaned_70GHz_v9_nside_128.fits",
+    "sha256": "bac5d05118d1044c07910283a31e20d712a5f55190a3258e12c6c53fc1cc2665",
+    "bytes": 1581120
+  },
+  {
+    "file": "CMBanom/data/real/map_cleaned_94GHz_v9_nside_128.fits",
+    "url": "https://raw.githubusercontent.com/LauraHerold/CMBanom/aaf8137427d54ce4c77e59734391aca491a4a8db/data/real/map_cleaned_94GHz_v9_nside_128.fits",
+    "sha256": "6a24e2867e4f4aefd4f2cff7e0b591912f8f4690e5cccb24cec99f95c2047266",
+    "bytes": 1581120
+  },
+  {
+    "file": "CMBanom/data/real/map_commander_nside_128.fits",
+    "url": "https://raw.githubusercontent.com/LauraHerold/CMBanom/aaf8137427d54ce4c77e59734391aca491a4a8db/data/real/map_commander_nside_128.fits",
+    "sha256": "2f88c2d385e3c96a8ead4d98254e8b92ad4f460c58810697ad61132f2ff0020b",
+    "bytes": 1581120
+  },
+  {
+    "file": "CMBanom/data/real/map_nilc_nside_128.fits",
+    "url": "https://raw.githubusercontent.com/LauraHerold/CMBanom/aaf8137427d54ce4c77e59734391aca491a4a8db/data/real/map_nilc_nside_128.fits",
+    "sha256": "63f3b41ea5a0e934d2d425ccb7c51b12539e4fb147e75e18a92e18e003bee352",
+    "bytes": 1581120
+  },
+  {
+    "file": "CMBanom/data/real/map_sevem_nside_128.fits",
+    "url": "https://raw.githubusercontent.com/LauraHerold/CMBanom/aaf8137427d54ce4c77e59734391aca491a4a8db/data/real/map_sevem_nside_128.fits",
+    "sha256": "c395a7fcf955560a62d7b8404eb3ff19e868d6c03c0ad83dbf99571951e12ab9",
+    "bytes": 1581120
+  },
+  {
+    "file": "CMBanom/data/real/map_smica_nside_128.fits",
+    "url": "https://raw.githubusercontent.com/LauraHerold/CMBanom/aaf8137427d54ce4c77e59734391aca491a4a8db/data/real/map_smica_nside_128.fits",
+    "sha256": "1fda86de628c43820e999ad1564960cb5350c972c7f820b4132d6c6d149a8272",
+    "bytes": 1581120
+  },
+  {
+    "file": "CMBanom/data/stats/SQO_real.npy",
+    "url": "https://raw.githubusercontent.com/LauraHerold/CMBanom/aaf8137427d54ce4c77e59734391aca491a4a8db/data/stats/SQO_real.npy",
+    "sha256": "2540f34346f0a64e4a90421e9a563b86178f8292bc23dd230f3c7346a2102b2a",
+    "bytes": 320
+  },
+  {
+    "file": "CMBanom/data/stats/SQO_sims_commask_Nsims_100000.npy",
+    "url": "https://raw.githubusercontent.com/LauraHerold/CMBanom/aaf8137427d54ce4c77e59734391aca491a4a8db/data/stats/SQO_sims_commask_Nsims_100000.npy",
+    "sha256": "9bd4190361be29c20ba500915187f5a9346351aadcab2ccfb9169c5e7f37a397",
+    "bytes": 2500000
+  },
+  {
+    "file": "CMBanom/data/stats/SQO_sims_fullsky_Nsims_100000.npy",
+    "url": "https://raw.githubusercontent.com/LauraHerold/CMBanom/aaf8137427d54ce4c77e59734391aca491a4a8db/data/stats/SQO_sims_fullsky_Nsims_100000.npy",
+    "sha256": "c0bb296d0aef2cc046a16f54d9cabf68d4003b41b6f990cd5802b999cdac63f9",
+    "bytes": 2500000
+  },
+  {
+    "file": "CMBanom/data/stats/SQO_sims_stdmask_Nsims_100000.npy",
+    "url": "https://raw.githubusercontent.com/LauraHerold/CMBanom/aaf8137427d54ce4c77e59734391aca491a4a8db/data/stats/SQO_sims_stdmask_Nsims_100000.npy",
+    "sha256": "1299c473127c18ffe445f4ea09441f20decee93400c73ce14f163fadc08c0379",
+    "bytes": 2500000
+  },
+  {
+    "file": "ELC/Templates/kinquad_ns128_sm1degatns512_mk.fits",
+    "url": "https://raw.githubusercontent.com/hnofi/ELC_Paper1/631a16d926abdd738e6dc5f4eff6e6a72fb11963/Templates/kinquad_ns128_sm1degatns512_mk.fits",
+    "sha256": "03ac8607721ff4b985c51a754cdfb8082343afe10bcc8a229773436a9c2e39e7",
+    "bytes": 1581120
+  }
+]

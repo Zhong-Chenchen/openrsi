@@ -1,0 +1,6 @@
+side=16 turns=16 z=11/5 delta=29/500 f=9/250 rho~0.967051045 bound~0.038115686
+side=16 turns=16 z=11/5 delta=29/500 f=19/500 rho~0.971060377 bound~0.039559798
+side=16 turns=16 z=11/5 delta=29/500 f=1/25 rho~0.975076279 bound~0.041076497
+side=16 turns=16 z=11/5 delta=29/500 f=21/500 rho~0.979098641 bound~0.042701064
+side=16 turns=16 z=11/5 delta=29/500 f=11/250 rho~0.983127354 bound~0.044501198
+side=16 turns=16 z=11/5 delta=29/500 f=23/500 rho~0.987162313 bound~0.046627606

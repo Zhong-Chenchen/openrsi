@@ -1,0 +1,8 @@
+max |b| on the 10000-point angle grid = 0.144497922450069
+max adjacent |delta b| = 5.2359871100188975e-05
+max c1 = 0.5625000069395657
+minimum normalized pair slack = 0.028255197104282793 at (6143, 12287, 5e-324)
+minimum sorted dot-product advantage over permutations = 0.0
+slow coordinate t/T = 0.25 variance = 0.3934693402873666 exact TV = 0.2217018255056895
+slow coordinate t/T = 0.5 variance = 0.6321205588285577 exact TV = 0.11050226332869195
+all numerical checks passed

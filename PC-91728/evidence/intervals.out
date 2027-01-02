@@ -1,0 +1,6 @@
+Ranks 1..71, 7751 rank-interval pairs, degree 78, all Bernstein bounds positive
+All tested epsilon bounds >= 2^-88. Smallest bound at k=71, [1/6,3/16]
+Last right endpoint 128/3. All skipped gaps satisfy x <= 1/6 and (k+3)^2 x >= 36.
+real 315.53
+user 315.28
+sys 0.19

@@ -1,0 +1,6 @@
+m=1 pairs=4 forced_zero_certificates=1 E_Z=1/4 E_Z2=1/4
+m=3 pairs=64 forced_zero_certificates=16 E_Z=1/4 E_Z2=9/32
+m=5 pairs=1024 forced_zero_certificates=256 E_Z=1/4 E_Z2=153/512
+m=7 pairs=16384 forced_zero_certificates=4096 E_Z=1/4 E_Z2=637/2048
+m=9 pairs=262144 forced_zero_certificates=65536 E_Z=1/4 E_Z2=41993/131072
+P=0.124226286698 Q=0.198748043099 mu=3.29703385831e-05 upper_correction_coefficient=6.96948370169e-11
